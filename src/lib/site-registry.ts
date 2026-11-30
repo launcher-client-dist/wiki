@@ -14,6 +14,7 @@ import monstersJson from "../data/monsters.json";
 import npcsJson from "../data/npcs.json";
 import placesJson from "../data/places.json";
 import { HOUSES, type HouseData } from "./houses/data.ts";
+import { HUNTS, type HuntData } from "./hunts/data.ts";
 import questsJson from "../data/quests.json";
 import spellsJson from "../data/spells.json";
 import { FIXTURE_ENTITIES } from "../kit/entities.ts";
@@ -97,7 +98,7 @@ async function contentOf(name: string, kind: EntityKind) {
   return { entities, pages };
 }
 
-let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; houses: HouseData[]; quests: QuestLine[]; spells: SpellData[] }> | undefined;
+let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; houses: HouseData[]; hunts: HuntData[]; quests: QuestLine[]; spells: SpellData[] }> | undefined;
 
 async function build() {
   const entities: Entity[] = entitiesFromData(ITEMS, STUBS);
@@ -118,6 +119,9 @@ async function build() {
   // icon, never a dead link
   const spellPage = new Set(SPELL_PAGES.map((x) => x.ref));
   for (const e of entities) if (e.ref.startsWith("spell:") && !spellPage.has(e.ref)) e.noPage = true;
+  // a hunt stub is a hunt page (every one is)
+  const huntPage = new Set(HUNTS.map((h) => h.ref));
+  for (const e of entities) if (e.ref.startsWith("hunt:") && !huntPage.has(e.ref)) e.noPage = true;
   let guides: GuidePage[] = [];
   for (const name of Object.keys(collections).sort()) {
     const kind = CONTENT_KINDS[name];
@@ -129,7 +133,7 @@ async function build() {
   if (KIT_ENABLED) entities.push(...FIXTURE_ENTITIES.map((e) => ({ ...e, noPage: true })));
   const registry = createRegistry(entities, { shippedKinds: SHIPPED_KINDS });
   guides.sort((a, b) => a.entry.data.order - b.entry.data.order || a.slug.localeCompare(b.slug));
-  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, houses: HOUSES, quests: QUESTLINES, spells: SPELL_PAGES };
+  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, houses: HOUSES, hunts: HUNTS, quests: QUESTLINES, spells: SPELL_PAGES };
 }
 
 /** The registry, the guide pages, the items and the monsters (cached: built once per build). */

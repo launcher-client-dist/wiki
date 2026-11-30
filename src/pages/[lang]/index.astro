@@ -21,7 +21,7 @@ const t = ui(lang);
 const { guides } = await siteData();
 // the home's short "start here" list shows a hub, not its topics; the section count is every guide on the Guias list
 const myGuides = guides.filter((g) => g.lang === lang && !g.entry.data.hub);
-const counts: Partial<Record<string, number>> = { guide: guides.filter((g) => g.lang === lang).length, item: (await siteData()).items.length, monster: (await siteData()).monsters.length, npc: (await siteData()).npcs.length, place: (await siteData()).places.length, quest: (await siteData()).quests.length, spell: (await siteData()).spells.length };
+const counts: Partial<Record<string, number>> = { guide: guides.filter((g) => g.lang === lang).length, item: (await siteData()).items.length, monster: (await siteData()).monsters.length, npc: (await siteData()).npcs.length, place: (await siteData()).places.length, quest: (await siteData()).quests.length, spell: (await siteData()).spells.length, hunt: (await siteData()).hunts.length };
 const jsonLd = [{
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -133,9 +133,9 @@ const jsonLd = [{
   .ph { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
   .sections { display: grid; gap: 18px; grid-template-columns: 1fr; margin-top: calc(-1 * var(--s-6)); position: relative; }
-  /* nine cards: two across with the last one across the line, three across from 1000 px (3 + 3 + 3): never one alone */
+  /* ten cards: two across (5 rows), four across from 1000 px (4 + 4 + 2): never one alone */
   @media (min-width: 620px) { .sections { grid-template-columns: 1fr 1fr; } .sections > :global(:last-child:nth-child(odd)) { grid-column: 1 / -1; } }
-  @media (min-width: 1000px) { .sections { grid-template-columns: repeat(3, 1fr); } .sections > :global(:last-child:nth-child(odd)) { grid-column: auto; } }
+  @media (min-width: 1000px) { .sections { grid-template-columns: repeat(4, 1fr); } .sections > :global(:last-child:nth-child(odd)) { grid-column: auto; } }
 
   .row { display: grid; gap: var(--s-6); margin-top: var(--s-7); }
   @media (min-width: 1000px) { .row { grid-template-columns: 1.4fr 1fr; } }

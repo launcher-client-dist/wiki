@@ -5,7 +5,7 @@
 import type { Lang, Localized } from "../i18n.ts";
 import type { TierKey } from "./tiers.ts";
 
-export const ENTITY_KINDS = ["item", "monster", "npc", "place", "spell", "trait", "quest", "guide", "build", "class"] as const;
+export const ENTITY_KINDS = ["item", "monster", "npc", "place", "spell", "trait", "quest", "guide", "build", "class", "hunt"] as const;
 export type EntityKind = (typeof ENTITY_KINDS)[number];
 
 /** "kind:id", e.g. "item:arbalest". The id is lowercase, digits and dashes. */

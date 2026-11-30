@@ -28,6 +28,7 @@ import { floorWord, gathered, type PlaceData } from "../../lib/places/data.ts";
 import { allNames, displayName } from "../../lib/names.ts";
 import InGameName from "../entity/InGameName.astro";
 import GuidesFor from "../entity/GuidesFor.astro";
+import { huntsInPlace } from "../../lib/hunts/data.ts";
 
 interface Props {
   id: string;
@@ -64,6 +65,7 @@ const placeById = new Map(places.map((x) => [x.ref, x]));
 const outs = p.entrances.filter((e) => e.dir === "out");
 const ins = p.entrances.filter((e) => e.dir === "in");
 const inner = Object.entries(p.inner ?? {}) as [keyof typeof tp.entranceKind, number][];
+const placeHunts = huntsInPlace(p.ref);
 const jsonLd = [{
   "@context": "https://schema.org",
   "@type": "Place",
@@ -192,6 +194,24 @@ const cardKicker = (o: PlaceData) => (o.level ? fill(tp.levelTag, o.level) : o.k
                 </ul>
               </div>
             )}
+          </section>
+        )}
+
+        {placeHunts.length > 0 && (
+          <section class="block" aria-labelledby="h-hunts" data-section="hunts">
+            <h2 id="h-hunts">{t.hunt.placeHunts}</h2>
+            <p class="muted">{t.hunt.placeHuntsIntro}</p>
+            <ul class="rows">
+              {placeHunts.map((hh) => (
+                <li class="row" data-flow>
+                  <span class="rname"><EntityLink to={hh.ref} iconSize={28} /></span>
+                  <span class="rfacts">
+                    {hh.level && <span class="fact"><GameIcon name="xp" fit={20} />{fill(tp.levelTag, hh.level)}</span>}
+                    <span class="fact"><GameIcon name="src-drop" fit={20} />{hh.monsters.length === 1 ? tp.monster1 : fill(tp.monstersN, { n: num(hh.monsters.length) })}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

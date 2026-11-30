@@ -1,0 +1,18 @@
+---
+/** A hunt's page (HuntPage): one hunting spot, a group of monster spawn points (src/data/hunts.json). */
+import HuntPage from "../../../components/hunt/HuntPage.astro";
+import { LANGS, type Lang } from "../../../lib/i18n.ts";
+import { SECTIONS } from "../../../lib/routes.ts";
+import { siteData, STUB_BY_REF } from "../../../lib/site-registry.ts";
+
+export async function getStaticPaths() {
+  const { hunts } = await siteData();
+  return hunts.flatMap((h) => {
+    const slug = STUB_BY_REF.get(h.ref)!.slug;
+    return LANGS.map((lang) => ({ params: { lang, hunts: SECTIONS.hunt.slug[lang], slug: slug[lang] }, props: { id: h.id } }));
+  });
+}
+const lang = Astro.params.lang as Lang;
+const { id } = Astro.props as { id: string };
+---
+<HuntPage id={id} lang={lang} />

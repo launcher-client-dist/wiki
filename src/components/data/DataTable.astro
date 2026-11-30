@@ -295,6 +295,13 @@ const strings = { count: t.tableCount, countAll: t.tableCountAll };
         for (const x of root.querySelectorAll("[data-view-btn]")) x.setAttribute("aria-pressed", String(x === b));
       });
     }
+    // a page's own controls (the hunt finder's setup) change rows' sort values, then ask for a sort: {key, dir} sorts by
+    // that column, no detail re-applies the current one
+    root.addEventListener("dt:sort", (e) => {
+      const d = (e as CustomEvent<{ key: string; dir: "asc" | "desc" } | null>).detail;
+      if (d && root.querySelector(`[data-sort="${d.key}"]`)) { sortKey = d.key; dir = d.dir === "asc" ? 1 : -1; }
+      apply();
+    });
     apply(); // the initial sort (the server renders rows in data order)
   }
 </script>

@@ -1,0 +1,387 @@
+---
+/**
+ * The hunt finder: /pt/cacadas/, /en/hunts/, /es/cacerias/, /zh/hunts/. Every hunting spot (src/data/hunts.json).
+ * "Meu setup" first: a level, a class and solo or a party (its size and classes) rank the hunts by their measured ranks
+ * at that level band for that class and mode, falling back to the band's everyone when that cell is thin (and saying
+ * so); then the filters (region, floor, monster, measured band, danger, solo/group) and the sort. The setup, filters
+ * and sort live in the query (src/lib/hunts/data.ts), so a link opens the list as it was. Without JavaScript the page
+ * shows every hunt with the ranks of the band nearest its suggested level. Only 1-5 ranks: never a number behind them.
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import DataTable from "../../../components/data/DataTable.astro";
+import DataRow from "../../../components/data/DataRow.astro";
+import DataCell from "../../../components/data/DataCell.astro";
+import RankPips from "../../../components/hunt/RankPips.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { homePath, sectionAlternates, sectionPath, SECTIONS } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { BANDS, CLASSES, bandRange, dangerKey, modeKey, shownBand, windowText, type HuntData } from "../../../lib/hunts/data.ts";
+import { displayName } from "../../../lib/names.ts";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, hunts: SECTIONS.hunt.slug[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const th = t.hunt;
+const { registry, hunts } = await siteData();
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const NAME = (ref: string, kind: "place" | "monster" | "hunt") => displayName(registry.require(ref).name, kind, lang);
+const win = windowText(lang);
+const regionIds = [...new Set(hunts.map((h) => h.region))];
+const regions = regionIds.map((r) => ({ ref: r, id: r.split(":")[1]!, name: NAME(r, "place").name, n: hunts.filter((h) => h.region === r).length }))
+  .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, lang));
+const monsterRefs = [...new Set(hunts.flatMap((h) => h.monsters.map((m) => m.ref)))];
+const monsterOpts = monsterRefs.map((r) => {
+  const e = registry.require(r);
+  return { value: r.split(":")[1]!, label: NAME(r, "monster").name, count: hunts.filter((h) => h.monsters.some((m) => m.ref === r)).length, icon: e.icon };
+}).sort((a, b) => a.label.localeCompare(b.label, "en"));
+/** Every measured band's danger groups (a hunt can be low at one band, high at another). */
+const dangers = (h: HuntData) => [...new Set(BANDS.flatMap((b) => (h.ranks[b]?.all ? [dangerKey(h.ranks[b]!.all![2])] : [])))];
+/** The level bands a hunt belongs to: where players measured it, and where its suggested level falls. */
+const levelBands = (h: HuntData) => BANDS.filter((b) => {
+  if (h.ranks[b]?.all) return true;
+  if (!h.level) return false;
+  const [lo, hi] = bandRange(b);
+  return h.level.min <= hi && h.level.max >= lo;
+});
+/** The default order: measured hunts first (by experience, then gold, at their shown band), then the rest by size. */
+const baseFit = (h: HuntData) => {
+  const b = shownBand(h);
+  const r = b ? h.ranks[b]!.all! : null;
+  return r ? 100 + r[0] * 2 + r[1] : h.spawns / 1000;
+};
+const rows = [...hunts].sort((a, b) => baseFit(b) - baseFit(a) || NAME(a.ref, "hunt").name.localeCompare(NAME(b.ref, "hunt").name, lang));
+const rankLabel = { xp: th.colXp, gold: th.colGold, danger: th.colDanger };
+const strings = {
+  idle: th.fitIdle, using: th.fitUsing, who: th.fitWho, fallback: th.fitFallback, fallbackTag: th.fitFallbackTag, off: th.fitOff, good: th.fitGood,
+  unmeasured: th.fitUnmeasured, band: th.bandLabel, rankOf: th.rankOf, rank: rankLabel, classes: th.classes, solo: th.solo, party: th.party, thin: th.unmeasured,
+};
+---
+<PageShell lang={lang} title={th.listTitle} description={th.listDescription} alternates={sectionAlternates("hunt")} current="hunt"
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: th.listTitle, href: sectionPath("hunt", lang) }]}>
+  <div class="container hunts-page">
+    <header class="page-head">
+      <PixelArt kind="hunt" size={64} />
+      <div>
+        <h1>{th.listTitle}</h1>
+        <p>{th.listIntro}</p>
+        {win && <p class="when">{fill(th.measuredWhen, win)}</p>}
+      </div>
+    </header>
+
+    <section class="setup" aria-labelledby="setup-title" data-setup data-strings={JSON.stringify(strings)}>
+      <div class="shead">
+        <div class="stitle">
+          <h2 id="setup-title"><GameIcon name="class" fit={22} />{th.setupTitle}</h2>
+          <button type="button" class="sclear" data-sclear hidden>{th.setupClear}</button>
+        </div>
+        <p>{th.setupIntro}</p>
+      </div>
+      <div class="sform">
+        <label class="sfield"><span>{th.level}</span><input type="number" min="1" max="200" inputmode="numeric" placeholder={th.levelPlaceholder} data-lv /></label>
+        <div class="sfield" role="group" aria-label={th.cls}>
+          <span>{th.cls}</span>
+          <div class="seg" data-cls>
+            <button type="button" class="opt" data-v="" aria-pressed="true">{th.anyClass}</button>
+            {CLASSES.map((c) => <button type="button" class="opt" data-v={c} aria-pressed="false"><GameIcon name={`class-${c}`} fit={18} />{th.classes[c]}</button>)}
+          </div>
+        </div>
+        <div class="sfield" role="group" aria-label={th.group}>
+          <span>{th.group}</span>
+          <div class="seg" data-mode>
+            <button type="button" class="opt" data-v="solo" aria-pressed="true">{th.solo}</button>
+            <button type="button" class="opt" data-v="party" aria-pressed="false">{th.party}</button>
+          </div>
+        </div>
+        <label class="sfield" data-party hidden><span>{th.partySize}</span><input type="number" min="2" max="10" value="2" inputmode="numeric" data-size /></label>
+        <div class="sfield pcls" role="group" aria-label={th.partyClasses} data-party hidden>
+          <span>{th.partyClasses}</span>
+          <div class="seg multi" data-pcls>
+            {CLASSES.map((c) => <button type="button" class="opt" data-v={c} aria-pressed="false"><GameIcon name={`class-${c}`} fit={18} />{th.classes[c]}</button>)}
+          </div>
+        </div>
+      </div>
+      <p class="sstatus" data-status aria-live="polite">{th.fitIdle}</p>
+    </section>
+
+    <DataTable id="hunts" lang={lang} caption={th.listTitle} total={hunts.length} sort={{ key: "fit", dir: "desc" }} defaultView="table" sortParam="sort"
+      columns={[
+        { key: "name", label: th.colName },
+        { key: "fit", label: th.colFit },
+        { key: "level", label: th.colLevel, align: "end", icon: "xp" },
+        { key: "xp", label: th.colXp, icon: "xp" },
+        { key: "gold", label: th.colGold, icon: "gold" },
+        { key: "danger", label: th.colDanger, icon: "stat-health" },
+      ]}
+      filters={[
+        { key: "region", label: th.filterRegion, param: "r", options: regions.map((r) => ({ value: r.id, label: r.name, count: r.n, icon: "house" })) },
+        { key: "floor", label: th.filterFloor, param: "fl", options: [
+          { value: "surface", label: th.floorKey.surface, count: hunts.filter((h) => !h.underground).length, icon: "src-map" },
+          { value: "under", label: th.floorKey.under, count: hunts.filter((h) => h.underground).length, icon: "jump-floors" },
+        ] },
+        { key: "band", label: th.filterLevel, param: "b", options: BANDS.map((b) => ({ value: b, label: fill(th.bandLabel, { band: b }), count: hunts.filter((h) => levelBands(h).includes(b)).length, icon: "xp" })).filter((o) => o.count > 0) },
+        { key: "danger", label: th.filterDanger, param: "d", options: (["low", "mid", "high"] as const).map((k) => ({ value: k, label: th.dangerKey[k], count: hunts.filter((h) => dangers(h).includes(k)).length, icon: "stat-health" })).filter((o) => o.count > 0) },
+        { key: "mode", label: th.filterMode, param: "mo", options: (["solo", "mixed", "group"] as const).map((k) => ({ value: k, label: th.modeKey[k], count: hunts.filter((h) => h.mix && modeKey(h.mix) === k).length, icon: "class" })).filter((o) => o.count > 0) },
+        { key: "monster", label: th.filterMonster, param: "m", pickOnly: true, options: monsterOpts.map((o) => (o.icon ? { value: o.value, label: o.label, count: o.count, img: { src: o.icon.src, width: o.icon.width, height: o.icon.height } } : { value: o.value, label: o.label, count: o.count, icon: "src-drop" })) },
+      ]}>
+      {rows.map((h) => {
+        const e = registry.require(h.ref);
+        const dn = NAME(h.ref, "hunt");
+        const href = registry.url(h.ref, lang)!;
+        const sb = shownBand(h);
+        const r = sb ? h.ranks[sb]!.all! : null;
+        const place = NAME(h.place, "place").name;
+        const top = h.monsters.slice(0, 4);
+        const data = JSON.stringify({ level: h.level, ranks: h.ranks, mix: h.mix ?? null });
+        return (
+          <DataRow search={[...LANGS.map((l) => e.name[l]), place, ...h.monsters.map((m) => NAME(m.ref, "monster").name)].join(" ")}
+            sort={{ name: dn.name, fit: baseFit(h), level: h.level?.min ?? 0, xp: r?.[0] ?? 0, gold: r?.[1] ?? 0, danger: r?.[2] ?? 0 }}
+            filters={{ region: [h.region.split(":")[1]!], floor: [h.underground ? "under" : "surface"], band: levelBands(h), danger: dangers(h), mode: h.mix ? [modeKey(h.mix)] : [], monster: h.monsters.map((m) => m.ref.split(":")[1]!) }}
+            data={{ hunt: data, base: String(baseFit(h)), sband: sb ?? "" }}>
+            <DataCell label={th.colName} primary>
+              <span class="name">
+                <span class="mons" aria-hidden="true">{top.map((m) => { const ic = registry.require(m.ref).icon; return ic ? <img src={ic.src} width="28" height="28" alt="" loading="lazy" /> : null; })}</span>
+                <span class="ntext">
+                  <a href={href} title={dn.name} lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</a>
+                  <span class="mk">
+                    <span class="kb"><GameIcon name={h.underground ? "jump-floors" : "src-map"} fit={16} />{place}</span>
+                    {h.mix && <span class="kb"><GameIcon name="class" fit={16} />{th.modeKey[modeKey(h.mix)]}</span>}
+                  </span>
+                </span>
+              </span>
+            </DataCell>
+            <DataCell label={th.colFit}>
+              <span class="fit" data-fit>{sb ? <span class="fb">{fill(th.bandLabel, { band: sb })}</span> : <span class="thin">{th.unmeasured}</span>}</span>
+            </DataCell>
+            <DataCell label={th.colLevel} align="end"><span class="num lvl">{h.level ? `${h.level.min}–${h.level.max}` : "—"}</span></DataCell>
+            <DataCell label={th.colXp}><span data-pip="xp">{r ? <RankPips icon="xp" n={r[0]} label={`${th.colXp}: ${fill(th.rankOf, { n: num(r[0]) })}`} /> : <span class="dash">—</span>}</span></DataCell>
+            <DataCell label={th.colGold}><span data-pip="gold">{r ? <RankPips icon="gold" n={r[1]} label={`${th.colGold}: ${fill(th.rankOf, { n: num(r[1]) })}`} /> : <span class="dash">—</span>}</span></DataCell>
+            <DataCell label={th.colDanger}><span data-pip="danger">{r ? <RankPips icon="stat-health" n={r[2]} tone="danger" label={`${th.colDanger}: ${fill(th.rankOf, { n: num(r[2]) })}`} /> : <span class="dash">—</span>}</span></DataCell>
+          </DataRow>
+        );
+      })}
+    </DataTable>
+    <p class="count-note">{num(hunts.length)} · {th.listTitle} · {th.measuredIntro}</p>
+    <template data-pip-tpl="xp"><RankPips icon="xp" n={1} label="" /></template>
+    <template data-pip-tpl="gold"><RankPips icon="gold" n={1} label="" /></template>
+    <template data-pip-tpl="danger"><RankPips icon="stat-health" n={1} tone="danger" label="" /></template>
+  </div>
+</PageShell>
+<script>
+  import { BANDS, CLASSES, bandOf, fitOf, type HuntClass, type HuntRanks, type Setup } from "../../../lib/hunts/fit.ts";
+  type S = { idle: string; using: string; who: { solo: string; party: string }; fallback: string; fallbackTag: string; off: string; good: string;
+    unmeasured: string; band: string; rankOf: string; rank: { xp: string; gold: string; danger: string }; classes: Record<string, string>; solo: string; party: string; thin: string };
+  const box = document.querySelector<HTMLElement>("[data-setup]");
+  const table = document.getElementById("hunts");
+  if (box && table) {
+    const S = JSON.parse(box.dataset.strings!) as S;
+    const lv = box.querySelector<HTMLInputElement>("[data-lv]")!;
+    const size = box.querySelector<HTMLInputElement>("[data-size]")!;
+    const status = box.querySelector<HTMLElement>("[data-status]")!;
+    const clear = box.querySelector<HTMLButtonElement>("[data-sclear]")!;
+    const seg = (sel: string) => [...box.querySelectorAll<HTMLButtonElement>(`${sel} .opt`)];
+    const pick = (sel: string) => seg(sel).find((b) => b.getAttribute("aria-pressed") === "true")?.dataset.v ?? "";
+    const press = (sel: string, v: string) => { for (const b of seg(sel)) b.setAttribute("aria-pressed", String(b.dataset.v === v)); };
+    const rows = [...table.querySelectorAll<HTMLTableRowElement>("tr[data-row]")];
+    const tpl = (k: string) => (document.querySelector<HTMLTemplateElement>(`[data-pip-tpl="${k}"]`)!.content.firstElementChild as HTMLElement);
+    const fillT = (s: string, v: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_m, k: string) => v[k] ?? "");
+    const isClass = (v: string): v is HuntClass => (CLASSES as readonly string[]).includes(v);
+
+    // the query: lv, c, g (solo | party), n (party size), pc (the party's other classes)
+    const q = new URLSearchParams(location.search);
+    if (Number(q.get("lv")) > 0) lv.value = String(Math.min(200, Math.round(Number(q.get("lv")))));
+    if (isClass(q.get("c") ?? "")) press("[data-cls]", q.get("c")!);
+    if (q.get("g") === "party") press("[data-mode]", "party");
+    if (Number(q.get("n")) >= 2) size.value = String(Math.min(10, Math.round(Number(q.get("n")))));
+    for (const c of (q.get("pc") ?? "").split(",")) for (const b of seg("[data-pcls]")) if (b.dataset.v === c) b.setAttribute("aria-pressed", "true");
+
+    function setup(): Setup | null {
+      const level = Number(lv.value);
+      if (!(level >= 1)) return null;
+      const cls = pick("[data-cls]");
+      const party = pick("[data-mode]") === "party";
+      return { level: Math.min(200, Math.round(level)), cls: isClass(cls) ? cls : null, party, size: party ? Math.max(2, Number(size.value) || 2) : 1,
+        classes: party ? seg("[data-pcls]").filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.dataset.v as HuntClass) : [] };
+    }
+    function writeUrl(s: Setup | null) {
+      const url = new URL(location.href);
+      for (const k of ["lv", "c", "g", "n", "pc"]) url.searchParams.delete(k);
+      if (s) {
+        url.searchParams.set("lv", String(s.level));
+        if (s.cls) url.searchParams.set("c", s.cls);
+        if (s.party) {
+          url.searchParams.set("g", "party");
+          url.searchParams.set("n", String(s.size));
+          if (s.classes.length) url.searchParams.set("pc", s.classes.join(","));
+        }
+      }
+      const next = url.pathname + (url.searchParams.toString() ? `?${url.searchParams.toString().replace(/%2C/gi, ",")}` : "") + url.hash;
+      if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, "", next);
+    }
+    function pips(cell: HTMLElement, k: "xp" | "gold" | "danger", n: number | null) {
+      if (n === null) { cell.innerHTML = '<span class="dash">—</span>'; return; }
+      const el = tpl(k).cloneNode(true) as HTMLElement;
+      el.dataset.rank = String(n);
+      const label = `${S.rank[k]}: ${fillT(S.rankOf, { n: String(n) })}`;
+      el.setAttribute("aria-label", label);
+      el.setAttribute("title", label);
+      el.querySelectorAll("i").forEach((i, j) => i.classList.toggle("on", j < n));
+      cell.replaceChildren(el);
+    }
+    function paint(first = false) {
+      const s = setup();
+      const party = box!.querySelectorAll<HTMLElement>("[data-party]");
+      for (const el of party) el.hidden = !(pick("[data-mode]") === "party");
+      clear.hidden = !s && !pick("[data-cls]") && pick("[data-mode]") !== "party";
+      if (!first) writeUrl(s);
+      let anyFallback = false;
+      for (const r of rows) {
+        const h = JSON.parse(r.dataset.hunt!) as HuntRanks;
+        const fitCell = r.querySelector<HTMLElement>("[data-fit]")!;
+        let ranks: [number, number, number] | null = null;
+        let fitKey = Number(r.dataset.base);
+        if (s) {
+          const f = fitOf(h, s);
+          ranks = f.ranks;
+          fitKey = f.tier * 100 + f.score;
+          anyFallback ||= f.tier === 2 && f.fallback;
+          const word = f.tier === 2 ? S.good : f.tier === 1 ? S.unmeasured : S.off;
+          fitCell.innerHTML = "";
+          const b = document.createElement("span");
+          b.className = `fb t${f.tier}`;
+          b.textContent = word;
+          fitCell.append(b);
+          if (f.tier === 2 && f.fallback) {
+            const x = document.createElement("span");
+            x.className = "fbk";
+            x.title = S.fallbackTag;
+            x.setAttribute("role", "img");
+            x.setAttribute("aria-label", S.fallbackTag);
+            x.innerHTML = '<img src="/ui/class.png" alt="" class="px" width="18" height="18">';
+            fitCell.append(x);
+          }
+          r.dataset.tier = String(f.tier);
+        } else {
+          const sb = r.dataset.sband as (typeof BANDS)[number] | "";
+          ranks = sb ? (h.ranks[sb]?.all ?? null) : null;
+          fitCell.innerHTML = "";
+          const b = document.createElement("span");
+          b.className = sb ? "fb" : "thin";
+          b.textContent = sb ? fillT(S.band, { band: sb }) : S.thin;
+          fitCell.append(b);
+          delete r.dataset.tier;
+        }
+        r.dataset.s_fit = String(fitKey);
+        r.dataset.s_xp = String(ranks?.[0] ?? 0);
+        r.dataset.s_gold = String(ranks?.[1] ?? 0);
+        r.dataset.s_danger = String(ranks?.[2] ?? 0);
+        pips(r.querySelector<HTMLElement>('[data-pip="xp"]')!, "xp", ranks?.[0] ?? null);
+        pips(r.querySelector<HTMLElement>('[data-pip="gold"]')!, "gold", ranks?.[1] ?? null);
+        pips(r.querySelector<HTMLElement>('[data-pip="danger"]')!, "danger", ranks?.[2] ?? null);
+      }
+      if (!s) status.textContent = S.idle;
+      else {
+        const band = bandOf(s.level);
+        const who = s.party ? S.who.party : S.who.solo;
+        let text = fillT(S.using, { band, who: (s.cls ? `, ${S.classes[s.cls]}` : "") + who });
+        if (anyFallback) text += ` ${fillT(S.fallback, { what: [s.cls ? S.classes[s.cls] : "", s.party ? S.party : S.solo].filter(Boolean).join(" · ").toLowerCase(), band })}`;
+        status.textContent = text;
+      }
+      table!.dispatchEvent(new CustomEvent("dt:sort", { detail: first && !s ? null : { key: "fit", dir: "desc" } }));
+    }
+    for (const sel of ["[data-cls]", "[data-mode]"]) for (const b of seg(sel)) b.addEventListener("click", () => { press(sel, b.dataset.v!); paint(); });
+    for (const b of seg("[data-pcls]")) b.addEventListener("click", () => { b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true")); paint(); });
+    lv.addEventListener("input", () => paint());
+    size.addEventListener("input", () => paint());
+    clear.addEventListener("click", () => {
+      lv.value = ""; press("[data-cls]", ""); press("[data-mode]", "solo"); size.value = "2";
+      for (const b of seg("[data-pcls]")) b.setAttribute("aria-pressed", "false");
+      paint();
+    });
+    paint(true);
+  }
+</script>
+<style is:global>
+  .hunts-page.container { max-width: 1400px; }
+  .hunts-page .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .hunts-page .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 52rem; font-size: var(--fs-lg); }
+  .hunts-page .page-head .when { font-size: var(--fs-sm); color: var(--text-faint); }
+  .hunts-page .setup { margin: 0 0 var(--s-6); padding: var(--s-5); border: var(--bw) solid var(--border); border-radius: var(--r-xl); background:
+      radial-gradient(ellipse at 0% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%), var(--card-bg); box-shadow: var(--shadow-1); }
+  .hunts-page .shead h2 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: var(--fs-xl); }
+  .hunts-page .shead p { margin: 6px 0 0; color: var(--text-muted); }
+  /* the setup's fields on a grid, never wrapping freely: a column on a phone; level, class and group across from 760 px,
+     the party's size and classes on the row under them */
+  .hunts-page .stitle { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+  .hunts-page .sform { display: grid; grid-template-columns: minmax(0, 1fr); align-items: end; gap: var(--s-4) var(--s-5); margin-top: var(--s-4); }
+  @media (min-width: 760px) {
+    .hunts-page .sform { grid-template-columns: max-content max-content minmax(0, 1fr); }
+    .hunts-page .sform .pcls { grid-column: 2 / -1; }
+  }
+  .hunts-page .sfield { display: grid; gap: 6px; min-width: 0; }
+  .hunts-page .sfield[hidden] { display: none; }
+  .hunts-page .sfield > span { font-size: var(--fs-sm); font-weight: 700; color: var(--text-muted); }
+  .hunts-page .sfield input { width: 7.5rem; height: 40px; padding: 0 12px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--well); color: var(--text); font: inherit; font-family: var(--font-num); }
+  .hunts-page .seg { display: flex; gap: 6px; }
+  /* a phone: the choices on a grid (5 classes 3 + 2, the party's 4 classes 2 + 2), never one alone */
+  @media (max-width: 759px) {
+    .hunts-page .seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hunts-page .seg.multi, .hunts-page [data-mode].seg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hunts-page .opt { justify-content: center; min-width: 0; }
+  }
+  .hunts-page .opt { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 999px; border: var(--bw) solid var(--border); background: var(--well);
+    color: var(--text); font: inherit; font-weight: 700; font-size: var(--fs-sm); cursor: pointer; }
+  .hunts-page .opt[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--hard); }
+  .hunts-page .sclear { height: 40px; padding: 0 14px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: transparent; color: var(--link); font: inherit; font-weight: 700; cursor: pointer; }
+  .hunts-page .sclear[hidden] { display: none; }
+  .hunts-page .sstatus { margin: var(--s-4) 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
+  .hunts-page .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  /* up to four monsters, overlapping: a fixed width, so every row's name starts at the same place */
+  .hunts-page .mons { display: inline-flex; flex: none; width: 88px; }
+  .hunts-page .mons img { width: 28px; height: 28px; object-fit: contain; margin-left: -8px; border-radius: 50%; background: var(--well); box-shadow: 0 0 0 2px var(--card-bg); }
+  .hunts-page .mons img:first-child { margin-left: 0; }
+  .hunts-page .ntext { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; }
+  .hunts-page .name a { display: block; font-weight: 700; line-height: 1.25; color: var(--heading); text-decoration: none; }
+  .hunts-page .name a::after { content: ""; position: absolute; inset: 0; }
+  .hunts-page tr { position: relative; }
+  .hunts-page .name a:hover { color: var(--link); text-decoration: underline; }
+  .hunts-page .mk { display: flex; flex-wrap: nowrap; gap: 4px; min-width: 0; overflow: hidden; }
+  .hunts-page .kb { display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 7px 0 3px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 700;
+    color: var(--text-muted); background: var(--surface-2); border: 1px solid var(--row-border); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .hunts-page .fit { display: inline-flex; flex-wrap: nowrap; gap: 4px; align-items: center; }
+  .hunts-page .fb { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 700; white-space: nowrap;
+    color: var(--text); background: var(--surface-2); border: 1px solid var(--row-border); }
+  .hunts-page .fb.t2 { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+  .hunts-page .fb.t0 { color: var(--text-faint); }
+  .hunts-page .fbk { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--row-border); opacity: 0.85; }
+  .hunts-page .fbk img { image-rendering: pixelated; }
+  .hunts-page .thin, .hunts-page .dash { color: var(--text-faint); font-size: var(--fs-sm); white-space: nowrap; }
+  .hunts-page .lvl { white-space: nowrap; }
+  .hunts-page tr[data-tier="0"] { opacity: 0.62; }
+  .hunts-page .count-note { margin-top: var(--s-4); font-size: var(--fs-sm); color: var(--text-faint); }
+  .hunts-page .dt[data-view="grid"] .name { flex-direction: column; align-items: flex-start; }
+  @media (min-width: 1024px) {
+    .hunts-page .dt[data-view="table"] td.primary { width: 100%; max-width: 0; }
+    .hunts-page .dt[data-view="table"] td:not(.primary) { white-space: nowrap; }
+    .hunts-page .dt[data-view="table"] .name a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hunts-page.container .dt[data-view="grid"] table tbody { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 1023px) {
+    .hunts-page .dt[data-view="table"] td.primary { min-width: 0; }
+    .hunts-page .dt[data-view="table"] .name { width: 100%; }
+    .hunts-page .dt[data-view="table"] .name a { white-space: normal; overflow-wrap: anywhere; }
+    /* a phone's card: one measure a line, its words left and its pips right */
+    .hunts-page .dt tbody tr { grid-template-columns: minmax(0, 1fr); }
+    .hunts-page .dt tbody td { min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .hunts-page .dt tbody td.primary { display: block; }
+  }
+  @media (max-width: 520px) {
+    .hunts-page .page-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); }
+    .hunts-page .setup { padding: var(--s-4); }
+    .hunts-page .opt { height: 36px; padding: 0 10px; }
+  }
+</style>

@@ -411,6 +411,7 @@ export function startMap(root: HTMLElement): void {
     pinLayer.clearLayers();
     if (pin && pin.f === f) addPin(pin);
     paintHouse();
+    paintHunt();
     paint();
     canvas.setAttribute("aria-label", `${canvas.dataset.label}, ${floorName(f)}`);
   }
@@ -426,6 +427,22 @@ export function startMap(root: HTMLElement): void {
     for (const [x, z] of cells) {
       houseLayer.addLayer(L.rectangle(L.latLngBounds(ll(x - 0.5, z - 0.5), ll(x + 0.5, z + 0.5)),
         { stroke: true, color: fill, weight: 1, opacity: 0.9, fillColor: fill, fillOpacity: 0.42, interactive: false }));
+    }
+  }
+  // ---- a hunt (?u=<id>, the Hunt pages' map link): its spawn cells on the floor shown, a soft ring each, under the markers
+  const huntLayer = L.layerGroup().addTo(map);
+  let huntCells: Record<string, [number, number][]> | null = null;
+  function paintHunt() {
+    huntLayer.clearLayers();
+    const cells = huntCells?.[floor];
+    if (!cells) return;
+    const css = getComputedStyle(root);
+    const fill = css.getPropertyValue("--accent").trim() || "#e8b04a";
+    for (const [x, z] of cells) {
+      huntLayer.addLayer(L.rectangle(L.latLngBounds(ll(x - 3.5, z - 3.5), ll(x + 3.5, z + 3.5)),
+        { stroke: false, fillColor: fill, fillOpacity: 0.3, interactive: false }));
+      huntLayer.addLayer(L.rectangle(L.latLngBounds(ll(x - 0.5, z - 0.5), ll(x + 0.5, z + 0.5)),
+        { stroke: true, color: fill, weight: 1, opacity: 0.9, fillColor: fill, fillOpacity: 0.6, interactive: false }));
     }
   }
   const addPin = (p: Spot) => {
@@ -605,6 +622,16 @@ export function startMap(root: HTMLElement): void {
       paintHouse();
       const cells = houseCells[floor] ?? [];
       if (cells.length) map.fitBounds(L.latLngBounds(cells.map(([x, z]) => ll(x, z))).pad(0.6), { maxZoom: 3, animate: false });
+    }).catch(() => {});
+  }
+  if (link.hunt) {
+    fetch("/map-data/hunts.json").then((r) => r.json() as Promise<Record<string, Record<string, [number, number][]>>>).then((all) => {
+      huntCells = all[link.hunt!] ?? null;
+      if (!huntCells) return;
+      if (!huntCells[floor]) { const f = Object.keys(huntCells)[0]; if (f) setFloor(f); }
+      paintHunt();
+      const cells = huntCells[floor] ?? [];
+      if (cells.length) map.fitBounds(L.latLngBounds(cells.map(([x, z]) => ll(x, z))).pad(0.5), { maxZoom: 3, animate: false });
     }).catch(() => {});
   }
   root.classList.add("ready");

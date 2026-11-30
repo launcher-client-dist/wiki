@@ -11,7 +11,7 @@ import { housesPath } from "../lib/houses/data.ts";
 import { ITEMS, siteData } from "../lib/site-registry.ts";
 
 export const GET: APIRoute = async () => {
-  const { registry, guides, items, monsters, npcs, places, houses, quests, spells } = await siteData();
+  const { registry, guides, items, monsters, npcs, places, houses, hunts, quests, spells } = await siteData();
   const pages: { alternates: Alternates; lastmod?: string }[] = [{ alternates: homeAlternates() }];
   for (const kind of SHIPPED_KINDS) pages.push({ alternates: sectionAlternates(kind) });
   pages.push({ alternates: alternatesBy(mapPath) });
@@ -39,6 +39,9 @@ export const GET: APIRoute = async () => {
   }
   for (const p of [...places, ...houses]) {
     pages.push({ alternates: Object.fromEntries(LANGS.map((l) => [l, registry.url(p.ref, l)!])) as Record<Lang, string> });
+  }
+  for (const h of hunts) {
+    pages.push({ alternates: Object.fromEntries(LANGS.map((l) => [l, registry.url(h.ref, l)!])) as Record<Lang, string> });
   }
   for (const q of quests) {
     pages.push({ alternates: Object.fromEntries(LANGS.map((l) => [l, registry.url(q.ref, l)!])) as Record<Lang, string> });

@@ -128,7 +128,7 @@ const ENTRIES: (EntityKind | "recipes" | "houses")[] = NAV_KINDS.flatMap((k) => 
   .main-nav a:hover { color: var(--text); background: var(--hover-strong); }
   .main-nav a[aria-current="page"] { color: var(--heading); background: var(--surface-2); box-shadow: inset 0 -2px 0 var(--accent); }
   .main-nav .soon { color: var(--text-faint); cursor: default; }
-  /* the whole nav from 1280 px (eight entries since the Recipes page; the menu button below that) */
+  /* the whole nav from 1280 px (ten entries since the Hunts; the menu button below that) */
   @media (min-width: 1280px) { .main-nav { display: flex; } .menu-btn { display: none !important; } }
   /* nine entries plus the search, languages and theme (the header's width is capped, es and pt are the longest): a
      tighter nav, and the search box as wide as its words; below 1440 px without its Ctrl K hint */
@@ -151,8 +151,11 @@ const ENTRIES: (EntityKind | "recipes" | "houses")[] = NAV_KINDS.flatMap((k) => 
     .search-trigger .label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
     .search-trigger kbd { display: inline-block; margin-left: auto; }
   }
-  @media (min-width: 1280px) { .search-trigger { min-width: 0; } }
-  @media (min-width: 1280px) and (max-width: 1439px) {
+  /* ten entries since the Hunts (es and pt the longest): beside the whole nav the search is its icon alone, its words
+     kept for screen readers and Ctrl K as before */
+  @media (min-width: 1280px) {
+    .search-trigger { min-width: 0; width: 40px; padding: 0; justify-content: center; }
+    .search-trigger .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .search-trigger kbd { display: none; }
   }
   .icon-btn { width: 40px; display: grid; place-items: center; }

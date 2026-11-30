@@ -1,6 +1,4776 @@
 {
  "entities": [
   {
+   "name": {
+    "en": "Abandoned Mine North: Amphitere and Young Amphitere",
+    "es": "Mina Abandonada Norte: Amphitere y Young Amphitere",
+    "pt": "Mina Abandonada Norte: Amphitere e Young Amphitere",
+    "zh": "废弃矿井北：翼蛇和幼年翼蛇"
+   },
+   "ref": "hunt:abandoned-mine-north-amphitere-and-young-amphitere",
+   "slug": {
+    "en": "abandoned-mine-north-amphitere-and-young-amphitere",
+    "es": "mina-abandonada-norte-amphitere-y-young-amphitere",
+    "pt": "mina-abandonada-norte-amphitere-e-young-amphitere",
+    "zh": "abandoned-mine-north-amphitere-and-young-amphitere"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine North: Skeleton",
+    "es": "Mina Abandonada Norte: Skeleton",
+    "pt": "Mina Abandonada Norte: Skeleton",
+    "zh": "废弃矿井北：骷髅"
+   },
+   "ref": "hunt:abandoned-mine-north-skeleton",
+   "slug": {
+    "en": "abandoned-mine-north-skeleton",
+    "es": "abandoned-mine-north-skeleton",
+    "pt": "mina-abandonada-norte-skeleton",
+    "zh": "abandoned-mine-north-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine North: Young Amphitere",
+    "es": "Mina Abandonada Norte: Young Amphitere",
+    "pt": "Mina Abandonada Norte: Young Amphitere",
+    "zh": "废弃矿井北：幼年翼蛇"
+   },
+   "ref": "hunt:abandoned-mine-north-young-amphitere",
+   "slug": {
+    "en": "abandoned-mine-north-young-amphitere",
+    "es": "mina-abandonada-norte-young-amphitere",
+    "pt": "mina-abandonada-norte-young-amphitere",
+    "zh": "abandoned-mine-north-young-amphitere"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine South: Cave Troll",
+    "es": "Mina Abandonada Sur: Cave Troll",
+    "pt": "Mina Abandonada Sul: Cave Troll",
+    "zh": "废弃矿井南：洞穴巨魔"
+   },
+   "ref": "hunt:abandoned-mine-south-cave-troll",
+   "slug": {
+    "en": "abandoned-mine-south-cave-troll",
+    "es": "abandoned-mine-south-cave-troll",
+    "pt": "mina-abandonada-sul-cave-troll",
+    "zh": "abandoned-mine-south-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine South: Digger (floor -16)",
+    "es": "Mina Abandonada Sur: Digger (piso -16)",
+    "pt": "Mina Abandonada Sul: Digger (andar -16)",
+    "zh": "废弃矿井南：掘地者（-16层）"
+   },
+   "ref": "hunt:abandoned-mine-south-digger-floor-16",
+   "slug": {
+    "en": "abandoned-mine-south-digger-floor-16",
+    "es": "abandoned-mine-south-digger-floor-16",
+    "pt": "mina-abandonada-sul-digger-andar-16",
+    "zh": "abandoned-mine-south-digger-floor-16"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine South: Digger (floor -8)",
+    "es": "Mina Abandonada Sur: Digger (piso -8)",
+    "pt": "Mina Abandonada Sul: Digger (andar -8)",
+    "zh": "废弃矿井南：掘地者（-8层）"
+   },
+   "ref": "hunt:abandoned-mine-south-digger-floor-8",
+   "slug": {
+    "en": "abandoned-mine-south-digger-floor-8",
+    "es": "abandoned-mine-south-digger-floor-8",
+    "pt": "mina-abandonada-sul-digger-andar-8",
+    "zh": "abandoned-mine-south-digger-floor-8"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine South: Plea",
+    "es": "Mina Abandonada Sur: Plea",
+    "pt": "Mina Abandonada Sul: Plea",
+    "zh": "废弃矿井南：祈求者"
+   },
+   "ref": "hunt:abandoned-mine-south-plea",
+   "slug": {
+    "en": "abandoned-mine-south-plea",
+    "es": "abandoned-mine-south-plea",
+    "pt": "mina-abandonada-sul-plea",
+    "zh": "abandoned-mine-south-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Mine South: Plea and Digger",
+    "es": "Mina Abandonada Sur: Plea y Digger",
+    "pt": "Mina Abandonada Sul: Plea e Digger",
+    "zh": "废弃矿井南：祈求者和掘地者"
+   },
+   "ref": "hunt:abandoned-mine-south-plea-and-digger",
+   "slug": {
+    "en": "abandoned-mine-south-plea-and-digger",
+    "es": "abandoned-mine-south-plea-and-digger",
+    "pt": "mina-abandonada-sul-plea-e-digger",
+    "zh": "abandoned-mine-south-plea-and-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Abandoned Village: Pestilence Spawn and Skeleton",
+    "es": "Aldea Abandonada: Pestilence Spawn y Skeleton",
+    "pt": "Vila Abandonada: Pestilence Spawn e Skeleton",
+    "zh": "废弃村庄：瘟疫幼体和骷髅"
+   },
+   "ref": "hunt:abandoned-village-pestilence-spawn-and-skeleton",
+   "slug": {
+    "en": "abandoned-village-pestilence-spawn-and-skeleton",
+    "es": "abandoned-village-pestilence-spawn-and-skeleton",
+    "pt": "vila-abandonada-pestilence-spawn-e-skeleton",
+    "zh": "abandoned-village-pestilence-spawn-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tombs: Bandit and Occultist Apprentice",
+    "es": "Tumbas Antiguas: Bandit y Occultist Apprentice",
+    "pt": "Tumbas Antigas: Bandit e Occultist Apprentice",
+    "zh": "远古墓穴：强盗和秘教学徒"
+   },
+   "ref": "hunt:ancient-tombs-bandit-and-occultist-apprentice",
+   "slug": {
+    "en": "ancient-tombs-bandit-and-occultist-apprentice",
+    "es": "ancient-tombs-bandit-and-occultist-apprentice",
+    "pt": "tumbas-antigas-bandit-e-occultist-apprentice",
+    "zh": "ancient-tombs-bandit-and-occultist-apprentice"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tombs: Conquest Priestess",
+    "es": "Tumbas Antiguas: Conquest Priestess",
+    "pt": "Tumbas Antigas: Conquest Priestess",
+    "zh": "远古墓穴：征服女祭司"
+   },
+   "ref": "hunt:ancient-tombs-conquest-priestess",
+   "slug": {
+    "en": "ancient-tombs-conquest-priestess",
+    "es": "ancient-tombs-conquest-priestess",
+    "pt": "tumbas-antigas-conquest-priestess",
+    "zh": "ancient-tombs-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tombs: Pestilence Stinger",
+    "es": "Tumbas Antiguas: Pestilence Stinger",
+    "pt": "Tumbas Antigas: Pestilence Stinger",
+    "zh": "远古墓穴：瘟疫毒刺"
+   },
+   "ref": "hunt:ancient-tombs-pestilence-stinger",
+   "slug": {
+    "en": "ancient-tombs-pestilence-stinger",
+    "es": "ancient-tombs-pestilence-stinger",
+    "pt": "tumbas-antigas-pestilence-stinger",
+    "zh": "ancient-tombs-pestilence-stinger"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tombs: Skeleton and Thug",
+    "es": "Tumbas Antiguas: Skeleton y Thug",
+    "pt": "Tumbas Antigas: Skeleton e Thug",
+    "zh": "远古墓穴：骷髅和暴徒"
+   },
+   "ref": "hunt:ancient-tombs-skeleton-and-thug",
+   "slug": {
+    "en": "ancient-tombs-skeleton-and-thug",
+    "es": "ancient-tombs-skeleton-and-thug",
+    "pt": "tumbas-antigas-skeleton-e-thug",
+    "zh": "ancient-tombs-skeleton-and-thug"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tombs: Tundra Rat",
+    "es": "Tumbas Antiguas: Tundra Rat",
+    "pt": "Tumbas Antigas: Tundra Rat",
+    "zh": "远古墓穴：冻原鼠"
+   },
+   "ref": "hunt:ancient-tombs-tundra-rat",
+   "slug": {
+    "en": "ancient-tombs-tundra-rat",
+    "es": "ancient-tombs-tundra-rat",
+    "pt": "tumbas-antigas-tundra-rat",
+    "zh": "ancient-tombs-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tree: Bear",
+    "es": "Árbol Antiguo: Bear",
+    "pt": "Árvore Antiga: Bear",
+    "zh": "远古之树：熊"
+   },
+   "ref": "hunt:ancient-tree-bear",
+   "slug": {
+    "en": "ancient-tree-bear",
+    "es": "ancient-tree-bear",
+    "pt": "arvore-antiga-bear",
+    "zh": "ancient-tree-bear"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tree: Bear and Cave Troll",
+    "es": "Árbol Antiguo: Bear y Cave Troll",
+    "pt": "Árvore Antiga: Bear e Cave Troll",
+    "zh": "远古之树：熊和洞穴巨魔"
+   },
+   "ref": "hunt:ancient-tree-bear-and-cave-troll",
+   "slug": {
+    "en": "ancient-tree-bear-and-cave-troll",
+    "es": "ancient-tree-bear-and-cave-troll",
+    "pt": "arvore-antiga-bear-e-cave-troll",
+    "zh": "ancient-tree-bear-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Ancient Tree: Imp",
+    "es": "Árbol Antiguo: Imp",
+    "pt": "Árvore Antiga: Imp",
+    "zh": "远古之树：小恶魔"
+   },
+   "ref": "hunt:ancient-tree-imp",
+   "slug": {
+    "en": "ancient-tree-imp",
+    "es": "ancient-tree-imp",
+    "pt": "arvore-antiga-imp",
+    "zh": "ancient-tree-imp"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Bandit and Occultist Apprentice",
+    "es": "Puerto de Bandidos: Bandit y Occultist Apprentice",
+    "pt": "Porto dos Bandidos: Bandit e Occultist Apprentice",
+    "zh": "强盗港口：强盗和秘教学徒"
+   },
+   "ref": "hunt:bandit-port-bandit-and-occultist-apprentice",
+   "slug": {
+    "en": "bandit-port-bandit-and-occultist-apprentice",
+    "es": "bandit-port-bandit-and-occultist-apprentice",
+    "pt": "porto-dos-bandidos-bandit-e-occultist-apprentice",
+    "zh": "bandit-port-bandit-and-occultist-apprentice"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Bandit and Plea",
+    "es": "Puerto de Bandidos: Bandit y Plea",
+    "pt": "Porto dos Bandidos: Bandit e Plea",
+    "zh": "强盗港口：强盗和祈求者"
+   },
+   "ref": "hunt:bandit-port-bandit-and-plea",
+   "slug": {
+    "en": "bandit-port-bandit-and-plea",
+    "es": "bandit-port-bandit-and-plea",
+    "pt": "porto-dos-bandidos-bandit-e-plea",
+    "zh": "bandit-port-bandit-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Giant Rat and Cave Troll",
+    "es": "Puerto de Bandidos: Giant Rat y Cave Troll",
+    "pt": "Porto dos Bandidos: Giant Rat e Cave Troll",
+    "zh": "强盗港口：巨鼠和洞穴巨魔"
+   },
+   "ref": "hunt:bandit-port-giant-rat-and-cave-troll",
+   "slug": {
+    "en": "bandit-port-giant-rat-and-cave-troll",
+    "es": "bandit-port-giant-rat-and-cave-troll",
+    "pt": "porto-dos-bandidos-giant-rat-e-cave-troll",
+    "zh": "bandit-port-giant-rat-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Huntsman and Bandit",
+    "es": "Puerto de Bandidos: Huntsman y Bandit",
+    "pt": "Porto dos Bandidos: Huntsman e Bandit",
+    "zh": "强盗港口：猎人和强盗"
+   },
+   "ref": "hunt:bandit-port-huntsman-and-bandit",
+   "slug": {
+    "en": "bandit-port-huntsman-and-bandit",
+    "es": "bandit-port-huntsman-and-bandit",
+    "pt": "porto-dos-bandidos-huntsman-e-bandit",
+    "zh": "bandit-port-huntsman-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Minotaur",
+    "es": "Puerto de Bandidos: Minotaur",
+    "pt": "Porto dos Bandidos: Minotaur",
+    "zh": "强盗港口：牛头怪"
+   },
+   "ref": "hunt:bandit-port-minotaur",
+   "slug": {
+    "en": "bandit-port-minotaur",
+    "es": "bandit-port-minotaur",
+    "pt": "porto-dos-bandidos-minotaur",
+    "zh": "bandit-port-minotaur"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Minotaur and Cave Troll",
+    "es": "Puerto de Bandidos: Minotaur y Cave Troll",
+    "pt": "Porto dos Bandidos: Minotaur e Cave Troll",
+    "zh": "强盗港口：牛头怪和洞穴巨魔"
+   },
+   "ref": "hunt:bandit-port-minotaur-and-cave-troll",
+   "slug": {
+    "en": "bandit-port-minotaur-and-cave-troll",
+    "es": "bandit-port-minotaur-and-cave-troll",
+    "pt": "porto-dos-bandidos-minotaur-e-cave-troll",
+    "zh": "bandit-port-minotaur-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Plea",
+    "es": "Puerto de Bandidos: Plea",
+    "pt": "Porto dos Bandidos: Plea",
+    "zh": "强盗港口：祈求者"
+   },
+   "ref": "hunt:bandit-port-plea",
+   "slug": {
+    "en": "bandit-port-plea",
+    "es": "bandit-port-plea",
+    "pt": "porto-dos-bandidos-plea",
+    "zh": "bandit-port-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port: Thug and Bandit",
+    "es": "Puerto de Bandidos: Thug y Bandit",
+    "pt": "Porto dos Bandidos: Thug e Bandit",
+    "zh": "强盗港口：暴徒和强盗"
+   },
+   "ref": "hunt:bandit-port-thug-and-bandit",
+   "slug": {
+    "en": "bandit-port-thug-and-bandit",
+    "es": "bandit-port-thug-and-bandit",
+    "pt": "porto-dos-bandidos-thug-e-bandit",
+    "zh": "bandit-port-thug-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port (underground): Huntsman",
+    "es": "Puerto de Bandidos (subsuelo): Huntsman",
+    "pt": "Porto dos Bandidos (subsolo): Huntsman",
+    "zh": "强盗港口（地下）：猎人"
+   },
+   "ref": "hunt:bandit-port-underground-huntsman",
+   "slug": {
+    "en": "bandit-port-underground-huntsman",
+    "es": "bandit-port-underground-huntsman",
+    "pt": "porto-dos-bandidos-subsolo-huntsman",
+    "zh": "bandit-port-underground-huntsman"
+   }
+  },
+  {
+   "name": {
+    "en": "Bandit Port (underground): Thug and Bandit",
+    "es": "Puerto de Bandidos (subsuelo): Thug y Bandit",
+    "pt": "Porto dos Bandidos (subsolo): Thug e Bandit",
+    "zh": "强盗港口（地下）：暴徒和强盗"
+   },
+   "ref": "hunt:bandit-port-underground-thug-and-bandit",
+   "slug": {
+    "en": "bandit-port-underground-thug-and-bandit",
+    "es": "bandit-port-underground-thug-and-bandit",
+    "pt": "porto-dos-bandidos-subsolo-thug-e-bandit",
+    "zh": "bandit-port-underground-thug-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn: Bandit",
+    "es": "Posada de Basile: Bandit",
+    "pt": "Estalagem de Basile: Bandit",
+    "zh": "巴西尔旅店：强盗"
+   },
+   "ref": "hunt:basile-inn-bandit",
+   "slug": {
+    "en": "basile-inn-bandit",
+    "es": "basile-inn-bandit",
+    "pt": "estalagem-de-basile-bandit",
+    "zh": "basile-inn-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn: Huntsman and Bandit",
+    "es": "Posada de Basile: Huntsman y Bandit",
+    "pt": "Estalagem de Basile: Huntsman e Bandit",
+    "zh": "巴西尔旅店：猎人和强盗"
+   },
+   "ref": "hunt:basile-inn-huntsman-and-bandit",
+   "slug": {
+    "en": "basile-inn-huntsman-and-bandit",
+    "es": "basile-inn-huntsman-and-bandit",
+    "pt": "estalagem-de-basile-huntsman-e-bandit",
+    "zh": "basile-inn-huntsman-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Ancient Snake and Viscid Goblin",
+    "es": "Posada de Basile (subsuelo): Ancient Snake y Viscid Goblin",
+    "pt": "Estalagem de Basile (subsolo): Ancient Snake e Viscid Goblin",
+    "zh": "巴西尔旅店（地下）：远古巨蛇和黏稠哥布林"
+   },
+   "ref": "hunt:basile-inn-underground-ancient-snake-and-viscid-goblin",
+   "slug": {
+    "en": "basile-inn-underground-ancient-snake-and-viscid-goblin",
+    "es": "basile-inn-underground-ancient-snake-and-viscid-goblin",
+    "pt": "estalagem-de-basile-subsolo-ancient-snake-e-viscid-goblin",
+    "zh": "basile-inn-underground-ancient-snake-and-viscid-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Cube Of Doom and Viscid Goblin",
+    "es": "Posada de Basile (subsuelo): Cube Of Doom y Viscid Goblin",
+    "pt": "Estalagem de Basile (subsolo): Cube Of Doom e Viscid Goblin",
+    "zh": "巴西尔旅店（地下）：厄运方块和黏稠哥布林"
+   },
+   "ref": "hunt:basile-inn-underground-cube-of-doom-and-viscid-goblin",
+   "slug": {
+    "en": "basile-inn-underground-cube-of-doom-and-viscid-goblin",
+    "es": "basile-inn-underground-cube-of-doom-and-viscid-goblin",
+    "pt": "estalagem-de-basile-subsolo-cube-of-doom-e-viscid-goblin",
+    "zh": "basile-inn-underground-cube-of-doom-and-viscid-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Giant Rat and Skeleton",
+    "es": "Posada de Basile (subsuelo): Giant Rat y Skeleton",
+    "pt": "Estalagem de Basile (subsolo): Giant Rat e Skeleton",
+    "zh": "巴西尔旅店（地下）：巨鼠和骷髅"
+   },
+   "ref": "hunt:basile-inn-underground-giant-rat-and-skeleton",
+   "slug": {
+    "en": "basile-inn-underground-giant-rat-and-skeleton",
+    "es": "basile-inn-underground-giant-rat-and-skeleton",
+    "pt": "estalagem-de-basile-subsolo-giant-rat-e-skeleton",
+    "zh": "basile-inn-underground-giant-rat-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Goblin and Skeleton",
+    "es": "Posada de Basile (subsuelo): Goblin y Skeleton",
+    "pt": "Estalagem de Basile (subsolo): Goblin e Skeleton",
+    "zh": "巴西尔旅店（地下）：哥布林和骷髅"
+   },
+   "ref": "hunt:basile-inn-underground-goblin-and-skeleton",
+   "slug": {
+    "en": "basile-inn-underground-goblin-and-skeleton",
+    "es": "basile-inn-underground-goblin-and-skeleton",
+    "pt": "estalagem-de-basile-subsolo-goblin-e-skeleton",
+    "zh": "basile-inn-underground-goblin-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Viscid Goblin and Cube Of Doom",
+    "es": "Posada de Basile (subsuelo): Viscid Goblin y Cube Of Doom",
+    "pt": "Estalagem de Basile (subsolo): Viscid Goblin e Cube Of Doom",
+    "zh": "巴西尔旅店（地下）：黏稠哥布林和厄运方块"
+   },
+   "ref": "hunt:basile-inn-underground-viscid-goblin-and-cube-of-doom",
+   "slug": {
+    "en": "basile-inn-underground-viscid-goblin-and-cube-of-doom",
+    "es": "basile-inn-underground-viscid-goblin-and-cube-of-doom",
+    "pt": "estalagem-de-basile-subsolo-viscid-goblin-e-cube-of-doom",
+    "zh": "basile-inn-underground-viscid-goblin-and-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile Inn (underground): Viscid Goblin and Giant Rat",
+    "es": "Posada de Basile (subsuelo): Viscid Goblin y Giant Rat",
+    "pt": "Estalagem de Basile (subsolo): Viscid Goblin e Giant Rat",
+    "zh": "巴西尔旅店（地下）：黏稠哥布林和巨鼠"
+   },
+   "ref": "hunt:basile-inn-underground-viscid-goblin-and-giant-rat",
+   "slug": {
+    "en": "basile-inn-underground-viscid-goblin-and-giant-rat",
+    "es": "basile-inn-underground-viscid-goblin-and-giant-rat",
+    "pt": "estalagem-de-basile-subsolo-viscid-goblin-e-giant-rat",
+    "zh": "basile-inn-underground-viscid-goblin-and-giant-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Market: Cube Of Doom and Rat",
+    "es": "Mercado de Basile: Cube Of Doom y Rat",
+    "pt": "Mercado de Basile: Cube Of Doom e Rat",
+    "zh": "巴西尔集市：厄运方块和老鼠"
+   },
+   "ref": "hunt:basile-s-market-cube-of-doom-and-rat",
+   "slug": {
+    "en": "basile-s-market-cube-of-doom-and-rat",
+    "es": "basile-s-market-cube-of-doom-and-rat",
+    "pt": "mercado-de-basile-cube-of-doom-e-rat",
+    "zh": "basile-s-market-cube-of-doom-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple: Rat",
+    "es": "Templo de Basile: Rat",
+    "pt": "Templo de Basile: Rat",
+    "zh": "巴西尔神殿：老鼠"
+   },
+   "ref": "hunt:basile-s-temple-rat",
+   "slug": {
+    "en": "basile-s-temple-rat",
+    "es": "basile-s-temple-rat",
+    "pt": "templo-de-basile-rat",
+    "zh": "basile-s-temple-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Amphitere",
+    "es": "Templo de Basile (subsuelo): Amphitere",
+    "pt": "Templo de Basile (subsolo): Amphitere",
+    "zh": "巴西尔神殿（地下）：翼蛇"
+   },
+   "ref": "hunt:basile-s-temple-underground-amphitere",
+   "slug": {
+    "en": "basile-s-temple-underground-amphitere",
+    "es": "templo-de-basile-subsuelo-amphitere",
+    "pt": "templo-de-basile-subsolo-amphitere",
+    "zh": "basile-s-temple-underground-amphitere"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Deadly Webcap",
+    "es": "Templo de Basile (subsuelo): Deadly Webcap",
+    "pt": "Templo de Basile (subsolo): Deadly Webcap",
+    "zh": "巴西尔神殿（地下）：致命伞菌"
+   },
+   "ref": "hunt:basile-s-temple-underground-deadly-webcap",
+   "slug": {
+    "en": "basile-s-temple-underground-deadly-webcap",
+    "es": "templo-de-basile-subsuelo-deadly-webcap",
+    "pt": "templo-de-basile-subsolo-deadly-webcap",
+    "zh": "basile-s-temple-underground-deadly-webcap"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Digger",
+    "es": "Templo de Basile (subsuelo): Digger",
+    "pt": "Templo de Basile (subsolo): Digger",
+    "zh": "巴西尔神殿（地下）：掘地者"
+   },
+   "ref": "hunt:basile-s-temple-underground-digger",
+   "slug": {
+    "en": "basile-s-temple-underground-digger",
+    "es": "basile-s-temple-underground-digger",
+    "pt": "templo-de-basile-subsolo-digger",
+    "zh": "basile-s-temple-underground-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Eye Of Pestilence",
+    "es": "Templo de Basile (subsuelo): Eye Of Pestilence",
+    "pt": "Templo de Basile (subsolo): Eye Of Pestilence",
+    "zh": "巴西尔神殿（地下）：瘟疫之眼"
+   },
+   "ref": "hunt:basile-s-temple-underground-eye-of-pestilence",
+   "slug": {
+    "en": "basile-s-temple-underground-eye-of-pestilence",
+    "es": "templo-de-basile-subsuelo-eye-of-pestilence",
+    "pt": "templo-de-basile-subsolo-eye-of-pestilence",
+    "zh": "basile-s-temple-underground-eye-of-pestilence"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Necromancer",
+    "es": "Templo de Basile (subsuelo): Necromancer",
+    "pt": "Templo de Basile (subsolo): Necromancer",
+    "zh": "巴西尔神殿（地下）：死灵法师"
+   },
+   "ref": "hunt:basile-s-temple-underground-necromancer",
+   "slug": {
+    "en": "basile-s-temple-underground-necromancer",
+    "es": "basile-s-temple-underground-necromancer",
+    "pt": "templo-de-basile-subsolo-necromancer",
+    "zh": "basile-s-temple-underground-necromancer"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Occultist Scholar and Occultist Enforcer",
+    "es": "Templo de Basile (subsuelo): Occultist Scholar y Occultist Enforcer",
+    "pt": "Templo de Basile (subsolo): Occultist Scholar e Occultist Enforcer",
+    "zh": "巴西尔神殿（地下）：秘教学者和秘教执行者"
+   },
+   "ref": "hunt:basile-s-temple-underground-occultist-scholar-and-occultist-enforcer",
+   "slug": {
+    "en": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer",
+    "es": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer",
+    "pt": "templo-de-basile-subsolo-occultist-scholar-e-occultist-enforcer",
+    "zh": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Orc General and Banshee",
+    "es": "Templo de Basile (subsuelo): Orc General y Banshee",
+    "pt": "Templo de Basile (subsolo): Orc General e Banshee",
+    "zh": "巴西尔神殿（地下）：兽人将军和女妖"
+   },
+   "ref": "hunt:basile-s-temple-underground-orc-general-and-banshee",
+   "slug": {
+    "en": "basile-s-temple-underground-orc-general-and-banshee",
+    "es": "templo-de-basile-subsuelo-orc-general-y-banshee",
+    "pt": "templo-de-basile-subsolo-orc-general-e-banshee",
+    "zh": "basile-s-temple-underground-orc-general-and-banshee"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Swamp Troll",
+    "es": "Templo de Basile (subsuelo): Swamp Troll",
+    "pt": "Templo de Basile (subsolo): Swamp Troll",
+    "zh": "巴西尔神殿（地下）：沼泽巨魔"
+   },
+   "ref": "hunt:basile-s-temple-underground-swamp-troll",
+   "slug": {
+    "en": "basile-s-temple-underground-swamp-troll",
+    "es": "templo-de-basile-subsuelo-swamp-troll",
+    "pt": "templo-de-basile-subsolo-swamp-troll",
+    "zh": "basile-s-temple-underground-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Terror Spider",
+    "es": "Templo de Basile (subsuelo): Terror Spider",
+    "pt": "Templo de Basile (subsolo): Terror Spider",
+    "zh": "巴西尔神殿（地下）：恐怖蜘蛛"
+   },
+   "ref": "hunt:basile-s-temple-underground-terror-spider",
+   "slug": {
+    "en": "basile-s-temple-underground-terror-spider",
+    "es": "templo-de-basile-subsuelo-terror-spider",
+    "pt": "templo-de-basile-subsolo-terror-spider",
+    "zh": "basile-s-temple-underground-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Temple (underground): Titan",
+    "es": "Templo de Basile (subsuelo): Titan",
+    "pt": "Templo de Basile (subsolo): Titan",
+    "zh": "巴西尔神殿（地下）：泰坦"
+   },
+   "ref": "hunt:basile-s-temple-underground-titan",
+   "slug": {
+    "en": "basile-s-temple-underground-titan",
+    "es": "templo-de-basile-subsuelo-titan",
+    "pt": "templo-de-basile-subsolo-titan",
+    "zh": "basile-s-temple-underground-titan"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile west tower: Rat",
+    "es": "Torre Oeste de Basile: Rat",
+    "pt": "Torre oeste de Basile: Rat",
+    "zh": "巴西尔西塔：老鼠"
+   },
+   "ref": "hunt:basile-west-tower-rat",
+   "slug": {
+    "en": "basile-west-tower-rat",
+    "es": "basile-west-tower-rat",
+    "pt": "torre-oeste-de-basile-rat",
+    "zh": "basile-west-tower-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Mage Home: Faun and Cube Of Doom",
+    "es": "Casa del Mago Azul: Faun y Cube Of Doom",
+    "pt": "Casa do Mago Azul: Faun e Cube Of Doom",
+    "zh": "蓝袍法师之家：羊人和厄运方块"
+   },
+   "ref": "hunt:blue-mage-home-faun-and-cube-of-doom",
+   "slug": {
+    "en": "blue-mage-home-faun-and-cube-of-doom",
+    "es": "blue-mage-home-faun-and-cube-of-doom",
+    "pt": "casa-do-mago-azul-faun-e-cube-of-doom",
+    "zh": "blue-mage-home-faun-and-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Entrance: Mireling Noble and Mireling (floor -14)",
+    "es": "Entrada del Túnel Azul: Mireling Noble y Mireling (piso -14)",
+    "pt": "Entrada do Túnel Azul: Mireling Noble e Mireling (andar -14)",
+    "zh": "蓝色隧道入口：泥沼贵族和泥沼妖人（-14层）"
+   },
+   "ref": "hunt:blue-tunnel-entrance-mireling-noble-and-mireling-floor-14",
+   "slug": {
+    "en": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14",
+    "es": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14",
+    "pt": "entrada-do-tunel-azul-mireling-noble-e-mireling-andar-14",
+    "zh": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Entrance: Mireling Noble and Mireling (floor -15)",
+    "es": "Entrada del Túnel Azul: Mireling Noble y Mireling (piso -15)",
+    "pt": "Entrada do Túnel Azul: Mireling Noble e Mireling (andar -15)",
+    "zh": "蓝色隧道入口：泥沼贵族和泥沼妖人（-15层）"
+   },
+   "ref": "hunt:blue-tunnel-entrance-mireling-noble-and-mireling-floor-15",
+   "slug": {
+    "en": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15",
+    "es": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15",
+    "pt": "entrada-do-tunel-azul-mireling-noble-e-mireling-andar-15",
+    "zh": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Entrance: Pestilence Stinger",
+    "es": "Entrada del Túnel Azul: Pestilence Stinger",
+    "pt": "Entrada do Túnel Azul: Pestilence Stinger",
+    "zh": "蓝色隧道入口：瘟疫毒刺"
+   },
+   "ref": "hunt:blue-tunnel-entrance-pestilence-stinger",
+   "slug": {
+    "en": "blue-tunnel-entrance-pestilence-stinger",
+    "es": "blue-tunnel-entrance-pestilence-stinger",
+    "pt": "entrada-do-tunel-azul-pestilence-stinger",
+    "zh": "blue-tunnel-entrance-pestilence-stinger"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Entrance: Pestilence Stinger and Cube Of Doom",
+    "es": "Entrada del Túnel Azul: Pestilence Stinger y Cube Of Doom",
+    "pt": "Entrada do Túnel Azul: Pestilence Stinger e Cube Of Doom",
+    "zh": "蓝色隧道入口：瘟疫毒刺和厄运方块"
+   },
+   "ref": "hunt:blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom",
+   "slug": {
+    "en": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom",
+    "es": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom",
+    "pt": "entrada-do-tunel-azul-pestilence-stinger-e-cube-of-doom",
+    "zh": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Entrance: Skeleton",
+    "es": "Entrada del Túnel Azul: Skeleton",
+    "pt": "Entrada do Túnel Azul: Skeleton",
+    "zh": "蓝色隧道入口：骷髅"
+   },
+   "ref": "hunt:blue-tunnel-entrance-skeleton",
+   "slug": {
+    "en": "blue-tunnel-entrance-skeleton",
+    "es": "blue-tunnel-entrance-skeleton",
+    "pt": "entrada-do-tunel-azul-skeleton",
+    "zh": "blue-tunnel-entrance-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Exit: Occultist Acolyte and Rat",
+    "es": "Salida del Túnel Azul: Occultist Acolyte y Rat",
+    "pt": "Saída do Túnel Azul: Occultist Acolyte e Rat",
+    "zh": "蓝色隧道出口：秘教侍僧和老鼠"
+   },
+   "ref": "hunt:blue-tunnel-exit-occultist-acolyte-and-rat",
+   "slug": {
+    "en": "blue-tunnel-exit-occultist-acolyte-and-rat",
+    "es": "blue-tunnel-exit-occultist-acolyte-and-rat",
+    "pt": "saida-do-tunel-azul-occultist-acolyte-e-rat",
+    "zh": "blue-tunnel-exit-occultist-acolyte-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Blue Tunnel Exit: Swamp Troll",
+    "es": "Salida del Túnel Azul: Swamp Troll",
+    "pt": "Saída do Túnel Azul: Swamp Troll",
+    "zh": "蓝色隧道出口：沼泽巨魔"
+   },
+   "ref": "hunt:blue-tunnel-exit-swamp-troll",
+   "slug": {
+    "en": "blue-tunnel-exit-swamp-troll",
+    "es": "blue-tunnel-exit-swamp-troll",
+    "pt": "saida-do-tunel-azul-swamp-troll",
+    "zh": "blue-tunnel-exit-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace: Bone Eater",
+    "es": "Palacio de Huesos: Bone Eater",
+    "pt": "Palácio de Ossos: Bone Eater",
+    "zh": "骸骨宫殿：食骨者"
+   },
+   "ref": "hunt:bone-palace-bone-eater",
+   "slug": {
+    "en": "bone-palace-bone-eater",
+    "es": "palacio-de-huesos-bone-eater",
+    "pt": "palacio-de-ossos-bone-eater",
+    "zh": "bone-palace-bone-eater"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace: Conquest Crow",
+    "es": "Palacio de Huesos: Conquest Crow",
+    "pt": "Palácio de Ossos: Conquest Crow",
+    "zh": "骸骨宫殿：征服乌鸦"
+   },
+   "ref": "hunt:bone-palace-conquest-crow",
+   "slug": {
+    "en": "bone-palace-conquest-crow",
+    "es": "bone-palace-conquest-crow",
+    "pt": "palacio-de-ossos-conquest-crow",
+    "zh": "bone-palace-conquest-crow"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace: Conquest Crow 2",
+    "es": "Palacio de Huesos: Conquest Crow 2",
+    "pt": "Palácio de Ossos: Conquest Crow 2",
+    "zh": "骸骨宫殿：征服乌鸦 2"
+   },
+   "ref": "hunt:bone-palace-conquest-crow-2",
+   "slug": {
+    "en": "bone-palace-conquest-crow-2",
+    "es": "bone-palace-conquest-crow-2",
+    "pt": "palacio-de-ossos-conquest-crow-2",
+    "zh": "bone-palace-conquest-crow-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace: Tomb Diviner",
+    "es": "Palacio de Huesos: Tomb Diviner",
+    "pt": "Palácio de Ossos: Tomb Diviner",
+    "zh": "骸骨宫殿：墓穴占卜师"
+   },
+   "ref": "hunt:bone-palace-tomb-diviner",
+   "slug": {
+    "en": "bone-palace-tomb-diviner",
+    "es": "bone-palace-tomb-diviner",
+    "pt": "palacio-de-ossos-tomb-diviner",
+    "zh": "bone-palace-tomb-diviner"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace: Tomb Diviner (floor -6)",
+    "es": "Palacio de Huesos: Tomb Diviner (piso -6)",
+    "pt": "Palácio de Ossos: Tomb Diviner (andar -6)",
+    "zh": "骸骨宫殿：墓穴占卜师（-6层）"
+   },
+   "ref": "hunt:bone-palace-tomb-diviner-floor-6",
+   "slug": {
+    "en": "bone-palace-tomb-diviner-floor-6",
+    "es": "palacio-de-huesos-tomb-diviner-piso-6",
+    "pt": "palacio-de-ossos-tomb-diviner-andar-6",
+    "zh": "bone-palace-tomb-diviner-floor-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Minotaur and Tomb Diviner",
+    "es": "Palacio de Huesos (subsuelo): Minotaur y Tomb Diviner",
+    "pt": "Palácio de Ossos (subsolo): Minotaur e Tomb Diviner",
+    "zh": "骸骨宫殿（地下）：牛头怪和墓穴占卜师"
+   },
+   "ref": "hunt:bone-palace-underground-minotaur-and-tomb-diviner",
+   "slug": {
+    "en": "bone-palace-underground-minotaur-and-tomb-diviner",
+    "es": "bone-palace-underground-minotaur-and-tomb-diviner",
+    "pt": "palacio-de-ossos-subsolo-minotaur-e-tomb-diviner",
+    "zh": "bone-palace-underground-minotaur-and-tomb-diviner"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Tomb Diviner and Tomb Worker",
+    "es": "Palacio de Huesos (subsuelo): Tomb Diviner y Tomb Worker",
+    "pt": "Palácio de Ossos (subsolo): Tomb Diviner e Tomb Worker",
+    "zh": "骸骨宫殿（地下）：墓穴占卜师和墓穴工人"
+   },
+   "ref": "hunt:bone-palace-underground-tomb-diviner-and-tomb-worker",
+   "slug": {
+    "en": "bone-palace-underground-tomb-diviner-and-tomb-worker",
+    "es": "bone-palace-underground-tomb-diviner-and-tomb-worker",
+    "pt": "palacio-de-ossos-subsolo-tomb-diviner-e-tomb-worker",
+    "zh": "bone-palace-underground-tomb-diviner-and-tomb-worker"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Tomb Worker",
+    "es": "Palacio de Huesos (subsuelo): Tomb Worker",
+    "pt": "Palácio de Ossos (subsolo): Tomb Worker",
+    "zh": "骸骨宫殿（地下）：墓穴工人"
+   },
+   "ref": "hunt:bone-palace-underground-tomb-worker",
+   "slug": {
+    "en": "bone-palace-underground-tomb-worker",
+    "es": "bone-palace-underground-tomb-worker",
+    "pt": "palacio-de-ossos-subsolo-tomb-worker",
+    "zh": "bone-palace-underground-tomb-worker"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Tomb Worker 2",
+    "es": "Palacio de Huesos (subsuelo): Tomb Worker 2",
+    "pt": "Palácio de Ossos (subsolo): Tomb Worker 2",
+    "zh": "骸骨宫殿（地下）：墓穴工人 2"
+   },
+   "ref": "hunt:bone-palace-underground-tomb-worker-2",
+   "slug": {
+    "en": "bone-palace-underground-tomb-worker-2",
+    "es": "bone-palace-underground-tomb-worker-2",
+    "pt": "palacio-de-ossos-subsolo-tomb-worker-2",
+    "zh": "bone-palace-underground-tomb-worker-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Tomb Worker 3",
+    "es": "Palacio de Huesos (subsuelo): Tomb Worker 3",
+    "pt": "Palácio de Ossos (subsolo): Tomb Worker 3",
+    "zh": "骸骨宫殿（地下）：墓穴工人 3"
+   },
+   "ref": "hunt:bone-palace-underground-tomb-worker-3",
+   "slug": {
+    "en": "bone-palace-underground-tomb-worker-3",
+    "es": "bone-palace-underground-tomb-worker-3",
+    "pt": "palacio-de-ossos-subsolo-tomb-worker-3",
+    "zh": "bone-palace-underground-tomb-worker-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Bone Palace (underground): Tomb Worker and Tomb Diviner",
+    "es": "Palacio de Huesos (subsuelo): Tomb Worker y Tomb Diviner",
+    "pt": "Palácio de Ossos (subsolo): Tomb Worker e Tomb Diviner",
+    "zh": "骸骨宫殿（地下）：墓穴工人和墓穴占卜师"
+   },
+   "ref": "hunt:bone-palace-underground-tomb-worker-and-tomb-diviner",
+   "slug": {
+    "en": "bone-palace-underground-tomb-worker-and-tomb-diviner",
+    "es": "bone-palace-underground-tomb-worker-and-tomb-diviner",
+    "pt": "palacio-de-ossos-subsolo-tomb-worker-e-tomb-diviner",
+    "zh": "bone-palace-underground-tomb-worker-and-tomb-diviner"
+   }
+  },
+  {
+   "name": {
+    "en": "Branor's Farm (underground): Pestilence Stinger",
+    "es": "Granja de Branor (subsuelo): Pestilence Stinger",
+    "pt": "Fazenda de Branor (subsolo): Pestilence Stinger",
+    "zh": "布拉诺的农场（地下）：瘟疫毒刺"
+   },
+   "ref": "hunt:branor-s-farm-underground-pestilence-stinger",
+   "slug": {
+    "en": "branor-s-farm-underground-pestilence-stinger",
+    "es": "branor-s-farm-underground-pestilence-stinger",
+    "pt": "fazenda-de-branor-subsolo-pestilence-stinger",
+    "zh": "branor-s-farm-underground-pestilence-stinger"
+   }
+  },
+  {
+   "name": {
+    "en": "Clovi's Hut: Bandit and Plea",
+    "es": "Cabaña de Clovi: Bandit y Plea",
+    "pt": "Cabana de Clovi: Bandit e Plea",
+    "zh": "克洛维的小屋：强盗和祈求者"
+   },
+   "ref": "hunt:clovi-s-hut-bandit-and-plea",
+   "slug": {
+    "en": "clovi-s-hut-bandit-and-plea",
+    "es": "clovi-s-hut-bandit-and-plea",
+    "pt": "cabana-de-clovi-bandit-e-plea",
+    "zh": "clovi-s-hut-bandit-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Clovi's Hut: Pestilence Spawn",
+    "es": "Cabaña de Clovi: Pestilence Spawn",
+    "pt": "Cabana de Clovi: Pestilence Spawn",
+    "zh": "克洛维的小屋：瘟疫幼体"
+   },
+   "ref": "hunt:clovi-s-hut-pestilence-spawn",
+   "slug": {
+    "en": "clovi-s-hut-pestilence-spawn",
+    "es": "clovi-s-hut-pestilence-spawn",
+    "pt": "cabana-de-clovi-pestilence-spawn",
+    "zh": "clovi-s-hut-pestilence-spawn"
+   }
+  },
+  {
+   "name": {
+    "en": "Crater Waypath: Unstable Quartz and Viscid Goblin",
+    "es": "Sendero del Cráter: Unstable Quartz y Viscid Goblin",
+    "pt": "Caminho da Cratera: Unstable Quartz e Viscid Goblin",
+    "zh": "陨坑小径：不稳定石英和黏稠哥布林"
+   },
+   "ref": "hunt:crater-waypath-unstable-quartz-and-viscid-goblin",
+   "slug": {
+    "en": "crater-waypath-unstable-quartz-and-viscid-goblin",
+    "es": "crater-waypath-unstable-quartz-and-viscid-goblin",
+    "pt": "caminho-da-cratera-unstable-quartz-e-viscid-goblin",
+    "zh": "crater-waypath-unstable-quartz-and-viscid-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "Cursed Straight: Plea and Pestilence Spawn",
+    "es": "Estrecho Maldito: Plea y Pestilence Spawn",
+    "pt": "Estreito Amaldiçoado: Plea e Pestilence Spawn",
+    "zh": "被诅咒的海峡：祈求者和瘟疫幼体"
+   },
+   "ref": "hunt:cursed-straight-plea-and-pestilence-spawn",
+   "slug": {
+    "en": "cursed-straight-plea-and-pestilence-spawn",
+    "es": "cursed-straight-plea-and-pestilence-spawn",
+    "pt": "estreito-amaldicoado-plea-e-pestilence-spawn",
+    "zh": "cursed-straight-plea-and-pestilence-spawn"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley: Conquest Fowler",
+    "es": "Valle de la Muerte: Conquest Fowler",
+    "pt": "Vale da Morte: Conquest Fowler",
+    "zh": "死亡谷：征服捕鸟人"
+   },
+   "ref": "hunt:death-valley-conquest-fowler",
+   "slug": {
+    "en": "death-valley-conquest-fowler",
+    "es": "death-valley-conquest-fowler",
+    "pt": "vale-da-morte-conquest-fowler",
+    "zh": "death-valley-conquest-fowler"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley: Rat",
+    "es": "Valle de la Muerte: Rat",
+    "pt": "Vale da Morte: Rat",
+    "zh": "死亡谷：老鼠"
+   },
+   "ref": "hunt:death-valley-rat",
+   "slug": {
+    "en": "death-valley-rat",
+    "es": "death-valley-rat",
+    "pt": "vale-da-morte-rat",
+    "zh": "death-valley-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley: Skeleton and Walking Boletus",
+    "es": "Valle de la Muerte: Skeleton y Walking Boletus",
+    "pt": "Vale da Morte: Skeleton e Walking Boletus",
+    "zh": "死亡谷：骷髅和行走牛肝菌"
+   },
+   "ref": "hunt:death-valley-skeleton-and-walking-boletus",
+   "slug": {
+    "en": "death-valley-skeleton-and-walking-boletus",
+    "es": "death-valley-skeleton-and-walking-boletus",
+    "pt": "vale-da-morte-skeleton-e-walking-boletus",
+    "zh": "death-valley-skeleton-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley (underground): Cave Spider",
+    "es": "Valle de la Muerte (subsuelo): Cave Spider",
+    "pt": "Vale da Morte (subsolo): Cave Spider",
+    "zh": "死亡谷（地下）：洞穴蜘蛛"
+   },
+   "ref": "hunt:death-valley-underground-cave-spider",
+   "slug": {
+    "en": "death-valley-underground-cave-spider",
+    "es": "death-valley-underground-cave-spider",
+    "pt": "vale-da-morte-subsolo-cave-spider",
+    "zh": "death-valley-underground-cave-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley (underground): Devil Spider and Conquest Priestess",
+    "es": "Valle de la Muerte (subsuelo): Devil Spider y Conquest Priestess",
+    "pt": "Vale da Morte (subsolo): Devil Spider e Conquest Priestess",
+    "zh": "死亡谷（地下）：恶魔蜘蛛和征服女祭司"
+   },
+   "ref": "hunt:death-valley-underground-devil-spider-and-conquest-priestess",
+   "slug": {
+    "en": "death-valley-underground-devil-spider-and-conquest-priestess",
+    "es": "death-valley-underground-devil-spider-and-conquest-priestess",
+    "pt": "vale-da-morte-subsolo-devil-spider-e-conquest-priestess",
+    "zh": "death-valley-underground-devil-spider-and-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Death Valley: Walking Boletus and Cave Spider",
+    "es": "Valle de la Muerte: Walking Boletus y Cave Spider",
+    "pt": "Vale da Morte: Walking Boletus e Cave Spider",
+    "zh": "死亡谷：行走牛肝菌和洞穴蜘蛛"
+   },
+   "ref": "hunt:death-valley-walking-boletus-and-cave-spider",
+   "slug": {
+    "en": "death-valley-walking-boletus-and-cave-spider",
+    "es": "death-valley-walking-boletus-and-cave-spider",
+    "pt": "vale-da-morte-walking-boletus-e-cave-spider",
+    "zh": "death-valley-walking-boletus-and-cave-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Desecrated Church: Bandit and Monk",
+    "es": "Iglesia Profanada: Bandit y Monk",
+    "pt": "Igreja Profanada: Bandit e Monk",
+    "zh": "被亵渎的教堂：强盗和僧侣"
+   },
+   "ref": "hunt:desecrated-church-bandit-and-monk",
+   "slug": {
+    "en": "desecrated-church-bandit-and-monk",
+    "es": "desecrated-church-bandit-and-monk",
+    "pt": "igreja-profanada-bandit-e-monk",
+    "zh": "desecrated-church-bandit-and-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "Desecrated Church: Occultist Acolyte and Occultist Apprentice",
+    "es": "Iglesia Profanada: Occultist Acolyte y Occultist Apprentice",
+    "pt": "Igreja Profanada: Occultist Acolyte e Occultist Apprentice",
+    "zh": "被亵渎的教堂：秘教侍僧和秘教学徒"
+   },
+   "ref": "hunt:desecrated-church-occultist-acolyte-and-occultist-apprentice",
+   "slug": {
+    "en": "desecrated-church-occultist-acolyte-and-occultist-apprentice",
+    "es": "desecrated-church-occultist-acolyte-and-occultist-apprentice",
+    "pt": "igreja-profanada-occultist-acolyte-e-occultist-apprentice",
+    "zh": "desecrated-church-occultist-acolyte-and-occultist-apprentice"
+   }
+  },
+  {
+   "name": {
+    "en": "Desecrated Church: Occultist Enforcer",
+    "es": "Iglesia Profanada: Occultist Enforcer",
+    "pt": "Igreja Profanada: Occultist Enforcer",
+    "zh": "被亵渎的教堂：秘教执行者"
+   },
+   "ref": "hunt:desecrated-church-occultist-enforcer",
+   "slug": {
+    "en": "desecrated-church-occultist-enforcer",
+    "es": "desecrated-church-occultist-enforcer",
+    "pt": "igreja-profanada-occultist-enforcer",
+    "zh": "desecrated-church-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Desecrated Church: Occultist Scholar and Occultist Enforcer",
+    "es": "Iglesia Profanada: Occultist Scholar y Occultist Enforcer",
+    "pt": "Igreja Profanada: Occultist Scholar e Occultist Enforcer",
+    "zh": "被亵渎的教堂：秘教学者和秘教执行者"
+   },
+   "ref": "hunt:desecrated-church-occultist-scholar-and-occultist-enforcer",
+   "slug": {
+    "en": "desecrated-church-occultist-scholar-and-occultist-enforcer",
+    "es": "desecrated-church-occultist-scholar-and-occultist-enforcer",
+    "pt": "igreja-profanada-occultist-scholar-e-occultist-enforcer",
+    "zh": "desecrated-church-occultist-scholar-and-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Destroyed Village: Orc Infantry and Orc Berserker",
+    "es": "Aldea Destruida: Orc Infantry y Orc Berserker",
+    "pt": "Vila Destruída: Orc Infantry e Orc Berserker",
+    "zh": "被毁的村庄：兽人步兵和兽人狂战士"
+   },
+   "ref": "hunt:destroyed-village-orc-infantry-and-orc-berserker",
+   "slug": {
+    "en": "destroyed-village-orc-infantry-and-orc-berserker",
+    "es": "destroyed-village-orc-infantry-and-orc-berserker",
+    "pt": "vila-destruida-orc-infantry-e-orc-berserker",
+    "zh": "destroyed-village-orc-infantry-and-orc-berserker"
+   }
+  },
+  {
+   "name": {
+    "en": "Destroyed Village (underground): Orc Shaman and Orc General",
+    "es": "Aldea Destruida (subsuelo): Orc Shaman y Orc General",
+    "pt": "Vila Destruída (subsolo): Orc Shaman e Orc General",
+    "zh": "被毁的村庄（地下）：兽人萨满和兽人将军"
+   },
+   "ref": "hunt:destroyed-village-underground-orc-shaman-and-orc-general",
+   "slug": {
+    "en": "destroyed-village-underground-orc-shaman-and-orc-general",
+    "es": "destroyed-village-underground-orc-shaman-and-orc-general",
+    "pt": "vila-destruida-subsolo-orc-shaman-e-orc-general",
+    "zh": "destroyed-village-underground-orc-shaman-and-orc-general"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam Hidden Passage: Cave Troll",
+    "es": "Pasaje Oculto de Dorosam: Cave Troll",
+    "pt": "Passagem Oculta de Dorosam: Cave Troll",
+    "zh": "多罗萨姆隐秘通道：洞穴巨魔"
+   },
+   "ref": "hunt:dorosam-hidden-passage-cave-troll",
+   "slug": {
+    "en": "dorosam-hidden-passage-cave-troll",
+    "es": "dorosam-hidden-passage-cave-troll",
+    "pt": "passagem-oculta-de-dorosam-cave-troll",
+    "zh": "dorosam-hidden-passage-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam Port (underground): Devil Spider and Cave Troll",
+    "es": "Puerto de Dorosam (subsuelo): Devil Spider y Cave Troll",
+    "pt": "Porto de Dorosam (subsolo): Devil Spider e Cave Troll",
+    "zh": "多罗萨姆港（地下）：恶魔蜘蛛和洞穴巨魔"
+   },
+   "ref": "hunt:dorosam-port-underground-devil-spider-and-cave-troll",
+   "slug": {
+    "en": "dorosam-port-underground-devil-spider-and-cave-troll",
+    "es": "puerto-de-dorosam-subsuelo-devil-spider-y-cave-troll",
+    "pt": "porto-de-dorosam-subsolo-devil-spider-e-cave-troll",
+    "zh": "dorosam-port-underground-devil-spider-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam Port (underground): Swamp Troll",
+    "es": "Puerto de Dorosam (subsuelo): Swamp Troll",
+    "pt": "Porto de Dorosam (subsolo): Swamp Troll",
+    "zh": "多罗萨姆港（地下）：沼泽巨魔"
+   },
+   "ref": "hunt:dorosam-port-underground-swamp-troll",
+   "slug": {
+    "en": "dorosam-port-underground-swamp-troll",
+    "es": "dorosam-port-underground-swamp-troll",
+    "pt": "porto-de-dorosam-subsolo-swamp-troll",
+    "zh": "dorosam-port-underground-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam's Temple: Pestilence Spawn",
+    "es": "Templo de Dorosam: Pestilence Spawn",
+    "pt": "Templo de Dorosam: Pestilence Spawn",
+    "zh": "多罗萨姆神殿：瘟疫幼体"
+   },
+   "ref": "hunt:dorosam-s-temple-pestilence-spawn",
+   "slug": {
+    "en": "dorosam-s-temple-pestilence-spawn",
+    "es": "dorosam-s-temple-pestilence-spawn",
+    "pt": "templo-de-dorosam-pestilence-spawn",
+    "zh": "dorosam-s-temple-pestilence-spawn"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam's Temple (underground): Necromancer and Occultist Enforcer",
+    "es": "Templo de Dorosam (subsuelo): Necromancer y Occultist Enforcer",
+    "pt": "Templo de Dorosam (subsolo): Necromancer e Occultist Enforcer",
+    "zh": "多罗萨姆神殿（地下）：死灵法师和秘教执行者"
+   },
+   "ref": "hunt:dorosam-s-temple-underground-necromancer-and-occultist-enforcer",
+   "slug": {
+    "en": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer",
+    "es": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer",
+    "pt": "templo-de-dorosam-subsolo-necromancer-e-occultist-enforcer",
+    "zh": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam's Temple (underground): Pestilence Plague",
+    "es": "Templo de Dorosam (subsuelo): Pestilence Plague",
+    "pt": "Templo de Dorosam (subsolo): Pestilence Plague",
+    "zh": "多罗萨姆神殿（地下）：瘟疫疫魔"
+   },
+   "ref": "hunt:dorosam-s-temple-underground-pestilence-plague",
+   "slug": {
+    "en": "dorosam-s-temple-underground-pestilence-plague",
+    "es": "templo-de-dorosam-subsuelo-pestilence-plague",
+    "pt": "templo-de-dorosam-subsolo-pestilence-plague",
+    "zh": "dorosam-s-temple-underground-pestilence-plague"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam's Temple (underground): Swamp Troll (floor -13)",
+    "es": "Templo de Dorosam (subsuelo): Swamp Troll (piso -13)",
+    "pt": "Templo de Dorosam (subsolo): Swamp Troll (andar -13)",
+    "zh": "多罗萨姆神殿（地下）：沼泽巨魔（-13层）"
+   },
+   "ref": "hunt:dorosam-s-temple-underground-swamp-troll-floor-13",
+   "slug": {
+    "en": "dorosam-s-temple-underground-swamp-troll-floor-13",
+    "es": "templo-de-dorosam-subsuelo-swamp-troll-piso-13",
+    "pt": "templo-de-dorosam-subsolo-swamp-troll-andar-13",
+    "zh": "dorosam-s-temple-underground-swamp-troll-floor-13"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam's Temple (underground): Swamp Troll (floor -14)",
+    "es": "Templo de Dorosam (subsuelo): Swamp Troll (piso -14)",
+    "pt": "Templo de Dorosam (subsolo): Swamp Troll (andar -14)",
+    "zh": "多罗萨姆神殿（地下）：沼泽巨魔（-14层）"
+   },
+   "ref": "hunt:dorosam-s-temple-underground-swamp-troll-floor-14",
+   "slug": {
+    "en": "dorosam-s-temple-underground-swamp-troll-floor-14",
+    "es": "templo-de-dorosam-subsuelo-swamp-troll-piso-14",
+    "pt": "templo-de-dorosam-subsolo-swamp-troll-andar-14",
+    "zh": "dorosam-s-temple-underground-swamp-troll-floor-14"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll",
+    "es": "Dorosam: Swamp Troll",
+    "pt": "Dorosam: Swamp Troll",
+    "zh": "多罗萨姆：沼泽巨魔"
+   },
+   "ref": "hunt:dorosam-swamp-troll",
+   "slug": {
+    "en": "dorosam-swamp-troll",
+    "es": "dorosam-swamp-troll",
+    "pt": "dorosam-swamp-troll",
+    "zh": "dorosam-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 2",
+    "es": "Dorosam: Swamp Troll 2",
+    "pt": "Dorosam: Swamp Troll 2",
+    "zh": "多罗萨姆：沼泽巨魔 2"
+   },
+   "ref": "hunt:dorosam-swamp-troll-2",
+   "slug": {
+    "en": "dorosam-swamp-troll-2",
+    "es": "dorosam-swamp-troll-2",
+    "pt": "dorosam-swamp-troll-2",
+    "zh": "dorosam-swamp-troll-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 3",
+    "es": "Dorosam: Swamp Troll 3",
+    "pt": "Dorosam: Swamp Troll 3",
+    "zh": "多罗萨姆：沼泽巨魔 3"
+   },
+   "ref": "hunt:dorosam-swamp-troll-3",
+   "slug": {
+    "en": "dorosam-swamp-troll-3",
+    "es": "dorosam-swamp-troll-3",
+    "pt": "dorosam-swamp-troll-3",
+    "zh": "dorosam-swamp-troll-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 4",
+    "es": "Dorosam: Swamp Troll 4",
+    "pt": "Dorosam: Swamp Troll 4",
+    "zh": "多罗萨姆：沼泽巨魔 4"
+   },
+   "ref": "hunt:dorosam-swamp-troll-4",
+   "slug": {
+    "en": "dorosam-swamp-troll-4",
+    "es": "dorosam-swamp-troll-4",
+    "pt": "dorosam-swamp-troll-4",
+    "zh": "dorosam-swamp-troll-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 5",
+    "es": "Dorosam: Swamp Troll 5",
+    "pt": "Dorosam: Swamp Troll 5",
+    "zh": "多罗萨姆：沼泽巨魔 5"
+   },
+   "ref": "hunt:dorosam-swamp-troll-5",
+   "slug": {
+    "en": "dorosam-swamp-troll-5",
+    "es": "dorosam-swamp-troll-5",
+    "pt": "dorosam-swamp-troll-5",
+    "zh": "dorosam-swamp-troll-5"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 6",
+    "es": "Dorosam: Swamp Troll 6",
+    "pt": "Dorosam: Swamp Troll 6",
+    "zh": "多罗萨姆：沼泽巨魔 6"
+   },
+   "ref": "hunt:dorosam-swamp-troll-6",
+   "slug": {
+    "en": "dorosam-swamp-troll-6",
+    "es": "dorosam-swamp-troll-6",
+    "pt": "dorosam-swamp-troll-6",
+    "zh": "dorosam-swamp-troll-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Swamp Troll 7",
+    "es": "Dorosam: Swamp Troll 7",
+    "pt": "Dorosam: Swamp Troll 7",
+    "zh": "多罗萨姆：沼泽巨魔 7"
+   },
+   "ref": "hunt:dorosam-swamp-troll-7",
+   "slug": {
+    "en": "dorosam-swamp-troll-7",
+    "es": "dorosam-swamp-troll-7",
+    "pt": "dorosam-swamp-troll-7",
+    "zh": "dorosam-swamp-troll-7"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Terror Spider",
+    "es": "Dorosam: Terror Spider",
+    "pt": "Dorosam: Terror Spider",
+    "zh": "多罗萨姆：恐怖蜘蛛"
+   },
+   "ref": "hunt:dorosam-terror-spider",
+   "slug": {
+    "en": "dorosam-terror-spider",
+    "es": "dorosam-terror-spider",
+    "pt": "dorosam-terror-spider",
+    "zh": "dorosam-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Terror Spider 2",
+    "es": "Dorosam: Terror Spider 2",
+    "pt": "Dorosam: Terror Spider 2",
+    "zh": "多罗萨姆：恐怖蜘蛛 2"
+   },
+   "ref": "hunt:dorosam-terror-spider-2",
+   "slug": {
+    "en": "dorosam-terror-spider-2",
+    "es": "dorosam-terror-spider-2",
+    "pt": "dorosam-terror-spider-2",
+    "zh": "dorosam-terror-spider-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam: Terror Spider 3",
+    "es": "Dorosam: Terror Spider 3",
+    "pt": "Dorosam: Terror Spider 3",
+    "zh": "多罗萨姆：恐怖蜘蛛 3"
+   },
+   "ref": "hunt:dorosam-terror-spider-3",
+   "slug": {
+    "en": "dorosam-terror-spider-3",
+    "es": "dorosam-terror-spider-3",
+    "pt": "dorosam-terror-spider-3",
+    "zh": "dorosam-terror-spider-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam, the Swamp (underground): Viscid Goblin and Pestilence Stinger",
+    "es": "Dorosam, el Pantano (subsuelo): Viscid Goblin y Pestilence Stinger",
+    "pt": "Dorosam, o Pântano (subsolo): Viscid Goblin e Pestilence Stinger",
+    "zh": "沼泽多罗萨姆（地下）：黏稠哥布林和瘟疫毒刺"
+   },
+   "ref": "hunt:dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger",
+   "slug": {
+    "en": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger",
+    "es": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger",
+    "pt": "dorosam-o-pantano-subsolo-viscid-goblin-e-pestilence-stinger",
+    "zh": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger"
+   }
+  },
+  {
+   "name": {
+    "en": "Dorosam, the Swamp: Viscid Goblin and Walking Boletus",
+    "es": "Dorosam, el Pantano: Viscid Goblin y Walking Boletus",
+    "pt": "Dorosam, o Pântano: Viscid Goblin e Walking Boletus",
+    "zh": "沼泽多罗萨姆：黏稠哥布林和行走牛肝菌"
+   },
+   "ref": "hunt:dorosam-the-swamp-viscid-goblin-and-walking-boletus",
+   "slug": {
+    "en": "dorosam-the-swamp-viscid-goblin-and-walking-boletus",
+    "es": "dorosam-the-swamp-viscid-goblin-and-walking-boletus",
+    "pt": "dorosam-o-pantano-viscid-goblin-e-walking-boletus",
+    "zh": "dorosam-the-swamp-viscid-goblin-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Banshee",
+    "es": "Draughtwood: Banshee",
+    "pt": "Draughtwood: Banshee",
+    "zh": "德拉夫特森林：女妖"
+   },
+   "ref": "hunt:draughtwood-banshee",
+   "slug": {
+    "en": "draughtwood-banshee",
+    "es": "draughtwood-banshee",
+    "pt": "draughtwood-banshee",
+    "zh": "draughtwood-banshee"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Cave Spider and Pestilence Spawn",
+    "es": "Draughtwood: Cave Spider y Pestilence Spawn",
+    "pt": "Draughtwood: Cave Spider e Pestilence Spawn",
+    "zh": "德拉夫特森林：洞穴蜘蛛和瘟疫幼体"
+   },
+   "ref": "hunt:draughtwood-cave-spider-and-pestilence-spawn",
+   "slug": {
+    "en": "draughtwood-cave-spider-and-pestilence-spawn",
+    "es": "draughtwood-cave-spider-and-pestilence-spawn",
+    "pt": "draughtwood-cave-spider-e-pestilence-spawn",
+    "zh": "draughtwood-cave-spider-and-pestilence-spawn"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Cube Of Doom",
+    "es": "Draughtwood: Cube Of Doom",
+    "pt": "Draughtwood: Cube Of Doom",
+    "zh": "德拉夫特森林：厄运方块"
+   },
+   "ref": "hunt:draughtwood-cube-of-doom",
+   "slug": {
+    "en": "draughtwood-cube-of-doom",
+    "es": "draughtwood-cube-of-doom",
+    "pt": "draughtwood-cube-of-doom",
+    "zh": "draughtwood-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Devil Spider",
+    "es": "Draughtwood: Devil Spider",
+    "pt": "Draughtwood: Devil Spider",
+    "zh": "德拉夫特森林：恶魔蜘蛛"
+   },
+   "ref": "hunt:draughtwood-devil-spider",
+   "slug": {
+    "en": "draughtwood-devil-spider",
+    "es": "draughtwood-devil-spider",
+    "pt": "draughtwood-devil-spider",
+    "zh": "draughtwood-devil-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Plea",
+    "es": "Draughtwood: Plea",
+    "pt": "Draughtwood: Plea",
+    "zh": "德拉夫特森林：祈求者"
+   },
+   "ref": "hunt:draughtwood-plea",
+   "slug": {
+    "en": "draughtwood-plea",
+    "es": "draughtwood-plea",
+    "pt": "draughtwood-plea",
+    "zh": "draughtwood-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Swamp Troll",
+    "es": "Draughtwood: Swamp Troll",
+    "pt": "Draughtwood: Swamp Troll",
+    "zh": "德拉夫特森林：沼泽巨魔"
+   },
+   "ref": "hunt:draughtwood-swamp-troll",
+   "slug": {
+    "en": "draughtwood-swamp-troll",
+    "es": "draughtwood-swamp-troll",
+    "pt": "draughtwood-swamp-troll",
+    "zh": "draughtwood-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Swamp Troll 2",
+    "es": "Draughtwood: Swamp Troll 2",
+    "pt": "Draughtwood: Swamp Troll 2",
+    "zh": "德拉夫特森林：沼泽巨魔 2"
+   },
+   "ref": "hunt:draughtwood-swamp-troll-2",
+   "slug": {
+    "en": "draughtwood-swamp-troll-2",
+    "es": "draughtwood-swamp-troll-2",
+    "pt": "draughtwood-swamp-troll-2",
+    "zh": "draughtwood-swamp-troll-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Swamp Troll 3",
+    "es": "Draughtwood: Swamp Troll 3",
+    "pt": "Draughtwood: Swamp Troll 3",
+    "zh": "德拉夫特森林：沼泽巨魔 3"
+   },
+   "ref": "hunt:draughtwood-swamp-troll-3",
+   "slug": {
+    "en": "draughtwood-swamp-troll-3",
+    "es": "draughtwood-swamp-troll-3",
+    "pt": "draughtwood-swamp-troll-3",
+    "zh": "draughtwood-swamp-troll-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Terror Spider",
+    "es": "Draughtwood: Terror Spider",
+    "pt": "Draughtwood: Terror Spider",
+    "zh": "德拉夫特森林：恐怖蜘蛛"
+   },
+   "ref": "hunt:draughtwood-terror-spider",
+   "slug": {
+    "en": "draughtwood-terror-spider",
+    "es": "draughtwood-terror-spider",
+    "pt": "draughtwood-terror-spider",
+    "zh": "draughtwood-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood (underground): Swamp Tentacle",
+    "es": "Draughtwood (subsuelo): Swamp Tentacle",
+    "pt": "Draughtwood (subsolo): Swamp Tentacle",
+    "zh": "德拉夫特森林（地下）：沼泽触手"
+   },
+   "ref": "hunt:draughtwood-underground-swamp-tentacle",
+   "slug": {
+    "en": "draughtwood-underground-swamp-tentacle",
+    "es": "draughtwood-underground-swamp-tentacle",
+    "pt": "draughtwood-subsolo-swamp-tentacle",
+    "zh": "draughtwood-underground-swamp-tentacle"
+   }
+  },
+  {
+   "name": {
+    "en": "Draughtwood: Viscid Goblin and Plea",
+    "es": "Draughtwood: Viscid Goblin y Plea",
+    "pt": "Draughtwood: Viscid Goblin e Plea",
+    "zh": "德拉夫特森林：黏稠哥布林和祈求者"
+   },
+   "ref": "hunt:draughtwood-viscid-goblin-and-plea",
+   "slug": {
+    "en": "draughtwood-viscid-goblin-and-plea",
+    "es": "draughtwood-viscid-goblin-and-plea",
+    "pt": "draughtwood-viscid-goblin-e-plea",
+    "zh": "draughtwood-viscid-goblin-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "East Nordha Mines: Digger",
+    "es": "Minas de Nordha Este: Digger",
+    "pt": "Minas de Nordha Oriental: Digger",
+    "zh": "东诺尔达矿坑：掘地者"
+   },
+   "ref": "hunt:east-nordha-mines-digger",
+   "slug": {
+    "en": "east-nordha-mines-digger",
+    "es": "east-nordha-mines-digger",
+    "pt": "minas-de-nordha-oriental-digger",
+    "zh": "east-nordha-mines-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "East Nordha Mines: Lintwurm",
+    "es": "Minas de Nordha Este: Lintwurm",
+    "pt": "Minas de Nordha Oriental: Lintwurm",
+    "zh": "东诺尔达矿坑：林特蠕虫"
+   },
+   "ref": "hunt:east-nordha-mines-lintwurm",
+   "slug": {
+    "en": "east-nordha-mines-lintwurm",
+    "es": "east-nordha-mines-lintwurm",
+    "pt": "minas-de-nordha-oriental-lintwurm",
+    "zh": "east-nordha-mines-lintwurm"
+   }
+  },
+  {
+   "name": {
+    "en": "East Nordha Mines: Swamp Troll",
+    "es": "Minas de Nordha Este: Swamp Troll",
+    "pt": "Minas de Nordha Oriental: Swamp Troll",
+    "zh": "东诺尔达矿坑：沼泽巨魔"
+   },
+   "ref": "hunt:east-nordha-mines-swamp-troll",
+   "slug": {
+    "en": "east-nordha-mines-swamp-troll",
+    "es": "minas-de-nordha-este-swamp-troll",
+    "pt": "minas-de-nordha-oriental-swamp-troll",
+    "zh": "east-nordha-mines-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Eastern Gate: Digger",
+    "es": "Puerta Oriental: Digger",
+    "pt": "Portão Leste: Digger",
+    "zh": "东门：掘地者"
+   },
+   "ref": "hunt:eastern-gate-digger",
+   "slug": {
+    "en": "eastern-gate-digger",
+    "es": "eastern-gate-digger",
+    "pt": "portao-leste-digger",
+    "zh": "eastern-gate-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Edmund's Cottage (underground): Skeleton and Ghoul",
+    "es": "Cabaña de Edmund (subsuelo): Skeleton y Ghoul",
+    "pt": "Chalé de Edmund (subsolo): Skeleton e Ghoul",
+    "zh": "埃德蒙的农舍（地下）：骷髅和食尸鬼"
+   },
+   "ref": "hunt:edmund-s-cottage-underground-skeleton-and-ghoul",
+   "slug": {
+    "en": "edmund-s-cottage-underground-skeleton-and-ghoul",
+    "es": "edmund-s-cottage-underground-skeleton-and-ghoul",
+    "pt": "chale-de-edmund-subsolo-skeleton-e-ghoul",
+    "zh": "edmund-s-cottage-underground-skeleton-and-ghoul"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Monk",
+    "es": "Aldea El Chad: Monk",
+    "pt": "Vila El Chad: Monk",
+    "zh": "埃尔查德村：僧侣"
+   },
+   "ref": "hunt:el-chad-village-monk",
+   "slug": {
+    "en": "el-chad-village-monk",
+    "es": "el-chad-village-monk",
+    "pt": "vila-el-chad-monk",
+    "zh": "el-chad-village-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Occultist Enforcer",
+    "es": "Aldea El Chad: Occultist Enforcer",
+    "pt": "Vila El Chad: Occultist Enforcer",
+    "zh": "埃尔查德村：秘教执行者"
+   },
+   "ref": "hunt:el-chad-village-occultist-enforcer",
+   "slug": {
+    "en": "el-chad-village-occultist-enforcer",
+    "es": "el-chad-village-occultist-enforcer",
+    "pt": "vila-el-chad-occultist-enforcer",
+    "zh": "el-chad-village-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Occultist Scholar (floor 0)",
+    "es": "Aldea El Chad: Occultist Scholar (piso 0)",
+    "pt": "Vila El Chad: Occultist Scholar (andar 0)",
+    "zh": "埃尔查德村：秘教学者（0层）"
+   },
+   "ref": "hunt:el-chad-village-occultist-scholar-floor-0",
+   "slug": {
+    "en": "el-chad-village-occultist-scholar-floor-0",
+    "es": "el-chad-village-occultist-scholar-floor-0",
+    "pt": "vila-el-chad-occultist-scholar-andar-0",
+    "zh": "el-chad-village-occultist-scholar-floor-0"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Occultist Scholar (floor 8)",
+    "es": "Aldea El Chad: Occultist Scholar (piso 8)",
+    "pt": "Vila El Chad: Occultist Scholar (andar 8)",
+    "zh": "埃尔查德村：秘教学者（8层）"
+   },
+   "ref": "hunt:el-chad-village-occultist-scholar-floor-8",
+   "slug": {
+    "en": "el-chad-village-occultist-scholar-floor-8",
+    "es": "el-chad-village-occultist-scholar-floor-8",
+    "pt": "vila-el-chad-occultist-scholar-andar-8",
+    "zh": "el-chad-village-occultist-scholar-floor-8"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Skeleton",
+    "es": "Aldea El Chad: Skeleton",
+    "pt": "Vila El Chad: Skeleton",
+    "zh": "埃尔查德村：骷髅"
+   },
+   "ref": "hunt:el-chad-village-skeleton",
+   "slug": {
+    "en": "el-chad-village-skeleton",
+    "es": "el-chad-village-skeleton",
+    "pt": "vila-el-chad-skeleton",
+    "zh": "el-chad-village-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village: Skeleton and Plea",
+    "es": "Aldea El Chad: Skeleton y Plea",
+    "pt": "Vila El Chad: Skeleton e Plea",
+    "zh": "埃尔查德村：骷髅和祈求者"
+   },
+   "ref": "hunt:el-chad-village-skeleton-and-plea",
+   "slug": {
+    "en": "el-chad-village-skeleton-and-plea",
+    "es": "el-chad-village-skeleton-and-plea",
+    "pt": "vila-el-chad-skeleton-e-plea",
+    "zh": "el-chad-village-skeleton-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village (underground): Devil Spider and Cave Spider",
+    "es": "Aldea El Chad (subsuelo): Devil Spider y Cave Spider",
+    "pt": "Vila El Chad (subsolo): Devil Spider e Cave Spider",
+    "zh": "埃尔查德村（地下）：恶魔蜘蛛和洞穴蜘蛛"
+   },
+   "ref": "hunt:el-chad-village-underground-devil-spider-and-cave-spider",
+   "slug": {
+    "en": "el-chad-village-underground-devil-spider-and-cave-spider",
+    "es": "el-chad-village-underground-devil-spider-and-cave-spider",
+    "pt": "vila-el-chad-subsolo-devil-spider-e-cave-spider",
+    "zh": "el-chad-village-underground-devil-spider-and-cave-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village (underground): Plea",
+    "es": "Aldea El Chad (subsuelo): Plea",
+    "pt": "Vila El Chad (subsolo): Plea",
+    "zh": "埃尔查德村（地下）：祈求者"
+   },
+   "ref": "hunt:el-chad-village-underground-plea",
+   "slug": {
+    "en": "el-chad-village-underground-plea",
+    "es": "el-chad-village-underground-plea",
+    "pt": "vila-el-chad-subsolo-plea",
+    "zh": "el-chad-village-underground-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Floating Castle: Digger",
+    "es": "Castillo Flotante: Digger",
+    "pt": "Castelo Flutuante: Digger",
+    "zh": "浮空城堡：掘地者"
+   },
+   "ref": "hunt:floating-castle-digger",
+   "slug": {
+    "en": "floating-castle-digger",
+    "es": "floating-castle-digger",
+    "pt": "castelo-flutuante-digger",
+    "zh": "floating-castle-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Forest Temple: Monk",
+    "es": "Templo del Bosque: Monk",
+    "pt": "Templo da Floresta: Monk",
+    "zh": "森林神殿：僧侣"
+   },
+   "ref": "hunt:forest-temple-monk",
+   "slug": {
+    "en": "forest-temple-monk",
+    "es": "forest-temple-monk",
+    "pt": "templo-da-floresta-monk",
+    "zh": "forest-temple-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "Forest Temple: Occultist Apprentice and Plea",
+    "es": "Templo del Bosque: Occultist Apprentice y Plea",
+    "pt": "Templo da Floresta: Occultist Apprentice e Plea",
+    "zh": "森林神殿：秘教学徒和祈求者"
+   },
+   "ref": "hunt:forest-temple-occultist-apprentice-and-plea",
+   "slug": {
+    "en": "forest-temple-occultist-apprentice-and-plea",
+    "es": "forest-temple-occultist-apprentice-and-plea",
+    "pt": "templo-da-floresta-occultist-apprentice-e-plea",
+    "zh": "forest-temple-occultist-apprentice-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Forgotten Caves: Giant Rat",
+    "es": "Cuevas Olvidadas: Giant Rat",
+    "pt": "Cavernas Esquecidas: Giant Rat",
+    "zh": "被遗忘的洞穴：巨鼠"
+   },
+   "ref": "hunt:forgotten-caves-giant-rat",
+   "slug": {
+    "en": "forgotten-caves-giant-rat",
+    "es": "forgotten-caves-giant-rat",
+    "pt": "cavernas-esquecidas-giant-rat",
+    "zh": "forgotten-caves-giant-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Forgotten Caves: Mireling and Mireling Noble",
+    "es": "Cuevas Olvidadas: Mireling y Mireling Noble",
+    "pt": "Cavernas Esquecidas: Mireling e Mireling Noble",
+    "zh": "被遗忘的洞穴：泥沼妖人和泥沼贵族"
+   },
+   "ref": "hunt:forgotten-caves-mireling-and-mireling-noble",
+   "slug": {
+    "en": "forgotten-caves-mireling-and-mireling-noble",
+    "es": "forgotten-caves-mireling-and-mireling-noble",
+    "pt": "cavernas-esquecidas-mireling-e-mireling-noble",
+    "zh": "forgotten-caves-mireling-and-mireling-noble"
+   }
+  },
+  {
+   "name": {
+    "en": "Forsaken Village: Ancient Snake and Pestilence Stinger",
+    "es": "Villa Abandonada: Ancient Snake y Pestilence Stinger",
+    "pt": "Vila Abandonada: Ancient Snake e Pestilence Stinger",
+    "zh": "遗弃之村：远古巨蛇和瘟疫毒刺"
+   },
+   "ref": "hunt:forsaken-village-ancient-snake-and-pestilence-stinger",
+   "slug": {
+    "en": "forsaken-village-ancient-snake-and-pestilence-stinger",
+    "es": "forsaken-village-ancient-snake-and-pestilence-stinger",
+    "pt": "vila-abandonada-ancient-snake-e-pestilence-stinger",
+    "zh": "forsaken-village-ancient-snake-and-pestilence-stinger"
+   }
+  },
+  {
+   "name": {
+    "en": "Forsaken Village: Eye Of Pestilence",
+    "es": "Villa Abandonada: Eye Of Pestilence",
+    "pt": "Vila Abandonada: Eye Of Pestilence",
+    "zh": "遗弃之村：瘟疫之眼"
+   },
+   "ref": "hunt:forsaken-village-eye-of-pestilence",
+   "slug": {
+    "en": "forsaken-village-eye-of-pestilence",
+    "es": "villa-abandonada-eye-of-pestilence",
+    "pt": "vila-abandonada-eye-of-pestilence",
+    "zh": "forsaken-village-eye-of-pestilence"
+   }
+  },
+  {
+   "name": {
+    "en": "Frances' Farms: Cave Spider and Thug",
+    "es": "Granjas de Frances: Cave Spider y Thug",
+    "pt": "Fazendas de Frances: Cave Spider e Thug",
+    "zh": "弗朗西丝的农场：洞穴蜘蛛和暴徒"
+   },
+   "ref": "hunt:frances-farms-cave-spider-and-thug",
+   "slug": {
+    "en": "frances-farms-cave-spider-and-thug",
+    "es": "frances-farms-cave-spider-and-thug",
+    "pt": "fazendas-de-frances-cave-spider-e-thug",
+    "zh": "frances-farms-cave-spider-and-thug"
+   }
+  },
+  {
+   "name": {
+    "en": "Frances' Farms (underground): Tundra Rat",
+    "es": "Granjas de Frances (subsuelo): Tundra Rat",
+    "pt": "Fazendas de Frances (subsolo): Tundra Rat",
+    "zh": "弗朗西丝的农场（地下）：冻原鼠"
+   },
+   "ref": "hunt:frances-farms-underground-tundra-rat",
+   "slug": {
+    "en": "frances-farms-underground-tundra-rat",
+    "es": "frances-farms-underground-tundra-rat",
+    "pt": "fazendas-de-frances-subsolo-tundra-rat",
+    "zh": "frances-farms-underground-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Garadum's Arena: Cave Troll",
+    "es": "Arena de Garadum: Cave Troll",
+    "pt": "Arena de Garadum: Cave Troll",
+    "zh": "加拉杜姆竞技场：洞穴巨魔"
+   },
+   "ref": "hunt:garadum-s-arena-cave-troll",
+   "slug": {
+    "en": "garadum-s-arena-cave-troll",
+    "es": "garadum-s-arena-cave-troll",
+    "pt": "arena-de-garadum-cave-troll",
+    "zh": "garadum-s-arena-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Garadum's Arena: Cave Troll and Faun",
+    "es": "Arena de Garadum: Cave Troll y Faun",
+    "pt": "Arena de Garadum: Cave Troll e Faun",
+    "zh": "加拉杜姆竞技场：洞穴巨魔和羊人"
+   },
+   "ref": "hunt:garadum-s-arena-cave-troll-and-faun",
+   "slug": {
+    "en": "garadum-s-arena-cave-troll-and-faun",
+    "es": "garadum-s-arena-cave-troll-and-faun",
+    "pt": "arena-de-garadum-cave-troll-e-faun",
+    "zh": "garadum-s-arena-cave-troll-and-faun"
+   }
+  },
+  {
+   "name": {
+    "en": "Garadum's Arena: Lava Snoop and Faun",
+    "es": "Arena de Garadum: Lava Snoop y Faun",
+    "pt": "Arena de Garadum: Lava Snoop e Faun",
+    "zh": "加拉杜姆竞技场：熔岩窥探者和羊人"
+   },
+   "ref": "hunt:garadum-s-arena-lava-snoop-and-faun",
+   "slug": {
+    "en": "garadum-s-arena-lava-snoop-and-faun",
+    "es": "garadum-s-arena-lava-snoop-and-faun",
+    "pt": "arena-de-garadum-lava-snoop-e-faun",
+    "zh": "garadum-s-arena-lava-snoop-and-faun"
+   }
+  },
+  {
+   "name": {
+    "en": "Garadum's Arena: Omen",
+    "es": "Arena de Garadum: Omen",
+    "pt": "Arena de Garadum: Omen",
+    "zh": "加拉杜姆竞技场：凶兆之灵"
+   },
+   "ref": "hunt:garadum-s-arena-omen",
+   "slug": {
+    "en": "garadum-s-arena-omen",
+    "es": "garadum-s-arena-omen",
+    "pt": "arena-de-garadum-omen",
+    "zh": "garadum-s-arena-omen"
+   }
+  },
+  {
+   "name": {
+    "en": "Garadum's Arena: Smelt Ooze and Faun",
+    "es": "Arena de Garadum: Smelt Ooze y Faun",
+    "pt": "Arena de Garadum: Smelt Ooze e Faun",
+    "zh": "加拉杜姆竞技场：熔炼软泥和羊人"
+   },
+   "ref": "hunt:garadum-s-arena-smelt-ooze-and-faun",
+   "slug": {
+    "en": "garadum-s-arena-smelt-ooze-and-faun",
+    "es": "garadum-s-arena-smelt-ooze-and-faun",
+    "pt": "arena-de-garadum-smelt-ooze-e-faun",
+    "zh": "garadum-s-arena-smelt-ooze-and-faun"
+   }
+  },
+  {
+   "name": {
+    "en": "Ghost Town: Banshee",
+    "es": "Ciudad Fantasma: Banshee",
+    "pt": "Cidade Fantasma: Banshee",
+    "zh": "幽灵镇：女妖"
+   },
+   "ref": "hunt:ghost-town-banshee",
+   "slug": {
+    "en": "ghost-town-banshee",
+    "es": "ciudad-fantasma-banshee",
+    "pt": "cidade-fantasma-banshee",
+    "zh": "ghost-town-banshee"
+   }
+  },
+  {
+   "name": {
+    "en": "Ghost Town: Banshee and Imp",
+    "es": "Ciudad Fantasma: Banshee y Imp",
+    "pt": "Cidade Fantasma: Banshee e Imp",
+    "zh": "幽灵镇：女妖和小恶魔"
+   },
+   "ref": "hunt:ghost-town-banshee-and-imp",
+   "slug": {
+    "en": "ghost-town-banshee-and-imp",
+    "es": "ghost-town-banshee-and-imp",
+    "pt": "cidade-fantasma-banshee-e-imp",
+    "zh": "ghost-town-banshee-and-imp"
+   }
+  },
+  {
+   "name": {
+    "en": "Ghost Town (underground): Conquest Crow and Imp",
+    "es": "Ciudad Fantasma (subsuelo): Conquest Crow y Imp",
+    "pt": "Cidade Fantasma (subsolo): Conquest Crow e Imp",
+    "zh": "幽灵镇（地下）：征服乌鸦和小恶魔"
+   },
+   "ref": "hunt:ghost-town-underground-conquest-crow-and-imp",
+   "slug": {
+    "en": "ghost-town-underground-conquest-crow-and-imp",
+    "es": "ghost-town-underground-conquest-crow-and-imp",
+    "pt": "cidade-fantasma-subsolo-conquest-crow-e-imp",
+    "zh": "ghost-town-underground-conquest-crow-and-imp"
+   }
+  },
+  {
+   "name": {
+    "en": "Ghost Town (underground): Terror Spider",
+    "es": "Ciudad Fantasma (subsuelo): Terror Spider",
+    "pt": "Cidade Fantasma (subsolo): Terror Spider",
+    "zh": "幽灵镇（地下）：恐怖蜘蛛"
+   },
+   "ref": "hunt:ghost-town-underground-terror-spider",
+   "slug": {
+    "en": "ghost-town-underground-terror-spider",
+    "es": "ciudad-fantasma-subsuelo-terror-spider",
+    "pt": "cidade-fantasma-subsolo-terror-spider",
+    "zh": "ghost-town-underground-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Goblin Hills: Goblin",
+    "es": "Colinas de los Trasgos: Goblin",
+    "pt": "Colinas dos Goblins: Goblin",
+    "zh": "哥布林山丘：哥布林"
+   },
+   "ref": "hunt:goblin-hills-goblin",
+   "slug": {
+    "en": "goblin-hills-goblin",
+    "es": "goblin-hills-goblin",
+    "pt": "colinas-dos-goblins-goblin",
+    "zh": "goblin-hills-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "Goblin Hills: Goblin (floor -6)",
+    "es": "Colinas de los Trasgos: Goblin (piso -6)",
+    "pt": "Colinas dos Goblins: Goblin (andar -6)",
+    "zh": "哥布林山丘：哥布林（-6层）"
+   },
+   "ref": "hunt:goblin-hills-goblin-floor-6",
+   "slug": {
+    "en": "goblin-hills-goblin-floor-6",
+    "es": "goblin-hills-goblin-floor-6",
+    "pt": "colinas-dos-goblins-goblin-andar-6",
+    "zh": "goblin-hills-goblin-floor-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Goblin Hills: Huntsman and Bandit",
+    "es": "Colinas de los Trasgos: Huntsman y Bandit",
+    "pt": "Colinas dos Goblins: Huntsman e Bandit",
+    "zh": "哥布林山丘：猎人和强盗"
+   },
+   "ref": "hunt:goblin-hills-huntsman-and-bandit",
+   "slug": {
+    "en": "goblin-hills-huntsman-and-bandit",
+    "es": "goblin-hills-huntsman-and-bandit",
+    "pt": "colinas-dos-goblins-huntsman-e-bandit",
+    "zh": "goblin-hills-huntsman-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Hoder's Tool Shop: Rat",
+    "es": "Tienda de Herramientas de Hoder: Rat",
+    "pt": "Loja de Ferramentas de Hoder: Rat",
+    "zh": "霍德的工具店：老鼠"
+   },
+   "ref": "hunt:hoder-s-tool-shop-rat",
+   "slug": {
+    "en": "hoder-s-tool-shop-rat",
+    "es": "hoder-s-tool-shop-rat",
+    "pt": "loja-de-ferramentas-de-hoder-rat",
+    "zh": "hoder-s-tool-shop-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Ice Spiral: Frozen Chest",
+    "es": "Espiral de Hielo: Frozen Chest",
+    "pt": "Espiral de Gelo: Frozen Chest",
+    "zh": "冰霜螺旋：冰封宝箱"
+   },
+   "ref": "hunt:ice-spiral-frozen-chest",
+   "slug": {
+    "en": "ice-spiral-frozen-chest",
+    "es": "ice-spiral-frozen-chest",
+    "pt": "espiral-de-gelo-frozen-chest",
+    "zh": "ice-spiral-frozen-chest"
+   }
+  },
+  {
+   "name": {
+    "en": "Ice Spiral: Frozen Chest and Ghost",
+    "es": "Espiral de Hielo: Frozen Chest y Ghost",
+    "pt": "Espiral de Gelo: Frozen Chest e Ghost",
+    "zh": "冰霜螺旋：冰封宝箱和幽灵"
+   },
+   "ref": "hunt:ice-spiral-frozen-chest-and-ghost",
+   "slug": {
+    "en": "ice-spiral-frozen-chest-and-ghost",
+    "es": "ice-spiral-frozen-chest-and-ghost",
+    "pt": "espiral-de-gelo-frozen-chest-e-ghost",
+    "zh": "ice-spiral-frozen-chest-and-ghost"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Rubellus and Walking Boletus",
+    "es": "Cabaña de Jebidiah: Rubellus y Walking Boletus",
+    "pt": "Cabana de Jebidiah: Rubellus e Walking Boletus",
+    "zh": "杰比迪亚的小屋：红菇和行走牛肝菌"
+   },
+   "ref": "hunt:jebidiah-s-hut-rubellus-and-walking-boletus",
+   "slug": {
+    "en": "jebidiah-s-hut-rubellus-and-walking-boletus",
+    "es": "jebidiah-s-hut-rubellus-and-walking-boletus",
+    "pt": "cabana-de-jebidiah-rubellus-e-walking-boletus",
+    "zh": "jebidiah-s-hut-rubellus-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Sheep and Lamb",
+    "es": "Cabaña de Jebidiah: Sheep y Lamb",
+    "pt": "Cabana de Jebidiah: Sheep e Lamb",
+    "zh": "杰比迪亚的小屋：绵羊和羔羊"
+   },
+   "ref": "hunt:jebidiah-s-hut-sheep-and-lamb",
+   "slug": {
+    "en": "jebidiah-s-hut-sheep-and-lamb",
+    "es": "jebidiah-s-hut-sheep-and-lamb",
+    "pt": "cabana-de-jebidiah-sheep-e-lamb",
+    "zh": "jebidiah-s-hut-sheep-and-lamb"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Swamp Troll",
+    "es": "Cabaña de Jebidiah: Swamp Troll",
+    "pt": "Cabana de Jebidiah: Swamp Troll",
+    "zh": "杰比迪亚的小屋：沼泽巨魔"
+   },
+   "ref": "hunt:jebidiah-s-hut-swamp-troll",
+   "slug": {
+    "en": "jebidiah-s-hut-swamp-troll",
+    "es": "cabana-de-jebidiah-swamp-troll",
+    "pt": "cabana-de-jebidiah-swamp-troll",
+    "zh": "jebidiah-s-hut-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Swamp Troll 2",
+    "es": "Cabaña de Jebidiah: Swamp Troll 2",
+    "pt": "Cabana de Jebidiah: Swamp Troll 2",
+    "zh": "杰比迪亚的小屋：沼泽巨魔 2"
+   },
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-2",
+   "slug": {
+    "en": "jebidiah-s-hut-swamp-troll-2",
+    "es": "cabana-de-jebidiah-swamp-troll-2",
+    "pt": "cabana-de-jebidiah-swamp-troll-2",
+    "zh": "jebidiah-s-hut-swamp-troll-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Swamp Troll 3",
+    "es": "Cabaña de Jebidiah: Swamp Troll 3",
+    "pt": "Cabana de Jebidiah: Swamp Troll 3",
+    "zh": "杰比迪亚的小屋：沼泽巨魔 3"
+   },
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-3",
+   "slug": {
+    "en": "jebidiah-s-hut-swamp-troll-3",
+    "es": "cabana-de-jebidiah-swamp-troll-3",
+    "pt": "cabana-de-jebidiah-swamp-troll-3",
+    "zh": "jebidiah-s-hut-swamp-troll-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Swamp Troll 4",
+    "es": "Cabaña de Jebidiah: Swamp Troll 4",
+    "pt": "Cabana de Jebidiah: Swamp Troll 4",
+    "zh": "杰比迪亚的小屋：沼泽巨魔 4"
+   },
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-4",
+   "slug": {
+    "en": "jebidiah-s-hut-swamp-troll-4",
+    "es": "cabana-de-jebidiah-swamp-troll-4",
+    "pt": "cabana-de-jebidiah-swamp-troll-4",
+    "zh": "jebidiah-s-hut-swamp-troll-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Terror Spider",
+    "es": "Cabaña de Jebidiah: Terror Spider",
+    "pt": "Cabana de Jebidiah: Terror Spider",
+    "zh": "杰比迪亚的小屋：恐怖蜘蛛"
+   },
+   "ref": "hunt:jebidiah-s-hut-terror-spider",
+   "slug": {
+    "en": "jebidiah-s-hut-terror-spider",
+    "es": "cabana-de-jebidiah-terror-spider",
+    "pt": "cabana-de-jebidiah-terror-spider",
+    "zh": "jebidiah-s-hut-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Terror Spider 2",
+    "es": "Cabaña de Jebidiah: Terror Spider 2",
+    "pt": "Cabana de Jebidiah: Terror Spider 2",
+    "zh": "杰比迪亚的小屋：恐怖蜘蛛 2"
+   },
+   "ref": "hunt:jebidiah-s-hut-terror-spider-2",
+   "slug": {
+    "en": "jebidiah-s-hut-terror-spider-2",
+    "es": "cabana-de-jebidiah-terror-spider-2",
+    "pt": "cabana-de-jebidiah-terror-spider-2",
+    "zh": "jebidiah-s-hut-terror-spider-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Jebidiah's Hut: Terror Spider 3",
+    "es": "Cabaña de Jebidiah: Terror Spider 3",
+    "pt": "Cabana de Jebidiah: Terror Spider 3",
+    "zh": "杰比迪亚的小屋：恐怖蜘蛛 3"
+   },
+   "ref": "hunt:jebidiah-s-hut-terror-spider-3",
+   "slug": {
+    "en": "jebidiah-s-hut-terror-spider-3",
+    "es": "cabana-de-jebidiah-terror-spider-3",
+    "pt": "cabana-de-jebidiah-terror-spider-3",
+    "zh": "jebidiah-s-hut-terror-spider-3"
+   }
+  },
+  {
+   "name": {
+    "en": "King's Chamber (underground): Occultist Apprentice and Occultist Acolyte",
+    "es": "Cámara del Rey (subsuelo): Occultist Apprentice y Occultist Acolyte",
+    "pt": "Câmara do Rei (subsolo): Occultist Apprentice e Occultist Acolyte",
+    "zh": "国王寝宫（地下）：秘教学徒和秘教侍僧"
+   },
+   "ref": "hunt:king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
+   "slug": {
+    "en": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
+    "es": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
+    "pt": "camara-do-rei-subsolo-occultist-apprentice-e-occultist-acolyte",
+    "zh": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte"
+   }
+  },
+  {
+   "name": {
+    "en": "Mary And Sal's: Plea Occultist",
+    "es": "Mary y Sal: Plea Occultist",
+    "pt": "Mary e Sal: Plea Occultist",
+    "zh": "玛丽和萨尔的家：祈求秘教徒"
+   },
+   "ref": "hunt:mary-and-sal-s-plea-occultist",
+   "slug": {
+    "en": "mary-and-sal-s-plea-occultist",
+    "es": "mary-and-sal-s-plea-occultist",
+    "pt": "mary-e-sal-plea-occultist",
+    "zh": "mary-and-sal-s-plea-occultist"
+   }
+  },
+  {
+   "name": {
+    "en": "Morrigan's Boutique: Ghoul and Imp",
+    "es": "Boutique de Morrigan: Ghoul y Imp",
+    "pt": "Boutique de Morrigan: Ghoul e Imp",
+    "zh": "莫里甘的精品店：食尸鬼和小恶魔"
+   },
+   "ref": "hunt:morrigan-s-boutique-ghoul-and-imp",
+   "slug": {
+    "en": "morrigan-s-boutique-ghoul-and-imp",
+    "es": "morrigan-s-boutique-ghoul-and-imp",
+    "pt": "boutique-de-morrigan-ghoul-e-imp",
+    "zh": "morrigan-s-boutique-ghoul-and-imp"
+   }
+  },
+  {
+   "name": {
+    "en": "Morrigan's Boutique: Tundra Rat and Imp",
+    "es": "Boutique de Morrigan: Tundra Rat y Imp",
+    "pt": "Boutique de Morrigan: Tundra Rat e Imp",
+    "zh": "莫里甘的精品店：冻原鼠和小恶魔"
+   },
+   "ref": "hunt:morrigan-s-boutique-tundra-rat-and-imp",
+   "slug": {
+    "en": "morrigan-s-boutique-tundra-rat-and-imp",
+    "es": "morrigan-s-boutique-tundra-rat-and-imp",
+    "pt": "boutique-de-morrigan-tundra-rat-e-imp",
+    "zh": "morrigan-s-boutique-tundra-rat-and-imp"
+   }
+  },
+  {
+   "name": {
+    "en": "Mosquito Marches: Pestilence Spawn",
+    "es": "Pantanos de los Mosquitos: Pestilence Spawn",
+    "pt": "Pântanos dos Mosquitos: Pestilence Spawn",
+    "zh": "蚊虫沼地：瘟疫幼体"
+   },
+   "ref": "hunt:mosquito-marches-pestilence-spawn",
+   "slug": {
+    "en": "mosquito-marches-pestilence-spawn",
+    "es": "mosquito-marches-pestilence-spawn",
+    "pt": "pantanos-dos-mosquitos-pestilence-spawn",
+    "zh": "mosquito-marches-pestilence-spawn"
+   }
+  },
+  {
+   "name": {
+    "en": "Mosquito Marches: Pestilence Spawn 2",
+    "es": "Pantanos de los Mosquitos: Pestilence Spawn 2",
+    "pt": "Pântanos dos Mosquitos: Pestilence Spawn 2",
+    "zh": "蚊虫沼地：瘟疫幼体 2"
+   },
+   "ref": "hunt:mosquito-marches-pestilence-spawn-2",
+   "slug": {
+    "en": "mosquito-marches-pestilence-spawn-2",
+    "es": "mosquito-marches-pestilence-spawn-2",
+    "pt": "pantanos-dos-mosquitos-pestilence-spawn-2",
+    "zh": "mosquito-marches-pestilence-spawn-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Mosquito Marches (underground): Cave Spider",
+    "es": "Pantanos de los Mosquitos (subsuelo): Cave Spider",
+    "pt": "Pântanos dos Mosquitos (subsolo): Cave Spider",
+    "zh": "蚊虫沼地（地下）：洞穴蜘蛛"
+   },
+   "ref": "hunt:mosquito-marches-underground-cave-spider",
+   "slug": {
+    "en": "mosquito-marches-underground-cave-spider",
+    "es": "mosquito-marches-underground-cave-spider",
+    "pt": "pantanos-dos-mosquitos-subsolo-cave-spider",
+    "zh": "mosquito-marches-underground-cave-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Mother Shrine: Skeleton and Rat",
+    "es": "Santuario de la Madre: Skeleton y Rat",
+    "pt": "Santuário da Mãe: Skeleton e Rat",
+    "zh": "母亲圣坛：骷髅和老鼠"
+   },
+   "ref": "hunt:mother-shrine-skeleton-and-rat",
+   "slug": {
+    "en": "mother-shrine-skeleton-and-rat",
+    "es": "mother-shrine-skeleton-and-rat",
+    "pt": "santuario-da-mae-skeleton-e-rat",
+    "zh": "mother-shrine-skeleton-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Mushroom Fields: Deadly Webcap",
+    "es": "Campos de Hongos: Deadly Webcap",
+    "pt": "Campos de Cogumelos: Deadly Webcap",
+    "zh": "蘑菇田：致命伞菌"
+   },
+   "ref": "hunt:mushroom-fields-deadly-webcap",
+   "slug": {
+    "en": "mushroom-fields-deadly-webcap",
+    "es": "mushroom-fields-deadly-webcap",
+    "pt": "campos-de-cogumelos-deadly-webcap",
+    "zh": "mushroom-fields-deadly-webcap"
+   }
+  },
+  {
+   "name": {
+    "en": "Mushroom Fields: Rubellus",
+    "es": "Campos de Hongos: Rubellus",
+    "pt": "Campos de Cogumelos: Rubellus",
+    "zh": "蘑菇田：红菇"
+   },
+   "ref": "hunt:mushroom-fields-rubellus",
+   "slug": {
+    "en": "mushroom-fields-rubellus",
+    "es": "mushroom-fields-rubellus",
+    "pt": "campos-de-cogumelos-rubellus",
+    "zh": "mushroom-fields-rubellus"
+   }
+  },
+  {
+   "name": {
+    "en": "Myrtle's House: Deadly Webcap",
+    "es": "Casa de Myrtle: Deadly Webcap",
+    "pt": "Casa de Myrtle: Deadly Webcap",
+    "zh": "默特尔的家：致命伞菌"
+   },
+   "ref": "hunt:myrtle-s-house-deadly-webcap",
+   "slug": {
+    "en": "myrtle-s-house-deadly-webcap",
+    "es": "myrtle-s-house-deadly-webcap",
+    "pt": "casa-de-myrtle-deadly-webcap",
+    "zh": "myrtle-s-house-deadly-webcap"
+   }
+  },
+  {
+   "name": {
+    "en": "Myrtle's House: Pestilence Knight",
+    "es": "Casa de Myrtle: Pestilence Knight",
+    "pt": "Casa de Myrtle: Pestilence Knight",
+    "zh": "默特尔的家：瘟疫骑士"
+   },
+   "ref": "hunt:myrtle-s-house-pestilence-knight",
+   "slug": {
+    "en": "myrtle-s-house-pestilence-knight",
+    "es": "myrtle-s-house-pestilence-knight",
+    "pt": "casa-de-myrtle-pestilence-knight",
+    "zh": "myrtle-s-house-pestilence-knight"
+   }
+  },
+  {
+   "name": {
+    "en": "Myrtle's House: Swamp Troll",
+    "es": "Casa de Myrtle: Swamp Troll",
+    "pt": "Casa de Myrtle: Swamp Troll",
+    "zh": "默特尔的家：沼泽巨魔"
+   },
+   "ref": "hunt:myrtle-s-house-swamp-troll",
+   "slug": {
+    "en": "myrtle-s-house-swamp-troll",
+    "es": "casa-de-myrtle-swamp-troll",
+    "pt": "casa-de-myrtle-swamp-troll",
+    "zh": "myrtle-s-house-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Myrtle's House (underground): Amphitere",
+    "es": "Casa de Myrtle (subsuelo): Amphitere",
+    "pt": "Casa de Myrtle (subsolo): Amphitere",
+    "zh": "默特尔的家（地下）：翼蛇"
+   },
+   "ref": "hunt:myrtle-s-house-underground-amphitere",
+   "slug": {
+    "en": "myrtle-s-house-underground-amphitere",
+    "es": "casa-de-myrtle-subsuelo-amphitere",
+    "pt": "casa-de-myrtle-subsolo-amphitere",
+    "zh": "myrtle-s-house-underground-amphitere"
+   }
+  },
+  {
+   "name": {
+    "en": "Myrtle's House (underground): Swamp Tentacle",
+    "es": "Casa de Myrtle (subsuelo): Swamp Tentacle",
+    "pt": "Casa de Myrtle (subsolo): Swamp Tentacle",
+    "zh": "默特尔的家（地下）：沼泽触手"
+   },
+   "ref": "hunt:myrtle-s-house-underground-swamp-tentacle",
+   "slug": {
+    "en": "myrtle-s-house-underground-swamp-tentacle",
+    "es": "myrtle-s-house-underground-swamp-tentacle",
+    "pt": "casa-de-myrtle-subsolo-swamp-tentacle",
+    "zh": "myrtle-s-house-underground-swamp-tentacle"
+   }
+  },
+  {
+   "name": {
+    "en": "Nebil's Gems & Shinies: Lava Snoop",
+    "es": "Gemas y Brillantes de Nebil: Lava Snoop",
+    "pt": "Gemas e Brilhantes de Nebil: Lava Snoop",
+    "zh": "内比尔的宝石与闪亮物：熔岩窥探者"
+   },
+   "ref": "hunt:nebil-s-gems-shinies-lava-snoop",
+   "slug": {
+    "en": "nebil-s-gems-shinies-lava-snoop",
+    "es": "nebil-s-gems-shinies-lava-snoop",
+    "pt": "gemas-e-brilhantes-de-nebil-lava-snoop",
+    "zh": "nebil-s-gems-shinies-lava-snoop"
+   }
+  },
+  {
+   "name": {
+    "en": "Nebil's Gems & Shinies: Omen and Cave Troll",
+    "es": "Gemas y Brillantes de Nebil: Omen y Cave Troll",
+    "pt": "Gemas e Brilhantes de Nebil: Omen e Cave Troll",
+    "zh": "内比尔的宝石与闪亮物：凶兆之灵和洞穴巨魔"
+   },
+   "ref": "hunt:nebil-s-gems-shinies-omen-and-cave-troll",
+   "slug": {
+    "en": "nebil-s-gems-shinies-omen-and-cave-troll",
+    "es": "nebil-s-gems-shinies-omen-and-cave-troll",
+    "pt": "gemas-e-brilhantes-de-nebil-omen-e-cave-troll",
+    "zh": "nebil-s-gems-shinies-omen-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Depot: Tundra Rat",
+    "es": "Depósito de Nordha: Tundra Rat",
+    "pt": "Depósito de Nordha: Tundra Rat",
+    "zh": "诺尔达仓库：冻原鼠"
+   },
+   "ref": "hunt:nordha-depot-tundra-rat",
+   "slug": {
+    "en": "nordha-depot-tundra-rat",
+    "es": "nordha-depot-tundra-rat",
+    "pt": "deposito-de-nordha-tundra-rat",
+    "zh": "nordha-depot-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Banshee and Occultist Scholar",
+    "es": "Laberinto de Nordha: Banshee y Occultist Scholar",
+    "pt": "Labirinto de Nordha: Banshee e Occultist Scholar",
+    "zh": "诺尔达迷宫：女妖和秘教学者"
+   },
+   "ref": "hunt:nordha-labirynth-banshee-and-occultist-scholar",
+   "slug": {
+    "en": "nordha-labirynth-banshee-and-occultist-scholar",
+    "es": "nordha-labirynth-banshee-and-occultist-scholar",
+    "pt": "labirinto-de-nordha-banshee-e-occultist-scholar",
+    "zh": "nordha-labirynth-banshee-and-occultist-scholar"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Giant Rat",
+    "es": "Laberinto de Nordha: Giant Rat",
+    "pt": "Labirinto de Nordha: Giant Rat",
+    "zh": "诺尔达迷宫：巨鼠"
+   },
+   "ref": "hunt:nordha-labirynth-giant-rat",
+   "slug": {
+    "en": "nordha-labirynth-giant-rat",
+    "es": "nordha-labirynth-giant-rat",
+    "pt": "labirinto-de-nordha-giant-rat",
+    "zh": "nordha-labirynth-giant-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Mireling and Cave Troll",
+    "es": "Laberinto de Nordha: Mireling y Cave Troll",
+    "pt": "Labirinto de Nordha: Mireling e Cave Troll",
+    "zh": "诺尔达迷宫：泥沼妖人和洞穴巨魔"
+   },
+   "ref": "hunt:nordha-labirynth-mireling-and-cave-troll",
+   "slug": {
+    "en": "nordha-labirynth-mireling-and-cave-troll",
+    "es": "nordha-labirynth-mireling-and-cave-troll",
+    "pt": "labirinto-de-nordha-mireling-e-cave-troll",
+    "zh": "nordha-labirynth-mireling-and-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Plea and Walking Boletus",
+    "es": "Laberinto de Nordha: Plea y Walking Boletus",
+    "pt": "Labirinto de Nordha: Plea e Walking Boletus",
+    "zh": "诺尔达迷宫：祈求者和行走牛肝菌"
+   },
+   "ref": "hunt:nordha-labirynth-plea-and-walking-boletus",
+   "slug": {
+    "en": "nordha-labirynth-plea-and-walking-boletus",
+    "es": "nordha-labirynth-plea-and-walking-boletus",
+    "pt": "labirinto-de-nordha-plea-e-walking-boletus",
+    "zh": "nordha-labirynth-plea-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Rubellus and Walking Boletus",
+    "es": "Laberinto de Nordha: Rubellus y Walking Boletus",
+    "pt": "Labirinto de Nordha: Rubellus e Walking Boletus",
+    "zh": "诺尔达迷宫：红菇和行走牛肝菌"
+   },
+   "ref": "hunt:nordha-labirynth-rubellus-and-walking-boletus",
+   "slug": {
+    "en": "nordha-labirynth-rubellus-and-walking-boletus",
+    "es": "nordha-labirynth-rubellus-and-walking-boletus",
+    "pt": "labirinto-de-nordha-rubellus-e-walking-boletus",
+    "zh": "nordha-labirynth-rubellus-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Labirynth: Swamp Troll",
+    "es": "Laberinto de Nordha: Swamp Troll",
+    "pt": "Labirinto de Nordha: Swamp Troll",
+    "zh": "诺尔达迷宫：沼泽巨魔"
+   },
+   "ref": "hunt:nordha-labirynth-swamp-troll",
+   "slug": {
+    "en": "nordha-labirynth-swamp-troll",
+    "es": "laberinto-de-nordha-swamp-troll",
+    "pt": "labirinto-de-nordha-swamp-troll",
+    "zh": "nordha-labirynth-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Mountain Path: Conquest Priestess and Profaner",
+    "es": "Sendero de la Montaña de Nordha: Conquest Priestess y Profaner",
+    "pt": "Caminho da Montanha de Nordha: Conquest Priestess e Profaner",
+    "zh": "诺尔达山路：征服女祭司和亵渎者"
+   },
+   "ref": "hunt:nordha-mountain-path-conquest-priestess-and-profaner",
+   "slug": {
+    "en": "nordha-mountain-path-conquest-priestess-and-profaner",
+    "es": "nordha-mountain-path-conquest-priestess-and-profaner",
+    "pt": "caminho-da-montanha-de-nordha-conquest-priestess-e-profaner",
+    "zh": "nordha-mountain-path-conquest-priestess-and-profaner"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Mountain Path: Occultist Apprentice",
+    "es": "Sendero de la Montaña de Nordha: Occultist Apprentice",
+    "pt": "Caminho da Montanha de Nordha: Occultist Apprentice",
+    "zh": "诺尔达山路：秘教学徒"
+   },
+   "ref": "hunt:nordha-mountain-path-occultist-apprentice",
+   "slug": {
+    "en": "nordha-mountain-path-occultist-apprentice",
+    "es": "nordha-mountain-path-occultist-apprentice",
+    "pt": "caminho-da-montanha-de-nordha-occultist-apprentice",
+    "zh": "nordha-mountain-path-occultist-apprentice"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Outlaws: Cave Spider and Rat",
+    "es": "Forajidos de Nordha: Cave Spider y Rat",
+    "pt": "Fora-da-Lei de Nordha: Cave Spider e Rat",
+    "zh": "诺尔达亡命徒：洞穴蜘蛛和老鼠"
+   },
+   "ref": "hunt:nordha-outlaws-cave-spider-and-rat",
+   "slug": {
+    "en": "nordha-outlaws-cave-spider-and-rat",
+    "es": "nordha-outlaws-cave-spider-and-rat",
+    "pt": "fora-da-lei-de-nordha-cave-spider-e-rat",
+    "zh": "nordha-outlaws-cave-spider-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Outlaws: Rat",
+    "es": "Forajidos de Nordha: Rat",
+    "pt": "Fora-da-Lei de Nordha: Rat",
+    "zh": "诺尔达亡命徒：老鼠"
+   },
+   "ref": "hunt:nordha-outlaws-rat",
+   "slug": {
+    "en": "nordha-outlaws-rat",
+    "es": "nordha-outlaws-rat",
+    "pt": "fora-da-lei-de-nordha-rat",
+    "zh": "nordha-outlaws-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple: Banshee and Tundra Rat",
+    "es": "Templo Norte: Banshee y Tundra Rat",
+    "pt": "Templo Norte: Banshee e Tundra Rat",
+    "zh": "北神殿：女妖和冻原鼠"
+   },
+   "ref": "hunt:north-temple-banshee-and-tundra-rat",
+   "slug": {
+    "en": "north-temple-banshee-and-tundra-rat",
+    "es": "north-temple-banshee-and-tundra-rat",
+    "pt": "templo-norte-banshee-e-tundra-rat",
+    "zh": "north-temple-banshee-and-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple: Monk",
+    "es": "Templo Norte: Monk",
+    "pt": "Templo Norte: Monk",
+    "zh": "北神殿：僧侣"
+   },
+   "ref": "hunt:north-temple-monk",
+   "slug": {
+    "en": "north-temple-monk",
+    "es": "north-temple-monk",
+    "pt": "templo-norte-monk",
+    "zh": "north-temple-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple: Orc General (floor 1)",
+    "es": "Templo Norte: Orc General (piso 1)",
+    "pt": "Templo Norte: Orc General (andar 1)",
+    "zh": "北神殿：兽人将军（1层）"
+   },
+   "ref": "hunt:north-temple-orc-general-floor-1",
+   "slug": {
+    "en": "north-temple-orc-general-floor-1",
+    "es": "templo-norte-orc-general-piso-1",
+    "pt": "templo-norte-orc-general-andar-1",
+    "zh": "north-temple-orc-general-floor-1"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple: Orc General (floor -1)",
+    "es": "Templo Norte: Orc General (piso -1)",
+    "pt": "Templo Norte: Orc General (andar -1)",
+    "zh": "北神殿：兽人将军（-1层）"
+   },
+   "ref": "hunt:north-temple-orc-general-floor-1-2",
+   "slug": {
+    "en": "north-temple-orc-general-floor-1-north-temple-orc-general-floor-1-2",
+    "es": "templo-norte-orc-general-piso-1-north-temple-orc-general-floor-1-2",
+    "pt": "templo-norte-orc-general-andar-1-north-temple-orc-general-floor-1-2",
+    "zh": "north-temple-orc-general-floor-1-north-temple-orc-general-floor-1-2"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple: Orc General (floor 3)",
+    "es": "Templo Norte: Orc General (piso 3)",
+    "pt": "Templo Norte: Orc General (andar 3)",
+    "zh": "北神殿：兽人将军（3层）"
+   },
+   "ref": "hunt:north-temple-orc-general-floor-3",
+   "slug": {
+    "en": "north-temple-orc-general-floor-3",
+    "es": "templo-norte-orc-general-piso-3",
+    "pt": "templo-norte-orc-general-andar-3",
+    "zh": "north-temple-orc-general-floor-3"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple (underground): Orc Berserker",
+    "es": "Templo Norte (subsuelo): Orc Berserker",
+    "pt": "Templo Norte (subsolo): Orc Berserker",
+    "zh": "北神殿（地下）：兽人狂战士"
+   },
+   "ref": "hunt:north-temple-underground-orc-berserker",
+   "slug": {
+    "en": "north-temple-underground-orc-berserker",
+    "es": "north-temple-underground-orc-berserker",
+    "pt": "templo-norte-subsolo-orc-berserker",
+    "zh": "north-temple-underground-orc-berserker"
+   }
+  },
+  {
+   "name": {
+    "en": "North Temple (underground): Orc Berserker and Orc Infantry",
+    "es": "Templo Norte (subsuelo): Orc Berserker y Orc Infantry",
+    "pt": "Templo Norte (subsolo): Orc Berserker e Orc Infantry",
+    "zh": "北神殿（地下）：兽人狂战士和兽人步兵"
+   },
+   "ref": "hunt:north-temple-underground-orc-berserker-and-orc-infantry",
+   "slug": {
+    "en": "north-temple-underground-orc-berserker-and-orc-infantry",
+    "es": "north-temple-underground-orc-berserker-and-orc-infantry",
+    "pt": "templo-norte-subsolo-orc-berserker-e-orc-infantry",
+    "zh": "north-temple-underground-orc-berserker-and-orc-infantry"
+   }
+  },
+  {
+   "name": {
+    "en": "Northern Outpost: Giant Rat",
+    "es": "Puesto Avanzado del Norte: Giant Rat",
+    "pt": "Posto Avançado Norte: Giant Rat",
+    "zh": "北方哨站：巨鼠"
+   },
+   "ref": "hunt:northern-outpost-giant-rat",
+   "slug": {
+    "en": "northern-outpost-giant-rat",
+    "es": "northern-outpost-giant-rat",
+    "pt": "posto-avancado-norte-giant-rat",
+    "zh": "northern-outpost-giant-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Northern Outpost (underground): Viscid Goblin and Orc Infantry",
+    "es": "Puesto Avanzado del Norte (subsuelo): Viscid Goblin y Orc Infantry",
+    "pt": "Posto Avançado Norte (subsolo): Viscid Goblin e Orc Infantry",
+    "zh": "北方哨站（地下）：黏稠哥布林和兽人步兵"
+   },
+   "ref": "hunt:northern-outpost-underground-viscid-goblin-and-orc-infantry",
+   "slug": {
+    "en": "northern-outpost-underground-viscid-goblin-and-orc-infantry",
+    "es": "northern-outpost-underground-viscid-goblin-and-orc-infantry",
+    "pt": "posto-avancado-norte-subsolo-viscid-goblin-e-orc-infantry",
+    "zh": "northern-outpost-underground-viscid-goblin-and-orc-infantry"
+   }
+  },
+  {
+   "name": {
+    "en": "Occultists East: Huntsman and Occultist Apprentice",
+    "es": "Ocultistas Este: Huntsman y Occultist Apprentice",
+    "pt": "Ocultistas Leste: Huntsman e Occultist Apprentice",
+    "zh": "东部秘教徒：猎人和秘教学徒"
+   },
+   "ref": "hunt:occultists-east-huntsman-and-occultist-apprentice",
+   "slug": {
+    "en": "occultists-east-huntsman-and-occultist-apprentice",
+    "es": "occultists-east-huntsman-and-occultist-apprentice",
+    "pt": "ocultistas-leste-huntsman-e-occultist-apprentice",
+    "zh": "occultists-east-huntsman-and-occultist-apprentice"
+   }
+  },
+  {
+   "name": {
+    "en": "Old Mines: Cave Troll and Smelt Ooze",
+    "es": "Minas Antiguas: Cave Troll y Smelt Ooze",
+    "pt": "Minas Antigas: Cave Troll e Smelt Ooze",
+    "zh": "旧矿坑：洞穴巨魔和熔炼软泥"
+   },
+   "ref": "hunt:old-mines-cave-troll-and-smelt-ooze",
+   "slug": {
+    "en": "old-mines-cave-troll-and-smelt-ooze",
+    "es": "old-mines-cave-troll-and-smelt-ooze",
+    "pt": "minas-antigas-cave-troll-e-smelt-ooze",
+    "zh": "old-mines-cave-troll-and-smelt-ooze"
+   }
+  },
+  {
+   "name": {
+    "en": "Old Village: Ancient Snake",
+    "es": "Villa Vieja: Ancient Snake",
+    "pt": "Vila Antiga: Ancient Snake",
+    "zh": "旧村：远古巨蛇"
+   },
+   "ref": "hunt:old-village-ancient-snake",
+   "slug": {
+    "en": "old-village-ancient-snake",
+    "es": "old-village-ancient-snake",
+    "pt": "vila-antiga-ancient-snake",
+    "zh": "old-village-ancient-snake"
+   }
+  },
+  {
+   "name": {
+    "en": "Old Village (underground): Swamp Troll",
+    "es": "Villa Vieja (subsuelo): Swamp Troll",
+    "pt": "Vila Antiga (subsolo): Swamp Troll",
+    "zh": "旧村（地下）：沼泽巨魔"
+   },
+   "ref": "hunt:old-village-underground-swamp-troll",
+   "slug": {
+    "en": "old-village-underground-swamp-troll",
+    "es": "villa-vieja-subsuelo-swamp-troll",
+    "pt": "vila-antiga-subsolo-swamp-troll",
+    "zh": "old-village-underground-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Orc Camp: Tundra Rat and Orc Infantry",
+    "es": "Campamento Orco: Tundra Rat y Orc Infantry",
+    "pt": "Acampamento Orc: Tundra Rat e Orc Infantry",
+    "zh": "兽人营地：冻原鼠和兽人步兵"
+   },
+   "ref": "hunt:orc-camp-tundra-rat-and-orc-infantry",
+   "slug": {
+    "en": "orc-camp-tundra-rat-and-orc-infantry",
+    "es": "orc-camp-tundra-rat-and-orc-infantry",
+    "pt": "acampamento-orc-tundra-rat-e-orc-infantry",
+    "zh": "orc-camp-tundra-rat-and-orc-infantry"
+   }
+  },
+  {
+   "name": {
+    "en": "Passage to the East: Rat and Skeleton",
+    "es": "Pasaje al Este: Rat y Skeleton",
+    "pt": "Passagem para o Leste: Rat e Skeleton",
+    "zh": "通往东方的通道：老鼠和骷髅"
+   },
+   "ref": "hunt:passage-to-the-east-rat-and-skeleton",
+   "slug": {
+    "en": "passage-to-the-east-rat-and-skeleton",
+    "es": "passage-to-the-east-rat-and-skeleton",
+    "pt": "passagem-para-o-leste-rat-e-skeleton",
+    "zh": "passage-to-the-east-rat-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Pirate Ship: Banshee",
+    "es": "Barco Pirata: Banshee",
+    "pt": "Navio Pirata: Banshee",
+    "zh": "海盗船：女妖"
+   },
+   "ref": "hunt:pirate-ship-banshee",
+   "slug": {
+    "en": "pirate-ship-banshee",
+    "es": "pirate-ship-banshee",
+    "pt": "navio-pirata-banshee",
+    "zh": "pirate-ship-banshee"
+   }
+  },
+  {
+   "name": {
+    "en": "Pirate Ship: Ghoul (floor 2)",
+    "es": "Barco Pirata: Ghoul (piso 2)",
+    "pt": "Navio Pirata: Ghoul (andar 2)",
+    "zh": "海盗船：食尸鬼（2层）"
+   },
+   "ref": "hunt:pirate-ship-ghoul-floor-2",
+   "slug": {
+    "en": "pirate-ship-ghoul-floor-2",
+    "es": "pirate-ship-ghoul-floor-2",
+    "pt": "navio-pirata-ghoul-andar-2",
+    "zh": "pirate-ship-ghoul-floor-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Pirate Ship: Ghoul (floor -6)",
+    "es": "Barco Pirata: Ghoul (piso -6)",
+    "pt": "Navio Pirata: Ghoul (andar -6)",
+    "zh": "海盗船：食尸鬼（-6层）"
+   },
+   "ref": "hunt:pirate-ship-ghoul-floor-6",
+   "slug": {
+    "en": "pirate-ship-ghoul-floor-6",
+    "es": "pirate-ship-ghoul-floor-6",
+    "pt": "navio-pirata-ghoul-andar-6",
+    "zh": "pirate-ship-ghoul-floor-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Pirate Ship (underground): Profaner",
+    "es": "Barco Pirata (subsuelo): Profaner",
+    "pt": "Navio Pirata (subsolo): Profaner",
+    "zh": "海盗船（地下）：亵渎者"
+   },
+   "ref": "hunt:pirate-ship-underground-profaner",
+   "slug": {
+    "en": "pirate-ship-underground-profaner",
+    "es": "pirate-ship-underground-profaner",
+    "pt": "navio-pirata-subsolo-profaner",
+    "zh": "pirate-ship-underground-profaner"
+   }
+  },
+  {
+   "name": {
+    "en": "Quartz Mines: Digger",
+    "es": "Minas de Cuarzo: Digger",
+    "pt": "Minas de Quartzo: Digger",
+    "zh": "石英矿坑：掘地者"
+   },
+   "ref": "hunt:quartz-mines-digger",
+   "slug": {
+    "en": "quartz-mines-digger",
+    "es": "quartz-mines-digger",
+    "pt": "minas-de-quartzo-digger",
+    "zh": "quartz-mines-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Quartz Mines: Goblin and Unstable Quartz",
+    "es": "Minas de Cuarzo: Goblin y Unstable Quartz",
+    "pt": "Minas de Quartzo: Goblin e Unstable Quartz",
+    "zh": "石英矿坑：哥布林和不稳定石英"
+   },
+   "ref": "hunt:quartz-mines-goblin-and-unstable-quartz",
+   "slug": {
+    "en": "quartz-mines-goblin-and-unstable-quartz",
+    "es": "quartz-mines-goblin-and-unstable-quartz",
+    "pt": "minas-de-quartzo-goblin-e-unstable-quartz",
+    "zh": "quartz-mines-goblin-and-unstable-quartz"
+   }
+  },
+  {
+   "name": {
+    "en": "Quartz Mines: Unstable Quartz",
+    "es": "Minas de Cuarzo: Unstable Quartz",
+    "pt": "Minas de Quartzo: Unstable Quartz",
+    "zh": "石英矿坑：不稳定石英"
+   },
+   "ref": "hunt:quartz-mines-unstable-quartz",
+   "slug": {
+    "en": "quartz-mines-unstable-quartz",
+    "es": "quartz-mines-unstable-quartz",
+    "pt": "minas-de-quartzo-unstable-quartz",
+    "zh": "quartz-mines-unstable-quartz"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Ancient Snake",
+    "es": "Plaza de la Residencia (subsuelo): Ancient Snake",
+    "pt": "Praça da Residência (subsolo): Ancient Snake",
+    "zh": "住宅广场（地下）：远古巨蛇"
+   },
+   "ref": "hunt:residency-square-underground-ancient-snake",
+   "slug": {
+    "en": "residency-square-underground-ancient-snake",
+    "es": "residency-square-underground-ancient-snake",
+    "pt": "praca-da-residencia-subsolo-ancient-snake",
+    "zh": "residency-square-underground-ancient-snake"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Deadly Webcap and Swamp Troll",
+    "es": "Plaza de la Residencia (subsuelo): Deadly Webcap y Swamp Troll",
+    "pt": "Praça da Residência (subsolo): Deadly Webcap e Swamp Troll",
+    "zh": "住宅广场（地下）：致命伞菌和沼泽巨魔"
+   },
+   "ref": "hunt:residency-square-underground-deadly-webcap-and-swamp-troll",
+   "slug": {
+    "en": "residency-square-underground-deadly-webcap-and-swamp-troll",
+    "es": "residency-square-underground-deadly-webcap-and-swamp-troll",
+    "pt": "praca-da-residencia-subsolo-deadly-webcap-e-swamp-troll",
+    "zh": "residency-square-underground-deadly-webcap-and-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Goblin",
+    "es": "Plaza de la Residencia (subsuelo): Goblin",
+    "pt": "Praça da Residência (subsolo): Goblin",
+    "zh": "住宅广场（地下）：哥布林"
+   },
+   "ref": "hunt:residency-square-underground-goblin",
+   "slug": {
+    "en": "residency-square-underground-goblin",
+    "es": "residency-square-underground-goblin",
+    "pt": "praca-da-residencia-subsolo-goblin",
+    "zh": "residency-square-underground-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Minotaur",
+    "es": "Plaza de la Residencia (subsuelo): Minotaur",
+    "pt": "Praça da Residência (subsolo): Minotaur",
+    "zh": "住宅广场（地下）：牛头怪"
+   },
+   "ref": "hunt:residency-square-underground-minotaur",
+   "slug": {
+    "en": "residency-square-underground-minotaur",
+    "es": "plaza-de-la-residencia-subsuelo-minotaur",
+    "pt": "praca-da-residencia-subsolo-minotaur",
+    "zh": "residency-square-underground-minotaur"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Occultist Enforcer",
+    "es": "Plaza de la Residencia (subsuelo): Occultist Enforcer",
+    "pt": "Praça da Residência (subsolo): Occultist Enforcer",
+    "zh": "住宅广场（地下）：秘教执行者"
+   },
+   "ref": "hunt:residency-square-underground-occultist-enforcer",
+   "slug": {
+    "en": "residency-square-underground-occultist-enforcer",
+    "es": "residency-square-underground-occultist-enforcer",
+    "pt": "praca-da-residencia-subsolo-occultist-enforcer",
+    "zh": "residency-square-underground-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Occultist Enforcer and Skeleton",
+    "es": "Plaza de la Residencia (subsuelo): Occultist Enforcer y Skeleton",
+    "pt": "Praça da Residência (subsolo): Occultist Enforcer e Skeleton",
+    "zh": "住宅广场（地下）：秘教执行者和骷髅"
+   },
+   "ref": "hunt:residency-square-underground-occultist-enforcer-and-skeleton",
+   "slug": {
+    "en": "residency-square-underground-occultist-enforcer-and-skeleton",
+    "es": "residency-square-underground-occultist-enforcer-and-skeleton",
+    "pt": "praca-da-residencia-subsolo-occultist-enforcer-e-skeleton",
+    "zh": "residency-square-underground-occultist-enforcer-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Occultist Scholar and Occultist Enforcer",
+    "es": "Plaza de la Residencia (subsuelo): Occultist Scholar y Occultist Enforcer",
+    "pt": "Praça da Residência (subsolo): Occultist Scholar e Occultist Enforcer",
+    "zh": "住宅广场（地下）：秘教学者和秘教执行者"
+   },
+   "ref": "hunt:residency-square-underground-occultist-scholar-and-occultist-enforcer",
+   "slug": {
+    "en": "residency-square-underground-occultist-scholar-and-occultist-enforcer",
+    "es": "residency-square-underground-occultist-scholar-and-occultist-enforcer",
+    "pt": "praca-da-residencia-subsolo-occultist-scholar-e-occultist-enforcer",
+    "zh": "residency-square-underground-occultist-scholar-and-occultist-enforcer"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Pestilence Stinger and Cube Of Doom",
+    "es": "Plaza de la Residencia (subsuelo): Pestilence Stinger y Cube Of Doom",
+    "pt": "Praça da Residência (subsolo): Pestilence Stinger e Cube Of Doom",
+    "zh": "住宅广场（地下）：瘟疫毒刺和厄运方块"
+   },
+   "ref": "hunt:residency-square-underground-pestilence-stinger-and-cube-of-doom",
+   "slug": {
+    "en": "residency-square-underground-pestilence-stinger-and-cube-of-doom",
+    "es": "residency-square-underground-pestilence-stinger-and-cube-of-doom",
+    "pt": "praca-da-residencia-subsolo-pestilence-stinger-e-cube-of-doom",
+    "zh": "residency-square-underground-pestilence-stinger-and-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Swamp Troll",
+    "es": "Plaza de la Residencia (subsuelo): Swamp Troll",
+    "pt": "Praça da Residência (subsolo): Swamp Troll",
+    "zh": "住宅广场（地下）：沼泽巨魔"
+   },
+   "ref": "hunt:residency-square-underground-swamp-troll",
+   "slug": {
+    "en": "residency-square-underground-swamp-troll",
+    "es": "residency-square-underground-swamp-troll",
+    "pt": "praca-da-residencia-subsolo-swamp-troll",
+    "zh": "residency-square-underground-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Square (underground): Tundra Rat and Digger",
+    "es": "Plaza de la Residencia (subsuelo): Tundra Rat y Digger",
+    "pt": "Praça da Residência (subsolo): Tundra Rat e Digger",
+    "zh": "住宅广场（地下）：冻原鼠和掘地者"
+   },
+   "ref": "hunt:residency-square-underground-tundra-rat-and-digger",
+   "slug": {
+    "en": "residency-square-underground-tundra-rat-and-digger",
+    "es": "residency-square-underground-tundra-rat-and-digger",
+    "pt": "praca-da-residencia-subsolo-tundra-rat-e-digger",
+    "zh": "residency-square-underground-tundra-rat-and-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "Road To Basile: Bandit and Rubellus",
+    "es": "Camino a Basile: Bandit y Rubellus",
+    "pt": "Estrada para Basile: Bandit e Rubellus",
+    "zh": "通往巴西尔之路：强盗和红菇"
+   },
+   "ref": "hunt:road-to-basile-bandit-and-rubellus",
+   "slug": {
+    "en": "road-to-basile-bandit-and-rubellus",
+    "es": "road-to-basile-bandit-and-rubellus",
+    "pt": "estrada-para-basile-bandit-e-rubellus",
+    "zh": "road-to-basile-bandit-and-rubellus"
+   }
+  },
+  {
+   "name": {
+    "en": "Road To Basile (underground): Rubellus (floor -15)",
+    "es": "Camino a Basile (subsuelo): Rubellus (piso -15)",
+    "pt": "Estrada para Basile (subsolo): Rubellus (andar -15)",
+    "zh": "通往巴西尔之路（地下）：红菇（-15层）"
+   },
+   "ref": "hunt:road-to-basile-underground-rubellus-floor-15",
+   "slug": {
+    "en": "road-to-basile-underground-rubellus-floor-15",
+    "es": "road-to-basile-underground-rubellus-floor-15",
+    "pt": "estrada-para-basile-subsolo-rubellus-andar-15",
+    "zh": "road-to-basile-underground-rubellus-floor-15"
+   }
+  },
+  {
+   "name": {
+    "en": "Road To Basile (underground): Rubellus (floor -8)",
+    "es": "Camino a Basile (subsuelo): Rubellus (piso -8)",
+    "pt": "Estrada para Basile (subsolo): Rubellus (andar -8)",
+    "zh": "通往巴西尔之路（地下）：红菇（-8层）"
+   },
+   "ref": "hunt:road-to-basile-underground-rubellus-floor-8",
+   "slug": {
+    "en": "road-to-basile-underground-rubellus-floor-8",
+    "es": "road-to-basile-underground-rubellus-floor-8",
+    "pt": "estrada-para-basile-subsolo-rubellus-andar-8",
+    "zh": "road-to-basile-underground-rubellus-floor-8"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Bone Eater",
+    "es": "Cuevas Podridas: Bone Eater",
+    "pt": "Cavernas Podres: Bone Eater",
+    "zh": "腐烂洞穴：食骨者"
+   },
+   "ref": "hunt:rotten-caves-bone-eater",
+   "slug": {
+    "en": "rotten-caves-bone-eater",
+    "es": "rotten-caves-bone-eater",
+    "pt": "cavernas-podres-bone-eater",
+    "zh": "rotten-caves-bone-eater"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Cave Spider",
+    "es": "Cuevas Podridas: Cave Spider",
+    "pt": "Cavernas Podres: Cave Spider",
+    "zh": "腐烂洞穴：洞穴蜘蛛"
+   },
+   "ref": "hunt:rotten-caves-cave-spider",
+   "slug": {
+    "en": "rotten-caves-cave-spider",
+    "es": "rotten-caves-cave-spider",
+    "pt": "cavernas-podres-cave-spider",
+    "zh": "rotten-caves-cave-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Conquest Crow and Conquest Priestess",
+    "es": "Cuevas Podridas: Conquest Crow y Conquest Priestess",
+    "pt": "Cavernas Podres: Conquest Crow e Conquest Priestess",
+    "zh": "腐烂洞穴：征服乌鸦和征服女祭司"
+   },
+   "ref": "hunt:rotten-caves-conquest-crow-and-conquest-priestess",
+   "slug": {
+    "en": "rotten-caves-conquest-crow-and-conquest-priestess",
+    "es": "rotten-caves-conquest-crow-and-conquest-priestess",
+    "pt": "cavernas-podres-conquest-crow-e-conquest-priestess",
+    "zh": "rotten-caves-conquest-crow-and-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Devil Spider",
+    "es": "Cuevas Podridas: Devil Spider",
+    "pt": "Cavernas Podres: Devil Spider",
+    "zh": "腐烂洞穴：恶魔蜘蛛"
+   },
+   "ref": "hunt:rotten-caves-devil-spider",
+   "slug": {
+    "en": "rotten-caves-devil-spider",
+    "es": "rotten-caves-devil-spider",
+    "pt": "cavernas-podres-devil-spider",
+    "zh": "rotten-caves-devil-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Minotaur",
+    "es": "Cuevas Podridas: Minotaur",
+    "pt": "Cavernas Podres: Minotaur",
+    "zh": "腐烂洞穴：牛头怪"
+   },
+   "ref": "hunt:rotten-caves-minotaur",
+   "slug": {
+    "en": "rotten-caves-minotaur",
+    "es": "rotten-caves-minotaur",
+    "pt": "cavernas-podres-minotaur",
+    "zh": "rotten-caves-minotaur"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Minotaur and Conquest Priestess",
+    "es": "Cuevas Podridas: Minotaur y Conquest Priestess",
+    "pt": "Cavernas Podres: Minotaur e Conquest Priestess",
+    "zh": "腐烂洞穴：牛头怪和征服女祭司"
+   },
+   "ref": "hunt:rotten-caves-minotaur-and-conquest-priestess",
+   "slug": {
+    "en": "rotten-caves-minotaur-and-conquest-priestess",
+    "es": "rotten-caves-minotaur-and-conquest-priestess",
+    "pt": "cavernas-podres-minotaur-e-conquest-priestess",
+    "zh": "rotten-caves-minotaur-and-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Plea Occultist and Crazed Occultist",
+    "es": "Cuevas Podridas: Plea Occultist y Crazed Occultist",
+    "pt": "Cavernas Podres: Plea Occultist e Crazed Occultist",
+    "zh": "腐烂洞穴：祈求秘教徒和疯狂秘教徒"
+   },
+   "ref": "hunt:rotten-caves-plea-occultist-and-crazed-occultist",
+   "slug": {
+    "en": "rotten-caves-plea-occultist-and-crazed-occultist",
+    "es": "rotten-caves-plea-occultist-and-crazed-occultist",
+    "pt": "cavernas-podres-plea-occultist-e-crazed-occultist",
+    "zh": "rotten-caves-plea-occultist-and-crazed-occultist"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Plea Occultist and Crazed Occultist 2",
+    "es": "Cuevas Podridas: Plea Occultist y Crazed Occultist 2",
+    "pt": "Cavernas Podres: Plea Occultist e Crazed Occultist 2",
+    "zh": "腐烂洞穴：祈求秘教徒和疯狂秘教徒 2"
+   },
+   "ref": "hunt:rotten-caves-plea-occultist-and-crazed-occultist-2",
+   "slug": {
+    "en": "rotten-caves-plea-occultist-and-crazed-occultist-2",
+    "es": "rotten-caves-plea-occultist-and-crazed-occultist-2",
+    "pt": "cavernas-podres-plea-occultist-e-crazed-occultist-2",
+    "zh": "rotten-caves-plea-occultist-and-crazed-occultist-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Tomb Guardian and Conquest Priestess",
+    "es": "Cuevas Podridas: Tomb Guardian y Conquest Priestess",
+    "pt": "Cavernas Podres: Tomb Guardian e Conquest Priestess",
+    "zh": "腐烂洞穴：墓穴守卫和征服女祭司"
+   },
+   "ref": "hunt:rotten-caves-tomb-guardian-and-conquest-priestess",
+   "slug": {
+    "en": "rotten-caves-tomb-guardian-and-conquest-priestess",
+    "es": "rotten-caves-tomb-guardian-and-conquest-priestess",
+    "pt": "cavernas-podres-tomb-guardian-e-conquest-priestess",
+    "zh": "rotten-caves-tomb-guardian-and-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Rotten Caves: Tomb Guardian and Plea Occultist",
+    "es": "Cuevas Podridas: Tomb Guardian y Plea Occultist",
+    "pt": "Cavernas Podres: Tomb Guardian e Plea Occultist",
+    "zh": "腐烂洞穴：墓穴守卫和祈求秘教徒"
+   },
+   "ref": "hunt:rotten-caves-tomb-guardian-and-plea-occultist",
+   "slug": {
+    "en": "rotten-caves-tomb-guardian-and-plea-occultist",
+    "es": "rotten-caves-tomb-guardian-and-plea-occultist",
+    "pt": "cavernas-podres-tomb-guardian-e-plea-occultist",
+    "zh": "rotten-caves-tomb-guardian-and-plea-occultist"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road: Bandit",
+    "es": "Camino Real: Bandit",
+    "pt": "Estrada Real: Bandit",
+    "zh": "王室大道：强盗"
+   },
+   "ref": "hunt:royal-road-bandit",
+   "slug": {
+    "en": "royal-road-bandit",
+    "es": "royal-road-bandit",
+    "pt": "estrada-real-bandit",
+    "zh": "royal-road-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road: Cave Spider (floor -12)",
+    "es": "Camino Real: Cave Spider (piso -12)",
+    "pt": "Estrada Real: Cave Spider (andar -12)",
+    "zh": "王室大道：洞穴蜘蛛（-12层）"
+   },
+   "ref": "hunt:royal-road-cave-spider-floor-12",
+   "slug": {
+    "en": "royal-road-cave-spider-floor-12",
+    "es": "royal-road-cave-spider-floor-12",
+    "pt": "estrada-real-cave-spider-andar-12",
+    "zh": "royal-road-cave-spider-floor-12"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road: Cave Spider (floor -13)",
+    "es": "Camino Real: Cave Spider (piso -13)",
+    "pt": "Estrada Real: Cave Spider (andar -13)",
+    "zh": "王室大道：洞穴蜘蛛（-13层）"
+   },
+   "ref": "hunt:royal-road-cave-spider-floor-13",
+   "slug": {
+    "en": "royal-road-cave-spider-floor-13",
+    "es": "royal-road-cave-spider-floor-13",
+    "pt": "estrada-real-cave-spider-andar-13",
+    "zh": "royal-road-cave-spider-floor-13"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road (underground): Devil Spider",
+    "es": "Camino Real (subsuelo): Devil Spider",
+    "pt": "Estrada Real (subsolo): Devil Spider",
+    "zh": "王室大道（地下）：恶魔蜘蛛"
+   },
+   "ref": "hunt:royal-road-underground-devil-spider",
+   "slug": {
+    "en": "royal-road-underground-devil-spider",
+    "es": "royal-road-underground-devil-spider",
+    "pt": "estrada-real-subsolo-devil-spider",
+    "zh": "royal-road-underground-devil-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road (underground): Terror Spider",
+    "es": "Camino Real (subsuelo): Terror Spider",
+    "pt": "Estrada Real (subsolo): Terror Spider",
+    "zh": "王室大道（地下）：恐怖蜘蛛"
+   },
+   "ref": "hunt:royal-road-underground-terror-spider",
+   "slug": {
+    "en": "royal-road-underground-terror-spider",
+    "es": "royal-road-underground-terror-spider",
+    "pt": "estrada-real-subsolo-terror-spider",
+    "zh": "royal-road-underground-terror-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road: Walking Boletus",
+    "es": "Camino Real: Walking Boletus",
+    "pt": "Estrada Real: Walking Boletus",
+    "zh": "王室大道：行走牛肝菌"
+   },
+   "ref": "hunt:royal-road-walking-boletus",
+   "slug": {
+    "en": "royal-road-walking-boletus",
+    "es": "royal-road-walking-boletus",
+    "pt": "estrada-real-walking-boletus",
+    "zh": "royal-road-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "Royal Road: Walking Boletus 2",
+    "es": "Camino Real: Walking Boletus 2",
+    "pt": "Estrada Real: Walking Boletus 2",
+    "zh": "王室大道：行走牛肝菌 2"
+   },
+   "ref": "hunt:royal-road-walking-boletus-2",
+   "slug": {
+    "en": "royal-road-walking-boletus-2",
+    "es": "royal-road-walking-boletus-2",
+    "pt": "estrada-real-walking-boletus-2",
+    "zh": "royal-road-walking-boletus-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Runic School: Bandit",
+    "es": "Escuela Rúnica: Bandit",
+    "pt": "Escola Rúnica: Bandit",
+    "zh": "符文学校：强盗"
+   },
+   "ref": "hunt:runic-school-bandit",
+   "slug": {
+    "en": "runic-school-bandit",
+    "es": "runic-school-bandit",
+    "pt": "escola-runica-bandit",
+    "zh": "runic-school-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Runic School: Huntsman and Bandit",
+    "es": "Escuela Rúnica: Huntsman y Bandit",
+    "pt": "Escola Rúnica: Huntsman e Bandit",
+    "zh": "符文学校：猎人和强盗"
+   },
+   "ref": "hunt:runic-school-huntsman-and-bandit",
+   "slug": {
+    "en": "runic-school-huntsman-and-bandit",
+    "es": "runic-school-huntsman-and-bandit",
+    "pt": "escola-runica-huntsman-e-bandit",
+    "zh": "runic-school-huntsman-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Runic School (underground): Eye Of Pestilence",
+    "es": "Escuela Rúnica (subsuelo): Eye Of Pestilence",
+    "pt": "Escola Rúnica (subsolo): Eye Of Pestilence",
+    "zh": "符文学校（地下）：瘟疫之眼"
+   },
+   "ref": "hunt:runic-school-underground-eye-of-pestilence",
+   "slug": {
+    "en": "runic-school-underground-eye-of-pestilence",
+    "es": "runic-school-underground-eye-of-pestilence",
+    "pt": "escola-runica-subsolo-eye-of-pestilence",
+    "zh": "runic-school-underground-eye-of-pestilence"
+   }
+  },
+  {
+   "name": {
+    "en": "Runic School: Walking Boletus and Cube Of Doom",
+    "es": "Escuela Rúnica: Walking Boletus y Cube Of Doom",
+    "pt": "Escola Rúnica: Walking Boletus e Cube Of Doom",
+    "zh": "符文学校：行走牛肝菌和厄运方块"
+   },
+   "ref": "hunt:runic-school-walking-boletus-and-cube-of-doom",
+   "slug": {
+    "en": "runic-school-walking-boletus-and-cube-of-doom",
+    "es": "runic-school-walking-boletus-and-cube-of-doom",
+    "pt": "escola-runica-walking-boletus-e-cube-of-doom",
+    "zh": "runic-school-walking-boletus-and-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "Sabrina's Hut (underground): Goblin and Skeleton",
+    "es": "Cabaña de Sabrina (subsuelo): Goblin y Skeleton",
+    "pt": "Cabana de Sabrina (subsolo): Goblin e Skeleton",
+    "zh": "萨布丽娜的小屋（地下）：哥布林和骷髅"
+   },
+   "ref": "hunt:sabrina-s-hut-underground-goblin-and-skeleton",
+   "slug": {
+    "en": "sabrina-s-hut-underground-goblin-and-skeleton",
+    "es": "sabrina-s-hut-underground-goblin-and-skeleton",
+    "pt": "cabana-de-sabrina-subsolo-goblin-e-skeleton",
+    "zh": "sabrina-s-hut-underground-goblin-and-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Sabrina's Hut (underground): Skeleton and Rat",
+    "es": "Cabaña de Sabrina (subsuelo): Skeleton y Rat",
+    "pt": "Cabana de Sabrina (subsolo): Skeleton e Rat",
+    "zh": "萨布丽娜的小屋（地下）：骷髅和老鼠"
+   },
+   "ref": "hunt:sabrina-s-hut-underground-skeleton-and-rat",
+   "slug": {
+    "en": "sabrina-s-hut-underground-skeleton-and-rat",
+    "es": "sabrina-s-hut-underground-skeleton-and-rat",
+    "pt": "cabana-de-sabrina-subsolo-skeleton-e-rat",
+    "zh": "sabrina-s-hut-underground-skeleton-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Sentinel's Guild: Rat",
+    "es": "Gremio de los Centinelas: Rat",
+    "pt": "Guilda dos Sentinelas: Rat",
+    "zh": "哨兵公会：老鼠"
+   },
+   "ref": "hunt:sentinel-s-guild-rat",
+   "slug": {
+    "en": "sentinel-s-guild-rat",
+    "es": "sentinel-s-guild-rat",
+    "pt": "guilda-dos-sentinelas-rat",
+    "zh": "sentinel-s-guild-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Sentinel's Guild (underground): Devil Spider",
+    "es": "Gremio de los Centinelas (subsuelo): Devil Spider",
+    "pt": "Guilda dos Sentinelas (subsolo): Devil Spider",
+    "zh": "哨兵公会（地下）：恶魔蜘蛛"
+   },
+   "ref": "hunt:sentinel-s-guild-underground-devil-spider",
+   "slug": {
+    "en": "sentinel-s-guild-underground-devil-spider",
+    "es": "sentinel-s-guild-underground-devil-spider",
+    "pt": "guilda-dos-sentinelas-subsolo-devil-spider",
+    "zh": "sentinel-s-guild-underground-devil-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "Sentinel's Guild (underground): Skeleton and Ghoul",
+    "es": "Gremio de los Centinelas (subsuelo): Skeleton y Ghoul",
+    "pt": "Guilda dos Sentinelas (subsolo): Skeleton e Ghoul",
+    "zh": "哨兵公会（地下）：骷髅和食尸鬼"
+   },
+   "ref": "hunt:sentinel-s-guild-underground-skeleton-and-ghoul",
+   "slug": {
+    "en": "sentinel-s-guild-underground-skeleton-and-ghoul",
+    "es": "sentinel-s-guild-underground-skeleton-and-ghoul",
+    "pt": "guilda-dos-sentinelas-subsolo-skeleton-e-ghoul",
+    "zh": "sentinel-s-guild-underground-skeleton-and-ghoul"
+   }
+  },
+  {
+   "name": {
+    "en": "Seymour's Mausoleum: Rat Shipper and Sheep",
+    "es": "Mausoleo de Seymour: Rat Shipper y Sheep",
+    "pt": "Mausoléu de Seymour: Rat Shipper e Sheep",
+    "zh": "西摩的陵墓：运货鼠和绵羊"
+   },
+   "ref": "hunt:seymour-s-mausoleum-rat-shipper-and-sheep",
+   "slug": {
+    "en": "seymour-s-mausoleum-rat-shipper-and-sheep",
+    "es": "seymour-s-mausoleum-rat-shipper-and-sheep",
+    "pt": "mausoleu-de-seymour-rat-shipper-e-sheep",
+    "zh": "seymour-s-mausoleum-rat-shipper-and-sheep"
+   }
+  },
+  {
+   "name": {
+    "en": "Snowy Mountains: Wolf",
+    "es": "Montañas Nevadas: Wolf",
+    "pt": "Montanhas Nevadas: Wolf",
+    "zh": "雪山：狼"
+   },
+   "ref": "hunt:snowy-mountains-wolf",
+   "slug": {
+    "en": "snowy-mountains-wolf",
+    "es": "snowy-mountains-wolf",
+    "pt": "montanhas-nevadas-wolf",
+    "zh": "snowy-mountains-wolf"
+   }
+  },
+  {
+   "name": {
+    "en": "Snowy Mountains: Wolf and Crazed Occultist",
+    "es": "Montañas Nevadas: Wolf y Crazed Occultist",
+    "pt": "Montanhas Nevadas: Wolf e Crazed Occultist",
+    "zh": "雪山：狼和疯狂秘教徒"
+   },
+   "ref": "hunt:snowy-mountains-wolf-and-crazed-occultist",
+   "slug": {
+    "en": "snowy-mountains-wolf-and-crazed-occultist",
+    "es": "snowy-mountains-wolf-and-crazed-occultist",
+    "pt": "montanhas-nevadas-wolf-e-crazed-occultist",
+    "zh": "snowy-mountains-wolf-and-crazed-occultist"
+   }
+  },
+  {
+   "name": {
+    "en": "South Temple: Cave Spider and Rat",
+    "es": "Templo Sur: Cave Spider y Rat",
+    "pt": "Templo Sul: Cave Spider e Rat",
+    "zh": "南神殿：洞穴蜘蛛和老鼠"
+   },
+   "ref": "hunt:south-temple-cave-spider-and-rat",
+   "slug": {
+    "en": "south-temple-cave-spider-and-rat",
+    "es": "south-temple-cave-spider-and-rat",
+    "pt": "templo-sul-cave-spider-e-rat",
+    "zh": "south-temple-cave-spider-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "South Temple: Conquest Fowler and Bone Eater",
+    "es": "Templo Sur: Conquest Fowler y Bone Eater",
+    "pt": "Templo Sul: Conquest Fowler e Bone Eater",
+    "zh": "南神殿：征服捕鸟人和食骨者"
+   },
+   "ref": "hunt:south-temple-conquest-fowler-and-bone-eater",
+   "slug": {
+    "en": "south-temple-conquest-fowler-and-bone-eater",
+    "es": "south-temple-conquest-fowler-and-bone-eater",
+    "pt": "templo-sul-conquest-fowler-e-bone-eater",
+    "zh": "south-temple-conquest-fowler-and-bone-eater"
+   }
+  },
+  {
+   "name": {
+    "en": "South Temple (underground): Faun",
+    "es": "Templo Sur (subsuelo): Faun",
+    "pt": "Templo Sul (subsolo): Faun",
+    "zh": "南神殿（地下）：羊人"
+   },
+   "ref": "hunt:south-temple-underground-faun",
+   "slug": {
+    "en": "south-temple-underground-faun",
+    "es": "south-temple-underground-faun",
+    "pt": "templo-sul-subsolo-faun",
+    "zh": "south-temple-underground-faun"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone Homes: Rat",
+    "es": "Casas de Piedra: Rat",
+    "pt": "Casas de Pedra: Rat",
+    "zh": "石屋：老鼠"
+   },
+   "ref": "hunt:stone-homes-rat",
+   "slug": {
+    "en": "stone-homes-rat",
+    "es": "stone-homes-rat",
+    "pt": "casas-de-pedra-rat",
+    "zh": "stone-homes-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Storage Square: Conquest Crow",
+    "es": "Plaza del Almacén: Conquest Crow",
+    "pt": "Praça do Depósito: Conquest Crow",
+    "zh": "仓储广场：征服乌鸦"
+   },
+   "ref": "hunt:storage-square-conquest-crow",
+   "slug": {
+    "en": "storage-square-conquest-crow",
+    "es": "storage-square-conquest-crow",
+    "pt": "praca-do-deposito-conquest-crow",
+    "zh": "storage-square-conquest-crow"
+   }
+  },
+  {
+   "name": {
+    "en": "Storage Square: Tomb Diviner",
+    "es": "Plaza del Almacén: Tomb Diviner",
+    "pt": "Praça do Depósito: Tomb Diviner",
+    "zh": "仓储广场：墓穴占卜师"
+   },
+   "ref": "hunt:storage-square-tomb-diviner",
+   "slug": {
+    "en": "storage-square-tomb-diviner",
+    "es": "storage-square-tomb-diviner",
+    "pt": "praca-do-deposito-tomb-diviner",
+    "zh": "storage-square-tomb-diviner"
+   }
+  },
+  {
+   "name": {
+    "en": "Storage Square: Tomb Diviner 2",
+    "es": "Plaza del Almacén: Tomb Diviner 2",
+    "pt": "Praça do Depósito: Tomb Diviner 2",
+    "zh": "仓储广场：墓穴占卜师 2"
+   },
+   "ref": "hunt:storage-square-tomb-diviner-2",
+   "slug": {
+    "en": "storage-square-tomb-diviner-2",
+    "es": "plaza-del-almacen-tomb-diviner-2",
+    "pt": "praca-do-deposito-tomb-diviner-2",
+    "zh": "storage-square-tomb-diviner-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Storage Square: Tomb Guardian and Conquest Crow",
+    "es": "Plaza del Almacén: Tomb Guardian y Conquest Crow",
+    "pt": "Praça do Depósito: Tomb Guardian e Conquest Crow",
+    "zh": "仓储广场：墓穴守卫和征服乌鸦"
+   },
+   "ref": "hunt:storage-square-tomb-guardian-and-conquest-crow",
+   "slug": {
+    "en": "storage-square-tomb-guardian-and-conquest-crow",
+    "es": "plaza-del-almacen-tomb-guardian-y-conquest-crow",
+    "pt": "praca-do-deposito-tomb-guardian-e-conquest-crow",
+    "zh": "storage-square-tomb-guardian-and-conquest-crow"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Conquest Fowler",
+    "es": "Montaña Sunskin: Conquest Fowler",
+    "pt": "Montanha Sunskin: Conquest Fowler",
+    "zh": "日肤山：征服捕鸟人"
+   },
+   "ref": "hunt:sunskin-mountain-conquest-fowler",
+   "slug": {
+    "en": "sunskin-mountain-conquest-fowler",
+    "es": "sunskin-mountain-conquest-fowler",
+    "pt": "montanha-sunskin-conquest-fowler",
+    "zh": "sunskin-mountain-conquest-fowler"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Huntsman",
+    "es": "Montaña Sunskin: Huntsman",
+    "pt": "Montanha Sunskin: Huntsman",
+    "zh": "日肤山：猎人"
+   },
+   "ref": "hunt:sunskin-mountain-huntsman",
+   "slug": {
+    "en": "sunskin-mountain-huntsman",
+    "es": "sunskin-mountain-huntsman",
+    "pt": "montanha-sunskin-huntsman",
+    "zh": "sunskin-mountain-huntsman"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Rat and Bandit",
+    "es": "Montaña Sunskin: Rat y Bandit",
+    "pt": "Montanha Sunskin: Rat e Bandit",
+    "zh": "日肤山：老鼠和强盗"
+   },
+   "ref": "hunt:sunskin-mountain-rat-and-bandit",
+   "slug": {
+    "en": "sunskin-mountain-rat-and-bandit",
+    "es": "sunskin-mountain-rat-and-bandit",
+    "pt": "montanha-sunskin-rat-e-bandit",
+    "zh": "sunskin-mountain-rat-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin",
+    "es": "Montaña Sunskin: Sunskin",
+    "pt": "Montanha Sunskin: Sunskin",
+    "zh": "日肤山：日肤人"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin",
+   "slug": {
+    "en": "sunskin-mountain-sunskin",
+    "es": "sunskin-mountain-sunskin",
+    "pt": "montanha-sunskin-sunskin",
+    "zh": "sunskin-mountain-sunskin"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin 2",
+    "es": "Montaña Sunskin: Sunskin 2",
+    "pt": "Montanha Sunskin: Sunskin 2",
+    "zh": "日肤山：日肤人 2"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-2",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-2",
+    "es": "sunskin-mountain-sunskin-2",
+    "pt": "montanha-sunskin-sunskin-2",
+    "zh": "sunskin-mountain-sunskin-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin and Plea",
+    "es": "Montaña Sunskin: Sunskin y Plea",
+    "pt": "Montanha Sunskin: Sunskin e Plea",
+    "zh": "日肤山：日肤人和祈求者"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-and-plea",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-and-plea",
+    "es": "sunskin-mountain-sunskin-and-plea",
+    "pt": "montanha-sunskin-sunskin-e-plea",
+    "zh": "sunskin-mountain-sunskin-and-plea"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin and Sunskin Enchanter",
+    "es": "Montaña Sunskin: Sunskin y Sunskin Enchanter",
+    "pt": "Montanha Sunskin: Sunskin e Sunskin Enchanter",
+    "zh": "日肤山：日肤人和日肤附魔师"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-and-sunskin-enchanter",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-and-sunskin-enchanter",
+    "es": "sunskin-mountain-sunskin-and-sunskin-enchanter",
+    "pt": "montanha-sunskin-sunskin-e-sunskin-enchanter",
+    "zh": "sunskin-mountain-sunskin-and-sunskin-enchanter"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin Enchanter and Sunskin",
+    "es": "Montaña Sunskin: Sunskin Enchanter y Sunskin",
+    "pt": "Montanha Sunskin: Sunskin Enchanter e Sunskin",
+    "zh": "日肤山：日肤附魔师和日肤人"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-enchanter-and-sunskin",
+    "es": "sunskin-mountain-sunskin-enchanter-and-sunskin",
+    "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin",
+    "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin (floor 0)",
+    "es": "Montaña Sunskin: Sunskin (piso 0)",
+    "pt": "Montanha Sunskin: Sunskin (andar 0)",
+    "zh": "日肤山：日肤人（0层）"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-floor-0",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-floor-0",
+    "es": "sunskin-mountain-sunskin-floor-0",
+    "pt": "montanha-sunskin-sunskin-andar-0",
+    "zh": "sunskin-mountain-sunskin-floor-0"
+   }
+  },
+  {
+   "name": {
+    "en": "Tansy's House: Skeleton",
+    "es": "Casa de Tansy: Skeleton",
+    "pt": "Casa de Tansy: Skeleton",
+    "zh": "坦西的家：骷髅"
+   },
+   "ref": "hunt:tansy-s-house-skeleton",
+   "slug": {
+    "en": "tansy-s-house-skeleton",
+    "es": "tansy-s-house-skeleton",
+    "pt": "casa-de-tansy-skeleton",
+    "zh": "tansy-s-house-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "Tansy's House: Walking Boletus and Rubellus",
+    "es": "Casa de Tansy: Walking Boletus y Rubellus",
+    "pt": "Casa de Tansy: Walking Boletus e Rubellus",
+    "zh": "坦西的家：行走牛肝菌和红菇"
+   },
+   "ref": "hunt:tansy-s-house-walking-boletus-and-rubellus",
+   "slug": {
+    "en": "tansy-s-house-walking-boletus-and-rubellus",
+    "es": "tansy-s-house-walking-boletus-and-rubellus",
+    "pt": "casa-de-tansy-walking-boletus-e-rubellus",
+    "zh": "tansy-s-house-walking-boletus-and-rubellus"
+   }
+  },
+  {
+   "name": {
+    "en": "The Caravan: Rat",
+    "es": "La Caravana: Rat",
+    "pt": "A Caravana: Rat",
+    "zh": "商队：老鼠"
+   },
+   "ref": "hunt:the-caravan-rat",
+   "slug": {
+    "en": "the-caravan-rat",
+    "es": "the-caravan-rat",
+    "pt": "a-caravana-rat",
+    "zh": "the-caravan-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Frozen Chest",
+    "es": "La Ciudadela: Frozen Chest",
+    "pt": "A Cidadela: Frozen Chest",
+    "zh": "城塞：冰封宝箱"
+   },
+   "ref": "hunt:the-citadel-frozen-chest",
+   "slug": {
+    "en": "the-citadel-frozen-chest",
+    "es": "the-citadel-frozen-chest",
+    "pt": "a-cidadela-frozen-chest",
+    "zh": "the-citadel-frozen-chest"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Frozen Chest and Ghost",
+    "es": "La Ciudadela: Frozen Chest y Ghost",
+    "pt": "A Cidadela: Frozen Chest e Ghost",
+    "zh": "城塞：冰封宝箱和幽灵"
+   },
+   "ref": "hunt:the-citadel-frozen-chest-and-ghost",
+   "slug": {
+    "en": "the-citadel-frozen-chest-and-ghost",
+    "es": "the-citadel-frozen-chest-and-ghost",
+    "pt": "a-cidadela-frozen-chest-e-ghost",
+    "zh": "the-citadel-frozen-chest-and-ghost"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Frozen Chest and Tundra Rat",
+    "es": "La Ciudadela: Frozen Chest y Tundra Rat",
+    "pt": "A Cidadela: Frozen Chest e Tundra Rat",
+    "zh": "城塞：冰封宝箱和冻原鼠"
+   },
+   "ref": "hunt:the-citadel-frozen-chest-and-tundra-rat",
+   "slug": {
+    "en": "the-citadel-frozen-chest-and-tundra-rat",
+    "es": "the-citadel-frozen-chest-and-tundra-rat",
+    "pt": "a-cidadela-frozen-chest-e-tundra-rat",
+    "zh": "the-citadel-frozen-chest-and-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Ghost (floor 1)",
+    "es": "La Ciudadela: Ghost (piso 1)",
+    "pt": "A Cidadela: Ghost (andar 1)",
+    "zh": "城塞：幽灵（1层）"
+   },
+   "ref": "hunt:the-citadel-ghost-floor-1",
+   "slug": {
+    "en": "the-citadel-ghost-floor-1",
+    "es": "the-citadel-ghost-floor-1",
+    "pt": "a-cidadela-ghost-andar-1",
+    "zh": "the-citadel-ghost-floor-1"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Ghost (floor 5)",
+    "es": "La Ciudadela: Ghost (piso 5)",
+    "pt": "A Cidadela: Ghost (andar 5)",
+    "zh": "城塞：幽灵（5层）"
+   },
+   "ref": "hunt:the-citadel-ghost-floor-5",
+   "slug": {
+    "en": "the-citadel-ghost-floor-5",
+    "es": "the-citadel-ghost-floor-5",
+    "pt": "a-cidadela-ghost-andar-5",
+    "zh": "the-citadel-ghost-floor-5"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Ghoul and Ghost",
+    "es": "La Ciudadela: Ghoul y Ghost",
+    "pt": "A Cidadela: Ghoul e Ghost",
+    "zh": "城塞：食尸鬼和幽灵"
+   },
+   "ref": "hunt:the-citadel-ghoul-and-ghost",
+   "slug": {
+    "en": "the-citadel-ghoul-and-ghost",
+    "es": "the-citadel-ghoul-and-ghost",
+    "pt": "a-cidadela-ghoul-e-ghost",
+    "zh": "the-citadel-ghoul-and-ghost"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Imp and Tundra Rat",
+    "es": "La Ciudadela: Imp y Tundra Rat",
+    "pt": "A Cidadela: Imp e Tundra Rat",
+    "zh": "城塞：小恶魔和冻原鼠"
+   },
+   "ref": "hunt:the-citadel-imp-and-tundra-rat",
+   "slug": {
+    "en": "the-citadel-imp-and-tundra-rat",
+    "es": "the-citadel-imp-and-tundra-rat",
+    "pt": "a-cidadela-imp-e-tundra-rat",
+    "zh": "the-citadel-imp-and-tundra-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel: Tundra Rat and Frozen Chest",
+    "es": "La Ciudadela: Tundra Rat y Frozen Chest",
+    "pt": "A Cidadela: Tundra Rat e Frozen Chest",
+    "zh": "城塞：冻原鼠和冰封宝箱"
+   },
+   "ref": "hunt:the-citadel-tundra-rat-and-frozen-chest",
+   "slug": {
+    "en": "the-citadel-tundra-rat-and-frozen-chest",
+    "es": "the-citadel-tundra-rat-and-frozen-chest",
+    "pt": "a-cidadela-tundra-rat-e-frozen-chest",
+    "zh": "the-citadel-tundra-rat-and-frozen-chest"
+   }
+  },
+  {
+   "name": {
+    "en": "The Citadel (underground): Orc General and Orc Shaman",
+    "es": "La Ciudadela (subsuelo): Orc General y Orc Shaman",
+    "pt": "A Cidadela (subsolo): Orc General e Orc Shaman",
+    "zh": "城塞（地下）：兽人将军和兽人萨满"
+   },
+   "ref": "hunt:the-citadel-underground-orc-general-and-orc-shaman",
+   "slug": {
+    "en": "the-citadel-underground-orc-general-and-orc-shaman",
+    "es": "the-citadel-underground-orc-general-and-orc-shaman",
+    "pt": "a-cidadela-subsolo-orc-general-e-orc-shaman",
+    "zh": "the-citadel-underground-orc-general-and-orc-shaman"
+   }
+  },
+  {
+   "name": {
+    "en": "The Garden (underground): Digger",
+    "es": "El Jardín (subsuelo): Digger",
+    "pt": "O Jardim (subsolo): Digger",
+    "zh": "花园（地下）：掘地者"
+   },
+   "ref": "hunt:the-garden-underground-digger",
+   "slug": {
+    "en": "the-garden-underground-digger",
+    "es": "the-garden-underground-digger",
+    "pt": "o-jardim-subsolo-digger",
+    "zh": "the-garden-underground-digger"
+   }
+  },
+  {
+   "name": {
+    "en": "The Garden (underground): Walking Boletus and Huntsman",
+    "es": "El Jardín (subsuelo): Walking Boletus y Huntsman",
+    "pt": "O Jardim (subsolo): Walking Boletus e Huntsman",
+    "zh": "花园（地下）：行走牛肝菌和猎人"
+   },
+   "ref": "hunt:the-garden-underground-walking-boletus-and-huntsman",
+   "slug": {
+    "en": "the-garden-underground-walking-boletus-and-huntsman",
+    "es": "the-garden-underground-walking-boletus-and-huntsman",
+    "pt": "o-jardim-subsolo-walking-boletus-e-huntsman",
+    "zh": "the-garden-underground-walking-boletus-and-huntsman"
+   }
+  },
+  {
+   "name": {
+    "en": "The Lintcaves: Devil Spider",
+    "es": "Las Cuevas de Lintcaves: Devil Spider",
+    "pt": "As Cavernas de Lintcaves: Devil Spider",
+    "zh": "林特洞窟：恶魔蜘蛛"
+   },
+   "ref": "hunt:the-lintcaves-devil-spider",
+   "slug": {
+    "en": "the-lintcaves-devil-spider",
+    "es": "the-lintcaves-devil-spider",
+    "pt": "as-cavernas-de-lintcaves-devil-spider",
+    "zh": "the-lintcaves-devil-spider"
+   }
+  },
+  {
+   "name": {
+    "en": "The Lintcaves: Lintwurm",
+    "es": "Las Cuevas de Lintcaves: Lintwurm",
+    "pt": "As Cavernas de Lintcaves: Lintwurm",
+    "zh": "林特洞窟：林特蠕虫"
+   },
+   "ref": "hunt:the-lintcaves-lintwurm",
+   "slug": {
+    "en": "the-lintcaves-lintwurm",
+    "es": "the-lintcaves-lintwurm",
+    "pt": "as-cavernas-de-lintcaves-lintwurm",
+    "zh": "the-lintcaves-lintwurm"
+   }
+  },
+  {
+   "name": {
+    "en": "The Monastery: Monk",
+    "es": "El Monasterio: Monk",
+    "pt": "O Mosteiro: Monk",
+    "zh": "修道院：僧侣"
+   },
+   "ref": "hunt:the-monastery-monk",
+   "slug": {
+    "en": "the-monastery-monk",
+    "es": "the-monastery-monk",
+    "pt": "o-mosteiro-monk",
+    "zh": "the-monastery-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "The Monastery (underground): Monk",
+    "es": "El Monasterio (subsuelo): Monk",
+    "pt": "O Mosteiro (subsolo): Monk",
+    "zh": "修道院（地下）：僧侣"
+   },
+   "ref": "hunt:the-monastery-underground-monk",
+   "slug": {
+    "en": "the-monastery-underground-monk",
+    "es": "the-monastery-underground-monk",
+    "pt": "o-mosteiro-subsolo-monk",
+    "zh": "the-monastery-underground-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "The Monastery (underground): Rat",
+    "es": "El Monasterio (subsuelo): Rat",
+    "pt": "O Mosteiro (subsolo): Rat",
+    "zh": "修道院（地下）：老鼠"
+   },
+   "ref": "hunt:the-monastery-underground-rat",
+   "slug": {
+    "en": "the-monastery-underground-rat",
+    "es": "the-monastery-underground-rat",
+    "pt": "o-mosteiro-subsolo-rat",
+    "zh": "the-monastery-underground-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Cube Of Doom",
+    "es": "Las Alcantarillas: Cube Of Doom",
+    "pt": "Os Esgotos: Cube Of Doom",
+    "zh": "下水道：厄运方块"
+   },
+   "ref": "hunt:the-sewers-cube-of-doom",
+   "slug": {
+    "en": "the-sewers-cube-of-doom",
+    "es": "the-sewers-cube-of-doom",
+    "pt": "os-esgotos-cube-of-doom",
+    "zh": "the-sewers-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Giant Rat",
+    "es": "Las Alcantarillas: Giant Rat",
+    "pt": "Os Esgotos: Giant Rat",
+    "zh": "下水道：巨鼠"
+   },
+   "ref": "hunt:the-sewers-giant-rat",
+   "slug": {
+    "en": "the-sewers-giant-rat",
+    "es": "the-sewers-giant-rat",
+    "pt": "os-esgotos-giant-rat",
+    "zh": "the-sewers-giant-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Giant Rat and Viscid Goblin",
+    "es": "Las Alcantarillas: Giant Rat y Viscid Goblin",
+    "pt": "Os Esgotos: Giant Rat e Viscid Goblin",
+    "zh": "下水道：巨鼠和黏稠哥布林"
+   },
+   "ref": "hunt:the-sewers-giant-rat-and-viscid-goblin",
+   "slug": {
+    "en": "the-sewers-giant-rat-and-viscid-goblin",
+    "es": "the-sewers-giant-rat-and-viscid-goblin",
+    "pt": "os-esgotos-giant-rat-e-viscid-goblin",
+    "zh": "the-sewers-giant-rat-and-viscid-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Monk",
+    "es": "Las Alcantarillas: Monk",
+    "pt": "Os Esgotos: Monk",
+    "zh": "下水道：僧侣"
+   },
+   "ref": "hunt:the-sewers-monk",
+   "slug": {
+    "en": "the-sewers-monk",
+    "es": "the-sewers-monk",
+    "pt": "os-esgotos-monk",
+    "zh": "the-sewers-monk"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Orc Infantry",
+    "es": "Las Alcantarillas: Orc Infantry",
+    "pt": "Os Esgotos: Orc Infantry",
+    "zh": "下水道：兽人步兵"
+   },
+   "ref": "hunt:the-sewers-orc-infantry",
+   "slug": {
+    "en": "the-sewers-orc-infantry",
+    "es": "the-sewers-orc-infantry",
+    "pt": "os-esgotos-orc-infantry",
+    "zh": "the-sewers-orc-infantry"
+   }
+  },
+  {
+   "name": {
+    "en": "The Sewers: Rat",
+    "es": "Las Alcantarillas: Rat",
+    "pt": "Os Esgotos: Rat",
+    "zh": "下水道：老鼠"
+   },
+   "ref": "hunt:the-sewers-rat",
+   "slug": {
+    "en": "the-sewers-rat",
+    "es": "the-sewers-rat",
+    "pt": "os-esgotos-rat",
+    "zh": "the-sewers-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Tourmaline Shafts: Ghost and Ghoul",
+    "es": "Pozos de Turmalina: Ghost y Ghoul",
+    "pt": "Poços de Turmalina: Ghost e Ghoul",
+    "zh": "电气石矿井：幽灵和食尸鬼"
+   },
+   "ref": "hunt:tourmaline-shafts-ghost-and-ghoul",
+   "slug": {
+    "en": "tourmaline-shafts-ghost-and-ghoul",
+    "es": "tourmaline-shafts-ghost-and-ghoul",
+    "pt": "pocos-de-turmalina-ghost-e-ghoul",
+    "zh": "tourmaline-shafts-ghost-and-ghoul"
+   }
+  },
+  {
+   "name": {
+    "en": "Tourmaline Shafts: Ghost (floor -13)",
+    "es": "Pozos de Turmalina: Ghost (piso -13)",
+    "pt": "Poços de Turmalina: Ghost (andar -13)",
+    "zh": "电气石矿井：幽灵（-13层）"
+   },
+   "ref": "hunt:tourmaline-shafts-ghost-floor-13",
+   "slug": {
+    "en": "tourmaline-shafts-ghost-floor-13",
+    "es": "tourmaline-shafts-ghost-floor-13",
+    "pt": "pocos-de-turmalina-ghost-andar-13",
+    "zh": "tourmaline-shafts-ghost-floor-13"
+   }
+  },
+  {
+   "name": {
+    "en": "Tourmaline Shafts: Ghost (floor -6)",
+    "es": "Pozos de Turmalina: Ghost (piso -6)",
+    "pt": "Poços de Turmalina: Ghost (andar -6)",
+    "zh": "电气石矿井：幽灵（-6层）"
+   },
+   "ref": "hunt:tourmaline-shafts-ghost-floor-6",
+   "slug": {
+    "en": "tourmaline-shafts-ghost-floor-6",
+    "es": "tourmaline-shafts-ghost-floor-6",
+    "pt": "pocos-de-turmalina-ghost-andar-6",
+    "zh": "tourmaline-shafts-ghost-floor-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Trader's Square (underground): Skeleton and Rat",
+    "es": "Plaza de los Comerciantes (subsuelo): Skeleton y Rat",
+    "pt": "Praça dos Comerciantes (subsolo): Skeleton e Rat",
+    "zh": "商贩广场（地下）：骷髅和老鼠"
+   },
+   "ref": "hunt:trader-s-square-underground-skeleton-and-rat",
+   "slug": {
+    "en": "trader-s-square-underground-skeleton-and-rat",
+    "es": "trader-s-square-underground-skeleton-and-rat",
+    "pt": "praca-dos-comerciantes-subsolo-skeleton-e-rat",
+    "zh": "trader-s-square-underground-skeleton-and-rat"
+   }
+  },
+  {
+   "name": {
+    "en": "Trader Square: Ghoul",
+    "es": "Plaza de Mercaderes: Ghoul",
+    "pt": "Praça dos Mercadores: Ghoul",
+    "zh": "交易广场：食尸鬼"
+   },
+   "ref": "hunt:trader-square-ghoul",
+   "slug": {
+    "en": "trader-square-ghoul",
+    "es": "trader-square-ghoul",
+    "pt": "praca-dos-mercadores-ghoul",
+    "zh": "trader-square-ghoul"
+   }
+  },
+  {
+   "name": {
+    "en": "Trader Square: Smelt Ooze",
+    "es": "Plaza de Mercaderes: Smelt Ooze",
+    "pt": "Praça dos Mercadores: Smelt Ooze",
+    "zh": "交易广场：熔炼软泥"
+   },
+   "ref": "hunt:trader-square-smelt-ooze",
+   "slug": {
+    "en": "trader-square-smelt-ooze",
+    "es": "trader-square-smelt-ooze",
+    "pt": "praca-dos-mercadores-smelt-ooze",
+    "zh": "trader-square-smelt-ooze"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan, the Desert.: Bone Eater",
+    "es": "Vecan, el Desierto.: Bone Eater",
+    "pt": "Vecan, o Deserto.: Bone Eater",
+    "zh": "沙漠维坎。：食骨者"
+   },
+   "ref": "hunt:vecan-the-desert-bone-eater",
+   "slug": {
+    "en": "vecan-the-desert-bone-eater",
+    "es": "vecan-the-desert-bone-eater",
+    "pt": "vecan-o-deserto-bone-eater",
+    "zh": "vecan-the-desert-bone-eater"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan, the Desert. (underground): Mireling Noble and Conquest Priestess",
+    "es": "Vecan, el Desierto. (subsuelo): Mireling Noble y Conquest Priestess",
+    "pt": "Vecan, o Deserto. (subsolo): Mireling Noble e Conquest Priestess",
+    "zh": "沙漠维坎。（地下）：泥沼贵族和征服女祭司"
+   },
+   "ref": "hunt:vecan-the-desert-underground-mireling-noble-and-conquest-priestess",
+   "slug": {
+    "en": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess",
+    "es": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess",
+    "pt": "vecan-o-deserto-subsolo-mireling-noble-e-conquest-priestess",
+    "zh": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan, the Desert. (underground): Tomb Guardian",
+    "es": "Vecan, el Desierto. (subsuelo): Tomb Guardian",
+    "pt": "Vecan, o Deserto. (subsolo): Tomb Guardian",
+    "zh": "沙漠维坎。（地下）：墓穴守卫"
+   },
+   "ref": "hunt:vecan-the-desert-underground-tomb-guardian",
+   "slug": {
+    "en": "vecan-the-desert-underground-tomb-guardian",
+    "es": "vecan-the-desert-underground-tomb-guardian",
+    "pt": "vecan-o-deserto-subsolo-tomb-guardian",
+    "zh": "vecan-the-desert-underground-tomb-guardian"
+   }
+  },
+  {
+   "name": {
+    "en": "West Exit: Bone Eater and Conquest Fowler",
+    "es": "Salida Oeste: Bone Eater y Conquest Fowler",
+    "pt": "Saída Oeste: Bone Eater e Conquest Fowler",
+    "zh": "西出口：食骨者和征服捕鸟人"
+   },
+   "ref": "hunt:west-exit-bone-eater-and-conquest-fowler",
+   "slug": {
+    "en": "west-exit-bone-eater-and-conquest-fowler",
+    "es": "west-exit-bone-eater-and-conquest-fowler",
+    "pt": "saida-oeste-bone-eater-e-conquest-fowler",
+    "zh": "west-exit-bone-eater-and-conquest-fowler"
+   }
+  },
+  {
+   "name": {
+    "en": "West Exit (underground): Obelisk",
+    "es": "Salida Oeste (subsuelo): Obelisk",
+    "pt": "Saída Oeste (subsolo): Obelisk",
+    "zh": "西出口（地下）：方尖碑"
+   },
+   "ref": "hunt:west-exit-underground-obelisk",
+   "slug": {
+    "en": "west-exit-underground-obelisk",
+    "es": "west-exit-underground-obelisk",
+    "pt": "saida-oeste-subsolo-obelisk",
+    "zh": "west-exit-underground-obelisk"
+   }
+  },
+  {
+   "name": {
+    "en": "West Garden: Huntsman and Bandit",
+    "es": "Jardín Oeste: Huntsman y Bandit",
+    "pt": "Jardim Oeste: Huntsman e Bandit",
+    "zh": "西花园：猎人和强盗"
+   },
+   "ref": "hunt:west-garden-huntsman-and-bandit",
+   "slug": {
+    "en": "west-garden-huntsman-and-bandit",
+    "es": "west-garden-huntsman-and-bandit",
+    "pt": "jardim-oeste-huntsman-e-bandit",
+    "zh": "west-garden-huntsman-and-bandit"
+   }
+  },
+  {
+   "name": {
+    "en": "West Garden: Rat and Walking Boletus",
+    "es": "Jardín Oeste: Rat y Walking Boletus",
+    "pt": "Jardim Oeste: Rat e Walking Boletus",
+    "zh": "西花园：老鼠和行走牛肝菌"
+   },
+   "ref": "hunt:west-garden-rat-and-walking-boletus",
+   "slug": {
+    "en": "west-garden-rat-and-walking-boletus",
+    "es": "west-garden-rat-and-walking-boletus",
+    "pt": "jardim-oeste-rat-e-walking-boletus",
+    "zh": "west-garden-rat-and-walking-boletus"
+   }
+  },
+  {
+   "name": {
+    "en": "West Garden (underground): Skeleton",
+    "es": "Jardín Oeste (subsuelo): Skeleton",
+    "pt": "Jardim Oeste (subsolo): Skeleton",
+    "zh": "西花园（地下）：骷髅"
+   },
+   "ref": "hunt:west-garden-underground-skeleton",
+   "slug": {
+    "en": "west-garden-underground-skeleton",
+    "es": "west-garden-underground-skeleton",
+    "pt": "jardim-oeste-subsolo-skeleton",
+    "zh": "west-garden-underground-skeleton"
+   }
+  },
+  {
+   "name": {
+    "en": "West Gate: Goblin",
+    "es": "Puerta Oeste: Goblin",
+    "pt": "Portão Oeste: Goblin",
+    "zh": "西门：哥布林"
+   },
+   "ref": "hunt:west-gate-goblin",
+   "slug": {
+    "en": "west-gate-goblin",
+    "es": "west-gate-goblin",
+    "pt": "portao-oeste-goblin",
+    "zh": "west-gate-goblin"
+   }
+  },
+  {
+   "name": {
+    "en": "West Gate (underground): Cave Troll",
+    "es": "Puerta Oeste (subsuelo): Cave Troll",
+    "pt": "Portão Oeste (subsolo): Cave Troll",
+    "zh": "西门（地下）：洞穴巨魔"
+   },
+   "ref": "hunt:west-gate-underground-cave-troll",
+   "slug": {
+    "en": "west-gate-underground-cave-troll",
+    "es": "west-gate-underground-cave-troll",
+    "pt": "portao-oeste-subsolo-cave-troll",
+    "zh": "west-gate-underground-cave-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "West Gate (underground): Cube Of Doom",
+    "es": "Puerta Oeste (subsuelo): Cube Of Doom",
+    "pt": "Portão Oeste (subsolo): Cube Of Doom",
+    "zh": "西门（地下）：厄运方块"
+   },
+   "ref": "hunt:west-gate-underground-cube-of-doom",
+   "slug": {
+    "en": "west-gate-underground-cube-of-doom",
+    "es": "west-gate-underground-cube-of-doom",
+    "pt": "portao-oeste-subsolo-cube-of-doom",
+    "zh": "west-gate-underground-cube-of-doom"
+   }
+  },
+  {
+   "name": {
+    "en": "West Gate (underground): Swamp Troll",
+    "es": "Puerta Oeste (subsuelo): Swamp Troll",
+    "pt": "Portão Oeste (subsolo): Swamp Troll",
+    "zh": "西门（地下）：沼泽巨魔"
+   },
+   "ref": "hunt:west-gate-underground-swamp-troll",
+   "slug": {
+    "en": "west-gate-underground-swamp-troll",
+    "es": "puerta-oeste-subsuelo-swamp-troll",
+    "pt": "portao-oeste-subsolo-swamp-troll",
+    "zh": "west-gate-underground-swamp-troll"
+   }
+  },
+  {
+   "name": {
+    "en": "Wheat Fields (underground): Skeleton and Ghoul",
+    "es": "Campos de Trigo (subsuelo): Skeleton y Ghoul",
+    "pt": "Campos de Trigo (subsolo): Skeleton e Ghoul",
+    "zh": "麦田（地下）：骷髅和食尸鬼"
+   },
+   "ref": "hunt:wheat-fields-underground-skeleton-and-ghoul",
+   "slug": {
+    "en": "wheat-fields-underground-skeleton-and-ghoul",
+    "es": "wheat-fields-underground-skeleton-and-ghoul",
+    "pt": "campos-de-trigo-subsolo-skeleton-e-ghoul",
+    "zh": "wheat-fields-underground-skeleton-and-ghoul"
+   }
+  },
+  {
+   "name": {
+    "en": "Yordin's Cemetery (underground): Devil Spider (floor -13)",
+    "es": "Cementerio de Yordin (subsuelo): Devil Spider (piso -13)",
+    "pt": "Cemitério de Yordin (subsolo): Devil Spider (andar -13)",
+    "zh": "约丁的墓地（地下）：恶魔蜘蛛（-13层）"
+   },
+   "ref": "hunt:yordin-s-cemetery-underground-devil-spider-floor-13",
+   "slug": {
+    "en": "yordin-s-cemetery-underground-devil-spider-floor-13",
+    "es": "yordin-s-cemetery-underground-devil-spider-floor-13",
+    "pt": "cemiterio-de-yordin-subsolo-devil-spider-andar-13",
+    "zh": "yordin-s-cemetery-underground-devil-spider-floor-13"
+   }
+  },
+  {
+   "name": {
+    "en": "Yordin's Cemetery (underground): Devil Spider (floor -15)",
+    "es": "Cementerio de Yordin (subsuelo): Devil Spider (piso -15)",
+    "pt": "Cemitério de Yordin (subsolo): Devil Spider (andar -15)",
+    "zh": "约丁的墓地（地下）：恶魔蜘蛛（-15层）"
+   },
+   "ref": "hunt:yordin-s-cemetery-underground-devil-spider-floor-15",
+   "slug": {
+    "en": "yordin-s-cemetery-underground-devil-spider-floor-15",
+    "es": "yordin-s-cemetery-underground-devil-spider-floor-15",
+    "pt": "cemiterio-de-yordin-subsolo-devil-spider-andar-15",
+    "zh": "yordin-s-cemetery-underground-devil-spider-floor-15"
+   }
+  },
+  {
+   "name": {
+    "en": "Yordin's Cemetery (underground): Occultist Apprentice and Occultist Acolyte",
+    "es": "Cementerio de Yordin (subsuelo): Occultist Apprentice y Occultist Acolyte",
+    "pt": "Cemitério de Yordin (subsolo): Occultist Apprentice e Occultist Acolyte",
+    "zh": "约丁的墓地（地下）：秘教学徒和秘教侍僧"
+   },
+   "ref": "hunt:yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte",
+   "slug": {
+    "en": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte",
+    "es": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte",
+    "pt": "cemiterio-de-yordin-subsolo-occultist-apprentice-e-occultist-acolyte",
+    "zh": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte"
+   }
+  },
+  {
+   "name": {
+    "en": "Yordin's Cemetery (underground): Profaner",
+    "es": "Cementerio de Yordin (subsuelo): Profaner",
+    "pt": "Cemitério de Yordin (subsolo): Profaner",
+    "zh": "约丁的墓地（地下）：亵渎者"
+   },
+   "ref": "hunt:yordin-s-cemetery-underground-profaner",
+   "slug": {
+    "en": "yordin-s-cemetery-underground-profaner",
+    "es": "yordin-s-cemetery-underground-profaner",
+    "pt": "cemiterio-de-yordin-subsolo-profaner",
+    "zh": "yordin-s-cemetery-underground-profaner"
+   }
+  },
+  {
    "appears": {
     "how": "timed"
    },

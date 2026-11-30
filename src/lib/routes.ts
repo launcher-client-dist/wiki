@@ -10,6 +10,7 @@ export const SITE_URL = "https://wiki.opengea.tech";
 /** Each entity kind's section: its URL segment per language, and whether it shows in the main navigation. */
 export const SECTIONS: Record<EntityKind, { slug: Record<Lang, string>; nav: boolean }> = {
   monster: { slug: { pt: "monstros", en: "monsters", es: "monstruos", zh: "monsters" }, nav: true },
+  hunt: { slug: { pt: "cacadas", en: "hunts", es: "cacerias", zh: "hunts" }, nav: true },
   item: { slug: { pt: "itens", en: "items", es: "objetos", zh: "items" }, nav: true },
   npc: { slug: { pt: "npcs", en: "npcs", es: "npcs", zh: "npcs" }, nav: true },
   place: { slug: { pt: "lugares", en: "places", es: "lugares", zh: "places" }, nav: true },
@@ -25,7 +26,7 @@ export const SECTIONS: Record<EntityKind, { slug: Record<Lang, string>; nav: boo
  * The kinds whose pages exist. A kind joins this list when its page type ships; from then on every link to an
  * entity of that kind becomes a real link (before that it renders as text with its icon and hover card).
  */
-export const SHIPPED_KINDS: readonly EntityKind[] = ["guide", "item", "monster", "npc", "place", "quest", "spell"];
+export const SHIPPED_KINDS: readonly EntityKind[] = ["guide", "item", "monster", "npc", "place", "quest", "spell", "hunt"];
 
 /** The kinds in the main navigation, in order. */
 export const NAV_KINDS: readonly EntityKind[] = (Object.keys(SECTIONS) as EntityKind[]).filter((k) => SECTIONS[k].nav);

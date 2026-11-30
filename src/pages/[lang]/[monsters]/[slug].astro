@@ -29,6 +29,7 @@ import { monsterMeta } from "../../../lib/monsters/view.ts";
 import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
 import InGameName from "../../../components/entity/InGameName.astro";
 import { familyName } from "../../../lib/monsters/families.ts";
+import { huntsWithMonster } from "../../../lib/hunts/data.ts";
 
 export async function getStaticPaths() {
   const { monsters } = await siteData();
@@ -44,6 +45,7 @@ const ti = t.item;
 const { registry, monsters } = await siteData();
 const m = monsters.find((x) => x.id === Astro.props.id)! as MonsterData;
 const ref = monsterRef(m.id);
+const myHunts = huntsWithMonster(ref);
 const ent = registry.require(ref);
 const dn = displayName(ent.name, "monster", lang);
 const stub = STUB_BY_REF.get(ref)!;
@@ -256,6 +258,25 @@ const spellRows = (spells: MonsterData["spells"]) => spells;
           </section>
         )}
 
+        {myHunts.length > 0 && (
+          <section class="block" aria-labelledby="h-hunts" data-section="hunts">
+            <h2 id="h-hunts" class="hcount">{t.hunt.monsterHunts}<span class="n">{myHunts.length}</span></h2>
+            <p class="muted">{t.hunt.monsterHuntsIntro}</p>
+            <ul class="rows" id="hunts">
+              {myHunts.map(({ hunt: hh, count }) => (
+                <ListRow>
+                  <EntityLink to={hh.ref} iconSize={28} />
+                  <Fragment slot="end">
+                    {hh.level && <span class="spawns"><GameIcon name="xp" scale={1} /><b class="num">{hh.level.min}–{hh.level.max}</b></span>}
+                    <span class="spawns" title={tm.spawnTip}><GameIcon name="stack" scale={1} /><b class="num">{count === 1 ? tm.spawnPoint : fill(tm.spawnPoints, { n: count })}</b></span>
+                  </Fragment>
+                </ListRow>
+              ))}
+            </ul>
+            <p class="more"><a href={`${sectionPath("hunt", lang)}?m=${m.id}`}>{t.hunt.finderLink}</a></p>
+          </section>
+        )}
+
         {versions.length > 1 && (
           <section class="block" aria-labelledby="h-versions" data-section="versions">
             <h2 id="h-versions">{tm.versionsTitle}</h2>
@@ -411,6 +432,7 @@ const spellRows = (spells: MonsterData["spells"]) => spells;
     font: 700 var(--fs-xs) / 1 var(--font-num); color: var(--text); background: var(--surface-3); }
   .rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--row-border); }
   .muted { color: var(--text-muted); }
+  .more { margin: var(--s-3) 0 0; font-weight: 700; }
   .panels { display: grid; gap: var(--s-5); }
   .num { font-family: var(--font-num); }
   .sval { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }

@@ -1,0 +1,278 @@
+---
+/**
+ * A hunt's page (src/pages/[lang]/[hunts]/[slug].astro): a hunting spot, a group of monster spawn points. The hero (its
+ * place's picture), its name, its place and region, the map link that draws its area, tags (suggested level, spawn
+ * points, underground); its monsters with their points here; how players hunt it (1-5 ranks per level band for
+ * experience, gold and danger, the solo/group mix, the classes, the days measured), or "pouco caçado"; its entrances;
+ * the finder and its place. Never a raw number for a measure, never a drop or a player.
+ */
+import PageShell from "../layout/PageShell.astro";
+import Banner from "../ui/Banner.astro";
+import InfoBox from "../ui/InfoBox.astro";
+import MapLink from "../ui/MapLink.astro";
+import EntityLink from "../entity/EntityLink.astro";
+import GameIcon from "../ui/GameIcon.astro";
+import TipTag from "../ui/TipTag.astro";
+import Callout from "../ui/Callout.astro";
+import PlaceHero from "../place/PlaceHero.astro";
+import EntranceIcon from "../place/EntranceIcon.astro";
+import RankPips from "./RankPips.astro";
+import { ui, fill } from "../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../lib/i18n.ts";
+import { absoluteUrl, homePath, sectionPath } from "../../lib/routes.ts";
+import { siteData } from "../../lib/site-registry.ts";
+import { floorWord } from "../../lib/places/data.ts";
+import { BANDS, windowText, type HuntData } from "../../lib/hunts/data.ts";
+import { allNames, displayName } from "../../lib/names.ts";
+
+interface Props {
+  id: string;
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = ui(lang);
+const th = t.hunt;
+const tp = t.place;
+const { registry, hunts, places } = await siteData();
+const h = hunts.find((x) => x.id === Astro.props.id)! as HuntData;
+const ent = registry.require(h.ref);
+const dn = displayName(ent.name, "hunt", lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(h.ref, l)!])) as Record<Lang, string>;
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const place = places.find((p) => p.ref === h.place);
+const placeName = displayName(registry.require(h.place).name, "place", lang).name;
+const regionName = displayName(registry.require(h.region).name, "place", lang).name;
+const floorLabel = (f: string) => (floorWord(f).kind === "surface" ? th.surface : fill(th.floorN, { n: f }));
+const win = windowText(lang);
+const bands = BANDS.filter((b) => h.ranks[b]?.all);
+const description = fill(th.metaHunt, { name: dn.name });
+const outs = h.entrances.filter((e) => e.dir === "out");
+const ins = h.entrances.filter((e) => e.dir === "in");
+const rank = (what: string, n: number) => `${what}: ${fill(th.rankOf, { n: num(n) })}`;
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  name: dn.name,
+  alternateName: allNames(ent.name).filter((x) => x !== dn.name),
+  description,
+  url: absoluteUrl(alternates[lang]),
+  inLanguage: HREFLANG[lang],
+  ...(place?.render ? { image: absoluteUrl(place.render.src) } : {}),
+}];
+---
+<PageShell lang={lang} title={dn.name} description={description} alternates={alternates} current="hunt"
+  searchable={{ kind: "hunt" }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: th.listTitle, href: sectionPath("hunt", lang) }, { label: dn.name }]}>
+  <div class="container" id="hunt-page">
+    <div class="layout">
+      <div class="hero-area">
+        <PlaceHero render={place?.render} alt={placeName} underground={h.underground} />
+        <Banner compact>
+          <p class="kicker" data-pagefind-ignore>{th.kicker}</p>
+          <h1 lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</h1>
+          <p class="where" data-section="where" data-flow>
+            <span class="wicon"><GameIcon name="src-map" fit={22} /></span>
+            <span>{th.infoPlace}: <EntityLink to={h.place} icon={false} /></span>
+            {h.region !== h.place && <span>{th.infoRegion}: <EntityLink to={h.region} icon={false} /></span>}
+            <MapLink variant="inline" href={h.link} hunt={h.id} label={th.mapLabel} />
+          </p>
+          <div class="tags" slot="foot" data-pagefind-ignore>
+            {h.level && <TipTag icon="xp" tip={th.infoLevelTip}>{fill(tp.levelTag, h.level)}</TipTag>}
+            <TipTag icon="src-drop" tip={th.monstersIntro}>{h.monsters.length === 1 ? tp.monster1 : fill(tp.monstersN, { n: num(h.monsters.length) })}</TipTag>
+            {h.underground && <TipTag icon="jump-floors" tip={tp.floorUnder}>{tp.underground}</TipTag>}
+            {!h.measured && win && <TipTag icon="time" tip={fill(th.thinText, win)}>{th.unmeasured}</TipTag>}
+          </div>
+        </Banner>
+      </div>
+
+      <div class="main">
+        <section class="block" aria-labelledby="h-monsters" data-section="monsters">
+          <h2 id="h-monsters">{th.monstersTitle}</h2>
+          <p class="muted">{th.monstersIntro}</p>
+          <ul class="rows">
+            {h.monsters.map((m) => (
+              <li class="row" data-flow>
+                <span class="rname"><EntityLink to={m.ref} iconSize={40} /></span>
+                <span class="rfacts"><span class="fact"><GameIcon name="src-map" fit={20} />{m.count === 1 ? th.point1 : fill(th.pointsN, { n: num(m.count) })}</span></span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section class="block" aria-labelledby="h-measured" data-section="measured">
+          <h2 id="h-measured">{th.measuredTitle}</h2>
+          {h.measured ? (
+            <>
+              <p class="muted">{th.measuredIntro}{win && <> <span class="when">{fill(th.measuredWhen, win)}</span></>}</p>
+              <div class="frame">
+                <table class="ranks">
+                  <thead><tr>
+                    <th scope="col">{th.filterBand}</th>
+                    <th scope="col"><span class="th" title={th.xpTip}><GameIcon name="xp" fit={18} />{th.colXp}</span></th>
+                    <th scope="col"><span class="th" title={th.goldTip}><GameIcon name="gold" fit={18} />{th.colGold}</span></th>
+                    <th scope="col"><span class="th" title={th.dangerTip}><GameIcon name="stat-health" fit={18} />{th.colDanger}</span></th>
+                  </tr></thead>
+                  <tbody>
+                    {bands.map((b) => {
+                      const [xp, gold, danger] = h.ranks[b]!.all!;
+                      return (
+                        <tr data-band={b}>
+                          <th scope="row">{fill(th.bandLabel, { band: b })}</th>
+                          <td data-label={th.colXp}><RankPips icon="xp" n={xp} label={rank(th.colXp, xp)} /></td>
+                          <td data-label={th.colGold}><RankPips icon="gold" n={gold} label={rank(th.colGold, gold)} /></td>
+                          <td data-label={th.colDanger}><RankPips icon="stat-health" n={danger} tone="danger" label={rank(th.colDanger, danger)} /></td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+              <p class="note">{th.bandsNote}</p>
+              {(h.mix || h.classes) && (
+                <ul class="facts2">
+                  {h.mix && (
+                    <li><span class="sicon"><GameIcon name="class" fit={26} /></span><span class="flabel">{th.mixTitle}</span>
+                      <span class="mix" role="img" aria-label={th.mixKey[String(h.mix) as "1"]}>
+                        <span class="mixbar" aria-hidden="true">{[1, 2, 3, 4, 5].map((i) => <i class:list={{ on: i === h.mix }}></i>)}</span>
+                        <b>{th.mixKey[String(h.mix) as "1"]}</b>
+                      </span>
+                    </li>
+                  )}
+                  {h.classes && (
+                    <li><span class="sicon"><GameIcon name="class-knight" fit={26} /></span><span class="flabel">{th.classesTitle}</span>
+                      <span class="cls">{h.classes.map((c) => <span class="kb"><GameIcon name={`class-${c}`} fit={18} />{th.classes[c]}</span>)}</span>
+                    </li>
+                  )}
+                </ul>
+              )}
+            </>
+          ) : (
+            <Callout type="info" title={th.thinTitle}>{win ? fill(th.thinText, win) : th.thinTitle}</Callout>
+          )}
+        </section>
+
+        {h.entrances.length > 0 && (
+          <section class="block" aria-labelledby="h-ways" data-section="entrances">
+            <h2 id="h-ways">{th.entrancesTitle}</h2>
+            <p class="muted">{th.entrancesIntro}</p>
+            {[outs, ins].filter((list) => list.length > 0).map((list) => (
+              <ul class="rows">
+                {list.map((e) => (
+                  <li class="row" data-flow>
+                    <span class="rname"><span class="eicon"><EntranceIcon kind={e.kind} /></span><span>{(e.dir === "out" ? tp.entranceOut : tp.entranceIn)[e.kind]} {e.other ? <EntityLink to={e.other} icon={false} /> : <span class="muted">{tp.openWorld}</span>}</span></span>
+                    <span class="rfacts">
+                      {e.n > 1 && <span class="fact"><b class="num">×{num(e.n)}</b></span>}
+                      {e.oneWay && <TipTag size="small" icon="leap" iconScale={1} tip={tp.oneWayTip}>{tp.oneWay}</TipTag>}
+                      {e.gated && <TipTag size="small" icon="src-quest" iconScale={1} tip={tp.gatedTip}>{tp.gated}</TipTag>}
+                      <MapLink variant="inline" href={e.link} hunt={h.id} label={t.item.mapLink} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            ))}
+          </section>
+        )}
+
+        <p class="finder" data-pagefind-ignore><a href={sectionPath("hunt", lang)}><GameIcon name="src-map" fit={20} />{th.finderLink}</a></p>
+      </div>
+
+      <aside class="side">
+        <InfoBox title={th.kicker}>
+          <ul class="facts">
+            {h.level && <li><span class="sicon"><GameIcon name="xp" fit={28} /></span><span>{th.infoLevel}</span><b class="num">{h.level.min}–{h.level.max}</b></li>}
+            <li class="top"><span class="sicon"><GameIcon name="jump-floors" fit={28} /></span><span>{th.infoFloors}</span><b class="hrs">{h.floors.map((f) => <span>{floorLabel(f)}</span>)}</b></li>
+            <li><span class="sicon"><GameIcon name="src-map" fit={28} /></span><span>{th.infoPlace}</span><b><a href={registry.url(h.place, lang) ?? undefined}>{placeName}</a></b></li>
+            {h.region !== h.place && <li><span class="sicon"><GameIcon name="house" fit={28} /></span><span>{th.infoRegion}</span><b>{regionName}</b></li>}
+            <li><span class="sicon"><GameIcon name="src-drop" fit={28} /></span><span>{th.infoSpawns}</span><b class="num">{num(h.spawns)}</b></li>
+          </ul>
+        </InfoBox>
+      </aside>
+    </div>
+  </div>
+</PageShell>
+<style>
+  .hero-area { grid-area: hero; min-width: 0; display: grid; gap: var(--s-4); }
+  .kicker { margin: 0; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
+  .where { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 6px 0 0; color: var(--banner-text); }
+  .wicon { display: inline-grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 8px; background: var(--well); }
+  .tags { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+  @container foot (max-width: 679px) {
+    .tags { display: inline-grid; grid-template-columns: minmax(0, max-content); }
+    .tags :global(.tiptag) { display: block; }
+    .tags :global(.tt) { width: 100%; }
+  }
+  .tags :global(.tag) { background: var(--banner-chip-bg); color: var(--banner-text); white-space: normal; }
+
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); grid-template-areas: "hero" "side" "main"; }
+  .main { grid-area: main; min-width: 0; container: main / inline-size; }
+  .side { grid-area: side; min-width: 0; }
+  @media (min-width: 1000px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 330px; grid-template-areas: "hero side" "main side"; align-items: start; column-gap: var(--s-6); row-gap: var(--s-7); }
+  }
+  @media (min-width: 1000px) and (max-width: 1199px) { .layout { grid-template-areas: "hero hero" "main side"; } }
+  .block + .block { margin-top: var(--s-7); }
+  .block > h2 { margin-bottom: var(--s-4); }
+  .block > .muted { margin: calc(-1 * var(--s-2)) 0 var(--s-4); }
+  .muted { color: var(--text-muted); }
+  .when { white-space: nowrap; color: var(--text-faint); }
+  .num { font-family: var(--font-num); }
+
+  .rows { list-style: none; margin: 0; padding: 0; display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .rows + .rows { margin-top: var(--s-4); }
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 10px 16px; }
+  .row + .row { border-top: 1px solid var(--row-border); }
+  .rname { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+  .rfacts { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; color: var(--text-muted); }
+  .fact { display: inline-flex; align-items: center; gap: 6px; }
+  .fact b { color: var(--heading); }
+  .eicon { display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--well); }
+
+  .frame { border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); overflow: hidden; }
+  .ranks { width: 100%; border-collapse: collapse; }
+  .ranks th, .ranks td { padding: 10px 16px; text-align: left; }
+  .ranks thead th { font-size: var(--fs-sm); color: var(--text-muted); font-weight: 700; border-bottom: 1px solid var(--row-border); }
+  .ranks tbody tr + tr > * { border-top: 1px solid var(--row-border); }
+  .ranks tbody th { color: var(--heading); font-weight: 700; white-space: nowrap; }
+  .th { display: inline-flex; align-items: center; gap: 6px; }
+  .note { margin: var(--s-3) 0 0; font-size: var(--fs-sm); color: var(--text-faint); }
+  /* a phone: each band a card, the three ranks under its title */
+  @container main (max-width: 559px) {
+    .ranks thead { display: none; }
+    .ranks tr { display: grid; grid-template-columns: minmax(0, 1fr); padding: 6px 0; }
+    .ranks tbody tr + tr > * { border-top: 0; }
+    .ranks tbody tr + tr { border-top: 1px solid var(--row-border); }
+    .ranks th, .ranks td { padding: 6px 16px; }
+    .ranks td { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .ranks td::before { content: attr(data-label); color: var(--text-muted); font-size: var(--fs-sm); }
+  }
+
+  .facts2 { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; gap: 0; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .facts2 li { display: grid; grid-template-columns: 40px minmax(0, max-content) minmax(0, 1fr); align-items: center; gap: 8px 14px; padding: 10px 16px; }
+  .facts2 li + li { border-top: 1px solid var(--row-border); }
+  .facts2 .sicon { width: 40px; height: 40px; }
+  .flabel { color: var(--text-muted); font-size: var(--fs-sm); }
+  .mix { display: inline-flex; align-items: center; gap: 10px; justify-self: end; flex-wrap: wrap; justify-content: flex-end; }
+  .mix b { color: var(--heading); }
+  .mixbar { display: inline-flex; gap: 3px; }
+  .mixbar i { width: 14px; height: 8px; border-radius: 2px; background: color-mix(in srgb, var(--text-faint) 30%, transparent); }
+  .mixbar i.on { background: var(--accent); }
+  .cls { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+  .kb { display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 9px 0 4px; border-radius: 999px; font-size: var(--fs-sm); font-weight: 700;
+    color: var(--text); background: var(--surface-2); border: 1px solid var(--row-border); white-space: nowrap; }
+  @container main (max-width: 559px) {
+    .facts2 li { grid-template-columns: 40px minmax(0, 1fr); }
+    .mix, .cls { grid-column: 1 / -1; justify-self: start; justify-content: flex-start; }
+  }
+  .finder { margin: var(--s-7) 0 0; }
+  .finder a { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+
+  .facts { list-style: none; margin: 0; padding: 4px 0; display: grid; }
+  .facts li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; column-gap: 14px; align-items: center; padding: 10px 18px; }
+  .facts li + li { border-top: 1px solid var(--row-border); }
+  .sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .facts span:not(.sicon) { color: var(--text-muted); font-size: var(--fs-sm); }
+  .facts b { color: var(--heading); font-size: 1.0625rem; text-align: right; }
+  .facts .hrs { display: grid; justify-items: end; gap: 2px; white-space: nowrap; }
+  .facts li.top { align-items: start; }
+  .facts li.top > span:not(.sicon), .facts li.top > b { padding-top: 12px; }
+</style>

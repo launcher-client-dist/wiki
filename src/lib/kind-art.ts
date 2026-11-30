@@ -73,6 +73,23 @@ export const KIND_ART: Record<EntityKind, PixelArt> = {
     ],
     palette: { k: K, r: "#ff5a4e", w: "#ffffff", g: "#5cb733" },
   },
+  hunt: {
+    rows: [
+      "....kkkk....",
+      "..kkrrrrkk..",
+      ".krrwwwwrrk.",
+      ".krwkkkkwrk.",
+      "krwkrrrrkwrk",
+      "krwkrwwrkwrk",
+      "krwkrwwrkwrk",
+      "krwkrrrrkwrk",
+      ".krwkkkkwrk.",
+      ".krrwwwwrrk.",
+      "..kkrrrrkk..",
+      "....kkkk....",
+    ],
+    palette: { k: K, r: "#d4553a", w: "#f3e6c8" },
+  },
   quest: {
     rows: [
       ".kkkkkkkkkk.",

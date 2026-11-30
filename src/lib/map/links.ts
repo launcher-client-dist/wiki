@@ -6,6 +6,7 @@
  *   f  the floor ("s" the surface, else the slice: 10 ... -16)   x, z  the game's cell (as /pos prints it)
  *   e  an entity ref (monster:..., npc:..., item:...): its spots light up, on every floor
  *   h  a house's id (the House pages): its tiles are drawn on each floor it has (src/data/map/houses.json)
+ *   u  a hunt's id (the Hunt pages): its spawn cells are drawn on each floor it has (src/data/map/hunts.json)
  * Every part is optional; a bad one is ignored (the map still opens). The page's canonical URL is the bare address, so
  * search engines see one map page per language. Later Place pages link to it the same way.
  *
@@ -38,7 +39,7 @@ export function spotOf(link: string): Spot {
 }
 
 /** The map's deep link: a spot, an entity, both, or neither (the map's home); a house's tiles drawn (`house`). */
-export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null, house?: string | null): string {
+export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null, house?: string | null, hunt?: string | null): string {
   const q = new URLSearchParams();
   if (spot) {
     q.set("f", spot.f);
@@ -47,12 +48,13 @@ export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null, 
   }
   if (entity) q.set("e", entity);
   if (house) q.set("h", house);
+  if (hunt) q.set("u", hunt);
   const s = q.toString().replace(/%3A/gi, ":");
   return `${mapPath(lang)}${s ? `?${s}` : ""}`;
 }
 
 /** A deep link's parts, read leniently: anything malformed is dropped. */
-export function readDeepLink(search: string, floors: readonly string[]): { spot: Spot | null; floor: string | null; entity: string | null; house: string | null } {
+export function readDeepLink(search: string, floors: readonly string[]): { spot: Spot | null; floor: string | null; entity: string | null; house: string | null; hunt: string | null } {
   const q = new URLSearchParams(search);
   const f = q.get("f");
   const floor = f && floors.includes(f) ? f : null;
@@ -62,5 +64,7 @@ export function readDeepLink(search: string, floors: readonly string[]): { spot:
   const entity = e && /^(monster|npc|item|place|quest|spell):[a-z0-9-]+$/.test(e) ? e : null;
   const h = q.get("h");
   const house = h && /^[a-z0-9-]+$/.test(h) ? h : null;
-  return { spot: ok ? { x: Math.round(x), z: Math.round(z), f: floor ?? "s" } : null, floor, entity, house };
+  const u = q.get("u");
+  const hunt = u && /^[a-z0-9-]+$/.test(u) ? u : null;
+  return { spot: ok ? { x: Math.round(x), z: Math.round(z), f: floor ?? "s" } : null, floor, entity, house, hunt };
 }

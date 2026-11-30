@@ -1,4 +1,1912 @@
 {
+ "hunt:abandoned-mine-north-amphitere-and-young-amphitere": {
+  "en": "abandoned-mine-north-amphitere-and-young-amphitere",
+  "es": "mina-abandonada-norte-amphitere-y-young-amphitere",
+  "pt": "mina-abandonada-norte-amphitere-e-young-amphitere",
+  "zh": "abandoned-mine-north-amphitere-and-young-amphitere"
+ },
+ "hunt:abandoned-mine-north-skeleton": {
+  "en": "abandoned-mine-north-skeleton",
+  "es": "abandoned-mine-north-skeleton",
+  "pt": "mina-abandonada-norte-skeleton",
+  "zh": "abandoned-mine-north-skeleton"
+ },
+ "hunt:abandoned-mine-north-young-amphitere": {
+  "en": "abandoned-mine-north-young-amphitere",
+  "es": "mina-abandonada-norte-young-amphitere",
+  "pt": "mina-abandonada-norte-young-amphitere",
+  "zh": "abandoned-mine-north-young-amphitere"
+ },
+ "hunt:abandoned-mine-south-cave-troll": {
+  "en": "abandoned-mine-south-cave-troll",
+  "es": "abandoned-mine-south-cave-troll",
+  "pt": "mina-abandonada-sul-cave-troll",
+  "zh": "abandoned-mine-south-cave-troll"
+ },
+ "hunt:abandoned-mine-south-digger-floor-16": {
+  "en": "abandoned-mine-south-digger-floor-16",
+  "es": "abandoned-mine-south-digger-floor-16",
+  "pt": "mina-abandonada-sul-digger-andar-16",
+  "zh": "abandoned-mine-south-digger-floor-16"
+ },
+ "hunt:abandoned-mine-south-digger-floor-8": {
+  "en": "abandoned-mine-south-digger-floor-8",
+  "es": "abandoned-mine-south-digger-floor-8",
+  "pt": "mina-abandonada-sul-digger-andar-8",
+  "zh": "abandoned-mine-south-digger-floor-8"
+ },
+ "hunt:abandoned-mine-south-plea": {
+  "en": "abandoned-mine-south-plea",
+  "es": "abandoned-mine-south-plea",
+  "pt": "mina-abandonada-sul-plea",
+  "zh": "abandoned-mine-south-plea"
+ },
+ "hunt:abandoned-mine-south-plea-and-digger": {
+  "en": "abandoned-mine-south-plea-and-digger",
+  "es": "abandoned-mine-south-plea-and-digger",
+  "pt": "mina-abandonada-sul-plea-e-digger",
+  "zh": "abandoned-mine-south-plea-and-digger"
+ },
+ "hunt:abandoned-village-pestilence-spawn-and-skeleton": {
+  "en": "abandoned-village-pestilence-spawn-and-skeleton",
+  "es": "abandoned-village-pestilence-spawn-and-skeleton",
+  "pt": "vila-abandonada-pestilence-spawn-e-skeleton",
+  "zh": "abandoned-village-pestilence-spawn-and-skeleton"
+ },
+ "hunt:ancient-tombs-bandit-and-occultist-apprentice": {
+  "en": "ancient-tombs-bandit-and-occultist-apprentice",
+  "es": "ancient-tombs-bandit-and-occultist-apprentice",
+  "pt": "tumbas-antigas-bandit-e-occultist-apprentice",
+  "zh": "ancient-tombs-bandit-and-occultist-apprentice"
+ },
+ "hunt:ancient-tombs-conquest-priestess": {
+  "en": "ancient-tombs-conquest-priestess",
+  "es": "ancient-tombs-conquest-priestess",
+  "pt": "tumbas-antigas-conquest-priestess",
+  "zh": "ancient-tombs-conquest-priestess"
+ },
+ "hunt:ancient-tombs-pestilence-stinger": {
+  "en": "ancient-tombs-pestilence-stinger",
+  "es": "ancient-tombs-pestilence-stinger",
+  "pt": "tumbas-antigas-pestilence-stinger",
+  "zh": "ancient-tombs-pestilence-stinger"
+ },
+ "hunt:ancient-tombs-skeleton-and-thug": {
+  "en": "ancient-tombs-skeleton-and-thug",
+  "es": "ancient-tombs-skeleton-and-thug",
+  "pt": "tumbas-antigas-skeleton-e-thug",
+  "zh": "ancient-tombs-skeleton-and-thug"
+ },
+ "hunt:ancient-tombs-tundra-rat": {
+  "en": "ancient-tombs-tundra-rat",
+  "es": "ancient-tombs-tundra-rat",
+  "pt": "tumbas-antigas-tundra-rat",
+  "zh": "ancient-tombs-tundra-rat"
+ },
+ "hunt:ancient-tree-bear": {
+  "en": "ancient-tree-bear",
+  "es": "ancient-tree-bear",
+  "pt": "arvore-antiga-bear",
+  "zh": "ancient-tree-bear"
+ },
+ "hunt:ancient-tree-bear-and-cave-troll": {
+  "en": "ancient-tree-bear-and-cave-troll",
+  "es": "ancient-tree-bear-and-cave-troll",
+  "pt": "arvore-antiga-bear-e-cave-troll",
+  "zh": "ancient-tree-bear-and-cave-troll"
+ },
+ "hunt:ancient-tree-imp": {
+  "en": "ancient-tree-imp",
+  "es": "ancient-tree-imp",
+  "pt": "arvore-antiga-imp",
+  "zh": "ancient-tree-imp"
+ },
+ "hunt:bandit-port-bandit-and-occultist-apprentice": {
+  "en": "bandit-port-bandit-and-occultist-apprentice",
+  "es": "bandit-port-bandit-and-occultist-apprentice",
+  "pt": "porto-dos-bandidos-bandit-e-occultist-apprentice",
+  "zh": "bandit-port-bandit-and-occultist-apprentice"
+ },
+ "hunt:bandit-port-bandit-and-plea": {
+  "en": "bandit-port-bandit-and-plea",
+  "es": "bandit-port-bandit-and-plea",
+  "pt": "porto-dos-bandidos-bandit-e-plea",
+  "zh": "bandit-port-bandit-and-plea"
+ },
+ "hunt:bandit-port-giant-rat-and-cave-troll": {
+  "en": "bandit-port-giant-rat-and-cave-troll",
+  "es": "bandit-port-giant-rat-and-cave-troll",
+  "pt": "porto-dos-bandidos-giant-rat-e-cave-troll",
+  "zh": "bandit-port-giant-rat-and-cave-troll"
+ },
+ "hunt:bandit-port-huntsman-and-bandit": {
+  "en": "bandit-port-huntsman-and-bandit",
+  "es": "bandit-port-huntsman-and-bandit",
+  "pt": "porto-dos-bandidos-huntsman-e-bandit",
+  "zh": "bandit-port-huntsman-and-bandit"
+ },
+ "hunt:bandit-port-minotaur": {
+  "en": "bandit-port-minotaur",
+  "es": "bandit-port-minotaur",
+  "pt": "porto-dos-bandidos-minotaur",
+  "zh": "bandit-port-minotaur"
+ },
+ "hunt:bandit-port-minotaur-and-cave-troll": {
+  "en": "bandit-port-minotaur-and-cave-troll",
+  "es": "bandit-port-minotaur-and-cave-troll",
+  "pt": "porto-dos-bandidos-minotaur-e-cave-troll",
+  "zh": "bandit-port-minotaur-and-cave-troll"
+ },
+ "hunt:bandit-port-plea": {
+  "en": "bandit-port-plea",
+  "es": "bandit-port-plea",
+  "pt": "porto-dos-bandidos-plea",
+  "zh": "bandit-port-plea"
+ },
+ "hunt:bandit-port-thug-and-bandit": {
+  "en": "bandit-port-thug-and-bandit",
+  "es": "bandit-port-thug-and-bandit",
+  "pt": "porto-dos-bandidos-thug-e-bandit",
+  "zh": "bandit-port-thug-and-bandit"
+ },
+ "hunt:bandit-port-underground-huntsman": {
+  "en": "bandit-port-underground-huntsman",
+  "es": "bandit-port-underground-huntsman",
+  "pt": "porto-dos-bandidos-subsolo-huntsman",
+  "zh": "bandit-port-underground-huntsman"
+ },
+ "hunt:bandit-port-underground-thug-and-bandit": {
+  "en": "bandit-port-underground-thug-and-bandit",
+  "es": "bandit-port-underground-thug-and-bandit",
+  "pt": "porto-dos-bandidos-subsolo-thug-e-bandit",
+  "zh": "bandit-port-underground-thug-and-bandit"
+ },
+ "hunt:basile-inn-bandit": {
+  "en": "basile-inn-bandit",
+  "es": "basile-inn-bandit",
+  "pt": "estalagem-de-basile-bandit",
+  "zh": "basile-inn-bandit"
+ },
+ "hunt:basile-inn-huntsman-and-bandit": {
+  "en": "basile-inn-huntsman-and-bandit",
+  "es": "basile-inn-huntsman-and-bandit",
+  "pt": "estalagem-de-basile-huntsman-e-bandit",
+  "zh": "basile-inn-huntsman-and-bandit"
+ },
+ "hunt:basile-inn-underground-ancient-snake-and-viscid-goblin": {
+  "en": "basile-inn-underground-ancient-snake-and-viscid-goblin",
+  "es": "basile-inn-underground-ancient-snake-and-viscid-goblin",
+  "pt": "estalagem-de-basile-subsolo-ancient-snake-e-viscid-goblin",
+  "zh": "basile-inn-underground-ancient-snake-and-viscid-goblin"
+ },
+ "hunt:basile-inn-underground-cube-of-doom-and-viscid-goblin": {
+  "en": "basile-inn-underground-cube-of-doom-and-viscid-goblin",
+  "es": "basile-inn-underground-cube-of-doom-and-viscid-goblin",
+  "pt": "estalagem-de-basile-subsolo-cube-of-doom-e-viscid-goblin",
+  "zh": "basile-inn-underground-cube-of-doom-and-viscid-goblin"
+ },
+ "hunt:basile-inn-underground-giant-rat-and-skeleton": {
+  "en": "basile-inn-underground-giant-rat-and-skeleton",
+  "es": "basile-inn-underground-giant-rat-and-skeleton",
+  "pt": "estalagem-de-basile-subsolo-giant-rat-e-skeleton",
+  "zh": "basile-inn-underground-giant-rat-and-skeleton"
+ },
+ "hunt:basile-inn-underground-goblin-and-skeleton": {
+  "en": "basile-inn-underground-goblin-and-skeleton",
+  "es": "basile-inn-underground-goblin-and-skeleton",
+  "pt": "estalagem-de-basile-subsolo-goblin-e-skeleton",
+  "zh": "basile-inn-underground-goblin-and-skeleton"
+ },
+ "hunt:basile-inn-underground-viscid-goblin-and-cube-of-doom": {
+  "en": "basile-inn-underground-viscid-goblin-and-cube-of-doom",
+  "es": "basile-inn-underground-viscid-goblin-and-cube-of-doom",
+  "pt": "estalagem-de-basile-subsolo-viscid-goblin-e-cube-of-doom",
+  "zh": "basile-inn-underground-viscid-goblin-and-cube-of-doom"
+ },
+ "hunt:basile-inn-underground-viscid-goblin-and-giant-rat": {
+  "en": "basile-inn-underground-viscid-goblin-and-giant-rat",
+  "es": "basile-inn-underground-viscid-goblin-and-giant-rat",
+  "pt": "estalagem-de-basile-subsolo-viscid-goblin-e-giant-rat",
+  "zh": "basile-inn-underground-viscid-goblin-and-giant-rat"
+ },
+ "hunt:basile-s-market-cube-of-doom-and-rat": {
+  "en": "basile-s-market-cube-of-doom-and-rat",
+  "es": "basile-s-market-cube-of-doom-and-rat",
+  "pt": "mercado-de-basile-cube-of-doom-e-rat",
+  "zh": "basile-s-market-cube-of-doom-and-rat"
+ },
+ "hunt:basile-s-temple-rat": {
+  "en": "basile-s-temple-rat",
+  "es": "basile-s-temple-rat",
+  "pt": "templo-de-basile-rat",
+  "zh": "basile-s-temple-rat"
+ },
+ "hunt:basile-s-temple-underground-amphitere": {
+  "en": "basile-s-temple-underground-amphitere",
+  "es": "templo-de-basile-subsuelo-amphitere",
+  "pt": "templo-de-basile-subsolo-amphitere",
+  "zh": "basile-s-temple-underground-amphitere"
+ },
+ "hunt:basile-s-temple-underground-deadly-webcap": {
+  "en": "basile-s-temple-underground-deadly-webcap",
+  "es": "templo-de-basile-subsuelo-deadly-webcap",
+  "pt": "templo-de-basile-subsolo-deadly-webcap",
+  "zh": "basile-s-temple-underground-deadly-webcap"
+ },
+ "hunt:basile-s-temple-underground-digger": {
+  "en": "basile-s-temple-underground-digger",
+  "es": "basile-s-temple-underground-digger",
+  "pt": "templo-de-basile-subsolo-digger",
+  "zh": "basile-s-temple-underground-digger"
+ },
+ "hunt:basile-s-temple-underground-eye-of-pestilence": {
+  "en": "basile-s-temple-underground-eye-of-pestilence",
+  "es": "templo-de-basile-subsuelo-eye-of-pestilence",
+  "pt": "templo-de-basile-subsolo-eye-of-pestilence",
+  "zh": "basile-s-temple-underground-eye-of-pestilence"
+ },
+ "hunt:basile-s-temple-underground-necromancer": {
+  "en": "basile-s-temple-underground-necromancer",
+  "es": "basile-s-temple-underground-necromancer",
+  "pt": "templo-de-basile-subsolo-necromancer",
+  "zh": "basile-s-temple-underground-necromancer"
+ },
+ "hunt:basile-s-temple-underground-occultist-scholar-and-occultist-enforcer": {
+  "en": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer",
+  "es": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer",
+  "pt": "templo-de-basile-subsolo-occultist-scholar-e-occultist-enforcer",
+  "zh": "basile-s-temple-underground-occultist-scholar-and-occultist-enforcer"
+ },
+ "hunt:basile-s-temple-underground-orc-general-and-banshee": {
+  "en": "basile-s-temple-underground-orc-general-and-banshee",
+  "es": "templo-de-basile-subsuelo-orc-general-y-banshee",
+  "pt": "templo-de-basile-subsolo-orc-general-e-banshee",
+  "zh": "basile-s-temple-underground-orc-general-and-banshee"
+ },
+ "hunt:basile-s-temple-underground-swamp-troll": {
+  "en": "basile-s-temple-underground-swamp-troll",
+  "es": "templo-de-basile-subsuelo-swamp-troll",
+  "pt": "templo-de-basile-subsolo-swamp-troll",
+  "zh": "basile-s-temple-underground-swamp-troll"
+ },
+ "hunt:basile-s-temple-underground-terror-spider": {
+  "en": "basile-s-temple-underground-terror-spider",
+  "es": "templo-de-basile-subsuelo-terror-spider",
+  "pt": "templo-de-basile-subsolo-terror-spider",
+  "zh": "basile-s-temple-underground-terror-spider"
+ },
+ "hunt:basile-s-temple-underground-titan": {
+  "en": "basile-s-temple-underground-titan",
+  "es": "templo-de-basile-subsuelo-titan",
+  "pt": "templo-de-basile-subsolo-titan",
+  "zh": "basile-s-temple-underground-titan"
+ },
+ "hunt:basile-west-tower-rat": {
+  "en": "basile-west-tower-rat",
+  "es": "basile-west-tower-rat",
+  "pt": "torre-oeste-de-basile-rat",
+  "zh": "basile-west-tower-rat"
+ },
+ "hunt:blue-mage-home-faun-and-cube-of-doom": {
+  "en": "blue-mage-home-faun-and-cube-of-doom",
+  "es": "blue-mage-home-faun-and-cube-of-doom",
+  "pt": "casa-do-mago-azul-faun-e-cube-of-doom",
+  "zh": "blue-mage-home-faun-and-cube-of-doom"
+ },
+ "hunt:blue-tunnel-entrance-mireling-noble-and-mireling-floor-14": {
+  "en": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14",
+  "es": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14",
+  "pt": "entrada-do-tunel-azul-mireling-noble-e-mireling-andar-14",
+  "zh": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-14"
+ },
+ "hunt:blue-tunnel-entrance-mireling-noble-and-mireling-floor-15": {
+  "en": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15",
+  "es": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15",
+  "pt": "entrada-do-tunel-azul-mireling-noble-e-mireling-andar-15",
+  "zh": "blue-tunnel-entrance-mireling-noble-and-mireling-floor-15"
+ },
+ "hunt:blue-tunnel-entrance-pestilence-stinger": {
+  "en": "blue-tunnel-entrance-pestilence-stinger",
+  "es": "blue-tunnel-entrance-pestilence-stinger",
+  "pt": "entrada-do-tunel-azul-pestilence-stinger",
+  "zh": "blue-tunnel-entrance-pestilence-stinger"
+ },
+ "hunt:blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom": {
+  "en": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom",
+  "es": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom",
+  "pt": "entrada-do-tunel-azul-pestilence-stinger-e-cube-of-doom",
+  "zh": "blue-tunnel-entrance-pestilence-stinger-and-cube-of-doom"
+ },
+ "hunt:blue-tunnel-entrance-skeleton": {
+  "en": "blue-tunnel-entrance-skeleton",
+  "es": "blue-tunnel-entrance-skeleton",
+  "pt": "entrada-do-tunel-azul-skeleton",
+  "zh": "blue-tunnel-entrance-skeleton"
+ },
+ "hunt:blue-tunnel-exit-occultist-acolyte-and-rat": {
+  "en": "blue-tunnel-exit-occultist-acolyte-and-rat",
+  "es": "blue-tunnel-exit-occultist-acolyte-and-rat",
+  "pt": "saida-do-tunel-azul-occultist-acolyte-e-rat",
+  "zh": "blue-tunnel-exit-occultist-acolyte-and-rat"
+ },
+ "hunt:blue-tunnel-exit-swamp-troll": {
+  "en": "blue-tunnel-exit-swamp-troll",
+  "es": "blue-tunnel-exit-swamp-troll",
+  "pt": "saida-do-tunel-azul-swamp-troll",
+  "zh": "blue-tunnel-exit-swamp-troll"
+ },
+ "hunt:bone-palace-bone-eater": {
+  "en": "bone-palace-bone-eater",
+  "es": "palacio-de-huesos-bone-eater",
+  "pt": "palacio-de-ossos-bone-eater",
+  "zh": "bone-palace-bone-eater"
+ },
+ "hunt:bone-palace-conquest-crow": {
+  "en": "bone-palace-conquest-crow",
+  "es": "bone-palace-conquest-crow",
+  "pt": "palacio-de-ossos-conquest-crow",
+  "zh": "bone-palace-conquest-crow"
+ },
+ "hunt:bone-palace-conquest-crow-2": {
+  "en": "bone-palace-conquest-crow-2",
+  "es": "bone-palace-conquest-crow-2",
+  "pt": "palacio-de-ossos-conquest-crow-2",
+  "zh": "bone-palace-conquest-crow-2"
+ },
+ "hunt:bone-palace-tomb-diviner": {
+  "en": "bone-palace-tomb-diviner",
+  "es": "bone-palace-tomb-diviner",
+  "pt": "palacio-de-ossos-tomb-diviner",
+  "zh": "bone-palace-tomb-diviner"
+ },
+ "hunt:bone-palace-tomb-diviner-floor-6": {
+  "en": "bone-palace-tomb-diviner-floor-6",
+  "es": "palacio-de-huesos-tomb-diviner-piso-6",
+  "pt": "palacio-de-ossos-tomb-diviner-andar-6",
+  "zh": "bone-palace-tomb-diviner-floor-6"
+ },
+ "hunt:bone-palace-underground-minotaur-and-tomb-diviner": {
+  "en": "bone-palace-underground-minotaur-and-tomb-diviner",
+  "es": "bone-palace-underground-minotaur-and-tomb-diviner",
+  "pt": "palacio-de-ossos-subsolo-minotaur-e-tomb-diviner",
+  "zh": "bone-palace-underground-minotaur-and-tomb-diviner"
+ },
+ "hunt:bone-palace-underground-tomb-diviner-and-tomb-worker": {
+  "en": "bone-palace-underground-tomb-diviner-and-tomb-worker",
+  "es": "bone-palace-underground-tomb-diviner-and-tomb-worker",
+  "pt": "palacio-de-ossos-subsolo-tomb-diviner-e-tomb-worker",
+  "zh": "bone-palace-underground-tomb-diviner-and-tomb-worker"
+ },
+ "hunt:bone-palace-underground-tomb-worker": {
+  "en": "bone-palace-underground-tomb-worker",
+  "es": "bone-palace-underground-tomb-worker",
+  "pt": "palacio-de-ossos-subsolo-tomb-worker",
+  "zh": "bone-palace-underground-tomb-worker"
+ },
+ "hunt:bone-palace-underground-tomb-worker-2": {
+  "en": "bone-palace-underground-tomb-worker-2",
+  "es": "bone-palace-underground-tomb-worker-2",
+  "pt": "palacio-de-ossos-subsolo-tomb-worker-2",
+  "zh": "bone-palace-underground-tomb-worker-2"
+ },
+ "hunt:bone-palace-underground-tomb-worker-3": {
+  "en": "bone-palace-underground-tomb-worker-3",
+  "es": "bone-palace-underground-tomb-worker-3",
+  "pt": "palacio-de-ossos-subsolo-tomb-worker-3",
+  "zh": "bone-palace-underground-tomb-worker-3"
+ },
+ "hunt:bone-palace-underground-tomb-worker-and-tomb-diviner": {
+  "en": "bone-palace-underground-tomb-worker-and-tomb-diviner",
+  "es": "bone-palace-underground-tomb-worker-and-tomb-diviner",
+  "pt": "palacio-de-ossos-subsolo-tomb-worker-e-tomb-diviner",
+  "zh": "bone-palace-underground-tomb-worker-and-tomb-diviner"
+ },
+ "hunt:branor-s-farm-underground-pestilence-stinger": {
+  "en": "branor-s-farm-underground-pestilence-stinger",
+  "es": "branor-s-farm-underground-pestilence-stinger",
+  "pt": "fazenda-de-branor-subsolo-pestilence-stinger",
+  "zh": "branor-s-farm-underground-pestilence-stinger"
+ },
+ "hunt:clovi-s-hut-bandit-and-plea": {
+  "en": "clovi-s-hut-bandit-and-plea",
+  "es": "clovi-s-hut-bandit-and-plea",
+  "pt": "cabana-de-clovi-bandit-e-plea",
+  "zh": "clovi-s-hut-bandit-and-plea"
+ },
+ "hunt:clovi-s-hut-pestilence-spawn": {
+  "en": "clovi-s-hut-pestilence-spawn",
+  "es": "clovi-s-hut-pestilence-spawn",
+  "pt": "cabana-de-clovi-pestilence-spawn",
+  "zh": "clovi-s-hut-pestilence-spawn"
+ },
+ "hunt:crater-waypath-unstable-quartz-and-viscid-goblin": {
+  "en": "crater-waypath-unstable-quartz-and-viscid-goblin",
+  "es": "crater-waypath-unstable-quartz-and-viscid-goblin",
+  "pt": "caminho-da-cratera-unstable-quartz-e-viscid-goblin",
+  "zh": "crater-waypath-unstable-quartz-and-viscid-goblin"
+ },
+ "hunt:cursed-straight-plea-and-pestilence-spawn": {
+  "en": "cursed-straight-plea-and-pestilence-spawn",
+  "es": "cursed-straight-plea-and-pestilence-spawn",
+  "pt": "estreito-amaldicoado-plea-e-pestilence-spawn",
+  "zh": "cursed-straight-plea-and-pestilence-spawn"
+ },
+ "hunt:death-valley-conquest-fowler": {
+  "en": "death-valley-conquest-fowler",
+  "es": "death-valley-conquest-fowler",
+  "pt": "vale-da-morte-conquest-fowler",
+  "zh": "death-valley-conquest-fowler"
+ },
+ "hunt:death-valley-rat": {
+  "en": "death-valley-rat",
+  "es": "death-valley-rat",
+  "pt": "vale-da-morte-rat",
+  "zh": "death-valley-rat"
+ },
+ "hunt:death-valley-skeleton-and-walking-boletus": {
+  "en": "death-valley-skeleton-and-walking-boletus",
+  "es": "death-valley-skeleton-and-walking-boletus",
+  "pt": "vale-da-morte-skeleton-e-walking-boletus",
+  "zh": "death-valley-skeleton-and-walking-boletus"
+ },
+ "hunt:death-valley-underground-cave-spider": {
+  "en": "death-valley-underground-cave-spider",
+  "es": "death-valley-underground-cave-spider",
+  "pt": "vale-da-morte-subsolo-cave-spider",
+  "zh": "death-valley-underground-cave-spider"
+ },
+ "hunt:death-valley-underground-devil-spider-and-conquest-priestess": {
+  "en": "death-valley-underground-devil-spider-and-conquest-priestess",
+  "es": "death-valley-underground-devil-spider-and-conquest-priestess",
+  "pt": "vale-da-morte-subsolo-devil-spider-e-conquest-priestess",
+  "zh": "death-valley-underground-devil-spider-and-conquest-priestess"
+ },
+ "hunt:death-valley-walking-boletus-and-cave-spider": {
+  "en": "death-valley-walking-boletus-and-cave-spider",
+  "es": "death-valley-walking-boletus-and-cave-spider",
+  "pt": "vale-da-morte-walking-boletus-e-cave-spider",
+  "zh": "death-valley-walking-boletus-and-cave-spider"
+ },
+ "hunt:desecrated-church-bandit-and-monk": {
+  "en": "desecrated-church-bandit-and-monk",
+  "es": "desecrated-church-bandit-and-monk",
+  "pt": "igreja-profanada-bandit-e-monk",
+  "zh": "desecrated-church-bandit-and-monk"
+ },
+ "hunt:desecrated-church-occultist-acolyte-and-occultist-apprentice": {
+  "en": "desecrated-church-occultist-acolyte-and-occultist-apprentice",
+  "es": "desecrated-church-occultist-acolyte-and-occultist-apprentice",
+  "pt": "igreja-profanada-occultist-acolyte-e-occultist-apprentice",
+  "zh": "desecrated-church-occultist-acolyte-and-occultist-apprentice"
+ },
+ "hunt:desecrated-church-occultist-enforcer": {
+  "en": "desecrated-church-occultist-enforcer",
+  "es": "desecrated-church-occultist-enforcer",
+  "pt": "igreja-profanada-occultist-enforcer",
+  "zh": "desecrated-church-occultist-enforcer"
+ },
+ "hunt:desecrated-church-occultist-scholar-and-occultist-enforcer": {
+  "en": "desecrated-church-occultist-scholar-and-occultist-enforcer",
+  "es": "desecrated-church-occultist-scholar-and-occultist-enforcer",
+  "pt": "igreja-profanada-occultist-scholar-e-occultist-enforcer",
+  "zh": "desecrated-church-occultist-scholar-and-occultist-enforcer"
+ },
+ "hunt:destroyed-village-orc-infantry-and-orc-berserker": {
+  "en": "destroyed-village-orc-infantry-and-orc-berserker",
+  "es": "destroyed-village-orc-infantry-and-orc-berserker",
+  "pt": "vila-destruida-orc-infantry-e-orc-berserker",
+  "zh": "destroyed-village-orc-infantry-and-orc-berserker"
+ },
+ "hunt:destroyed-village-underground-orc-shaman-and-orc-general": {
+  "en": "destroyed-village-underground-orc-shaman-and-orc-general",
+  "es": "destroyed-village-underground-orc-shaman-and-orc-general",
+  "pt": "vila-destruida-subsolo-orc-shaman-e-orc-general",
+  "zh": "destroyed-village-underground-orc-shaman-and-orc-general"
+ },
+ "hunt:dorosam-hidden-passage-cave-troll": {
+  "en": "dorosam-hidden-passage-cave-troll",
+  "es": "dorosam-hidden-passage-cave-troll",
+  "pt": "passagem-oculta-de-dorosam-cave-troll",
+  "zh": "dorosam-hidden-passage-cave-troll"
+ },
+ "hunt:dorosam-port-underground-devil-spider-and-cave-troll": {
+  "en": "dorosam-port-underground-devil-spider-and-cave-troll",
+  "es": "puerto-de-dorosam-subsuelo-devil-spider-y-cave-troll",
+  "pt": "porto-de-dorosam-subsolo-devil-spider-e-cave-troll",
+  "zh": "dorosam-port-underground-devil-spider-and-cave-troll"
+ },
+ "hunt:dorosam-port-underground-swamp-troll": {
+  "en": "dorosam-port-underground-swamp-troll",
+  "es": "dorosam-port-underground-swamp-troll",
+  "pt": "porto-de-dorosam-subsolo-swamp-troll",
+  "zh": "dorosam-port-underground-swamp-troll"
+ },
+ "hunt:dorosam-s-temple-pestilence-spawn": {
+  "en": "dorosam-s-temple-pestilence-spawn",
+  "es": "dorosam-s-temple-pestilence-spawn",
+  "pt": "templo-de-dorosam-pestilence-spawn",
+  "zh": "dorosam-s-temple-pestilence-spawn"
+ },
+ "hunt:dorosam-s-temple-underground-necromancer-and-occultist-enforcer": {
+  "en": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer",
+  "es": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer",
+  "pt": "templo-de-dorosam-subsolo-necromancer-e-occultist-enforcer",
+  "zh": "dorosam-s-temple-underground-necromancer-and-occultist-enforcer"
+ },
+ "hunt:dorosam-s-temple-underground-pestilence-plague": {
+  "en": "dorosam-s-temple-underground-pestilence-plague",
+  "es": "templo-de-dorosam-subsuelo-pestilence-plague",
+  "pt": "templo-de-dorosam-subsolo-pestilence-plague",
+  "zh": "dorosam-s-temple-underground-pestilence-plague"
+ },
+ "hunt:dorosam-s-temple-underground-swamp-troll-floor-13": {
+  "en": "dorosam-s-temple-underground-swamp-troll-floor-13",
+  "es": "templo-de-dorosam-subsuelo-swamp-troll-piso-13",
+  "pt": "templo-de-dorosam-subsolo-swamp-troll-andar-13",
+  "zh": "dorosam-s-temple-underground-swamp-troll-floor-13"
+ },
+ "hunt:dorosam-s-temple-underground-swamp-troll-floor-14": {
+  "en": "dorosam-s-temple-underground-swamp-troll-floor-14",
+  "es": "templo-de-dorosam-subsuelo-swamp-troll-piso-14",
+  "pt": "templo-de-dorosam-subsolo-swamp-troll-andar-14",
+  "zh": "dorosam-s-temple-underground-swamp-troll-floor-14"
+ },
+ "hunt:dorosam-swamp-troll": {
+  "en": "dorosam-swamp-troll",
+  "es": "dorosam-swamp-troll",
+  "pt": "dorosam-swamp-troll",
+  "zh": "dorosam-swamp-troll"
+ },
+ "hunt:dorosam-swamp-troll-2": {
+  "en": "dorosam-swamp-troll-2",
+  "es": "dorosam-swamp-troll-2",
+  "pt": "dorosam-swamp-troll-2",
+  "zh": "dorosam-swamp-troll-2"
+ },
+ "hunt:dorosam-swamp-troll-3": {
+  "en": "dorosam-swamp-troll-3",
+  "es": "dorosam-swamp-troll-3",
+  "pt": "dorosam-swamp-troll-3",
+  "zh": "dorosam-swamp-troll-3"
+ },
+ "hunt:dorosam-swamp-troll-4": {
+  "en": "dorosam-swamp-troll-4",
+  "es": "dorosam-swamp-troll-4",
+  "pt": "dorosam-swamp-troll-4",
+  "zh": "dorosam-swamp-troll-4"
+ },
+ "hunt:dorosam-swamp-troll-5": {
+  "en": "dorosam-swamp-troll-5",
+  "es": "dorosam-swamp-troll-5",
+  "pt": "dorosam-swamp-troll-5",
+  "zh": "dorosam-swamp-troll-5"
+ },
+ "hunt:dorosam-swamp-troll-6": {
+  "en": "dorosam-swamp-troll-6",
+  "es": "dorosam-swamp-troll-6",
+  "pt": "dorosam-swamp-troll-6",
+  "zh": "dorosam-swamp-troll-6"
+ },
+ "hunt:dorosam-swamp-troll-7": {
+  "en": "dorosam-swamp-troll-7",
+  "es": "dorosam-swamp-troll-7",
+  "pt": "dorosam-swamp-troll-7",
+  "zh": "dorosam-swamp-troll-7"
+ },
+ "hunt:dorosam-terror-spider": {
+  "en": "dorosam-terror-spider",
+  "es": "dorosam-terror-spider",
+  "pt": "dorosam-terror-spider",
+  "zh": "dorosam-terror-spider"
+ },
+ "hunt:dorosam-terror-spider-2": {
+  "en": "dorosam-terror-spider-2",
+  "es": "dorosam-terror-spider-2",
+  "pt": "dorosam-terror-spider-2",
+  "zh": "dorosam-terror-spider-2"
+ },
+ "hunt:dorosam-terror-spider-3": {
+  "en": "dorosam-terror-spider-3",
+  "es": "dorosam-terror-spider-3",
+  "pt": "dorosam-terror-spider-3",
+  "zh": "dorosam-terror-spider-3"
+ },
+ "hunt:dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger": {
+  "en": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger",
+  "es": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger",
+  "pt": "dorosam-o-pantano-subsolo-viscid-goblin-e-pestilence-stinger",
+  "zh": "dorosam-the-swamp-underground-viscid-goblin-and-pestilence-stinger"
+ },
+ "hunt:dorosam-the-swamp-viscid-goblin-and-walking-boletus": {
+  "en": "dorosam-the-swamp-viscid-goblin-and-walking-boletus",
+  "es": "dorosam-the-swamp-viscid-goblin-and-walking-boletus",
+  "pt": "dorosam-o-pantano-viscid-goblin-e-walking-boletus",
+  "zh": "dorosam-the-swamp-viscid-goblin-and-walking-boletus"
+ },
+ "hunt:draughtwood-banshee": {
+  "en": "draughtwood-banshee",
+  "es": "draughtwood-banshee",
+  "pt": "draughtwood-banshee",
+  "zh": "draughtwood-banshee"
+ },
+ "hunt:draughtwood-cave-spider-and-pestilence-spawn": {
+  "en": "draughtwood-cave-spider-and-pestilence-spawn",
+  "es": "draughtwood-cave-spider-and-pestilence-spawn",
+  "pt": "draughtwood-cave-spider-e-pestilence-spawn",
+  "zh": "draughtwood-cave-spider-and-pestilence-spawn"
+ },
+ "hunt:draughtwood-cube-of-doom": {
+  "en": "draughtwood-cube-of-doom",
+  "es": "draughtwood-cube-of-doom",
+  "pt": "draughtwood-cube-of-doom",
+  "zh": "draughtwood-cube-of-doom"
+ },
+ "hunt:draughtwood-devil-spider": {
+  "en": "draughtwood-devil-spider",
+  "es": "draughtwood-devil-spider",
+  "pt": "draughtwood-devil-spider",
+  "zh": "draughtwood-devil-spider"
+ },
+ "hunt:draughtwood-plea": {
+  "en": "draughtwood-plea",
+  "es": "draughtwood-plea",
+  "pt": "draughtwood-plea",
+  "zh": "draughtwood-plea"
+ },
+ "hunt:draughtwood-swamp-troll": {
+  "en": "draughtwood-swamp-troll",
+  "es": "draughtwood-swamp-troll",
+  "pt": "draughtwood-swamp-troll",
+  "zh": "draughtwood-swamp-troll"
+ },
+ "hunt:draughtwood-swamp-troll-2": {
+  "en": "draughtwood-swamp-troll-2",
+  "es": "draughtwood-swamp-troll-2",
+  "pt": "draughtwood-swamp-troll-2",
+  "zh": "draughtwood-swamp-troll-2"
+ },
+ "hunt:draughtwood-swamp-troll-3": {
+  "en": "draughtwood-swamp-troll-3",
+  "es": "draughtwood-swamp-troll-3",
+  "pt": "draughtwood-swamp-troll-3",
+  "zh": "draughtwood-swamp-troll-3"
+ },
+ "hunt:draughtwood-terror-spider": {
+  "en": "draughtwood-terror-spider",
+  "es": "draughtwood-terror-spider",
+  "pt": "draughtwood-terror-spider",
+  "zh": "draughtwood-terror-spider"
+ },
+ "hunt:draughtwood-underground-swamp-tentacle": {
+  "en": "draughtwood-underground-swamp-tentacle",
+  "es": "draughtwood-underground-swamp-tentacle",
+  "pt": "draughtwood-subsolo-swamp-tentacle",
+  "zh": "draughtwood-underground-swamp-tentacle"
+ },
+ "hunt:draughtwood-viscid-goblin-and-plea": {
+  "en": "draughtwood-viscid-goblin-and-plea",
+  "es": "draughtwood-viscid-goblin-and-plea",
+  "pt": "draughtwood-viscid-goblin-e-plea",
+  "zh": "draughtwood-viscid-goblin-and-plea"
+ },
+ "hunt:east-nordha-mines-digger": {
+  "en": "east-nordha-mines-digger",
+  "es": "east-nordha-mines-digger",
+  "pt": "minas-de-nordha-oriental-digger",
+  "zh": "east-nordha-mines-digger"
+ },
+ "hunt:east-nordha-mines-lintwurm": {
+  "en": "east-nordha-mines-lintwurm",
+  "es": "east-nordha-mines-lintwurm",
+  "pt": "minas-de-nordha-oriental-lintwurm",
+  "zh": "east-nordha-mines-lintwurm"
+ },
+ "hunt:east-nordha-mines-swamp-troll": {
+  "en": "east-nordha-mines-swamp-troll",
+  "es": "minas-de-nordha-este-swamp-troll",
+  "pt": "minas-de-nordha-oriental-swamp-troll",
+  "zh": "east-nordha-mines-swamp-troll"
+ },
+ "hunt:eastern-gate-digger": {
+  "en": "eastern-gate-digger",
+  "es": "eastern-gate-digger",
+  "pt": "portao-leste-digger",
+  "zh": "eastern-gate-digger"
+ },
+ "hunt:edmund-s-cottage-underground-skeleton-and-ghoul": {
+  "en": "edmund-s-cottage-underground-skeleton-and-ghoul",
+  "es": "edmund-s-cottage-underground-skeleton-and-ghoul",
+  "pt": "chale-de-edmund-subsolo-skeleton-e-ghoul",
+  "zh": "edmund-s-cottage-underground-skeleton-and-ghoul"
+ },
+ "hunt:el-chad-village-monk": {
+  "en": "el-chad-village-monk",
+  "es": "el-chad-village-monk",
+  "pt": "vila-el-chad-monk",
+  "zh": "el-chad-village-monk"
+ },
+ "hunt:el-chad-village-occultist-enforcer": {
+  "en": "el-chad-village-occultist-enforcer",
+  "es": "el-chad-village-occultist-enforcer",
+  "pt": "vila-el-chad-occultist-enforcer",
+  "zh": "el-chad-village-occultist-enforcer"
+ },
+ "hunt:el-chad-village-occultist-scholar-floor-0": {
+  "en": "el-chad-village-occultist-scholar-floor-0",
+  "es": "el-chad-village-occultist-scholar-floor-0",
+  "pt": "vila-el-chad-occultist-scholar-andar-0",
+  "zh": "el-chad-village-occultist-scholar-floor-0"
+ },
+ "hunt:el-chad-village-occultist-scholar-floor-8": {
+  "en": "el-chad-village-occultist-scholar-floor-8",
+  "es": "el-chad-village-occultist-scholar-floor-8",
+  "pt": "vila-el-chad-occultist-scholar-andar-8",
+  "zh": "el-chad-village-occultist-scholar-floor-8"
+ },
+ "hunt:el-chad-village-skeleton": {
+  "en": "el-chad-village-skeleton",
+  "es": "el-chad-village-skeleton",
+  "pt": "vila-el-chad-skeleton",
+  "zh": "el-chad-village-skeleton"
+ },
+ "hunt:el-chad-village-skeleton-and-plea": {
+  "en": "el-chad-village-skeleton-and-plea",
+  "es": "el-chad-village-skeleton-and-plea",
+  "pt": "vila-el-chad-skeleton-e-plea",
+  "zh": "el-chad-village-skeleton-and-plea"
+ },
+ "hunt:el-chad-village-underground-devil-spider-and-cave-spider": {
+  "en": "el-chad-village-underground-devil-spider-and-cave-spider",
+  "es": "el-chad-village-underground-devil-spider-and-cave-spider",
+  "pt": "vila-el-chad-subsolo-devil-spider-e-cave-spider",
+  "zh": "el-chad-village-underground-devil-spider-and-cave-spider"
+ },
+ "hunt:el-chad-village-underground-plea": {
+  "en": "el-chad-village-underground-plea",
+  "es": "el-chad-village-underground-plea",
+  "pt": "vila-el-chad-subsolo-plea",
+  "zh": "el-chad-village-underground-plea"
+ },
+ "hunt:floating-castle-digger": {
+  "en": "floating-castle-digger",
+  "es": "floating-castle-digger",
+  "pt": "castelo-flutuante-digger",
+  "zh": "floating-castle-digger"
+ },
+ "hunt:forest-temple-monk": {
+  "en": "forest-temple-monk",
+  "es": "forest-temple-monk",
+  "pt": "templo-da-floresta-monk",
+  "zh": "forest-temple-monk"
+ },
+ "hunt:forest-temple-occultist-apprentice-and-plea": {
+  "en": "forest-temple-occultist-apprentice-and-plea",
+  "es": "forest-temple-occultist-apprentice-and-plea",
+  "pt": "templo-da-floresta-occultist-apprentice-e-plea",
+  "zh": "forest-temple-occultist-apprentice-and-plea"
+ },
+ "hunt:forgotten-caves-giant-rat": {
+  "en": "forgotten-caves-giant-rat",
+  "es": "forgotten-caves-giant-rat",
+  "pt": "cavernas-esquecidas-giant-rat",
+  "zh": "forgotten-caves-giant-rat"
+ },
+ "hunt:forgotten-caves-mireling-and-mireling-noble": {
+  "en": "forgotten-caves-mireling-and-mireling-noble",
+  "es": "forgotten-caves-mireling-and-mireling-noble",
+  "pt": "cavernas-esquecidas-mireling-e-mireling-noble",
+  "zh": "forgotten-caves-mireling-and-mireling-noble"
+ },
+ "hunt:forsaken-village-ancient-snake-and-pestilence-stinger": {
+  "en": "forsaken-village-ancient-snake-and-pestilence-stinger",
+  "es": "forsaken-village-ancient-snake-and-pestilence-stinger",
+  "pt": "vila-abandonada-ancient-snake-e-pestilence-stinger",
+  "zh": "forsaken-village-ancient-snake-and-pestilence-stinger"
+ },
+ "hunt:forsaken-village-eye-of-pestilence": {
+  "en": "forsaken-village-eye-of-pestilence",
+  "es": "villa-abandonada-eye-of-pestilence",
+  "pt": "vila-abandonada-eye-of-pestilence",
+  "zh": "forsaken-village-eye-of-pestilence"
+ },
+ "hunt:frances-farms-cave-spider-and-thug": {
+  "en": "frances-farms-cave-spider-and-thug",
+  "es": "frances-farms-cave-spider-and-thug",
+  "pt": "fazendas-de-frances-cave-spider-e-thug",
+  "zh": "frances-farms-cave-spider-and-thug"
+ },
+ "hunt:frances-farms-underground-tundra-rat": {
+  "en": "frances-farms-underground-tundra-rat",
+  "es": "frances-farms-underground-tundra-rat",
+  "pt": "fazendas-de-frances-subsolo-tundra-rat",
+  "zh": "frances-farms-underground-tundra-rat"
+ },
+ "hunt:garadum-s-arena-cave-troll": {
+  "en": "garadum-s-arena-cave-troll",
+  "es": "garadum-s-arena-cave-troll",
+  "pt": "arena-de-garadum-cave-troll",
+  "zh": "garadum-s-arena-cave-troll"
+ },
+ "hunt:garadum-s-arena-cave-troll-and-faun": {
+  "en": "garadum-s-arena-cave-troll-and-faun",
+  "es": "garadum-s-arena-cave-troll-and-faun",
+  "pt": "arena-de-garadum-cave-troll-e-faun",
+  "zh": "garadum-s-arena-cave-troll-and-faun"
+ },
+ "hunt:garadum-s-arena-lava-snoop-and-faun": {
+  "en": "garadum-s-arena-lava-snoop-and-faun",
+  "es": "garadum-s-arena-lava-snoop-and-faun",
+  "pt": "arena-de-garadum-lava-snoop-e-faun",
+  "zh": "garadum-s-arena-lava-snoop-and-faun"
+ },
+ "hunt:garadum-s-arena-omen": {
+  "en": "garadum-s-arena-omen",
+  "es": "garadum-s-arena-omen",
+  "pt": "arena-de-garadum-omen",
+  "zh": "garadum-s-arena-omen"
+ },
+ "hunt:garadum-s-arena-smelt-ooze-and-faun": {
+  "en": "garadum-s-arena-smelt-ooze-and-faun",
+  "es": "garadum-s-arena-smelt-ooze-and-faun",
+  "pt": "arena-de-garadum-smelt-ooze-e-faun",
+  "zh": "garadum-s-arena-smelt-ooze-and-faun"
+ },
+ "hunt:ghost-town-banshee": {
+  "en": "ghost-town-banshee",
+  "es": "ciudad-fantasma-banshee",
+  "pt": "cidade-fantasma-banshee",
+  "zh": "ghost-town-banshee"
+ },
+ "hunt:ghost-town-banshee-and-imp": {
+  "en": "ghost-town-banshee-and-imp",
+  "es": "ghost-town-banshee-and-imp",
+  "pt": "cidade-fantasma-banshee-e-imp",
+  "zh": "ghost-town-banshee-and-imp"
+ },
+ "hunt:ghost-town-underground-conquest-crow-and-imp": {
+  "en": "ghost-town-underground-conquest-crow-and-imp",
+  "es": "ghost-town-underground-conquest-crow-and-imp",
+  "pt": "cidade-fantasma-subsolo-conquest-crow-e-imp",
+  "zh": "ghost-town-underground-conquest-crow-and-imp"
+ },
+ "hunt:ghost-town-underground-terror-spider": {
+  "en": "ghost-town-underground-terror-spider",
+  "es": "ciudad-fantasma-subsuelo-terror-spider",
+  "pt": "cidade-fantasma-subsolo-terror-spider",
+  "zh": "ghost-town-underground-terror-spider"
+ },
+ "hunt:goblin-hills-goblin": {
+  "en": "goblin-hills-goblin",
+  "es": "goblin-hills-goblin",
+  "pt": "colinas-dos-goblins-goblin",
+  "zh": "goblin-hills-goblin"
+ },
+ "hunt:goblin-hills-goblin-floor-6": {
+  "en": "goblin-hills-goblin-floor-6",
+  "es": "goblin-hills-goblin-floor-6",
+  "pt": "colinas-dos-goblins-goblin-andar-6",
+  "zh": "goblin-hills-goblin-floor-6"
+ },
+ "hunt:goblin-hills-huntsman-and-bandit": {
+  "en": "goblin-hills-huntsman-and-bandit",
+  "es": "goblin-hills-huntsman-and-bandit",
+  "pt": "colinas-dos-goblins-huntsman-e-bandit",
+  "zh": "goblin-hills-huntsman-and-bandit"
+ },
+ "hunt:hoder-s-tool-shop-rat": {
+  "en": "hoder-s-tool-shop-rat",
+  "es": "hoder-s-tool-shop-rat",
+  "pt": "loja-de-ferramentas-de-hoder-rat",
+  "zh": "hoder-s-tool-shop-rat"
+ },
+ "hunt:ice-spiral-frozen-chest": {
+  "en": "ice-spiral-frozen-chest",
+  "es": "ice-spiral-frozen-chest",
+  "pt": "espiral-de-gelo-frozen-chest",
+  "zh": "ice-spiral-frozen-chest"
+ },
+ "hunt:ice-spiral-frozen-chest-and-ghost": {
+  "en": "ice-spiral-frozen-chest-and-ghost",
+  "es": "ice-spiral-frozen-chest-and-ghost",
+  "pt": "espiral-de-gelo-frozen-chest-e-ghost",
+  "zh": "ice-spiral-frozen-chest-and-ghost"
+ },
+ "hunt:jebidiah-s-hut-rubellus-and-walking-boletus": {
+  "en": "jebidiah-s-hut-rubellus-and-walking-boletus",
+  "es": "jebidiah-s-hut-rubellus-and-walking-boletus",
+  "pt": "cabana-de-jebidiah-rubellus-e-walking-boletus",
+  "zh": "jebidiah-s-hut-rubellus-and-walking-boletus"
+ },
+ "hunt:jebidiah-s-hut-sheep-and-lamb": {
+  "en": "jebidiah-s-hut-sheep-and-lamb",
+  "es": "jebidiah-s-hut-sheep-and-lamb",
+  "pt": "cabana-de-jebidiah-sheep-e-lamb",
+  "zh": "jebidiah-s-hut-sheep-and-lamb"
+ },
+ "hunt:jebidiah-s-hut-swamp-troll": {
+  "en": "jebidiah-s-hut-swamp-troll",
+  "es": "cabana-de-jebidiah-swamp-troll",
+  "pt": "cabana-de-jebidiah-swamp-troll",
+  "zh": "jebidiah-s-hut-swamp-troll"
+ },
+ "hunt:jebidiah-s-hut-swamp-troll-2": {
+  "en": "jebidiah-s-hut-swamp-troll-2",
+  "es": "cabana-de-jebidiah-swamp-troll-2",
+  "pt": "cabana-de-jebidiah-swamp-troll-2",
+  "zh": "jebidiah-s-hut-swamp-troll-2"
+ },
+ "hunt:jebidiah-s-hut-swamp-troll-3": {
+  "en": "jebidiah-s-hut-swamp-troll-3",
+  "es": "cabana-de-jebidiah-swamp-troll-3",
+  "pt": "cabana-de-jebidiah-swamp-troll-3",
+  "zh": "jebidiah-s-hut-swamp-troll-3"
+ },
+ "hunt:jebidiah-s-hut-swamp-troll-4": {
+  "en": "jebidiah-s-hut-swamp-troll-4",
+  "es": "cabana-de-jebidiah-swamp-troll-4",
+  "pt": "cabana-de-jebidiah-swamp-troll-4",
+  "zh": "jebidiah-s-hut-swamp-troll-4"
+ },
+ "hunt:jebidiah-s-hut-terror-spider": {
+  "en": "jebidiah-s-hut-terror-spider",
+  "es": "cabana-de-jebidiah-terror-spider",
+  "pt": "cabana-de-jebidiah-terror-spider",
+  "zh": "jebidiah-s-hut-terror-spider"
+ },
+ "hunt:jebidiah-s-hut-terror-spider-2": {
+  "en": "jebidiah-s-hut-terror-spider-2",
+  "es": "cabana-de-jebidiah-terror-spider-2",
+  "pt": "cabana-de-jebidiah-terror-spider-2",
+  "zh": "jebidiah-s-hut-terror-spider-2"
+ },
+ "hunt:jebidiah-s-hut-terror-spider-3": {
+  "en": "jebidiah-s-hut-terror-spider-3",
+  "es": "cabana-de-jebidiah-terror-spider-3",
+  "pt": "cabana-de-jebidiah-terror-spider-3",
+  "zh": "jebidiah-s-hut-terror-spider-3"
+ },
+ "hunt:king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte": {
+  "en": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
+  "es": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
+  "pt": "camara-do-rei-subsolo-occultist-apprentice-e-occultist-acolyte",
+  "zh": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte"
+ },
+ "hunt:mary-and-sal-s-plea-occultist": {
+  "en": "mary-and-sal-s-plea-occultist",
+  "es": "mary-and-sal-s-plea-occultist",
+  "pt": "mary-e-sal-plea-occultist",
+  "zh": "mary-and-sal-s-plea-occultist"
+ },
+ "hunt:morrigan-s-boutique-ghoul-and-imp": {
+  "en": "morrigan-s-boutique-ghoul-and-imp",
+  "es": "morrigan-s-boutique-ghoul-and-imp",
+  "pt": "boutique-de-morrigan-ghoul-e-imp",
+  "zh": "morrigan-s-boutique-ghoul-and-imp"
+ },
+ "hunt:morrigan-s-boutique-tundra-rat-and-imp": {
+  "en": "morrigan-s-boutique-tundra-rat-and-imp",
+  "es": "morrigan-s-boutique-tundra-rat-and-imp",
+  "pt": "boutique-de-morrigan-tundra-rat-e-imp",
+  "zh": "morrigan-s-boutique-tundra-rat-and-imp"
+ },
+ "hunt:mosquito-marches-pestilence-spawn": {
+  "en": "mosquito-marches-pestilence-spawn",
+  "es": "mosquito-marches-pestilence-spawn",
+  "pt": "pantanos-dos-mosquitos-pestilence-spawn",
+  "zh": "mosquito-marches-pestilence-spawn"
+ },
+ "hunt:mosquito-marches-pestilence-spawn-2": {
+  "en": "mosquito-marches-pestilence-spawn-2",
+  "es": "mosquito-marches-pestilence-spawn-2",
+  "pt": "pantanos-dos-mosquitos-pestilence-spawn-2",
+  "zh": "mosquito-marches-pestilence-spawn-2"
+ },
+ "hunt:mosquito-marches-underground-cave-spider": {
+  "en": "mosquito-marches-underground-cave-spider",
+  "es": "mosquito-marches-underground-cave-spider",
+  "pt": "pantanos-dos-mosquitos-subsolo-cave-spider",
+  "zh": "mosquito-marches-underground-cave-spider"
+ },
+ "hunt:mother-shrine-skeleton-and-rat": {
+  "en": "mother-shrine-skeleton-and-rat",
+  "es": "mother-shrine-skeleton-and-rat",
+  "pt": "santuario-da-mae-skeleton-e-rat",
+  "zh": "mother-shrine-skeleton-and-rat"
+ },
+ "hunt:mushroom-fields-deadly-webcap": {
+  "en": "mushroom-fields-deadly-webcap",
+  "es": "mushroom-fields-deadly-webcap",
+  "pt": "campos-de-cogumelos-deadly-webcap",
+  "zh": "mushroom-fields-deadly-webcap"
+ },
+ "hunt:mushroom-fields-rubellus": {
+  "en": "mushroom-fields-rubellus",
+  "es": "mushroom-fields-rubellus",
+  "pt": "campos-de-cogumelos-rubellus",
+  "zh": "mushroom-fields-rubellus"
+ },
+ "hunt:myrtle-s-house-deadly-webcap": {
+  "en": "myrtle-s-house-deadly-webcap",
+  "es": "myrtle-s-house-deadly-webcap",
+  "pt": "casa-de-myrtle-deadly-webcap",
+  "zh": "myrtle-s-house-deadly-webcap"
+ },
+ "hunt:myrtle-s-house-pestilence-knight": {
+  "en": "myrtle-s-house-pestilence-knight",
+  "es": "myrtle-s-house-pestilence-knight",
+  "pt": "casa-de-myrtle-pestilence-knight",
+  "zh": "myrtle-s-house-pestilence-knight"
+ },
+ "hunt:myrtle-s-house-swamp-troll": {
+  "en": "myrtle-s-house-swamp-troll",
+  "es": "casa-de-myrtle-swamp-troll",
+  "pt": "casa-de-myrtle-swamp-troll",
+  "zh": "myrtle-s-house-swamp-troll"
+ },
+ "hunt:myrtle-s-house-underground-amphitere": {
+  "en": "myrtle-s-house-underground-amphitere",
+  "es": "casa-de-myrtle-subsuelo-amphitere",
+  "pt": "casa-de-myrtle-subsolo-amphitere",
+  "zh": "myrtle-s-house-underground-amphitere"
+ },
+ "hunt:myrtle-s-house-underground-swamp-tentacle": {
+  "en": "myrtle-s-house-underground-swamp-tentacle",
+  "es": "myrtle-s-house-underground-swamp-tentacle",
+  "pt": "casa-de-myrtle-subsolo-swamp-tentacle",
+  "zh": "myrtle-s-house-underground-swamp-tentacle"
+ },
+ "hunt:nebil-s-gems-shinies-lava-snoop": {
+  "en": "nebil-s-gems-shinies-lava-snoop",
+  "es": "nebil-s-gems-shinies-lava-snoop",
+  "pt": "gemas-e-brilhantes-de-nebil-lava-snoop",
+  "zh": "nebil-s-gems-shinies-lava-snoop"
+ },
+ "hunt:nebil-s-gems-shinies-omen-and-cave-troll": {
+  "en": "nebil-s-gems-shinies-omen-and-cave-troll",
+  "es": "nebil-s-gems-shinies-omen-and-cave-troll",
+  "pt": "gemas-e-brilhantes-de-nebil-omen-e-cave-troll",
+  "zh": "nebil-s-gems-shinies-omen-and-cave-troll"
+ },
+ "hunt:nordha-depot-tundra-rat": {
+  "en": "nordha-depot-tundra-rat",
+  "es": "nordha-depot-tundra-rat",
+  "pt": "deposito-de-nordha-tundra-rat",
+  "zh": "nordha-depot-tundra-rat"
+ },
+ "hunt:nordha-labirynth-banshee-and-occultist-scholar": {
+  "en": "nordha-labirynth-banshee-and-occultist-scholar",
+  "es": "nordha-labirynth-banshee-and-occultist-scholar",
+  "pt": "labirinto-de-nordha-banshee-e-occultist-scholar",
+  "zh": "nordha-labirynth-banshee-and-occultist-scholar"
+ },
+ "hunt:nordha-labirynth-giant-rat": {
+  "en": "nordha-labirynth-giant-rat",
+  "es": "nordha-labirynth-giant-rat",
+  "pt": "labirinto-de-nordha-giant-rat",
+  "zh": "nordha-labirynth-giant-rat"
+ },
+ "hunt:nordha-labirynth-mireling-and-cave-troll": {
+  "en": "nordha-labirynth-mireling-and-cave-troll",
+  "es": "nordha-labirynth-mireling-and-cave-troll",
+  "pt": "labirinto-de-nordha-mireling-e-cave-troll",
+  "zh": "nordha-labirynth-mireling-and-cave-troll"
+ },
+ "hunt:nordha-labirynth-plea-and-walking-boletus": {
+  "en": "nordha-labirynth-plea-and-walking-boletus",
+  "es": "nordha-labirynth-plea-and-walking-boletus",
+  "pt": "labirinto-de-nordha-plea-e-walking-boletus",
+  "zh": "nordha-labirynth-plea-and-walking-boletus"
+ },
+ "hunt:nordha-labirynth-rubellus-and-walking-boletus": {
+  "en": "nordha-labirynth-rubellus-and-walking-boletus",
+  "es": "nordha-labirynth-rubellus-and-walking-boletus",
+  "pt": "labirinto-de-nordha-rubellus-e-walking-boletus",
+  "zh": "nordha-labirynth-rubellus-and-walking-boletus"
+ },
+ "hunt:nordha-labirynth-swamp-troll": {
+  "en": "nordha-labirynth-swamp-troll",
+  "es": "laberinto-de-nordha-swamp-troll",
+  "pt": "labirinto-de-nordha-swamp-troll",
+  "zh": "nordha-labirynth-swamp-troll"
+ },
+ "hunt:nordha-mountain-path-conquest-priestess-and-profaner": {
+  "en": "nordha-mountain-path-conquest-priestess-and-profaner",
+  "es": "nordha-mountain-path-conquest-priestess-and-profaner",
+  "pt": "caminho-da-montanha-de-nordha-conquest-priestess-e-profaner",
+  "zh": "nordha-mountain-path-conquest-priestess-and-profaner"
+ },
+ "hunt:nordha-mountain-path-occultist-apprentice": {
+  "en": "nordha-mountain-path-occultist-apprentice",
+  "es": "nordha-mountain-path-occultist-apprentice",
+  "pt": "caminho-da-montanha-de-nordha-occultist-apprentice",
+  "zh": "nordha-mountain-path-occultist-apprentice"
+ },
+ "hunt:nordha-outlaws-cave-spider-and-rat": {
+  "en": "nordha-outlaws-cave-spider-and-rat",
+  "es": "nordha-outlaws-cave-spider-and-rat",
+  "pt": "fora-da-lei-de-nordha-cave-spider-e-rat",
+  "zh": "nordha-outlaws-cave-spider-and-rat"
+ },
+ "hunt:nordha-outlaws-rat": {
+  "en": "nordha-outlaws-rat",
+  "es": "nordha-outlaws-rat",
+  "pt": "fora-da-lei-de-nordha-rat",
+  "zh": "nordha-outlaws-rat"
+ },
+ "hunt:north-temple-banshee-and-tundra-rat": {
+  "en": "north-temple-banshee-and-tundra-rat",
+  "es": "north-temple-banshee-and-tundra-rat",
+  "pt": "templo-norte-banshee-e-tundra-rat",
+  "zh": "north-temple-banshee-and-tundra-rat"
+ },
+ "hunt:north-temple-monk": {
+  "en": "north-temple-monk",
+  "es": "north-temple-monk",
+  "pt": "templo-norte-monk",
+  "zh": "north-temple-monk"
+ },
+ "hunt:north-temple-orc-general-floor-1": {
+  "en": "north-temple-orc-general-floor-1",
+  "es": "templo-norte-orc-general-piso-1",
+  "pt": "templo-norte-orc-general-andar-1",
+  "zh": "north-temple-orc-general-floor-1"
+ },
+ "hunt:north-temple-orc-general-floor-1-2": {
+  "en": "north-temple-orc-general-floor-1-north-temple-orc-general-floor-1-2",
+  "es": "templo-norte-orc-general-piso-1-north-temple-orc-general-floor-1-2",
+  "pt": "templo-norte-orc-general-andar-1-north-temple-orc-general-floor-1-2",
+  "zh": "north-temple-orc-general-floor-1-north-temple-orc-general-floor-1-2"
+ },
+ "hunt:north-temple-orc-general-floor-3": {
+  "en": "north-temple-orc-general-floor-3",
+  "es": "templo-norte-orc-general-piso-3",
+  "pt": "templo-norte-orc-general-andar-3",
+  "zh": "north-temple-orc-general-floor-3"
+ },
+ "hunt:north-temple-underground-orc-berserker": {
+  "en": "north-temple-underground-orc-berserker",
+  "es": "north-temple-underground-orc-berserker",
+  "pt": "templo-norte-subsolo-orc-berserker",
+  "zh": "north-temple-underground-orc-berserker"
+ },
+ "hunt:north-temple-underground-orc-berserker-and-orc-infantry": {
+  "en": "north-temple-underground-orc-berserker-and-orc-infantry",
+  "es": "north-temple-underground-orc-berserker-and-orc-infantry",
+  "pt": "templo-norte-subsolo-orc-berserker-e-orc-infantry",
+  "zh": "north-temple-underground-orc-berserker-and-orc-infantry"
+ },
+ "hunt:northern-outpost-giant-rat": {
+  "en": "northern-outpost-giant-rat",
+  "es": "northern-outpost-giant-rat",
+  "pt": "posto-avancado-norte-giant-rat",
+  "zh": "northern-outpost-giant-rat"
+ },
+ "hunt:northern-outpost-underground-viscid-goblin-and-orc-infantry": {
+  "en": "northern-outpost-underground-viscid-goblin-and-orc-infantry",
+  "es": "northern-outpost-underground-viscid-goblin-and-orc-infantry",
+  "pt": "posto-avancado-norte-subsolo-viscid-goblin-e-orc-infantry",
+  "zh": "northern-outpost-underground-viscid-goblin-and-orc-infantry"
+ },
+ "hunt:occultists-east-huntsman-and-occultist-apprentice": {
+  "en": "occultists-east-huntsman-and-occultist-apprentice",
+  "es": "occultists-east-huntsman-and-occultist-apprentice",
+  "pt": "ocultistas-leste-huntsman-e-occultist-apprentice",
+  "zh": "occultists-east-huntsman-and-occultist-apprentice"
+ },
+ "hunt:old-mines-cave-troll-and-smelt-ooze": {
+  "en": "old-mines-cave-troll-and-smelt-ooze",
+  "es": "old-mines-cave-troll-and-smelt-ooze",
+  "pt": "minas-antigas-cave-troll-e-smelt-ooze",
+  "zh": "old-mines-cave-troll-and-smelt-ooze"
+ },
+ "hunt:old-village-ancient-snake": {
+  "en": "old-village-ancient-snake",
+  "es": "old-village-ancient-snake",
+  "pt": "vila-antiga-ancient-snake",
+  "zh": "old-village-ancient-snake"
+ },
+ "hunt:old-village-underground-swamp-troll": {
+  "en": "old-village-underground-swamp-troll",
+  "es": "villa-vieja-subsuelo-swamp-troll",
+  "pt": "vila-antiga-subsolo-swamp-troll",
+  "zh": "old-village-underground-swamp-troll"
+ },
+ "hunt:orc-camp-tundra-rat-and-orc-infantry": {
+  "en": "orc-camp-tundra-rat-and-orc-infantry",
+  "es": "orc-camp-tundra-rat-and-orc-infantry",
+  "pt": "acampamento-orc-tundra-rat-e-orc-infantry",
+  "zh": "orc-camp-tundra-rat-and-orc-infantry"
+ },
+ "hunt:passage-to-the-east-rat-and-skeleton": {
+  "en": "passage-to-the-east-rat-and-skeleton",
+  "es": "passage-to-the-east-rat-and-skeleton",
+  "pt": "passagem-para-o-leste-rat-e-skeleton",
+  "zh": "passage-to-the-east-rat-and-skeleton"
+ },
+ "hunt:pirate-ship-banshee": {
+  "en": "pirate-ship-banshee",
+  "es": "pirate-ship-banshee",
+  "pt": "navio-pirata-banshee",
+  "zh": "pirate-ship-banshee"
+ },
+ "hunt:pirate-ship-ghoul-floor-2": {
+  "en": "pirate-ship-ghoul-floor-2",
+  "es": "pirate-ship-ghoul-floor-2",
+  "pt": "navio-pirata-ghoul-andar-2",
+  "zh": "pirate-ship-ghoul-floor-2"
+ },
+ "hunt:pirate-ship-ghoul-floor-6": {
+  "en": "pirate-ship-ghoul-floor-6",
+  "es": "pirate-ship-ghoul-floor-6",
+  "pt": "navio-pirata-ghoul-andar-6",
+  "zh": "pirate-ship-ghoul-floor-6"
+ },
+ "hunt:pirate-ship-underground-profaner": {
+  "en": "pirate-ship-underground-profaner",
+  "es": "pirate-ship-underground-profaner",
+  "pt": "navio-pirata-subsolo-profaner",
+  "zh": "pirate-ship-underground-profaner"
+ },
+ "hunt:quartz-mines-digger": {
+  "en": "quartz-mines-digger",
+  "es": "quartz-mines-digger",
+  "pt": "minas-de-quartzo-digger",
+  "zh": "quartz-mines-digger"
+ },
+ "hunt:quartz-mines-goblin-and-unstable-quartz": {
+  "en": "quartz-mines-goblin-and-unstable-quartz",
+  "es": "quartz-mines-goblin-and-unstable-quartz",
+  "pt": "minas-de-quartzo-goblin-e-unstable-quartz",
+  "zh": "quartz-mines-goblin-and-unstable-quartz"
+ },
+ "hunt:quartz-mines-unstable-quartz": {
+  "en": "quartz-mines-unstable-quartz",
+  "es": "quartz-mines-unstable-quartz",
+  "pt": "minas-de-quartzo-unstable-quartz",
+  "zh": "quartz-mines-unstable-quartz"
+ },
+ "hunt:residency-square-underground-ancient-snake": {
+  "en": "residency-square-underground-ancient-snake",
+  "es": "residency-square-underground-ancient-snake",
+  "pt": "praca-da-residencia-subsolo-ancient-snake",
+  "zh": "residency-square-underground-ancient-snake"
+ },
+ "hunt:residency-square-underground-deadly-webcap-and-swamp-troll": {
+  "en": "residency-square-underground-deadly-webcap-and-swamp-troll",
+  "es": "residency-square-underground-deadly-webcap-and-swamp-troll",
+  "pt": "praca-da-residencia-subsolo-deadly-webcap-e-swamp-troll",
+  "zh": "residency-square-underground-deadly-webcap-and-swamp-troll"
+ },
+ "hunt:residency-square-underground-goblin": {
+  "en": "residency-square-underground-goblin",
+  "es": "residency-square-underground-goblin",
+  "pt": "praca-da-residencia-subsolo-goblin",
+  "zh": "residency-square-underground-goblin"
+ },
+ "hunt:residency-square-underground-minotaur": {
+  "en": "residency-square-underground-minotaur",
+  "es": "plaza-de-la-residencia-subsuelo-minotaur",
+  "pt": "praca-da-residencia-subsolo-minotaur",
+  "zh": "residency-square-underground-minotaur"
+ },
+ "hunt:residency-square-underground-occultist-enforcer": {
+  "en": "residency-square-underground-occultist-enforcer",
+  "es": "residency-square-underground-occultist-enforcer",
+  "pt": "praca-da-residencia-subsolo-occultist-enforcer",
+  "zh": "residency-square-underground-occultist-enforcer"
+ },
+ "hunt:residency-square-underground-occultist-enforcer-and-skeleton": {
+  "en": "residency-square-underground-occultist-enforcer-and-skeleton",
+  "es": "residency-square-underground-occultist-enforcer-and-skeleton",
+  "pt": "praca-da-residencia-subsolo-occultist-enforcer-e-skeleton",
+  "zh": "residency-square-underground-occultist-enforcer-and-skeleton"
+ },
+ "hunt:residency-square-underground-occultist-scholar-and-occultist-enforcer": {
+  "en": "residency-square-underground-occultist-scholar-and-occultist-enforcer",
+  "es": "residency-square-underground-occultist-scholar-and-occultist-enforcer",
+  "pt": "praca-da-residencia-subsolo-occultist-scholar-e-occultist-enforcer",
+  "zh": "residency-square-underground-occultist-scholar-and-occultist-enforcer"
+ },
+ "hunt:residency-square-underground-pestilence-stinger-and-cube-of-doom": {
+  "en": "residency-square-underground-pestilence-stinger-and-cube-of-doom",
+  "es": "residency-square-underground-pestilence-stinger-and-cube-of-doom",
+  "pt": "praca-da-residencia-subsolo-pestilence-stinger-e-cube-of-doom",
+  "zh": "residency-square-underground-pestilence-stinger-and-cube-of-doom"
+ },
+ "hunt:residency-square-underground-swamp-troll": {
+  "en": "residency-square-underground-swamp-troll",
+  "es": "residency-square-underground-swamp-troll",
+  "pt": "praca-da-residencia-subsolo-swamp-troll",
+  "zh": "residency-square-underground-swamp-troll"
+ },
+ "hunt:residency-square-underground-tundra-rat-and-digger": {
+  "en": "residency-square-underground-tundra-rat-and-digger",
+  "es": "residency-square-underground-tundra-rat-and-digger",
+  "pt": "praca-da-residencia-subsolo-tundra-rat-e-digger",
+  "zh": "residency-square-underground-tundra-rat-and-digger"
+ },
+ "hunt:road-to-basile-bandit-and-rubellus": {
+  "en": "road-to-basile-bandit-and-rubellus",
+  "es": "road-to-basile-bandit-and-rubellus",
+  "pt": "estrada-para-basile-bandit-e-rubellus",
+  "zh": "road-to-basile-bandit-and-rubellus"
+ },
+ "hunt:road-to-basile-underground-rubellus-floor-15": {
+  "en": "road-to-basile-underground-rubellus-floor-15",
+  "es": "road-to-basile-underground-rubellus-floor-15",
+  "pt": "estrada-para-basile-subsolo-rubellus-andar-15",
+  "zh": "road-to-basile-underground-rubellus-floor-15"
+ },
+ "hunt:road-to-basile-underground-rubellus-floor-8": {
+  "en": "road-to-basile-underground-rubellus-floor-8",
+  "es": "road-to-basile-underground-rubellus-floor-8",
+  "pt": "estrada-para-basile-subsolo-rubellus-andar-8",
+  "zh": "road-to-basile-underground-rubellus-floor-8"
+ },
+ "hunt:rotten-caves-bone-eater": {
+  "en": "rotten-caves-bone-eater",
+  "es": "rotten-caves-bone-eater",
+  "pt": "cavernas-podres-bone-eater",
+  "zh": "rotten-caves-bone-eater"
+ },
+ "hunt:rotten-caves-cave-spider": {
+  "en": "rotten-caves-cave-spider",
+  "es": "rotten-caves-cave-spider",
+  "pt": "cavernas-podres-cave-spider",
+  "zh": "rotten-caves-cave-spider"
+ },
+ "hunt:rotten-caves-conquest-crow-and-conquest-priestess": {
+  "en": "rotten-caves-conquest-crow-and-conquest-priestess",
+  "es": "rotten-caves-conquest-crow-and-conquest-priestess",
+  "pt": "cavernas-podres-conquest-crow-e-conquest-priestess",
+  "zh": "rotten-caves-conquest-crow-and-conquest-priestess"
+ },
+ "hunt:rotten-caves-devil-spider": {
+  "en": "rotten-caves-devil-spider",
+  "es": "rotten-caves-devil-spider",
+  "pt": "cavernas-podres-devil-spider",
+  "zh": "rotten-caves-devil-spider"
+ },
+ "hunt:rotten-caves-minotaur": {
+  "en": "rotten-caves-minotaur",
+  "es": "rotten-caves-minotaur",
+  "pt": "cavernas-podres-minotaur",
+  "zh": "rotten-caves-minotaur"
+ },
+ "hunt:rotten-caves-minotaur-and-conquest-priestess": {
+  "en": "rotten-caves-minotaur-and-conquest-priestess",
+  "es": "rotten-caves-minotaur-and-conquest-priestess",
+  "pt": "cavernas-podres-minotaur-e-conquest-priestess",
+  "zh": "rotten-caves-minotaur-and-conquest-priestess"
+ },
+ "hunt:rotten-caves-plea-occultist-and-crazed-occultist": {
+  "en": "rotten-caves-plea-occultist-and-crazed-occultist",
+  "es": "rotten-caves-plea-occultist-and-crazed-occultist",
+  "pt": "cavernas-podres-plea-occultist-e-crazed-occultist",
+  "zh": "rotten-caves-plea-occultist-and-crazed-occultist"
+ },
+ "hunt:rotten-caves-plea-occultist-and-crazed-occultist-2": {
+  "en": "rotten-caves-plea-occultist-and-crazed-occultist-2",
+  "es": "rotten-caves-plea-occultist-and-crazed-occultist-2",
+  "pt": "cavernas-podres-plea-occultist-e-crazed-occultist-2",
+  "zh": "rotten-caves-plea-occultist-and-crazed-occultist-2"
+ },
+ "hunt:rotten-caves-tomb-guardian-and-conquest-priestess": {
+  "en": "rotten-caves-tomb-guardian-and-conquest-priestess",
+  "es": "rotten-caves-tomb-guardian-and-conquest-priestess",
+  "pt": "cavernas-podres-tomb-guardian-e-conquest-priestess",
+  "zh": "rotten-caves-tomb-guardian-and-conquest-priestess"
+ },
+ "hunt:rotten-caves-tomb-guardian-and-plea-occultist": {
+  "en": "rotten-caves-tomb-guardian-and-plea-occultist",
+  "es": "rotten-caves-tomb-guardian-and-plea-occultist",
+  "pt": "cavernas-podres-tomb-guardian-e-plea-occultist",
+  "zh": "rotten-caves-tomb-guardian-and-plea-occultist"
+ },
+ "hunt:royal-road-bandit": {
+  "en": "royal-road-bandit",
+  "es": "royal-road-bandit",
+  "pt": "estrada-real-bandit",
+  "zh": "royal-road-bandit"
+ },
+ "hunt:royal-road-cave-spider-floor-12": {
+  "en": "royal-road-cave-spider-floor-12",
+  "es": "royal-road-cave-spider-floor-12",
+  "pt": "estrada-real-cave-spider-andar-12",
+  "zh": "royal-road-cave-spider-floor-12"
+ },
+ "hunt:royal-road-cave-spider-floor-13": {
+  "en": "royal-road-cave-spider-floor-13",
+  "es": "royal-road-cave-spider-floor-13",
+  "pt": "estrada-real-cave-spider-andar-13",
+  "zh": "royal-road-cave-spider-floor-13"
+ },
+ "hunt:royal-road-underground-devil-spider": {
+  "en": "royal-road-underground-devil-spider",
+  "es": "royal-road-underground-devil-spider",
+  "pt": "estrada-real-subsolo-devil-spider",
+  "zh": "royal-road-underground-devil-spider"
+ },
+ "hunt:royal-road-underground-terror-spider": {
+  "en": "royal-road-underground-terror-spider",
+  "es": "royal-road-underground-terror-spider",
+  "pt": "estrada-real-subsolo-terror-spider",
+  "zh": "royal-road-underground-terror-spider"
+ },
+ "hunt:royal-road-walking-boletus": {
+  "en": "royal-road-walking-boletus",
+  "es": "royal-road-walking-boletus",
+  "pt": "estrada-real-walking-boletus",
+  "zh": "royal-road-walking-boletus"
+ },
+ "hunt:royal-road-walking-boletus-2": {
+  "en": "royal-road-walking-boletus-2",
+  "es": "royal-road-walking-boletus-2",
+  "pt": "estrada-real-walking-boletus-2",
+  "zh": "royal-road-walking-boletus-2"
+ },
+ "hunt:runic-school-bandit": {
+  "en": "runic-school-bandit",
+  "es": "runic-school-bandit",
+  "pt": "escola-runica-bandit",
+  "zh": "runic-school-bandit"
+ },
+ "hunt:runic-school-huntsman-and-bandit": {
+  "en": "runic-school-huntsman-and-bandit",
+  "es": "runic-school-huntsman-and-bandit",
+  "pt": "escola-runica-huntsman-e-bandit",
+  "zh": "runic-school-huntsman-and-bandit"
+ },
+ "hunt:runic-school-underground-eye-of-pestilence": {
+  "en": "runic-school-underground-eye-of-pestilence",
+  "es": "runic-school-underground-eye-of-pestilence",
+  "pt": "escola-runica-subsolo-eye-of-pestilence",
+  "zh": "runic-school-underground-eye-of-pestilence"
+ },
+ "hunt:runic-school-walking-boletus-and-cube-of-doom": {
+  "en": "runic-school-walking-boletus-and-cube-of-doom",
+  "es": "runic-school-walking-boletus-and-cube-of-doom",
+  "pt": "escola-runica-walking-boletus-e-cube-of-doom",
+  "zh": "runic-school-walking-boletus-and-cube-of-doom"
+ },
+ "hunt:sabrina-s-hut-underground-goblin-and-skeleton": {
+  "en": "sabrina-s-hut-underground-goblin-and-skeleton",
+  "es": "sabrina-s-hut-underground-goblin-and-skeleton",
+  "pt": "cabana-de-sabrina-subsolo-goblin-e-skeleton",
+  "zh": "sabrina-s-hut-underground-goblin-and-skeleton"
+ },
+ "hunt:sabrina-s-hut-underground-skeleton-and-rat": {
+  "en": "sabrina-s-hut-underground-skeleton-and-rat",
+  "es": "sabrina-s-hut-underground-skeleton-and-rat",
+  "pt": "cabana-de-sabrina-subsolo-skeleton-e-rat",
+  "zh": "sabrina-s-hut-underground-skeleton-and-rat"
+ },
+ "hunt:sentinel-s-guild-rat": {
+  "en": "sentinel-s-guild-rat",
+  "es": "sentinel-s-guild-rat",
+  "pt": "guilda-dos-sentinelas-rat",
+  "zh": "sentinel-s-guild-rat"
+ },
+ "hunt:sentinel-s-guild-underground-devil-spider": {
+  "en": "sentinel-s-guild-underground-devil-spider",
+  "es": "sentinel-s-guild-underground-devil-spider",
+  "pt": "guilda-dos-sentinelas-subsolo-devil-spider",
+  "zh": "sentinel-s-guild-underground-devil-spider"
+ },
+ "hunt:sentinel-s-guild-underground-skeleton-and-ghoul": {
+  "en": "sentinel-s-guild-underground-skeleton-and-ghoul",
+  "es": "sentinel-s-guild-underground-skeleton-and-ghoul",
+  "pt": "guilda-dos-sentinelas-subsolo-skeleton-e-ghoul",
+  "zh": "sentinel-s-guild-underground-skeleton-and-ghoul"
+ },
+ "hunt:seymour-s-mausoleum-rat-shipper-and-sheep": {
+  "en": "seymour-s-mausoleum-rat-shipper-and-sheep",
+  "es": "seymour-s-mausoleum-rat-shipper-and-sheep",
+  "pt": "mausoleu-de-seymour-rat-shipper-e-sheep",
+  "zh": "seymour-s-mausoleum-rat-shipper-and-sheep"
+ },
+ "hunt:snowy-mountains-wolf": {
+  "en": "snowy-mountains-wolf",
+  "es": "snowy-mountains-wolf",
+  "pt": "montanhas-nevadas-wolf",
+  "zh": "snowy-mountains-wolf"
+ },
+ "hunt:snowy-mountains-wolf-and-crazed-occultist": {
+  "en": "snowy-mountains-wolf-and-crazed-occultist",
+  "es": "snowy-mountains-wolf-and-crazed-occultist",
+  "pt": "montanhas-nevadas-wolf-e-crazed-occultist",
+  "zh": "snowy-mountains-wolf-and-crazed-occultist"
+ },
+ "hunt:south-temple-cave-spider-and-rat": {
+  "en": "south-temple-cave-spider-and-rat",
+  "es": "south-temple-cave-spider-and-rat",
+  "pt": "templo-sul-cave-spider-e-rat",
+  "zh": "south-temple-cave-spider-and-rat"
+ },
+ "hunt:south-temple-conquest-fowler-and-bone-eater": {
+  "en": "south-temple-conquest-fowler-and-bone-eater",
+  "es": "south-temple-conquest-fowler-and-bone-eater",
+  "pt": "templo-sul-conquest-fowler-e-bone-eater",
+  "zh": "south-temple-conquest-fowler-and-bone-eater"
+ },
+ "hunt:south-temple-underground-faun": {
+  "en": "south-temple-underground-faun",
+  "es": "south-temple-underground-faun",
+  "pt": "templo-sul-subsolo-faun",
+  "zh": "south-temple-underground-faun"
+ },
+ "hunt:stone-homes-rat": {
+  "en": "stone-homes-rat",
+  "es": "stone-homes-rat",
+  "pt": "casas-de-pedra-rat",
+  "zh": "stone-homes-rat"
+ },
+ "hunt:storage-square-conquest-crow": {
+  "en": "storage-square-conquest-crow",
+  "es": "storage-square-conquest-crow",
+  "pt": "praca-do-deposito-conquest-crow",
+  "zh": "storage-square-conquest-crow"
+ },
+ "hunt:storage-square-tomb-diviner": {
+  "en": "storage-square-tomb-diviner",
+  "es": "storage-square-tomb-diviner",
+  "pt": "praca-do-deposito-tomb-diviner",
+  "zh": "storage-square-tomb-diviner"
+ },
+ "hunt:storage-square-tomb-diviner-2": {
+  "en": "storage-square-tomb-diviner-2",
+  "es": "plaza-del-almacen-tomb-diviner-2",
+  "pt": "praca-do-deposito-tomb-diviner-2",
+  "zh": "storage-square-tomb-diviner-2"
+ },
+ "hunt:storage-square-tomb-guardian-and-conquest-crow": {
+  "en": "storage-square-tomb-guardian-and-conquest-crow",
+  "es": "plaza-del-almacen-tomb-guardian-y-conquest-crow",
+  "pt": "praca-do-deposito-tomb-guardian-e-conquest-crow",
+  "zh": "storage-square-tomb-guardian-and-conquest-crow"
+ },
+ "hunt:sunskin-mountain-conquest-fowler": {
+  "en": "sunskin-mountain-conquest-fowler",
+  "es": "sunskin-mountain-conquest-fowler",
+  "pt": "montanha-sunskin-conquest-fowler",
+  "zh": "sunskin-mountain-conquest-fowler"
+ },
+ "hunt:sunskin-mountain-huntsman": {
+  "en": "sunskin-mountain-huntsman",
+  "es": "sunskin-mountain-huntsman",
+  "pt": "montanha-sunskin-huntsman",
+  "zh": "sunskin-mountain-huntsman"
+ },
+ "hunt:sunskin-mountain-rat-and-bandit": {
+  "en": "sunskin-mountain-rat-and-bandit",
+  "es": "sunskin-mountain-rat-and-bandit",
+  "pt": "montanha-sunskin-rat-e-bandit",
+  "zh": "sunskin-mountain-rat-and-bandit"
+ },
+ "hunt:sunskin-mountain-sunskin": {
+  "en": "sunskin-mountain-sunskin",
+  "es": "sunskin-mountain-sunskin",
+  "pt": "montanha-sunskin-sunskin",
+  "zh": "sunskin-mountain-sunskin"
+ },
+ "hunt:sunskin-mountain-sunskin-2": {
+  "en": "sunskin-mountain-sunskin-2",
+  "es": "sunskin-mountain-sunskin-2",
+  "pt": "montanha-sunskin-sunskin-2",
+  "zh": "sunskin-mountain-sunskin-2"
+ },
+ "hunt:sunskin-mountain-sunskin-and-plea": {
+  "en": "sunskin-mountain-sunskin-and-plea",
+  "es": "sunskin-mountain-sunskin-and-plea",
+  "pt": "montanha-sunskin-sunskin-e-plea",
+  "zh": "sunskin-mountain-sunskin-and-plea"
+ },
+ "hunt:sunskin-mountain-sunskin-and-sunskin-enchanter": {
+  "en": "sunskin-mountain-sunskin-and-sunskin-enchanter",
+  "es": "sunskin-mountain-sunskin-and-sunskin-enchanter",
+  "pt": "montanha-sunskin-sunskin-e-sunskin-enchanter",
+  "zh": "sunskin-mountain-sunskin-and-sunskin-enchanter"
+ },
+ "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin": {
+  "en": "sunskin-mountain-sunskin-enchanter-and-sunskin",
+  "es": "sunskin-mountain-sunskin-enchanter-and-sunskin",
+  "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin",
+  "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin"
+ },
+ "hunt:sunskin-mountain-sunskin-floor-0": {
+  "en": "sunskin-mountain-sunskin-floor-0",
+  "es": "sunskin-mountain-sunskin-floor-0",
+  "pt": "montanha-sunskin-sunskin-andar-0",
+  "zh": "sunskin-mountain-sunskin-floor-0"
+ },
+ "hunt:tansy-s-house-skeleton": {
+  "en": "tansy-s-house-skeleton",
+  "es": "tansy-s-house-skeleton",
+  "pt": "casa-de-tansy-skeleton",
+  "zh": "tansy-s-house-skeleton"
+ },
+ "hunt:tansy-s-house-walking-boletus-and-rubellus": {
+  "en": "tansy-s-house-walking-boletus-and-rubellus",
+  "es": "tansy-s-house-walking-boletus-and-rubellus",
+  "pt": "casa-de-tansy-walking-boletus-e-rubellus",
+  "zh": "tansy-s-house-walking-boletus-and-rubellus"
+ },
+ "hunt:the-caravan-rat": {
+  "en": "the-caravan-rat",
+  "es": "the-caravan-rat",
+  "pt": "a-caravana-rat",
+  "zh": "the-caravan-rat"
+ },
+ "hunt:the-citadel-frozen-chest": {
+  "en": "the-citadel-frozen-chest",
+  "es": "the-citadel-frozen-chest",
+  "pt": "a-cidadela-frozen-chest",
+  "zh": "the-citadel-frozen-chest"
+ },
+ "hunt:the-citadel-frozen-chest-and-ghost": {
+  "en": "the-citadel-frozen-chest-and-ghost",
+  "es": "the-citadel-frozen-chest-and-ghost",
+  "pt": "a-cidadela-frozen-chest-e-ghost",
+  "zh": "the-citadel-frozen-chest-and-ghost"
+ },
+ "hunt:the-citadel-frozen-chest-and-tundra-rat": {
+  "en": "the-citadel-frozen-chest-and-tundra-rat",
+  "es": "the-citadel-frozen-chest-and-tundra-rat",
+  "pt": "a-cidadela-frozen-chest-e-tundra-rat",
+  "zh": "the-citadel-frozen-chest-and-tundra-rat"
+ },
+ "hunt:the-citadel-ghost-floor-1": {
+  "en": "the-citadel-ghost-floor-1",
+  "es": "the-citadel-ghost-floor-1",
+  "pt": "a-cidadela-ghost-andar-1",
+  "zh": "the-citadel-ghost-floor-1"
+ },
+ "hunt:the-citadel-ghost-floor-5": {
+  "en": "the-citadel-ghost-floor-5",
+  "es": "the-citadel-ghost-floor-5",
+  "pt": "a-cidadela-ghost-andar-5",
+  "zh": "the-citadel-ghost-floor-5"
+ },
+ "hunt:the-citadel-ghoul-and-ghost": {
+  "en": "the-citadel-ghoul-and-ghost",
+  "es": "the-citadel-ghoul-and-ghost",
+  "pt": "a-cidadela-ghoul-e-ghost",
+  "zh": "the-citadel-ghoul-and-ghost"
+ },
+ "hunt:the-citadel-imp-and-tundra-rat": {
+  "en": "the-citadel-imp-and-tundra-rat",
+  "es": "the-citadel-imp-and-tundra-rat",
+  "pt": "a-cidadela-imp-e-tundra-rat",
+  "zh": "the-citadel-imp-and-tundra-rat"
+ },
+ "hunt:the-citadel-tundra-rat-and-frozen-chest": {
+  "en": "the-citadel-tundra-rat-and-frozen-chest",
+  "es": "the-citadel-tundra-rat-and-frozen-chest",
+  "pt": "a-cidadela-tundra-rat-e-frozen-chest",
+  "zh": "the-citadel-tundra-rat-and-frozen-chest"
+ },
+ "hunt:the-citadel-underground-orc-general-and-orc-shaman": {
+  "en": "the-citadel-underground-orc-general-and-orc-shaman",
+  "es": "the-citadel-underground-orc-general-and-orc-shaman",
+  "pt": "a-cidadela-subsolo-orc-general-e-orc-shaman",
+  "zh": "the-citadel-underground-orc-general-and-orc-shaman"
+ },
+ "hunt:the-garden-underground-digger": {
+  "en": "the-garden-underground-digger",
+  "es": "the-garden-underground-digger",
+  "pt": "o-jardim-subsolo-digger",
+  "zh": "the-garden-underground-digger"
+ },
+ "hunt:the-garden-underground-walking-boletus-and-huntsman": {
+  "en": "the-garden-underground-walking-boletus-and-huntsman",
+  "es": "the-garden-underground-walking-boletus-and-huntsman",
+  "pt": "o-jardim-subsolo-walking-boletus-e-huntsman",
+  "zh": "the-garden-underground-walking-boletus-and-huntsman"
+ },
+ "hunt:the-lintcaves-devil-spider": {
+  "en": "the-lintcaves-devil-spider",
+  "es": "the-lintcaves-devil-spider",
+  "pt": "as-cavernas-de-lintcaves-devil-spider",
+  "zh": "the-lintcaves-devil-spider"
+ },
+ "hunt:the-lintcaves-lintwurm": {
+  "en": "the-lintcaves-lintwurm",
+  "es": "the-lintcaves-lintwurm",
+  "pt": "as-cavernas-de-lintcaves-lintwurm",
+  "zh": "the-lintcaves-lintwurm"
+ },
+ "hunt:the-monastery-monk": {
+  "en": "the-monastery-monk",
+  "es": "the-monastery-monk",
+  "pt": "o-mosteiro-monk",
+  "zh": "the-monastery-monk"
+ },
+ "hunt:the-monastery-underground-monk": {
+  "en": "the-monastery-underground-monk",
+  "es": "the-monastery-underground-monk",
+  "pt": "o-mosteiro-subsolo-monk",
+  "zh": "the-monastery-underground-monk"
+ },
+ "hunt:the-monastery-underground-rat": {
+  "en": "the-monastery-underground-rat",
+  "es": "the-monastery-underground-rat",
+  "pt": "o-mosteiro-subsolo-rat",
+  "zh": "the-monastery-underground-rat"
+ },
+ "hunt:the-sewers-cube-of-doom": {
+  "en": "the-sewers-cube-of-doom",
+  "es": "the-sewers-cube-of-doom",
+  "pt": "os-esgotos-cube-of-doom",
+  "zh": "the-sewers-cube-of-doom"
+ },
+ "hunt:the-sewers-giant-rat": {
+  "en": "the-sewers-giant-rat",
+  "es": "the-sewers-giant-rat",
+  "pt": "os-esgotos-giant-rat",
+  "zh": "the-sewers-giant-rat"
+ },
+ "hunt:the-sewers-giant-rat-and-viscid-goblin": {
+  "en": "the-sewers-giant-rat-and-viscid-goblin",
+  "es": "the-sewers-giant-rat-and-viscid-goblin",
+  "pt": "os-esgotos-giant-rat-e-viscid-goblin",
+  "zh": "the-sewers-giant-rat-and-viscid-goblin"
+ },
+ "hunt:the-sewers-monk": {
+  "en": "the-sewers-monk",
+  "es": "the-sewers-monk",
+  "pt": "os-esgotos-monk",
+  "zh": "the-sewers-monk"
+ },
+ "hunt:the-sewers-orc-infantry": {
+  "en": "the-sewers-orc-infantry",
+  "es": "the-sewers-orc-infantry",
+  "pt": "os-esgotos-orc-infantry",
+  "zh": "the-sewers-orc-infantry"
+ },
+ "hunt:the-sewers-rat": {
+  "en": "the-sewers-rat",
+  "es": "the-sewers-rat",
+  "pt": "os-esgotos-rat",
+  "zh": "the-sewers-rat"
+ },
+ "hunt:tourmaline-shafts-ghost-and-ghoul": {
+  "en": "tourmaline-shafts-ghost-and-ghoul",
+  "es": "tourmaline-shafts-ghost-and-ghoul",
+  "pt": "pocos-de-turmalina-ghost-e-ghoul",
+  "zh": "tourmaline-shafts-ghost-and-ghoul"
+ },
+ "hunt:tourmaline-shafts-ghost-floor-13": {
+  "en": "tourmaline-shafts-ghost-floor-13",
+  "es": "tourmaline-shafts-ghost-floor-13",
+  "pt": "pocos-de-turmalina-ghost-andar-13",
+  "zh": "tourmaline-shafts-ghost-floor-13"
+ },
+ "hunt:tourmaline-shafts-ghost-floor-6": {
+  "en": "tourmaline-shafts-ghost-floor-6",
+  "es": "tourmaline-shafts-ghost-floor-6",
+  "pt": "pocos-de-turmalina-ghost-andar-6",
+  "zh": "tourmaline-shafts-ghost-floor-6"
+ },
+ "hunt:trader-s-square-underground-skeleton-and-rat": {
+  "en": "trader-s-square-underground-skeleton-and-rat",
+  "es": "trader-s-square-underground-skeleton-and-rat",
+  "pt": "praca-dos-comerciantes-subsolo-skeleton-e-rat",
+  "zh": "trader-s-square-underground-skeleton-and-rat"
+ },
+ "hunt:trader-square-ghoul": {
+  "en": "trader-square-ghoul",
+  "es": "trader-square-ghoul",
+  "pt": "praca-dos-mercadores-ghoul",
+  "zh": "trader-square-ghoul"
+ },
+ "hunt:trader-square-smelt-ooze": {
+  "en": "trader-square-smelt-ooze",
+  "es": "trader-square-smelt-ooze",
+  "pt": "praca-dos-mercadores-smelt-ooze",
+  "zh": "trader-square-smelt-ooze"
+ },
+ "hunt:vecan-the-desert-bone-eater": {
+  "en": "vecan-the-desert-bone-eater",
+  "es": "vecan-the-desert-bone-eater",
+  "pt": "vecan-o-deserto-bone-eater",
+  "zh": "vecan-the-desert-bone-eater"
+ },
+ "hunt:vecan-the-desert-underground-mireling-noble-and-conquest-priestess": {
+  "en": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess",
+  "es": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess",
+  "pt": "vecan-o-deserto-subsolo-mireling-noble-e-conquest-priestess",
+  "zh": "vecan-the-desert-underground-mireling-noble-and-conquest-priestess"
+ },
+ "hunt:vecan-the-desert-underground-tomb-guardian": {
+  "en": "vecan-the-desert-underground-tomb-guardian",
+  "es": "vecan-the-desert-underground-tomb-guardian",
+  "pt": "vecan-o-deserto-subsolo-tomb-guardian",
+  "zh": "vecan-the-desert-underground-tomb-guardian"
+ },
+ "hunt:west-exit-bone-eater-and-conquest-fowler": {
+  "en": "west-exit-bone-eater-and-conquest-fowler",
+  "es": "west-exit-bone-eater-and-conquest-fowler",
+  "pt": "saida-oeste-bone-eater-e-conquest-fowler",
+  "zh": "west-exit-bone-eater-and-conquest-fowler"
+ },
+ "hunt:west-exit-underground-obelisk": {
+  "en": "west-exit-underground-obelisk",
+  "es": "west-exit-underground-obelisk",
+  "pt": "saida-oeste-subsolo-obelisk",
+  "zh": "west-exit-underground-obelisk"
+ },
+ "hunt:west-garden-huntsman-and-bandit": {
+  "en": "west-garden-huntsman-and-bandit",
+  "es": "west-garden-huntsman-and-bandit",
+  "pt": "jardim-oeste-huntsman-e-bandit",
+  "zh": "west-garden-huntsman-and-bandit"
+ },
+ "hunt:west-garden-rat-and-walking-boletus": {
+  "en": "west-garden-rat-and-walking-boletus",
+  "es": "west-garden-rat-and-walking-boletus",
+  "pt": "jardim-oeste-rat-e-walking-boletus",
+  "zh": "west-garden-rat-and-walking-boletus"
+ },
+ "hunt:west-garden-underground-skeleton": {
+  "en": "west-garden-underground-skeleton",
+  "es": "west-garden-underground-skeleton",
+  "pt": "jardim-oeste-subsolo-skeleton",
+  "zh": "west-garden-underground-skeleton"
+ },
+ "hunt:west-gate-goblin": {
+  "en": "west-gate-goblin",
+  "es": "west-gate-goblin",
+  "pt": "portao-oeste-goblin",
+  "zh": "west-gate-goblin"
+ },
+ "hunt:west-gate-underground-cave-troll": {
+  "en": "west-gate-underground-cave-troll",
+  "es": "west-gate-underground-cave-troll",
+  "pt": "portao-oeste-subsolo-cave-troll",
+  "zh": "west-gate-underground-cave-troll"
+ },
+ "hunt:west-gate-underground-cube-of-doom": {
+  "en": "west-gate-underground-cube-of-doom",
+  "es": "west-gate-underground-cube-of-doom",
+  "pt": "portao-oeste-subsolo-cube-of-doom",
+  "zh": "west-gate-underground-cube-of-doom"
+ },
+ "hunt:west-gate-underground-swamp-troll": {
+  "en": "west-gate-underground-swamp-troll",
+  "es": "puerta-oeste-subsuelo-swamp-troll",
+  "pt": "portao-oeste-subsolo-swamp-troll",
+  "zh": "west-gate-underground-swamp-troll"
+ },
+ "hunt:wheat-fields-underground-skeleton-and-ghoul": {
+  "en": "wheat-fields-underground-skeleton-and-ghoul",
+  "es": "wheat-fields-underground-skeleton-and-ghoul",
+  "pt": "campos-de-trigo-subsolo-skeleton-e-ghoul",
+  "zh": "wheat-fields-underground-skeleton-and-ghoul"
+ },
+ "hunt:yordin-s-cemetery-underground-devil-spider-floor-13": {
+  "en": "yordin-s-cemetery-underground-devil-spider-floor-13",
+  "es": "yordin-s-cemetery-underground-devil-spider-floor-13",
+  "pt": "cemiterio-de-yordin-subsolo-devil-spider-andar-13",
+  "zh": "yordin-s-cemetery-underground-devil-spider-floor-13"
+ },
+ "hunt:yordin-s-cemetery-underground-devil-spider-floor-15": {
+  "en": "yordin-s-cemetery-underground-devil-spider-floor-15",
+  "es": "yordin-s-cemetery-underground-devil-spider-floor-15",
+  "pt": "cemiterio-de-yordin-subsolo-devil-spider-andar-15",
+  "zh": "yordin-s-cemetery-underground-devil-spider-floor-15"
+ },
+ "hunt:yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte": {
+  "en": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte",
+  "es": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte",
+  "pt": "cemiterio-de-yordin-subsolo-occultist-apprentice-e-occultist-acolyte",
+  "zh": "yordin-s-cemetery-underground-occultist-apprentice-and-occultist-acolyte"
+ },
+ "hunt:yordin-s-cemetery-underground-profaner": {
+  "en": "yordin-s-cemetery-underground-profaner",
+  "es": "yordin-s-cemetery-underground-profaner",
+  "pt": "cemiterio-de-yordin-subsolo-profaner",
+  "zh": "yordin-s-cemetery-underground-profaner"
+ },
  "item:ale-mug": {
   "en": "ale-mug",
   "es": "jarra-de-cerveza",
