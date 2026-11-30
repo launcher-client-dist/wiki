@@ -2603,10 +2603,6 @@
        "price": 2
       },
       {
-       "item": "swamp-cod",
-       "price": 2
-      },
-      {
        "item": "bowl-of-water",
        "price": 1
       },
@@ -2620,10 +2616,6 @@
       },
       {
        "item": "orange",
-       "price": 1
-      },
-      {
-       "item": "snapper",
        "price": 1
       },
       {
@@ -2662,7 +2654,7 @@
       },
       {
        "item": "blue-gill",
-       "price": 20,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 100
@@ -13880,14 +13872,6 @@
        "price": 1
       },
       {
-       "item": "snapper",
-       "price": 1
-      },
-      {
-       "item": "swamp-cod",
-       "price": 1
-      },
-      {
        "item": "white-mushroom",
        "price": 1
       },
@@ -17134,14 +17118,6 @@
       },
       {
        "item": "simple-garment",
-       "price": 1
-      },
-      {
-       "item": "snapper",
-       "price": 1
-      },
-      {
-       "item": "swamp-cod",
        "price": 1
       }
      ],
@@ -20998,10 +20974,6 @@
        "price": 2
       },
       {
-       "item": "swamp-cod",
-       "price": 2
-      },
-      {
        "item": "bread-bowl-stew",
        "price": 1
       },
@@ -21035,10 +21007,6 @@
       },
       {
        "item": "rice-dish",
-       "price": 1
-      },
-      {
-       "item": "snapper",
        "price": 1
       },
       {
@@ -36636,10 +36604,6 @@
        "price": 15
       },
       {
-       "item": "red-breast",
-       "price": 13
-      },
-      {
        "item": "rope",
        "price": 10
       },
@@ -36665,10 +36629,6 @@
       },
       {
        "item": "rice",
-       "price": 2
-      },
-      {
-       "item": "swamp-cod",
        "price": 2
       },
       {
@@ -36726,7 +36686,7 @@
       },
       {
        "item": "snapper",
-       "price": 20,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 50
@@ -43296,10 +43256,6 @@
        "price": 15
       },
       {
-       "item": "red-breast",
-       "price": 13
-      },
-      {
        "item": "bread-loaf",
        "price": 5
       },
@@ -43312,15 +43268,7 @@
        "price": 5
       },
       {
-       "item": "blue-gill",
-       "price": 3
-      },
-      {
        "item": "meaty-stew",
-       "price": 3
-      },
-      {
-       "item": "swamp-cod",
        "price": 3
       },
       {
@@ -43417,7 +43365,7 @@
       },
       {
        "item": "swamp-cod",
-       "price": 40,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 50
@@ -61962,10 +61910,6 @@
      "afterQuests": [],
      "buys": [
       {
-       "item": "red-breast",
-       "price": 8
-      },
-      {
        "item": "apple",
        "price": 3
       },
@@ -61975,10 +61919,6 @@
       },
       {
        "item": "pocket-watch",
-       "price": 3
-      },
-      {
-       "item": "swamp-cod",
        "price": 3
       },
       {
@@ -62040,7 +61980,7 @@
      "sells": [
       {
        "item": "blue-gill",
-       "price": 30,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 15
@@ -62087,7 +62027,7 @@
       },
       {
        "item": "red-breast",
-       "price": 100,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 3
@@ -66330,10 +66270,6 @@
        "price": 15
       },
       {
-       "item": "red-breast",
-       "price": 15
-      },
-      {
        "item": "ironsword",
        "price": 10
       },
@@ -66354,10 +66290,6 @@
        "price": 5
       },
       {
-       "item": "swamp-cod",
-       "price": 3
-      },
-      {
        "item": "lamb-meat",
        "price": 2
       },
@@ -66367,10 +66299,6 @@
       },
       {
        "item": "simple-garment",
-       "price": 1
-      },
-      {
-       "item": "snapper",
        "price": 1
       }
      ],
@@ -66408,7 +66336,7 @@
       },
       {
        "item": "red-breast",
-       "price": 150,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 1
@@ -75694,10 +75622,6 @@
        "price": 2
       },
       {
-       "item": "swamp-cod",
-       "price": 2
-      },
-      {
        "item": "bread-bowl-stew",
        "price": 1
       },
@@ -75731,10 +75655,6 @@
       },
       {
        "item": "rice-dish",
-       "price": 1
-      },
-      {
-       "item": "snapper",
        "price": 1
       },
       {
@@ -85498,10 +85418,6 @@
        "price": 25
       },
       {
-       "item": "red-breast",
-       "price": 13
-      },
-      {
        "item": "big-old-book",
        "price": 6
       },
@@ -85514,19 +85430,11 @@
        "price": 5
       },
       {
-       "item": "blue-gill",
-       "price": 3
-      },
-      {
        "item": "bread-loaf",
        "price": 3
       },
       {
        "item": "roasted-eggplant",
-       "price": 3
-      },
-      {
-       "item": "swamp-cod",
        "price": 3
       },
       {
@@ -85627,7 +85535,7 @@
       },
       {
        "item": "blue-gill",
-       "price": 20,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 25
@@ -85675,7 +85583,7 @@
       },
       {
        "item": "swamp-cod",
-       "price": 50,
+       "price": null,
        "stock": {
         "kind": "limited",
         "n": 10

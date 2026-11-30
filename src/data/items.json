@@ -11850,6 +11850,7 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
    "icon": "/icons/items/15.png",
    "id": "blue-gill",
    "name": {
@@ -11867,62 +11868,7 @@
     "zh": "blue-gill"
    },
    "sources": {
-    "buyers": [
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:jaques",
-      "price": 3,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDhA6YCBgEAAQEBAADQCRs-YCoQYKAUFldXNgc",
-       "place": {
-        "near": {
-         "en": "The Blacksmith",
-         "es": "El Herrero",
-         "pt": "O Ferreiro",
-         "zh": "铁匠铺"
-        },
-        "ref": "place:the-blacksmith",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:wolfram",
-      "price": 3,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
-       "place": {
-        "near": {
-         "en": "Lurleen's Flower Shop",
-         "es": "Floristería de Lurleen",
-         "pt": "Floricultura da Lurleen",
-         "zh": "勒琳的花店"
-        },
-        "ref": "place:lurleen-s-flower-shop",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     }
-    ],
+    "buyers": [],
     "conjured": [],
     "drops": [
      {
@@ -11953,6 +11899,7 @@
       "tier": "raro"
      }
     ],
+    "fished": true,
     "leftover": [],
     "map": [
      {
@@ -12252,7 +12199,7 @@
      {
       "afterQuests": [],
       "npc": "npc:a-stressed-chef",
-      "price": 20,
+      "price": null,
       "spoiler": false,
       "stock": {
        "kind": "limited",
@@ -12281,38 +12228,8 @@
      },
      {
       "afterQuests": [],
-      "npc": "npc:wolfram",
-      "price": 20,
-      "spoiler": false,
-      "stock": {
-       "kind": "limited",
-       "n": 25
-      },
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
-       "place": {
-        "near": {
-         "en": "Lurleen's Flower Shop",
-         "es": "Floristería de Lurleen",
-         "pt": "Floricultura da Lurleen",
-         "zh": "勒琳的花店"
-        },
-        "ref": "place:lurleen-s-flower-shop",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
       "npc": "npc:otis",
-      "price": 30,
+      "price": null,
       "spoiler": false,
       "stock": {
        "kind": "limited",
@@ -12335,6 +12252,36 @@
          "zh": "平原大教堂"
         },
         "townRef": "place:plains-cathedral",
+        "underground": false
+       }
+      }
+     },
+     {
+      "afterQuests": [],
+      "npc": "npc:wolfram",
+      "price": null,
+      "spoiler": false,
+      "stock": {
+       "kind": "limited",
+       "n": 25
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
+       "place": {
+        "near": {
+         "en": "Lurleen's Flower Shop",
+         "es": "Floristería de Lurleen",
+         "pt": "Floricultura da Lurleen",
+         "zh": "勒琳的花店"
+        },
+        "ref": "place:lurleen-s-flower-shop",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
         "underground": false
        }
       }
@@ -12390,8 +12337,8 @@
     ]
    },
    "value": {
-    "npcPays": 3,
-    "npcSells": 20
+    "npcPays": null,
+    "npcSells": null
    },
    "versions": [
     {
@@ -12409,7 +12356,7 @@
       "zh": ""
      },
      "type": 15,
-     "weight": 5.0
+     "weight": null
     }
    ]
   },
@@ -90621,6 +90568,7 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
    "icon": "/icons/items/562.png",
    "id": "nordhic-salmon",
    "name": {
@@ -90651,6 +90599,7 @@
       "tier": "muito-raro"
      }
     ],
+    "fished": true,
     "leftover": [],
     "map": [],
     "quests": [],
@@ -90709,7 +90658,7 @@
       "zh": "一条巨大的鱼。"
      },
      "type": 562,
-     "weight": 48.0
+     "weight": null
     }
    ]
   },
@@ -110055,6 +110004,7 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
    "icon": "/icons/items/14.png",
    "id": "red-breast",
    "name": {
@@ -110072,142 +110022,7 @@
     "zh": "red-breast"
    },
    "sources": {
-    "buyers": [
-     {
-      "afterQuests": [],
-      "npc": "npc:otis",
-      "price": 8,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCVApwBBgEAAQEBAADQCVcpwBkQQPBElzYH",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:gonlle",
-      "price": 13,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCjBaEDBgEAAQEBAADQCTtaEDoQYHD05sbGVgY",
-       "place": {
-        "near": {
-         "en": "Clothier Square",
-         "es": "Plaza de los Sastres",
-         "pt": "Praça dos Alfaiates",
-         "zh": "裁缝广场"
-        },
-        "ref": "place:clothier-square",
-        "town": {
-         "en": "Vecan",
-         "es": "Vecan",
-         "pt": "Vecan",
-         "zh": "维坎"
-        },
-        "townRef": "place:vecan",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:jaques",
-      "price": 13,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDhA6YCBgEAAQEBAADQCRs-YCoQYKAUFldXNgc",
-       "place": {
-        "near": {
-         "en": "The Blacksmith",
-         "es": "El Herrero",
-         "pt": "O Ferreiro",
-         "zh": "铁匠铺"
-        },
-        "ref": "place:the-blacksmith",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:wolfram",
-      "price": 13,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
-       "place": {
-        "near": {
-         "en": "Lurleen's Flower Shop",
-         "es": "Floristería de Lurleen",
-         "pt": "Floricultura da Lurleen",
-         "zh": "勒琳的花店"
-        },
-        "ref": "place:lurleen-s-flower-shop",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:rasobar",
-      "price": 15,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDrAs4DBgEBAQEBAADQEfS6gPNAwIFU2NybWJgc",
-       "place": {
-        "near": {
-         "en": "Rasobar's Ship",
-         "es": "Barco de Rasobar",
-         "pt": "Navio de Rasobar",
-         "zh": "拉索巴的船"
-        },
-        "ref": "place:rasobar-s-ship",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     }
-    ],
+    "buyers": [],
     "conjured": [],
     "drops": [
      {
@@ -110229,6 +110044,7 @@
       "tier": "incomum"
      }
     ],
+    "fished": true,
     "leftover": [],
     "map": [
      {
@@ -110284,7 +110100,7 @@
      {
       "afterQuests": [],
       "npc": "npc:otis",
-      "price": 100,
+      "price": null,
       "spoiler": false,
       "stock": {
        "kind": "limited",
@@ -110316,7 +110132,7 @@
        "quest:q1008"
       ],
       "npc": "npc:rasobar",
-      "price": 150,
+      "price": null,
       "spoiler": true,
       "stock": {
        "kind": "limited",
@@ -110394,8 +110210,8 @@
     ]
    },
    "value": {
-    "npcPays": 13,
-    "npcSells": 100
+    "npcPays": null,
+    "npcSells": null
    },
    "versions": [
     {
@@ -110413,7 +110229,7 @@
       "zh": ""
      },
      "type": 14,
-     "weight": 6.0
+     "weight": null
     }
    ]
   },
@@ -141948,6 +141764,7 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
    "icon": "/icons/items/360.png",
    "id": "snapper",
    "name": {
@@ -141965,166 +141782,7 @@
     "zh": "snapper"
    },
    "sources": {
-    "buyers": [
-     {
-      "afterQuests": [],
-      "npc": "npc:a-stressed-chef",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgD7AbYBBgEEAQEBAADQoaDtB9gGBDwEgUzRyZXNzZWRgQyhlZkB",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:burl",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgD5AXYGAQABAQEAANAJlR9gF0AgVCfHBg",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:constine",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgC9A7EBBgEAAQEBAADQCd87EBsQgDD05jZHl-ZWBg",
-       "place": {
-        "near": {
-         "en": "Sunskin Mountain",
-         "es": "Montaña Sunskin",
-         "pt": "Montanha Sunskin",
-         "zh": "日肤山"
-        },
-        "ref": "place:sunskin-mountain",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:dionel",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCRAeYBBgEAAQEBAADQCRsZYB4QYECU9uZWxgY",
-       "place": {
-        "near": {
-         "en": "The Garden",
-         "es": "El Jardín",
-         "pt": "O Jardim",
-         "zh": "花园"
-        },
-        "ref": "place:the-garden",
-        "town": {
-         "en": "Nordha",
-         "es": "Nordha",
-         "pt": "Nordha",
-         "zh": "诺尔达"
-        },
-        "townRef": "place:nordha",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:rasobar",
-      "price": 1,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDrAs4DBgEBAQEBAADQEfS6gPNAwIFU2NybWJgc",
-       "place": {
-        "near": {
-         "en": "Rasobar's Ship",
-         "es": "Barco de Rasobar",
-         "pt": "Navio de Rasobar",
-         "zh": "拉索巴的船"
-        },
-        "ref": "place:rasobar-s-ship",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:sigurd",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCjA8YCBgEUAQEBAADQgQo7OmAsEGAwlXZWJ0cG",
-       "place": {
-        "near": {
-         "en": "The Sewers",
-         "es": "Las Alcantarillas",
-         "pt": "Os Esgotos",
-         "zh": "下水道"
-        },
-        "ref": "place:the-sewers",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": true
-       }
-      }
-     }
-    ],
+    "buyers": [],
     "conjured": [],
     "drops": [
      {
@@ -142164,6 +141822,7 @@
       "tier": "raro"
      }
     ],
+    "fished": true,
     "leftover": [],
     "map": [
      {
@@ -142236,7 +141895,7 @@
      {
       "afterQuests": [],
       "npc": "npc:gonlle",
-      "price": 20,
+      "price": null,
       "spoiler": false,
       "stock": {
        "kind": "limited",
@@ -142314,8 +141973,8 @@
     ]
    },
    "value": {
-    "npcPays": 1,
-    "npcSells": 20
+    "npcPays": null,
+    "npcSells": null
    },
    "versions": [
     {
@@ -142333,7 +141992,7 @@
       "zh": "一条小鱼。"
      },
      "type": 360,
-     "weight": 2.0
+     "weight": null
     }
    ]
   },
@@ -148098,6 +147757,7 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
    "icon": "/icons/items/16.png",
    "id": "swamp-cod",
    "name": {
@@ -148115,272 +147775,7 @@
     "zh": "swamp-cod"
    },
    "sources": {
-    "buyers": [
-     {
-      "afterQuests": [],
-      "npc": "npc:burl",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgD5AXYGAQABAQEAANAJlR9gF0AgVCfHBg",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:constine",
-      "price": 1,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgC9A7EBBgEAAQEBAADQCd87EBsQgDD05jZHl-ZWBg",
-       "place": {
-        "near": {
-         "en": "Sunskin Mountain",
-         "es": "Montaña Sunskin",
-         "pt": "Montanha Sunskin",
-         "zh": "日肤山"
-        },
-        "ref": "place:sunskin-mountain",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:a-stressed-chef",
-      "price": 2,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgD7AbYBBgEEAQEBAADQoaDtB9gGBDwEgUzRyZXNzZWRgQyhlZkB",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:dionel",
-      "price": 2,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCRAeYBBgEAAQEBAADQCRsZYB4QYECU9uZWxgY",
-       "place": {
-        "near": {
-         "en": "The Garden",
-         "es": "El Jardín",
-         "pt": "O Jardim",
-         "zh": "花园"
-        },
-        "ref": "place:the-garden",
-        "town": {
-         "en": "Nordha",
-         "es": "Nordha",
-         "pt": "Nordha",
-         "zh": "诺尔达"
-        },
-        "townRef": "place:nordha",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:gonlle",
-      "price": 2,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCjBaEDBgEAAQEBAADQCTtaEDoQYHD05sbGVgY",
-       "place": {
-        "near": {
-         "en": "Clothier Square",
-         "es": "Plaza de los Sastres",
-         "pt": "Praça dos Alfaiates",
-         "zh": "裁缝广场"
-        },
-        "ref": "place:clothier-square",
-        "town": {
-         "en": "Vecan",
-         "es": "Vecan",
-         "pt": "Vecan",
-         "zh": "维坎"
-        },
-        "townRef": "place:vecan",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:sigurd",
-      "price": 2,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCjA8YCBgEUAQEBAADQgQo7OmAsEGAwlXZWJ0cG",
-       "place": {
-        "near": {
-         "en": "The Sewers",
-         "es": "Las Alcantarillas",
-         "pt": "Os Esgotos",
-         "zh": "下水道"
-        },
-        "ref": "place:the-sewers",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": true
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:jaques",
-      "price": 3,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDhA6YCBgEAAQEBAADQCRs-YCoQYKAUFldXNgc",
-       "place": {
-        "near": {
-         "en": "The Blacksmith",
-         "es": "El Herrero",
-         "pt": "O Ferreiro",
-         "zh": "铁匠铺"
-        },
-        "ref": "place:the-blacksmith",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:otis",
-      "price": 3,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCVApwBBgEAAQEBAADQCVcpwBkQQPBElzYH",
-       "place": {
-        "near": {
-         "en": "The Caravan",
-         "es": "La Caravana",
-         "pt": "A Caravana",
-         "zh": "商队"
-        },
-        "ref": "place:the-caravan",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:rasobar",
-      "price": 3,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDrAs4DBgEBAQEBAADQEfS6gPNAwIFU2NybWJgc",
-       "place": {
-        "near": {
-         "en": "Rasobar's Ship",
-         "es": "Barco de Rasobar",
-         "pt": "Navio de Rasobar",
-         "zh": "拉索巴的船"
-        },
-        "ref": "place:rasobar-s-ship",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:wolfram",
-      "price": 3,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
-       "place": {
-        "near": {
-         "en": "Lurleen's Flower Shop",
-         "es": "Floristería de Lurleen",
-         "pt": "Floricultura da Lurleen",
-         "zh": "勒琳的花店"
-        },
-        "ref": "place:lurleen-s-flower-shop",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     }
-    ],
+    "buyers": [],
     "conjured": [],
     "drops": [
      {
@@ -148420,6 +147815,7 @@
       "tier": "incomum"
      }
     ],
+    "fished": true,
     "leftover": [],
     "map": [
      {
@@ -148517,7 +147913,7 @@
        "quest:q1008"
       ],
       "npc": "npc:jaques",
-      "price": 40,
+      "price": null,
       "spoiler": true,
       "stock": {
        "kind": "limited",
@@ -148547,7 +147943,7 @@
      {
       "afterQuests": [],
       "npc": "npc:wolfram",
-      "price": 50,
+      "price": null,
       "spoiler": false,
       "stock": {
        "kind": "limited",
@@ -148625,8 +148021,8 @@
     ]
    },
    "value": {
-    "npcPays": 3,
-    "npcSells": 50
+    "npcPays": null,
+    "npcSells": null
    },
    "versions": [
     {
@@ -148644,7 +148040,7 @@
       "zh": "来自阿波吉亚的沼泽地区。"
      },
      "type": 16,
-     "weight": 4.8
+     "weight": null
     }
    ]
   },

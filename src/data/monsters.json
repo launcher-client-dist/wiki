@@ -475,7 +475,7 @@
     "max": 83,
     "min": 58
    },
-   "loot": 190,
+   "loot": 180,
    "places": [
     {
      "count": 1,
@@ -740,7 +740,7 @@
     "max": 27,
     "min": 20
    },
-   "loot": 6.0,
+   "loot": 5.8,
    "places": [
     {
      "count": 3,
@@ -13803,7 +13803,7 @@
     "max": 19,
     "min": 15
    },
-   "loot": 7.7,
+   "loot": 7.6,
    "places": [
     {
      "count": 4,
@@ -15173,7 +15173,7 @@
     "max": 16,
     "min": 12
    },
-   "loot": 9.5,
+   "loot": 9.4,
    "places": [
     {
      "count": 13,
@@ -16503,7 +16503,7 @@
     "max": 19,
     "min": 14
    },
-   "loot": 6.9,
+   "loot": 6.6,
    "places": [
     {
      "count": 6,
@@ -28861,7 +28861,7 @@
     "max": 19,
     "min": 15
    },
-   "loot": 8.2,
+   "loot": 8.0,
    "places": [
     {
      "count": 8,
@@ -32601,7 +32601,7 @@
     "max": 70,
     "min": 49
    },
-   "loot": 42,
+   "loot": 41,
    "places": [
     {
      "count": 17,
