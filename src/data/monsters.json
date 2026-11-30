@@ -35524,7 +35524,7 @@
      }
     },
     {
-     "count": 5,
+     "count": 10,
      "link": "https://map.opengea.tech/#2.AgDhA90EBgEAAQEBAACUIgLjCcnPTVJwySzLzEstAgA",
      "place": {
       "near": null,
@@ -35572,6 +35572,27 @@
       },
       "townRef": "place:garadum",
       "underground": true
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDpBO8BBgEAAQEBAACUIgLjCcnPTVJwySzLzEstAgA",
+     "place": {
+      "near": {
+       "en": "West Exit",
+       "es": "Salida Oeste",
+       "pt": "Saída Oeste",
+       "zh": "西出口"
+      },
+      "ref": "place:west-exit",
+      "town": {
+       "en": "Vecan",
+       "es": "Vecan",
+       "pt": "Vecan",
+       "zh": "维坎"
+      },
+      "townRef": "place:vecan",
+      "underground": false
      }
     }
    ],
@@ -35737,7 +35758,7 @@
    "loot": 36,
    "places": [
     {
-     "count": 6,
+     "count": 10,
      "link": "https://map.opengea.tech/#2.AgCXBb8DBgEPAQEBAAAUCCIC4w3Jz01ScC9NLErJTMwDAA",
      "place": {
       "near": null,

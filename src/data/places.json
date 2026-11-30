@@ -14780,6 +14780,11 @@
      "count": 2,
      "link": "https://map.opengea.tech/#2.AgDBA90BBgEAAQEBAACUIgITcC5KrEpNUfBPTi7NKcksLgEA",
      "ref": "monster:crazed-occultist"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDpBO8BBgEAAQEBAACUIgLjCcnPTVJwySzLzEstAgA",
+     "ref": "monster:tomb-diviner"
     }
    ],
    "name": {
