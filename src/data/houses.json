@@ -21421,14 +21421,6 @@
      "up": -2,
      "x": 181,
      "z": 48
-    },
-    {
-     "kind": "depot",
-     "ref": "place:dorosam",
-     "steps": 109,
-     "up": -2,
-     "x": 209,
-     "z": 2
     }
    ],
    "origin": {
@@ -21540,14 +21532,6 @@
    },
    "nearRope": true,
    "nearby": [
-    {
-     "kind": "depot",
-     "ref": "place:blue-tunnel-exit",
-     "steps": 64,
-     "up": -2,
-     "x": 209,
-     "z": -6
-    },
     {
      "kind": "cook",
      "ref": "place:dorosam-port",
@@ -26925,13 +26909,6 @@
      "z": -58
     },
     {
-     "kind": "depot",
-     "ref": "place:blue-tunnel-exit",
-     "steps": 110,
-     "x": 209,
-     "z": -6
-    },
-    {
      "kind": "temple",
      "ref": "place:trident-passage",
      "steps": 181,
@@ -27116,14 +27093,6 @@
      "z": -58
     },
     {
-     "kind": "depot",
-     "ref": "place:blue-tunnel-exit",
-     "steps": 116,
-     "up": -2,
-     "x": 209,
-     "z": -6
-    },
-    {
      "kind": "temple",
      "ref": "place:trident-passage",
      "steps": 187,
@@ -27246,14 +27215,6 @@
      "steps": 11,
      "x": 150,
      "z": -58
-    },
-    {
-     "kind": "depot",
-     "ref": "place:blue-tunnel-exit",
-     "steps": 99,
-     "up": -1,
-     "x": 209,
-     "z": -6
     },
     {
      "kind": "temple",
