@@ -1,0 +1,2186 @@
+{
+"monster:alpha-wolf": {
+"f": "monsters/alpha-wolf",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 36,
+"w64": 67
+},
+"monster:amphitere": {
+"f": "monsters/amphitere",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 50,
+"w64": 94
+},
+"monster:ancient-snake": {
+"f": "monsters/ancient-snake",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"monster:bandit": {
+"f": "monsters/bandit",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 26,
+"w64": 47
+},
+"monster:banshee": {
+"f": "monsters/banshee",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 40,
+"w64": 73
+},
+"monster:bear": {
+"f": "monsters/bear",
+"ms": 81,
+"n": 9,
+"p": 3,
+"w32": 46,
+"w64": 87
+},
+"monster:black-lamb": {
+"f": "monsters/black-lamb",
+"ms": 90,
+"n": 16,
+"p": 3,
+"w32": 35,
+"w64": 64
+},
+"monster:black-sheep": {
+"f": "monsters/black-sheep",
+"ms": 90,
+"n": 16,
+"p": 3,
+"w32": 32,
+"w64": 58
+},
+"monster:bone-eater": {
+"f": "monsters/bone-eater",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 26,
+"w64": 46
+},
+"monster:bridge-troll": {
+"f": "monsters/bridge-troll",
+"ms": 175,
+"n": 16,
+"p": 3,
+"w32": 38,
+"w64": 69
+},
+"monster:brother-rossi": {
+"f": "monsters/brother-rossi",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:capozzi-the-bandit": {
+"f": "monsters/capozzi-the-bandit",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"monster:cave-spider": {
+"f": "monsters/cave-spider",
+"ms": 62,
+"n": 8,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:cave-troll": {
+"f": "monsters/cave-troll",
+"ms": 175,
+"n": 16,
+"p": 3,
+"w32": 38,
+"w64": 69
+},
+"monster:conquest-champion": {
+"f": "monsters/conquest-champion",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 32,
+"w64": 57
+},
+"monster:conquest-crow": {
+"f": "monsters/conquest-crow",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"monster:conquest-fowler": {
+"f": "monsters/conquest-fowler",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 32,
+"w64": 59
+},
+"monster:conquest-priestess": {
+"f": "monsters/conquest-priestess",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:crazed-occultist": {
+"f": "monsters/crazed-occultist",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 26,
+"w64": 46
+},
+"monster:cube-of-doom": {
+"f": "monsters/cube-of-doom",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 40,
+"w64": 74
+},
+"monster:deadly-webcap": {
+"f": "monsters/deadly-webcap",
+"ms": 161,
+"n": 16,
+"p": 3,
+"w32": 30,
+"w64": 54
+},
+"monster:deer": {
+"f": "monsters/deer",
+"ms": 81,
+"n": 9,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:devil-spider": {
+"f": "monsters/devil-spider",
+"ms": 62,
+"n": 8,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:digger": {
+"f": "monsters/digger",
+"ms": 87,
+"n": 9,
+"p": 3,
+"w32": 54,
+"w64": 101
+},
+"monster:eye-of-pestilence": {
+"f": "monsters/eye-of-pestilence",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 26,
+"w64": 47
+},
+"monster:faun": {
+"f": "monsters/faun",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 30,
+"w64": 54
+},
+"monster:frozen-chest": {
+"f": "monsters/frozen-chest",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:gaglio-the-bandit": {
+"f": "monsters/gaglio-the-bandit",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"monster:ghost": {
+"f": "monsters/ghost",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"monster:ghoul": {
+"f": "monsters/ghoul",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 29,
+"w64": 52
+},
+"monster:giant-rat": {
+"f": "monsters/giant-rat",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"monster:goblin": {
+"f": "monsters/goblin",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 46,
+"w64": 85
+},
+"monster:great-lintwurm": {
+"f": "monsters/great-lintwurm",
+"ms": 249,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"monster:grizzly-bear": {
+"f": "monsters/grizzly-bear",
+"ms": 81,
+"n": 9,
+"p": 3,
+"w32": 46,
+"w64": 87
+},
+"monster:huntsman": {
+"f": "monsters/huntsman",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 34,
+"w64": 62
+},
+"monster:imp": {
+"f": "monsters/imp",
+"ms": 84,
+"n": 11,
+"p": 3,
+"w32": 45,
+"w64": 84
+},
+"monster:lamb": {
+"f": "monsters/lamb",
+"ms": 90,
+"n": 16,
+"p": 3,
+"w32": 35,
+"w64": 64
+},
+"monster:lava-snoop": {
+"f": "monsters/lava-snoop",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:lintwurm": {
+"f": "monsters/lintwurm",
+"ms": 82,
+"n": 14,
+"p": 3,
+"w32": 37,
+"w64": 68
+},
+"monster:mateo-the-bandit": {
+"f": "monsters/mateo-the-bandit",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 28,
+"w64": 49
+},
+"monster:minerva": {
+"f": "monsters/minerva",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 40,
+"w64": 73
+},
+"monster:minotaur": {
+"f": "monsters/minotaur",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 39,
+"w64": 72
+},
+"monster:minotaur-guard": {
+"f": "monsters/minotaur-guard",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 40,
+"w64": 73
+},
+"monster:mireling": {
+"f": "monsters/mireling",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 39,
+"w64": 72
+},
+"monster:mireling-noble": {
+"f": "monsters/mireling-noble",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 41,
+"w64": 76
+},
+"monster:monk": {
+"f": "monsters/monk",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:necromancer": {
+"f": "monsters/necromancer",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 30,
+"w64": 55
+},
+"monster:obelisk": {
+"f": "monsters/obelisk",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"monster:occultist-acolyte": {
+"f": "monsters/occultist-acolyte",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:occultist-apprentice": {
+"f": "monsters/occultist-apprentice",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:occultist-enforcer": {
+"f": "monsters/occultist-enforcer",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"monster:occultist-scholar": {
+"f": "monsters/occultist-scholar",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"monster:omen": {
+"f": "monsters/omen",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"monster:orc-berserker": {
+"f": "monsters/orc-berserker",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 30,
+"w64": 54
+},
+"monster:orc-general": {
+"f": "monsters/orc-general",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"monster:orc-infantry": {
+"f": "monsters/orc-infantry",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 26,
+"w64": 46
+},
+"monster:orc-shaman": {
+"f": "monsters/orc-shaman",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"monster:pestilence-guardian": {
+"f": "monsters/pestilence-guardian",
+"ms": 175,
+"n": 16,
+"p": 3,
+"w32": 34,
+"w64": 61
+},
+"monster:pestilence-knight": {
+"f": "monsters/pestilence-knight",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"monster:pestilence-plague": {
+"f": "monsters/pestilence-plague",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 44,
+"w64": 81
+},
+"monster:pestilence-spawn": {
+"f": "monsters/pestilence-spawn",
+"ms": 65,
+"n": 8,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:pestilence-stinger": {
+"f": "monsters/pestilence-stinger",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 34,
+"w64": 62
+},
+"monster:pestilence-widow": {
+"f": "monsters/pestilence-widow",
+"ms": 62,
+"n": 8,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:plea": {
+"f": "monsters/plea",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 32,
+"w64": 57
+},
+"monster:plea-occultist": {
+"f": "monsters/plea-occultist",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 32,
+"w64": 58
+},
+"monster:profaner": {
+"f": "monsters/profaner",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 27,
+"w64": 48
+},
+"monster:queen-zoe": {
+"f": "monsters/queen-zoe",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"monster:rat": {
+"f": "monsters/rat",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 44,
+"w64": 81
+},
+"monster:rat-shipper": {
+"f": "monsters/rat-shipper",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"monster:rotwurm": {
+"f": "monsters/rotwurm",
+"ms": 249,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"monster:rubellus": {
+"f": "monsters/rubellus",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 34,
+"w64": 63
+},
+"monster:sheep": {
+"f": "monsters/sheep",
+"ms": 90,
+"n": 16,
+"p": 3,
+"w32": 32,
+"w64": 58
+},
+"monster:skal-traitor": {
+"f": "monsters/skal-traitor",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 38,
+"w64": 70
+},
+"monster:skeleton": {
+"f": "monsters/skeleton",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 27,
+"w64": 48
+},
+"monster:smelt-ooze": {
+"f": "monsters/smelt-ooze",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 40,
+"w64": 74
+},
+"monster:sunskin": {
+"f": "monsters/sunskin",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 46,
+"w64": 85
+},
+"monster:sunskin-enchanter": {
+"f": "monsters/sunskin-enchanter",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 40,
+"w64": 73
+},
+"monster:swamp-tentacle": {
+"f": "monsters/swamp-tentacle",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:swamp-troll": {
+"f": "monsters/swamp-troll",
+"ms": 175,
+"n": 16,
+"p": 3,
+"w32": 37,
+"w64": 68
+},
+"monster:terror-spider": {
+"f": "monsters/terror-spider",
+"ms": 62,
+"n": 8,
+"p": 3,
+"w32": 50,
+"w64": 95
+},
+"monster:the-augur": {
+"f": "monsters/the-augur",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"monster:the-black-knight": {
+"f": "monsters/the-black-knight",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 25,
+"w64": 44
+},
+"monster:the-blackhat": {
+"f": "monsters/the-blackhat",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"monster:the-broodmother": {
+"f": "monsters/the-broodmother",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"monster:the-gardener": {
+"f": "monsters/the-gardener",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 30,
+"w64": 55
+},
+"monster:thug": {
+"f": "monsters/thug",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 36,
+"w64": 65
+},
+"monster:titan": {
+"f": "monsters/titan",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 40,
+"w64": 74
+},
+"monster:tock": {
+"f": "monsters/tock",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"monster:tomb-diviner": {
+"f": "monsters/tomb-diviner",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"monster:tomb-guardian": {
+"f": "monsters/tomb-guardian",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"monster:tomb-worker": {
+"f": "monsters/tomb-worker",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"monster:tundra-rat": {
+"f": "monsters/tundra-rat",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"monster:unstable-quartz": {
+"f": "monsters/unstable-quartz",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"monster:viscid-goblin": {
+"f": "monsters/viscid-goblin",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 44,
+"w64": 83
+},
+"monster:walking-boletus": {
+"f": "monsters/walking-boletus",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 34,
+"w64": 63
+},
+"monster:wolf": {
+"f": "monsters/wolf",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 36,
+"w64": 66
+},
+"monster:young-amphitere": {
+"f": "monsters/young-amphitere",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 50,
+"w64": 94
+},
+"npc:a-betrayed-man": {
+"f": "npcs/a-betrayed-man",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:a-blind-botanist": {
+"f": "npcs/a-blind-botanist",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:a-blue-mage": {
+"f": "npcs/a-blue-mage",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:a-bridge-troll": {
+"f": "npcs/a-bridge-troll",
+"ms": 175,
+"n": 16,
+"p": 3,
+"w32": 38,
+"w64": 69
+},
+"npc:a-female-goblin": {
+"f": "npcs/a-female-goblin",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 50,
+"w64": 93
+},
+"npc:a-ghoulish-secretary": {
+"f": "npcs/a-ghoulish-secretary",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:a-hooded-figure": {
+"f": "npcs/a-hooded-figure",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:a-mad-ritualist": {
+"f": "npcs/a-mad-ritualist",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:a-mysterious-monk": {
+"f": "npcs/a-mysterious-monk",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:a-stressed-chef": {
+"f": "npcs/a-stressed-chef",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:a-wounded-soldier": {
+"f": "npcs/a-wounded-soldier",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:alan": {
+"f": "npcs/alan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:aldric": {
+"f": "npcs/aldric",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:amelia": {
+"f": "npcs/amelia",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:amlon": {
+"f": "npcs/amlon",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:an-injured-soldier": {
+"f": "npcs/an-injured-soldier",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:arquie": {
+"f": "npcs/arquie",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:assa": {
+"f": "npcs/assa",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:aurora": {
+"f": "npcs/aurora",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:balder": {
+"f": "npcs/balder",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 29,
+"w64": 52
+},
+"npc:baldwin": {
+"f": "npcs/baldwin",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:benedict": {
+"f": "npcs/benedict",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:berk": {
+"f": "npcs/berk",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 51
+},
+"npc:bernhard": {
+"f": "npcs/bernhard",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:bessie": {
+"f": "npcs/bessie",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:branigan": {
+"f": "npcs/branigan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 36,
+"w64": 65
+},
+"npc:branor": {
+"f": "npcs/branor",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:brean": {
+"f": "npcs/brean",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:bresenham": {
+"f": "npcs/bresenham",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:brigitte": {
+"f": "npcs/brigitte",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:burl": {
+"f": "npcs/burl",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:cain": {
+"f": "npcs/cain",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:cedric": {
+"f": "npcs/cedric",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:charles": {
+"f": "npcs/charles",
+"ms": 83,
+"n": 12,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"npc:clovis": {
+"f": "npcs/clovis",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:colman": {
+"f": "npcs/colman",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:constine": {
+"f": "npcs/constine",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:daboga": {
+"f": "npcs/daboga",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:daniel": {
+"f": "npcs/daniel",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:deckard": {
+"f": "npcs/deckard",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:dee": {
+"f": "npcs/dee",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 20,
+"w64": 33
+},
+"npc:dewey": {
+"f": "npcs/dewey",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:dionel": {
+"f": "npcs/dionel",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:doruk": {
+"f": "npcs/doruk",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 51
+},
+"npc:drystan": {
+"f": "npcs/drystan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 36,
+"w64": 66
+},
+"npc:dylan": {
+"f": "npcs/dylan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:edmund": {
+"f": "npcs/edmund",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:egemen": {
+"f": "npcs/egemen",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 36,
+"w64": 66
+},
+"npc:el-chad": {
+"f": "npcs/el-chad",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:elanur": {
+"f": "npcs/elanur",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:elgifu": {
+"f": "npcs/elgifu",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:elmo": {
+"f": "npcs/elmo",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"npc:elsie": {
+"f": "npcs/elsie",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:engin": {
+"f": "npcs/engin",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 36,
+"w64": 65
+},
+"npc:eofor": {
+"f": "npcs/eofor",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 30,
+"w64": 55
+},
+"npc:erastus": {
+"f": "npcs/erastus",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 32,
+"w64": 57
+},
+"npc:eric": {
+"f": "npcs/eric",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:euler": {
+"f": "npcs/euler",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:faruq": {
+"f": "npcs/faruq",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 50
+},
+"npc:faysal": {
+"f": "npcs/faysal",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 30,
+"w64": 53
+},
+"npc:felix": {
+"f": "npcs/felix",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:ferag": {
+"f": "npcs/ferag",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:fergus": {
+"f": "npcs/fergus",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:frances": {
+"f": "npcs/frances",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:gabe": {
+"f": "npcs/gabe",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:gareth": {
+"f": "npcs/gareth",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 36,
+"w64": 66
+},
+"npc:gaspile": {
+"f": "npcs/gaspile",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 49
+},
+"npc:gavin": {
+"f": "npcs/gavin",
+"ms": 83,
+"n": 13,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:george": {
+"f": "npcs/george",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 28,
+"w64": 49
+},
+"npc:gil": {
+"f": "npcs/gil",
+"ms": 87,
+"n": 11,
+"p": 3,
+"w32": 42,
+"w64": 77
+},
+"npc:godric": {
+"f": "npcs/godric",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 18,
+"w64": 30
+},
+"npc:gonlle": {
+"f": "npcs/gonlle",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:guri": {
+"f": "npcs/guri",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:guy": {
+"f": "npcs/guy",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:hagar": {
+"f": "npcs/hagar",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 50
+},
+"npc:heinrich": {
+"f": "npcs/heinrich",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:hester": {
+"f": "npcs/hester",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:hildegarde": {
+"f": "npcs/hildegarde",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 15,
+"w64": 24
+},
+"npc:hobart": {
+"f": "npcs/hobart",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:hoder": {
+"f": "npcs/hoder",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:inna": {
+"f": "npcs/inna",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:ismet": {
+"f": "npcs/ismet",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:isra": {
+"f": "npcs/isra",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 26,
+"w64": 47
+},
+"npc:jaques": {
+"f": "npcs/jaques",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:jebidiah": {
+"f": "npcs/jebidiah",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:joan": {
+"f": "npcs/joan",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:johnny": {
+"f": "npcs/johnny",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:jon": {
+"f": "npcs/jon",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:kaan": {
+"f": "npcs/kaan",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 26,
+"w64": 47
+},
+"npc:karamel": {
+"f": "npcs/karamel",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:kari": {
+"f": "npcs/kari",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:karmac": {
+"f": "npcs/karmac",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:kazim": {
+"f": "npcs/kazim",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 30,
+"w64": 55
+},
+"npc:leofric": {
+"f": "npcs/leofric",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 18,
+"w64": 30
+},
+"npc:lisa": {
+"f": "npcs/lisa",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:logan": {
+"f": "npcs/logan",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:loke": {
+"f": "npcs/loke",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:lurleen": {
+"f": "npcs/lurleen",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:mabel": {
+"f": "npcs/mabel",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:margery": {
+"f": "npcs/margery",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:martem": {
+"f": "npcs/martem",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:mary": {
+"f": "npcs/mary",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:matthew": {
+"f": "npcs/matthew",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 36,
+"w64": 66
+},
+"npc:maude": {
+"f": "npcs/maude",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 34
+},
+"npc:maxwell": {
+"f": "npcs/maxwell",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:meredith": {
+"f": "npcs/meredith",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 34
+},
+"npc:merida": {
+"f": "npcs/merida",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 19,
+"w64": 32
+},
+"npc:millen": {
+"f": "npcs/millen",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:morrigan": {
+"f": "npcs/morrigan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:myrtle": {
+"f": "npcs/myrtle",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:nebil": {
+"f": "npcs/nebil",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 28,
+"w64": 50
+},
+"npc:newell": {
+"f": "npcs/newell",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:newt": {
+"f": "npcs/newt",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:nick": {
+"f": "npcs/nick",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:nunie": {
+"f": "npcs/nunie",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:odie": {
+"f": "npcs/odie",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:opal": {
+"f": "npcs/opal",
+"ms": 83,
+"n": 13,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:osbert": {
+"f": "npcs/osbert",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:otis": {
+"f": "npcs/otis",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:ozrid": {
+"f": "npcs/ozrid",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 28,
+"w64": 50
+},
+"npc:pale-goblin": {
+"f": "npcs/pale-goblin",
+"ms": 40,
+"n": 8,
+"p": 3,
+"w32": 46,
+"w64": 85
+},
+"npc:patas": {
+"f": "npcs/patas",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:perlin": {
+"f": "npcs/perlin",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:perry": {
+"f": "npcs/perry",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:petrus": {
+"f": "npcs/petrus",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:philip": {
+"f": "npcs/philip",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 28,
+"w64": 50
+},
+"npc:pythar": {
+"f": "npcs/pythar",
+"ms": 82,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 33
+},
+"npc:ramel": {
+"f": "npcs/ramel",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:rasobar": {
+"f": "npcs/rasobar",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:reginald": {
+"f": "npcs/reginald",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:reika": {
+"f": "npcs/reika",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:ribamar": {
+"f": "npcs/ribamar",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 34,
+"w64": 63
+},
+"npc:roland": {
+"f": "npcs/roland",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:roni": {
+"f": "npcs/roni",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:rosel": {
+"f": "npcs/rosel",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"npc:rubius": {
+"f": "npcs/rubius",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:rue": {
+"f": "npcs/rue",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:rufus": {
+"f": "npcs/rufus",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:sabrina": {
+"f": "npcs/sabrina",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 30,
+"w64": 54
+},
+"npc:sal": {
+"f": "npcs/sal",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:salazar": {
+"f": "npcs/salazar",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:selene": {
+"f": "npcs/selene",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:seraphina": {
+"f": "npcs/seraphina",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 34
+},
+"npc:sercha": {
+"f": "npcs/sercha",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:serilda": {
+"f": "npcs/serilda",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 21,
+"w64": 36
+},
+"npc:seymour": {
+"f": "npcs/seymour",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 42
+},
+"npc:sigurd": {
+"f": "npcs/sigurd",
+"ms": 83,
+"n": 13,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:sky": {
+"f": "npcs/sky",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:sushi": {
+"f": "npcs/sushi",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:tansy": {
+"f": "npcs/tansy",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 24,
+"w64": 43
+},
+"npc:thadeus": {
+"f": "npcs/thadeus",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:thelma": {
+"f": "npcs/thelma",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:thibault": {
+"f": "npcs/thibault",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:thomas": {
+"f": "npcs/thomas",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:tim": {
+"f": "npcs/tim",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 39
+},
+"npc:timur": {
+"f": "npcs/timur",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 30,
+"w64": 54
+},
+"npc:tink": {
+"f": "npcs/tink",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:tock": {
+"f": "npcs/tock",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:torvan": {
+"f": "npcs/torvan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:tristan": {
+"f": "npcs/tristan",
+"ms": 93,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:tufi": {
+"f": "npcs/tufi",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:tutu": {
+"f": "npcs/tutu",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:ulrich": {
+"f": "npcs/ulrich",
+"ms": 207,
+"n": 16,
+"p": 3,
+"w32": 18,
+"w64": 30
+},
+"npc:vee": {
+"f": "npcs/vee",
+"ms": 81,
+"n": 8,
+"p": 3,
+"w32": 20,
+"w64": 33
+},
+"npc:violet": {
+"f": "npcs/violet",
+"ms": 124,
+"n": 16,
+"p": 3,
+"w32": 26,
+"w64": 45
+},
+"npc:wilfred": {
+"f": "npcs/wilfred",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 35
+},
+"npc:wolfram": {
+"f": "npcs/wolfram",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:wounded-dylan": {
+"f": "npcs/wounded-dylan",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 23,
+"w64": 40
+},
+"npc:yacht": {
+"f": "npcs/yacht",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 38
+},
+"npc:yordin": {
+"f": "npcs/yordin",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 22,
+"w64": 37
+},
+"npc:yoz": {
+"f": "npcs/yoz",
+"ms": 103,
+"n": 16,
+"p": 3,
+"w32": 30,
+"w64": 55
+},
+"npc:yseult": {
+"f": "npcs/yseult",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 20,
+"w64": 33
+},
+"npc:yusuf": {
+"f": "npcs/yusuf",
+"ms": 88,
+"n": 9,
+"p": 3,
+"w32": 33,
+"w64": 60
+},
+"npc:zebulon": {
+"f": "npcs/zebulon",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 19,
+"w64": 32
+},
+"npc:zoe": {
+"f": "npcs/zoe",
+"ms": 82,
+"n": 12,
+"p": 3,
+"w32": 24,
+"w64": 41
+},
+"npc:zori": {
+"f": "npcs/zori",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 23,
+"w64": 40
+}
+}

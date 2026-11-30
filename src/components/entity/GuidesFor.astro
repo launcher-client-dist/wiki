@@ -1,0 +1,45 @@
+---
+/**
+ * "Guias": every guide that links to this entity (the reverse index: a guide's <EntityLink> or `related`), as cards.
+ * Shown only when at least one guide links here, so a new guide appears on every page it mentions with no change to
+ * those pages, and a page no guide mentions shows nothing (no "coming soon"). For any entity page:
+ *   <GuidesFor of="quest:q1017" />
+ */
+import { ui } from "../../i18n/index.ts";
+import { isLang, DEFAULT_LANG, type Lang } from "../../lib/i18n.ts";
+import { getRegistry } from "../../lib/site-registry.ts";
+import { appearsIn } from "../../lib/entities/appears.ts";
+import Card from "../ui/Card.astro";
+import PixelArt from "../ui/PixelArt.astro";
+interface Props {
+  of: string;
+  lang?: Lang;
+  /** The heading's id (unique on the page). */
+  id?: string;
+}
+const lang: Lang = Astro.props.lang ?? (isLang(Astro.params.lang) ? Astro.params.lang : DEFAULT_LANG);
+const t = ui(lang);
+const registry = await getRegistry();
+const refs = appearsIn(registry, Astro.props.of).find((s) => s.kind === "guide")?.refs.filter((r) => registry.url(r, lang)) ?? [];
+const id = Astro.props.id ?? "h-guides";
+---
+{refs.length > 0 && (
+  <section class="block guides-for" aria-labelledby={id} data-section="guides">
+    <h2 id={id}>{t.quest.guidesTitle}</h2>
+    <div class="cards">
+      {refs.map((r) => {
+        const e = registry.require(r);
+        return (
+          <Card href={registry.url(r, lang)!} title={e.name[lang]} layout="row">
+            <PixelArt slot="emblem" kind="guide" size={44} />
+            {e.summary?.[lang]}
+          </Card>
+        );
+      })}
+    </div>
+  </section>
+)}
+<style>
+  /* one card a row: guides are few, and a column never leaves an orphan */
+  .cards { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); max-width: 46rem; }
+</style>

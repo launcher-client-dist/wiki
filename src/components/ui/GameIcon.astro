@@ -1,0 +1,37 @@
+---
+/**
+ * One of the game's own UI icons (public/ui/<name>.png: the stats, slots, classes, qualities, gold, time...), drawn at
+ * an integer scale so its pixels stay sharp. Decorative by default (`alt=""`, next to a visible word); pass `alt` when
+ * the icon stands alone.
+ *   <GameIcon name="stat-damage" />            3x (Codex: 2 asked, one step up)
+ *   <GameIcon name="slot-hands" scale={1} />   the 24 px paper-doll slot
+ *
+ * Codex: the small sprites (10 px or less: stats, classes, time, minus...) are drawn one whole step bigger than asked,
+ * so the game's art reads at a glance. `fit` (a box to fill) is never bumped.
+ */
+import sizes from "../../data/ui-icons.json";
+import { artNudge } from "../../lib/art-centre.ts";
+
+interface Props {
+  name: string;
+  scale?: number;
+  /** Fit a box this many px wide and tall: the largest whole scale that fits (overrides `scale`). */
+  fit?: number;
+  alt?: string;
+  class?: string;
+}
+const { name, scale: wanted = 2, fit, alt = "", class: cls } = Astro.props;
+const size = (sizes as Record<string, number[]>)[name] as [number, number] | undefined;
+if (!size) throw new Error(`GameIcon: no icon named "${name}" (src/data/ui-icons.json)`);
+const small = Math.max(size[0], size[1]) <= 10;
+const scale = fit ? Math.max(1, Math.floor(fit / Math.max(size[0], size[1]))) : wanted + (small ? 1 : 0);
+// the drawn art centred in the sprite's box (the generic `class` helmet sits a pixel right): lib/art-centre.ts
+const [nx, ny] = await artNudge(`/ui/${name}.png`);
+const style = nx || ny ? `translate:${nx * scale}px ${ny * scale}px` : undefined;
+---
+{/* eager: a page uses a few dozen of these tiny shared sprites at most; lazy ones painted as empty wells above the
+   fold (the stats box, the hero's tags) */}
+<img class:list={["gicon", cls]} src={`/ui/${name}.png`} width={size[0] * scale} height={size[1] * scale} alt={alt} decoding="async" style={style} />
+<style>
+  .gicon { image-rendering: pixelated; flex: none; vertical-align: middle; }
+</style>

@@ -1,0 +1,513 @@
+---
+/**
+ * The Recipes page: /pt/receitas/, /en/recipes/, /es/recetas/, /zh/recipes/. One list of every cooking recipe (the
+ * export's src/data/recipes.json: the item pages' own rows, once each): the method, the ingredients with where each
+ * comes from, the dish and what eating it gives. Filters (method, what the dish gives, an ingredient, a dish) live in
+ * the query (src/lib/recipes/data.ts), so a link opens filtered; the page without JavaScript shows every recipe.
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import TipTag from "../../../components/ui/TipTag.astro";
+import Chip from "../../../components/ui/Chip.astro";
+import Icon from "../../../components/ui/Icon.astro";
+import Tag from "../../../components/ui/Tag.astro";
+import StatChips from "../../../components/ui/StatChips.astro";
+import MapLink from "../../../components/ui/MapLink.astro";
+import EntityLink from "../../../components/entity/EntityLink.astro";
+import uiSizes from "../../../data/ui-icons.json";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, type Lang } from "../../../lib/i18n.ts";
+import { alternatesBy, homePath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { RECIPE_ART } from "../../../lib/kind-art.ts";
+import { SOURCE_KINDS, primaryVersion, statLabel, type ItemData, type SourceKind } from "../../../lib/items/data.ts";
+import { GIVES_STATS, METHODS, RECIPES, RECIPES_SLUG, dishGives, objectWhere, recipesPath, type RecipeRow } from "../../../lib/recipes/data.ts";
+import { displayName } from "../../../lib/names.ts";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, recipes: RECIPES_SLUG[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const tr = t.recipe;
+const ti = t.item;
+const { registry, items } = await siteData();
+const byId = new Map(items.map((i) => [i.id, i]));
+const item = (id: string) => {
+  const it = byId.get(id);
+  if (!it) throw new Error(`recipes.json names an item with no page: ${id}`);
+  return it;
+};
+const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const iconOf = (it: ItemData) => {
+  const v = primaryVersion(it);
+  return v.icon && v.iconSize ? { src: v.icon, width: v.iconSize[0], height: v.iconSize[1], pixel: true } : null;
+};
+const nameOf = (it: ItemData) => displayName(it.name, "item", lang);
+const urlOf = (id: string) => registry.url(`item:${id}`, lang)!;
+const wellWhere = objectWhere(items, "well");
+
+/** A short list of names: "A, B, C and 3 more". */
+const names = (list: string[], max = 3) => {
+  const uniq = [...new Set(list)];
+  const shown = uniq.slice(0, max).join(t.punct.list);
+  return uniq.length > max ? `${shown} ${fill(tr.andMore, { n: uniq.length - max })}` : shown;
+};
+const SOURCE_ICON: Record<SourceKind, string> = { drop: "src-drop", shop: "src-shop", quest: "src-quest", craft: "src-craft", map: "src-map", conjure: "src-conjure", leftover: "src-leftover" };
+const UI = uiSizes as Record<string, number[]>;
+/** Where an ingredient comes from: one icon per kind of source, its hover/tap naming who (never a quest, never a shop
+ * that opens after a quest: as on the item pages). */
+function sources(it: ItemData): { kind: SourceKind; tip: string }[] {
+  const s = it.sources;
+  const out: { kind: SourceKind; tip: string }[] = [];
+  for (const k of SOURCE_KINDS) {
+    if (k === "drop" && s.drops.length) out.push({ kind: k, tip: fill(tr.sourceTip.drop, { names: names(s.drops.map((d) => registry.link(d.monster, lang).name)) }) });
+    if (k === "shop" && s.shops.length) {
+      const open = s.shops.filter((x) => !x.spoiler).map((x) => registry.link(x.npc, lang).name);
+      const gated = s.shops.some((x) => x.spoiler);
+      const tip = open.length ? `${fill(tr.sourceTip.shop, { names: names(open) })}${gated ? ` ${tr.andMoreGated}` : ""}` : tr.sourceTip.shopGated;
+      out.push({ kind: k, tip });
+    }
+    if (k === "quest" && s.quests.length) out.push({ kind: k, tip: tr.sourceTip.quest });
+    if (k === "craft" && s.recipes.length) out.push({ kind: k, tip: tr.sourceTip.craft });
+    if (k === "map" && s.map.length) out.push({ kind: k, tip: tr.sourceTip.map });
+    if (k === "conjure" && s.conjured.length) out.push({ kind: k, tip: tr.sourceTip.conjure });
+    if (k === "leftover" && s.leftover.length) out.push({ kind: k, tip: fill(tr.sourceTip.leftover, { names: names(s.leftover.map((l) => nameOf(item(l.item)).name)) }) });
+  }
+  return out;
+}
+
+const dishName = (r: RecipeRow) => nameOf(item(r.result)).name;
+const rows = [...RECIPES].sort((a, b) => dishName(a).localeCompare(dishName(b), lang) || METHODS.indexOf(a.method) - METHODS.indexOf(b.method) || a.id.localeCompare(b.id));
+const givesOf = new Map(RECIPES.map((r) => [r.id, dishGives(item(r.result))]));
+const givesOptions = [...GIVES_STATS, "ingredient"].filter((g) => RECIPES.some((r) => givesOf.get(r.id)!.includes(g)));
+/** Every item the filters can name (ingredients, tools, dishes): its names in every language, for the search and the
+ * active-filter pill. */
+const named = new Map<string, { name: string; nameLang: string; icon: string | null; search: string[] }>();
+for (const r of RECIPES) {
+  for (const id of [r.result, ...r.ingredients.flatMap((g) => (g.item ? [g.item] : [])), ...(r.returns ?? [])]) {
+    if (named.has(id)) continue;
+    const it = item(id);
+    const dn = nameOf(it);
+    named.set(id, { name: dn.name, nameLang: HREFLANG[dn.nameLang], icon: iconOf(it)?.src ?? null, search: [...new Set(LANGS.map((l) => fold(it.name[l])))] });
+  }
+}
+const ingredientIds = [...new Set(RECIPES.flatMap((r) => r.ingredients.flatMap((g) => (g.item ? [g.item] : []))))].sort((a, b) => named.get(a)!.name.localeCompare(named.get(b)!.name, lang));
+const config = {
+  items: Object.fromEntries([...named].map(([id, n]) => [id, { name: n.name, lang: n.nameLang, icon: n.icon, search: n.search }])),
+  ingredients: ingredientIds,
+  s: { count: tr.count, countAll: tr.countAll, withItem: tr.withItem, makesItem: tr.makesItem, remove: tr.removeFilter },
+};
+const wooden = byId.get("bowl-of-water");
+const waterIcon = wooden ? iconOf(wooden) : null;
+---
+<PageShell lang={lang} title={tr.title} description={tr.description} alternates={alternatesBy(recipesPath)} current="recipes"
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: tr.title, href: recipesPath(lang) }]}>
+  <div class="container recipes-page">
+    <header class="page-head">
+      <PixelArt art={RECIPE_ART} size={64} />
+      <div>
+        <h1>{tr.title}</h1>
+        <p>{tr.intro}</p>
+      </div>
+    </header>
+
+    <section class="how" aria-labelledby="how-title" data-section="how">
+      <h2 id="how-title">{tr.howTitle}</h2>
+      <ul class="how-grid">
+        {METHODS.map((m) => (
+          <li class="how-card">
+            <span class="how-i"><GameIcon name={`method-${m}`} fit={30} /></span>
+            <span class="how-t"><b>{ti.method[m]}</b><span>{tr.how[m]}</span></span>
+          </li>
+        ))}
+        <li class="how-card">
+          <span class="how-i">{waterIcon ? <IconSlot icon={waterIcon} kind="item" size={40} framed={false} /> : <GameIcon name="src-map" fit={30} />}</span>
+          <span class="how-t"><b>{tr.howWater}</b><span>{tr.how.water}</span></span>
+        </li>
+      </ul>
+      <p class="level-note"><GameIcon name="src-quest" fit={20} />{tr.levelNote}</p>
+    </section>
+
+    <section class="list" aria-label={tr.title} data-recipes data-config={JSON.stringify(config)}>
+      <div class="toolbar">
+        <label class="field">
+          <Icon name="search" />
+          <span class="sr-only">{tr.filterIngredient}</span>
+          <input type="search" data-q list="recipe-ingredients" placeholder={tr.searchPlaceholder} autocomplete="off" />
+        </label>
+        <datalist id="recipe-ingredients">
+          {ingredientIds.map((id) => <option value={named.get(id)!.name} />)}
+        </datalist>
+      </div>
+      <div class="filters">
+        <div class="fgroup" role="group" aria-label={tr.filterMethod}>
+          <span class="flabel">{tr.filterMethod}</span>
+          <div class="chips">{METHODS.map((m) => <Chip filter="m" value={m} gicon={`method-${m}`} count={RECIPES.filter((r) => r.method === m).length}>{ti.method[m]}</Chip>)}</div>
+        </div>
+        <div class="fgroup" role="group" aria-label={tr.filterGives}>
+          <span class="flabel">{tr.filterGives}</span>
+          <div class="chips">{givesOptions.map((g) => (
+            <Chip filter="g" value={g} gicon={g === "ingredient" ? "src-craft" : `stat-${g}`} count={RECIPES.filter((r) => givesOf.get(r.id)!.includes(g)).length}>
+              {g === "ingredient" ? tr.givesNothing : statLabel(g as (typeof GIVES_STATS)[number])[lang]}
+            </Chip>
+          ))}</div>
+        </div>
+      </div>
+      <div class="status">
+        <span class="active" data-active></span>
+        <span class="count" data-count aria-live="polite">{fill(tr.countAll, { total: RECIPES.length })}</span>
+        <button type="button" class="clear" data-clear hidden>{tr.clear}</button>
+      </div>
+
+      <ol class="rlist">
+        {rows.map((r) => {
+          const dish = item(r.result);
+          const dv = primaryVersion(dish);
+          const dn = nameOf(dish);
+          const ings = r.ingredients;
+          const search = ings.flatMap((g) => (g.item ? named.get(g.item)!.search : [])).join(" ");
+          return (
+            <li class="rrow" data-recipe={r.id} data-m={r.method} data-g={givesOf.get(r.id)!.join("|")}
+              data-i={ings.flatMap((g) => (g.item ? [g.item] : [])).join("|")} data-d={r.result} data-s={search}>
+              <div class="rmethod"><TipTag size="small" icon={`method-${r.method}`} tip={ti.methodTip[r.method]}>{ti.method[r.method]}</TipTag></div>
+              <ul class="rings" aria-label={tr.ingredients}>
+                {ings.map((g, n) => (
+                  <li class:list={["ing", { tool: g.tool }]}>
+                    {n > 0 && <span class="plus" aria-hidden="true">+</span>}
+                    {g.item ? (() => {
+                      const it = item(g.item);
+                      const src = sources(it);
+                      return (
+                        <span class="tile">
+                          <a class="ticon" href={urlOf(g.item)} tabindex="-1" aria-hidden="true"><IconSlot icon={iconOf(it)} kind="item" size={44} /></a>
+                          <span class="ttext">
+                            <span class="tname"><EntityLink to={`item:${g.item}`} icon={false} />{g.tool && <Tag gicon="tool" title={ti.toolTip}>{ti.toolWord}</Tag>}</span>
+                            {src.length > 0 && (
+                              <span class="srcs" role="list" aria-label={tr.sourcesLabel}>
+                                {src.map((x) => (
+                                  <span class="srcw" role="listitem" data-srctip>
+                                    <button type="button" class="src" aria-expanded="false" aria-describedby={`tip-${r.id}-${n}-${x.kind}`}>
+                                      <img src={`/ui/${SOURCE_ICON[x.kind]}.png`} width={UI[SOURCE_ICON[x.kind]]![0]! * 2} height={UI[SOURCE_ICON[x.kind]]![1]! * 2} alt={ti.source[x.kind]} class="px" />
+                                    </button>
+                                    <span role="tooltip" class="stip" id={`tip-${r.id}-${n}-${x.kind}`}>{x.tip}</span>
+                                  </span>
+                                ))}
+                              </span>
+                            )}
+                          </span>
+                        </span>
+                      );
+                    })() : (
+                      <span class="tile">
+                        <span class="ticon"><span class="oslot"><GameIcon name="src-map" fit={26} /></span></span>
+                        <span class="ttext">
+                          <span class="tname"><span class="oname">{ti.wellObject}</span><Tag gicon="tool" title={ti.toolTip}>{ti.toolWord}</Tag></span>
+                          {wellWhere.length > 0 && <span class="spots" data-flow>{wellWhere.map((w) => <MapLink variant="inline" href={w.link} label={w.place.town[lang]} />)}</span>}
+                        </span>
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <span class="rarrow" aria-hidden="true">→</span>
+              <div class="rdish">
+                <span class="tile">
+                  <a class="ticon" href={urlOf(r.result)} tabindex="-1" aria-hidden="true"><IconSlot icon={iconOf(dish)} kind="item" size={44} /></a>
+                  <span class="ttext">
+                    <span class="tname dname"><EntityLink to={`item:${r.result}`} icon={false} />{dn.aid && <span class="aid" lang={dn.aidLang && dn.aidLang !== lang ? HREFLANG[dn.aidLang] : undefined}>{dn.aid}</span>}</span>
+                    <span class="effect">
+                      {dv.food ? (
+                        <>
+                          <span class="feeds" title={tr.feedsTip}><GameIcon name="food" fit={18} /><b class="num">{fill(tr.feeds, { n: dv.food.seconds })}</b><span class="sr-only">{tr.feedsTip}</span></span>
+                          {Object.keys(dv.food.buff).length > 0 && <StatChips stats={dv.food.buff} lang={lang} />}
+                        </>
+                      ) : (
+                        <Tag gicon="src-craft" title={tr.givesNothingTip}>{tr.givesNothing}</Tag>
+                      )}
+                    </span>
+                    {r.returns && r.returns.length > 0 && (
+                      <span class="returns" title={tr.returnsTip}><GameIcon name="src-leftover" fit={18} /><span>{tr.returns}</span>{r.returns.map((x) => <EntityLink to={`item:${x}`} iconSize={22} />)}</span>
+                    )}
+                  </span>
+                </span>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <div class="empty" data-empty hidden>
+        <Icon name="ghost" size={44} />
+        <p class="empty-title">{tr.emptyTitle}</p>
+        <p>{tr.emptyText}</p>
+        <button type="button" class="empty-btn" data-clear>{tr.clear}</button>
+      </div>
+    </section>
+  </div>
+</PageShell>
+
+<script>
+  type Config = {
+    items: Record<string, { name: string; lang: string; icon: string | null; search: string[] }>;
+    ingredients: string[];
+    s: { count: string; countAll: string; withItem: string; makesItem: string; remove: string };
+  };
+  const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+
+  // the source icons' tips: hover, keyboard focus, and tap or click (a toggle: a tap doesn't focus a button)
+  const closeTips = (except?: Element) => {
+    for (const w of document.querySelectorAll<HTMLElement>("[data-srctip].open")) {
+      if (w === except) continue;
+      w.classList.remove("open");
+      w.querySelector("button")?.setAttribute("aria-expanded", "false");
+    }
+  };
+  for (const w of document.querySelectorAll<HTMLElement>("[data-srctip]")) {
+    const b = w.querySelector("button")!;
+    b.addEventListener("click", (e) => {
+      e.stopPropagation();
+      closeTips(w);
+      b.setAttribute("aria-expanded", String(w.classList.toggle("open")));
+    });
+  }
+  document.addEventListener("click", () => closeTips());
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeTips(); });
+
+  const root = document.querySelector<HTMLElement>("[data-recipes]");
+  if (root) {
+    const C = JSON.parse(root.dataset.config!) as Config;
+    const rows = [...root.querySelectorAll<HTMLElement>("li[data-recipe]")];
+    const q = root.querySelector<HTMLInputElement>("[data-q]")!;
+    const count = root.querySelector<HTMLElement>("[data-count]")!;
+    const active = root.querySelector<HTMLElement>("[data-active]")!;
+    const empty = root.querySelector<HTMLElement>("[data-empty]")!;
+    const list = root.querySelector<HTMLElement>(".rlist")!;
+    const clearTop = root.querySelector<HTMLButtonElement>(".status [data-clear]")!;
+    const chips = [...root.querySelectorAll<HTMLButtonElement>(".chip[data-filter]")];
+    const state = { i: "", d: "" };
+
+    /** An ingredient whose name (in any language) is exactly the text: the search picks it. */
+    const exact = (text: string) => {
+      const f = fold(text);
+      return f ? C.ingredients.find((id) => C.items[id]!.search.includes(f) || fold(C.items[id]!.name) === f) : undefined;
+    };
+
+    function pill(key: "i" | "d", id: string) {
+      const it = C.items[id];
+      if (!it) return null;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "pill";
+      b.title = C.s.remove;
+      if (it.icon) {
+        const img = document.createElement("img");
+        img.src = it.icon; img.alt = ""; img.width = 24; img.height = 24; img.className = "px";
+        b.append(img);
+      }
+      const label = document.createElement("span");
+      const [before, after] = (key === "i" ? C.s.withItem : C.s.makesItem).split("{name}");
+      const nm = document.createElement("b");
+      nm.textContent = it.name;
+      nm.lang = it.lang;
+      label.append(before ?? "", nm, after ?? "");
+      const x = document.createElement("span");
+      x.className = "x"; x.textContent = "×"; x.setAttribute("aria-hidden", "true");
+      b.append(label, x);
+      b.setAttribute("aria-label", `${label.textContent}: ${C.s.remove}`);
+      b.addEventListener("click", () => { state[key] = ""; apply(); });
+      return b;
+    }
+
+    function apply(push = true) {
+      const on = (k: string) => chips.filter((c) => c.dataset.filter === k && c.getAttribute("aria-pressed") === "true").map((c) => c.dataset.value!);
+      const m = on("m"), g = on("g");
+      const text = fold(q.value);
+      let shown = 0;
+      for (const r of rows) {
+        const ings = (r.dataset.i ?? "").split("|");
+        const ok = (!m.length || m.includes(r.dataset.m!))
+          && (!g.length || g.some((x) => (r.dataset.g ?? "").split("|").includes(x)))
+          && (!state.i || ings.includes(state.i))
+          && (!state.d || r.dataset.d === state.d)
+          && (!text || (r.dataset.s ?? "").includes(text));
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      const total = rows.length;
+      count.textContent = shown === total ? C.s.countAll.replace("{total}", String(total)) : C.s.count.replace("{n}", String(shown)).replace("{total}", String(total));
+      empty.hidden = shown > 0;
+      list.hidden = shown === 0;
+      active.replaceChildren(...[state.i && pill("i", state.i), state.d && pill("d", state.d)].filter((x): x is HTMLButtonElement => !!x));
+      clearTop.hidden = !text && !m.length && !g.length && !state.i && !state.d;
+      if (push) {
+        const p = new URLSearchParams();
+        if (state.i) p.set("i", state.i);
+        if (state.d) p.set("d", state.d);
+        if (m.length) p.set("m", m.join(","));
+        if (g.length) p.set("g", g.join(","));
+        if (q.value.trim()) p.set("q", q.value.trim());
+        const qs = p.toString().replace(/%2C/gi, ",");
+        history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}${location.hash}`);
+      }
+    }
+
+    // the query first: a link opens filtered (an unknown value is ignored)
+    const p = new URLSearchParams(location.search);
+    const known = (id: string | null) => (id && C.items[id] ? id : "");
+    state.i = known(p.get("i"));
+    state.d = known(p.get("d"));
+    for (const key of ["m", "g"]) {
+      const vals = (p.get(key) ?? "").split(",");
+      for (const c of chips) if (c.dataset.filter === key && vals.includes(c.dataset.value!)) c.setAttribute("aria-pressed", "true");
+    }
+    q.value = p.get("q") ?? "";
+
+    q.addEventListener("input", (e) => {
+      // a name picked from the suggestions (no key typed): that ingredient, at once
+      const typed = (e as InputEvent).inputType;
+      const id = !typed || typed === "insertReplacementText" ? exact(q.value) : undefined;
+      if (id) { state.i = id; q.value = ""; }
+      apply();
+    });
+    // picking a name from the list (or typing one whole): that ingredient, exactly
+    q.addEventListener("change", () => {
+      const id = exact(q.value);
+      if (id) { state.i = id; q.value = ""; }
+      apply();
+    });
+    for (const c of chips) c.addEventListener("click", () => { c.setAttribute("aria-pressed", String(c.getAttribute("aria-pressed") !== "true")); apply(); });
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-clear]")) {
+      b.addEventListener("click", () => {
+        q.value = ""; state.i = ""; state.d = "";
+        for (const c of chips) c.setAttribute("aria-pressed", "false");
+        apply();
+        q.focus();
+      });
+    }
+    apply(false);
+    root.dataset.ready = "";
+  }
+</script>
+
+<style>
+  .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 46rem; font-size: var(--fs-lg); }
+  @media (max-width: 520px) { .page-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); } }
+
+  /* the how-to: four cards (4 / 2 / 1 across: never one alone on a line), the Cooking note under them */
+  .how { margin-bottom: 56px; }
+  .how h2 { margin: 0 0 16px; font-size: var(--fs-xl, 1.5rem); }
+  .how-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 1099px) { .how-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 599px) { .how-grid { grid-template-columns: 1fr; } }
+  .how-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: var(--r-l); border: var(--bw) solid var(--border); background: var(--card-bg); box-shadow: var(--shadow-1); }
+  .how-i { flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-m); background: var(--well); }
+  .how-t { display: grid; gap: 4px; font-size: var(--fs-sm); color: var(--text-muted); line-height: 1.45; }
+  .how-t b { font-size: var(--fs-md, 1rem); color: var(--heading); }
+  .level-note { display: flex; align-items: center; gap: 8px; margin: 12px 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
+
+  .toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: var(--s-3); }
+  .field { position: relative; flex: 1; }
+  .field :global(.icon) { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+  .field input { width: 100%; height: 44px; padding: 0 12px 0 40px; border-radius: var(--r-m); border: var(--bw) solid var(--border);
+    background: var(--input-bg); color: var(--text); font: 500 0.9375rem / 1 var(--font-body); box-shadow: var(--shadow-1); }
+  .field input::placeholder { color: var(--text-faint); }
+  .field input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--focus-ring); }
+
+  .filters { display: grid; gap: 10px; margin-bottom: var(--s-3); }
+  .fgroup { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; align-items: center; }
+  .flabel { font: 700 0.6875rem / 1.2 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; padding-bottom: 4px; }
+  @media (max-width: 719px) {
+    .fgroup { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+    .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; }
+  }
+  @media (min-width: 720px) {
+    .chips { display: block; text-wrap: balance; padding-bottom: 0; }
+    .chips > :global(*) { margin: 0 6px 6px 0; vertical-align: middle; }
+  }
+
+  .status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; min-height: 36px; margin-bottom: 10px; font-size: var(--fs-sm); color: var(--text-muted); }
+  .active { display: contents; }
+  .status :global(.pill) { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 10px 0 6px; border-radius: var(--r-pill);
+    border: var(--bw) solid var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--text); font: 600 var(--fs-sm) / 1 var(--font-body); cursor: pointer; }
+  .status :global(.pill b) { color: var(--heading); }
+  .status :global(.pill .px) { image-rendering: pixelated; }
+  .status :global(.pill .x) { font-size: 1.125rem; color: var(--text-muted); }
+  .status :global(.pill:hover .x) { color: var(--heading); }
+  .count { margin-right: auto; }
+  .clear, .empty-btn { background: none; border: 0; padding: 0; color: var(--link); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+  /* one recipe per row: method | ingredients | → | dish. Every tile (ingredient or dish) is the same shape: a 44 px
+     icon well, the name, then a line of small things (sources; the dish's effect) */
+  .rlist { list-style: none; margin: 0; padding: 0; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); box-shadow: var(--shadow-1); }
+  /* the parts sit on one top line (each tile's 44 px icon); the method chip and the arrow are centred on that icon */
+  .rrow { display: grid; grid-template-columns: 120px minmax(0, 1.25fr) 28px minmax(0, 1fr); gap: 12px 16px; align-items: start; padding: 14px 16px; border-top: 1px solid var(--row-border); }
+  .rmethod { padding-top: 7px; }
+  .rrow:first-child { border-top: 0; }
+  .rrow[hidden] { display: none; }
+  .rrow:hover { background: var(--hover); }
+  .rings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; align-items: start; }
+  .ing { position: relative; display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+  .ing:only-child { grid-column: 1 / -1; }
+  .plus { position: absolute; left: -8px; top: 22px; transform: translate(-50%, -50%); font: 700 1rem / 1 var(--font-num); color: var(--text-faint); }
+  .rarrow { padding-top: 12px; text-align: center; font: 700 1.25rem / 1 var(--font-num); color: var(--accent-text); }
+  .tile { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+  .ticon { flex: none; line-height: 0; }
+  .oslot { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-m); background: var(--icon-slot-bg); }
+  .ttext { display: grid; gap: 6px; min-width: 0; padding-top: 3px; }
+  .tname { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-width: 0; line-height: 1.25; }
+  .tname :global(.elink) { font-weight: 700; }
+  .oname { font-weight: 700; color: var(--heading); }
+  .aid { width: 100%; font-size: var(--fs-xs); color: var(--text-faint); }
+  .spots { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: var(--fs-sm); }
+
+  /* the source icons laid inline, the lines balanced (five wrap 3+2, never 4+1) */
+  .srcs { display: block; text-wrap: balance; line-height: 0; margin-bottom: -4px; }
+  .srcw { position: relative; display: inline-flex; margin: 0 4px 4px 0; vertical-align: middle; }
+  .src { display: inline-grid; place-items: center; height: 26px; min-width: 26px; padding: 0 3px; border-radius: 6px; cursor: help;
+    background: var(--surface-2); border: 1px solid var(--row-border); }
+  .src:hover, .src:focus-visible, .open .src { border-color: var(--focus); background: var(--surface-3); }
+  .src .px { image-rendering: pixelated; }
+  .stip { position: absolute; z-index: 30; left: 0; bottom: calc(100% + 8px); width: max-content; max-width: min(280px, calc(100vw - 32px)); padding: 8px 10px;
+    border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--popover-bg); color: var(--text);
+    font: 500 var(--fs-sm) / 1.4 var(--font-body); box-shadow: var(--shadow-2); display: none; pointer-events: none; }
+  /* (display, not visibility: a hidden tip must not widen the page) */
+  .srcw:hover .stip, .src:focus-visible + .stip, .open .stip { display: block; }
+  /* the second ingredient sits on the right: its tips open leftward */
+  .ing + .ing .stip { left: auto; right: 0; }
+
+  /* the feed time and the stat chips wrap as one balanced set (four go 2+2, never 3+1) */
+  .effect { display: block; text-wrap: balance; line-height: 0; margin-bottom: -6px; }
+  .effect :global(.schips) { display: contents; }
+  .effect > :global(*), .effect :global(.schips > li) { margin: 0 6px 6px 0; vertical-align: middle; }
+  .feeds { display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 8px 0 4px; border-radius: 999px; font-size: var(--fs-sm);
+    background: var(--surface-2); border: 1px solid var(--row-border); color: var(--heading); }
+  .feeds b { font: 700 var(--fs-sm) / 1 var(--font-num); }
+  .returns { display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; min-width: 0; font-size: var(--fs-sm); color: var(--text-muted); }
+
+  /* narrower: the method and the arrow on one line with the ingredients and the dish stacked under them */
+  @media (max-width: 899px) {
+    .rrow { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px; }
+    .rarrow { text-align: left; padding: 0 0 0 14px; }
+    .rmethod { padding-top: 0; }
+    .rarrow::before { content: "↓"; }
+    .rarrow { font-size: 0; }
+    .rarrow::before { font-size: 1.25rem; }
+  }
+  @media (max-width: 599px) {
+    .rings { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .plus { left: 22px; top: -6px; transform: translate(-50%, -50%); }
+    .ing + .ing { padding-top: 4px; }
+    .srcw { position: static; }
+    .ing { position: relative; }
+    .stip, .ing + .ing .stip { left: 0; right: 0; width: auto; max-width: none; }
+  }
+
+  .empty { text-align: center; padding: var(--s-7) var(--s-5); border: var(--bw) dashed var(--border-strong); border-radius: var(--r-l); color: var(--text-muted); }
+  .empty :global(.icon) { color: var(--text-faint); margin: 0 auto 8px; display: block; }
+  .empty-title { margin: 0 0 4px; font: 700 1.25rem / 1.2 var(--font-body); color: var(--heading); }
+  .empty p { margin: 0 0 12px; }
+</style>

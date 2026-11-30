@@ -1,0 +1,59 @@
+---
+key: rarity
+hub: first-steps
+icon: "quality-4"
+title: "稀有度"
+description: "物品的五种品质，从普通到传说：数值会有什么变化、如何在锻造中提升品质，以及战利品袋彩色轮廓颜色的含义。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 19
+related: ["guide:first-steps"]
+---
+
+<Answer>
+物品可以是普通、优良、稀有、史诗或传说。品质越好，物品的数值越高。
+</Answer>
+
+<Facts>
+  <Fact icon="quality-any" title="五种品质">从普通到传说</Fact>
+  <Fact icon="stat-damage" title="数值">每升一级品质都会提高</Fact>
+  <Fact icon="anvil" title="锻造">两件相同的装备可能合成一件更好的</Fact>
+  <Fact icon="stack" title="堆叠">只有同品质的物品才能叠在一起</Fact>
+  <Fact icon="src-drop" title="掉落">可能掉出更好的品质</Fact>
+  <Fact icon="quality-4" title="战利品袋">轮廓显示最稀有的物品</Fact>
+</Facts>
+
+## 品质会改变什么
+
+品质越好，物品的数值越高。以 <EntityLink to="item:steelsword" /> 为例，各品质的数值：
+
+| 品质 | 伤害 | 防御 | 攻击速度 | 重量 |
+|---|---|---|---|---|
+| <GameIcon name="quality-0" /> 普通 | 28 | 4 | 3 | 45 |
+| <GameIcon name="quality-1" /> 优良 | 33 | 4 | 3 | 36 |
+| <GameIcon name="quality-2" /> 稀有 | 36 | 5 | 4 | 31.5 |
+| <GameIcon name="quality-3" /> 史诗 | 39 | 6 | 5 | 27 |
+| <GameIcon name="quality-4" /> 传说 | 42 | 7 | 6 | 22.5 |
+
+每件物品在它自己的百科页面上都列出了各个品质。
+
+## 在锻造中提升品质
+
+把两件相同、同品质的装备和该品质的锭一起放到铁砧上。每次尝试，两件可能都碎掉，可能消耗掉一件，或者留下的那件提升一个品质。空的包也可以这样锻造。
+
+## 战利品袋上
+
+怪物的战利品袋会带有袋中最稀有物品颜色的轮廓；没有轮廓，表示里面没有带品质的物品。相同物品如果品质不同，不会叠在同一堆里。
+
+<Callout type="info">
+  百科用频率档位显示物品掉落的频率，从不显示百分比，也不显示每种品质的概率。见 <EntityLink to="guide:how-to-use" />。
+</Callout>
+
+## 常见问题
+
+<Question id="legendary-chance" q="掉出传说的概率是多少？">
+  百科不显示掉落百分比。每件物品按频率档位显示它掉落得有多频繁。
+</Question>
+<Question id="stack-wont-join" q="两件相同的物品在包里叠不到一起。">
+  它们品质不同：一堆只能放同品质的物品。
+</Question>

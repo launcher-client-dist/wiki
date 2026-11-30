@@ -1,0 +1,389 @@
+---
+/**
+ * A list of entities: sortable columns, filter chips, a name filter, a table/grid view toggle, cards at phone width
+ * and an empty state. Rows are <DataRow> children; the grid and phone cards are the same rows restyled (no copies).
+ *
+ *   <DataTable id="items" columns={[...]} filters={[...]} lang="pt">
+ *     <DataRow search="..." sort={{ name: "...", hp: 300 }} filters={{ region: ["north"] }}>
+ *       <DataCell col="name" primary>...</DataCell> ...
+ *     </DataRow>
+ *   </DataTable>
+ *
+ * Optional:
+ * - `ranges`: a "stat between min and max" filter over any sort key (the rows' data-s_<key>);
+ * - `variants`: a switch (a class, say) that swaps values in place: a row's data-s_<key>__<variant> becomes its sort
+ *   value, and any element with data-v-<variant> inside the table shows that text (data-v-base the default).
+ * - a filter group's `param`: the group lives in the URL query (?r=basile,nordha), read on load and kept as the chips
+ *   change, so a link can carry a filtered list; `pickOnly`: its chips are not offered, only shown while one is on
+ *   (set by such a link: the quest list's "with this NPC"), each removable.
+ */
+import { ui, fill } from "../../i18n/index.ts";
+import type { Lang } from "../../lib/i18n.ts";
+import Icon from "../ui/Icon.astro";
+import Chip from "../ui/Chip.astro";
+import GameIcon from "../ui/GameIcon.astro";
+
+export interface Column {
+  key: string;
+  label: string;
+  align?: "start" | "end";
+  sortable?: boolean;
+  /** Left out of the phone cards (the column stays in the table and grid). */
+  hideOnPhone?: boolean;
+  /** One of the game's icons (a GameIcon name), beside the header's word. */
+  icon?: string;
+}
+export interface Variant {
+  key: string;
+  label: string;
+  icon?: string;
+}
+export interface FilterGroup {
+  key: string;
+  label: string;
+  /** Every option shows its game icon, or an entity's own icon (`img`): a filter chip is never plain text. */
+  options: ({ value: string; label: string; count?: number } & ({ icon: string; img?: never } | { img: { src: string; width: number; height: number }; icon?: never }))[];
+  /** The URL query parameter that holds this group's values (comma-separated). */
+  param?: string;
+  /** Chips not offered: shown only while on (set from the URL). */
+  pickOnly?: boolean;
+}
+interface Props {
+  id: string;
+  lang: Lang;
+  caption: string;
+  columns: Column[];
+  filters?: FilterGroup[];
+  defaultView?: "table" | "grid";
+  sort?: { key: string; dir: "asc" | "desc" };
+  total: number;
+  ranges?: { key: string; label: string }[];
+  rangeLabel?: string;
+  variants?: Variant[];
+  variantLabel?: string;
+  /** One short line under the switch (what it leaves out). */
+  variantNote?: string;
+}
+const { id, lang, caption, columns, filters = [], defaultView = "table", sort, total, ranges = [], rangeLabel = "", variants = [], variantLabel = "", variantNote = "" } = Astro.props;
+const t = ui(lang);
+const strings = { count: t.tableCount, countAll: t.tableCountAll };
+---
+<div class="dt" id={id} data-datatable data-view={defaultView} data-sort-key={sort?.key} data-sort-dir={sort?.dir} data-strings={JSON.stringify(strings)}>
+  <div class="toolbar">
+    <label class="field">
+      <Icon name="search" />
+      <span class="sr-only">{t.tableFilter}</span>
+      <input type="search" data-q placeholder={t.tableFilterPlaceholder} autocomplete="off" />
+    </label>
+    <div class="view" role="group" aria-label={t.tableView}>
+      <button type="button" data-view-btn="table" aria-pressed={defaultView === "table" ? "true" : "false"} aria-label={t.tableViewTable}><Icon name="list" /></button>
+      <button type="button" data-view-btn="grid" aria-pressed={defaultView === "grid" ? "true" : "false"} aria-label={t.tableViewGrid}><Icon name="grid" /></button>
+    </div>
+  </div>
+  {filters.length > 0 && (
+    <div class="filters">
+      {filters.map((g) => (
+        <div class:list={["fgroup", { "pick-only": g.pickOnly }]} role="group" aria-label={g.label} data-param={g.param}>
+          <span class="flabel">{g.label}</span>
+          <div class="chips">{g.options.map((o) => o.img ? <Chip filter={g.key} value={o.value} count={o.count} img={o.img}>{o.label}</Chip> : <Chip filter={g.key} value={o.value} count={o.count} gicon={o.icon!}>{o.label}</Chip>)}</div>
+        </div>
+      ))}
+    </div>
+  )}
+  {(ranges.length > 0 || variants.length > 0) && (
+    <div class="filters extra">
+      {variants.length > 0 && (
+        <div class="fgroup" role="group" aria-label={variantLabel}>
+          <span class="flabel">{variantLabel}</span>
+          <div class="chips seg">{variants.map((v, i) => <button type="button" class="chip" data-variant={v.key} aria-pressed={i === 0 ? "true" : "false"}>{v.icon && <GameIcon name={v.icon} fit={20} />}{v.label}</button>)}</div>
+          {variantNote && <p class="vnote">{variantNote}</p>}
+        </div>
+      )}
+      {ranges.length > 0 && (
+        <div class="fgroup">
+          <span class="flabel">{rangeLabel}</span>
+          <div class="range">
+            <label><span class="sr-only">{rangeLabel}</span><select data-range-key>
+              <option value="">—</option>
+              {ranges.map((r) => <option value={r.key}>{r.label}</option>)}
+            </select></label>
+            <label><span class="sr-only">min</span><input type="number" data-range-min placeholder="min" inputmode="numeric" /></label>
+            <span aria-hidden="true">–</span>
+            <label><span class="sr-only">max</span><input type="number" data-range-max placeholder="max" inputmode="numeric" /></label>
+          </div>
+        </div>
+      )}
+    </div>
+  )}
+  <div class="status">
+    <span data-count aria-live="polite">{fill(t.tableCountAll, { total })}</span>
+    <button type="button" class="clear" data-clear hidden>{t.tableClear}</button>
+  </div>
+  <div class="frame">
+    <table>
+      <caption class="sr-only">{caption}</caption>
+      <thead>
+        <tr>
+          {columns.map((c) => (
+            <th scope="col" class:list={[`a-${c.align ?? "start"}`]} data-col={c.key} aria-sort={sort?.key === c.key ? (sort.dir === "asc" ? "ascending" : "descending") : undefined}>
+              {c.sortable === false ? <span class="th">{c.icon && <GameIcon name={c.icon} fit={18} />}{c.label}</span> : (
+                <button type="button" class="th" data-sort={c.key}>{c.icon && <GameIcon name={c.icon} fit={18} />}{c.label}<span class="arrow" aria-hidden="true">{sort?.key === c.key ? (sort.dir === "asc" ? "▲" : "▼") : "↕"}</span></button>
+              )}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody data-catalog><slot /></tbody>
+    </table>
+  </div>
+  <div class="empty" data-empty hidden>
+    <Icon name="ghost" size={44} />
+    <p class="empty-title">{t.tableEmptyTitle}</p>
+    <p>{t.tableEmptyText}</p>
+    <button type="button" class="empty-btn" data-clear>{t.tableClear}</button>
+  </div>
+</div>
+
+<script>
+  const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+  for (const root of document.querySelectorAll<HTMLElement>("[data-datatable]")) {
+    const tbody = root.querySelector("tbody")!;
+    const rows = [...tbody.querySelectorAll<HTMLTableRowElement>("tr[data-row]")];
+    const q = root.querySelector<HTMLInputElement>("[data-q]")!;
+    const count = root.querySelector<HTMLElement>("[data-count]")!;
+    const empty = root.querySelector<HTMLElement>("[data-empty]")!;
+    const frame = root.querySelector<HTMLElement>(".frame")!;
+    const clearTop = root.querySelector<HTMLButtonElement>(".status [data-clear]")!;
+    const S = JSON.parse(root.dataset.strings!) as { count: string; countAll: string };
+    let sortKey = root.dataset.sortKey ?? "";
+    let dir = root.dataset.sortDir === "asc" ? 1 : -1;
+
+    const value = (r: HTMLElement, k: string) => r.dataset[`s_${k}`] ?? "";
+    const rangeKey = root.querySelector<HTMLSelectElement>("[data-range-key]");
+    const rangeMin = root.querySelector<HTMLInputElement>("[data-range-min]");
+    const rangeMax = root.querySelector<HTMLInputElement>("[data-range-max]");
+    let variant = root.querySelector<HTMLElement>("[data-variant][aria-pressed='true']")?.dataset.variant ?? "base";
+    const chips = () => [...root.querySelectorAll<HTMLButtonElement>(".chip[data-filter]")];
+    void variant;
+
+    /** A column is numeric when every row that has a value holds a number (rows may leave a value out). */
+    function isNumeric(k: string) {
+      const vals = rows.map((r) => value(r, k)).filter((x) => x !== "");
+      return vals.length > 0 && vals.every((x) => !Number.isNaN(Number(x)));
+    }
+
+    /** The groups kept in the URL (their `param`): read once here, written back by apply(). */
+    const params = [...root.querySelectorAll<HTMLElement>(".fgroup[data-param]")].map((g) => ({ g, param: g.dataset.param! }));
+    if (params.length) {
+      const url = new URLSearchParams(location.search);
+      for (const { g, param } of params) {
+        const want = (url.get(param) ?? "").split(",").filter(Boolean);
+        for (const c of g.querySelectorAll<HTMLButtonElement>(".chip[data-filter]")) if (want.includes(c.dataset.value!)) c.setAttribute("aria-pressed", "true");
+      }
+    }
+    function writeUrl() {
+      if (!params.length) return;
+      const url = new URL(location.href);
+      for (const { g, param } of params) {
+        const on = [...g.querySelectorAll<HTMLButtonElement>(".chip[data-filter][aria-pressed='true']")].map((c) => c.dataset.value!);
+        if (on.length) url.searchParams.set(param, on.join(",")); else url.searchParams.delete(param);
+      }
+      const next = url.pathname + (url.searchParams.toString() ? `?${url.searchParams.toString().replace(/%2C/gi, ",")}` : "") + url.hash;
+      if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, "", next);
+    }
+
+    function apply() {
+      writeUrl();
+      const text = fold(q.value.trim());
+      const active = new Map<string, string[]>();
+      for (const c of chips()) if (c.getAttribute("aria-pressed") === "true") active.set(c.dataset.filter!, [...(active.get(c.dataset.filter!) ?? []), c.dataset.value!]);
+      if (sortKey) {
+        const numeric = isNumeric(sortKey);
+        rows.sort((a, b) => {
+          const x = value(a, sortKey), y = value(b, sortKey);
+          // a numeric column: a row without the value counts as 0 (rows carry only the stats they have)
+          const cmp = numeric ? Number(x || 0) - Number(y || 0) : x.localeCompare(y, document.documentElement.lang);
+          return dir * cmp;
+        });
+        tbody.append(...rows);
+      }
+      let shown = 0;
+      const rk = rangeKey?.value ?? "";
+      const lo = rangeMin?.value === "" || !rangeMin ? -Infinity : Number(rangeMin.value);
+      const hi = rangeMax?.value === "" || !rangeMax ? Infinity : Number(rangeMax.value);
+      for (const r of rows) {
+        let ok = !text || (r.dataset.search ?? "").includes(text);
+        if (rk && (lo !== -Infinity || hi !== Infinity)) {
+          const v = Number(value(r, rk) || 0);
+          if (!(v >= lo && v <= hi)) ok = false;
+        }
+        for (const [key, values] of active) {
+          const have = (r.dataset[`f_${key}`] ?? "").split("|");
+          if (!values.some((v) => have.includes(v))) ok = false;
+        }
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? S.countAll.replace("{total}", String(rows.length)) : S.count.replace("{n}", String(shown)).replace("{total}", String(rows.length));
+      empty.hidden = shown > 0;
+      frame.hidden = shown === 0;
+      clearTop.hidden = !text && active.size === 0 && !(rk && (rangeMin?.value || rangeMax?.value));
+      for (const th of root.querySelectorAll<HTMLElement>("th[data-col]")) {
+        const on = th.dataset.col === sortKey;
+        if (on) th.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
+        const arrow = th.querySelector(".arrow");
+        if (arrow) arrow.textContent = on ? (dir > 0 ? "▲" : "▼") : "↕";
+      }
+    }
+
+    q.addEventListener("input", apply);
+    for (const el of [rangeKey, rangeMin, rangeMax]) el?.addEventListener("input", apply);
+    function setVariant(v: string) {
+      variant = v;
+      for (const r of rows) {
+        for (const [k, val] of Object.entries(r.dataset)) {
+          const m = k.match(/^s_(\w+?)__base$/);
+          if (m) r.dataset[`s_${m[1]}`] = r.dataset[`s_${m[1]}__${v}`] ?? val;
+        }
+      }
+      for (const el of root.querySelectorAll<HTMLElement>("[data-v-base]")) {
+        const text = el.getAttribute(`data-v-${v}`) ?? el.getAttribute("data-v-base") ?? "";
+        el.textContent = text;
+        el.classList.toggle("neg", text.startsWith("−"));
+      }
+      for (const b of root.querySelectorAll<HTMLElement>("[data-variant]")) b.setAttribute("aria-pressed", String(b.dataset.variant === v));
+      apply();
+    }
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-variant]")) b.addEventListener("click", () => setVariant(b.dataset.variant!));
+    for (const c of chips()) c.addEventListener("click", () => { c.setAttribute("aria-pressed", String(c.getAttribute("aria-pressed") !== "true")); apply(); });
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-sort]")) {
+      b.addEventListener("click", () => {
+        const k = b.dataset.sort!;
+        // a new column starts A→Z for text, largest first for numbers
+        if (k === sortKey) dir = -dir; else { sortKey = k; dir = isNumeric(k) ? -1 : 1; }
+        apply();
+      });
+    }
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-clear]")) {
+      b.addEventListener("click", () => {
+        q.value = "";
+        for (const c of chips()) c.setAttribute("aria-pressed", "false");
+        if (rangeMin) rangeMin.value = "";
+        if (rangeMax) rangeMax.value = "";
+        apply();
+        q.focus();
+      });
+    }
+    for (const b of root.querySelectorAll<HTMLButtonElement>("[data-view-btn]")) {
+      b.addEventListener("click", () => {
+        root.dataset.view = b.dataset.viewBtn!;
+        for (const x of root.querySelectorAll("[data-view-btn]")) x.setAttribute("aria-pressed", String(x === b));
+      });
+    }
+    apply(); // the initial sort (the server renders rows in data order)
+  }
+</script>
+
+<style>
+  .toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: var(--s-3); }
+  .field { position: relative; flex: 1; }
+  .field :global(.icon) { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); pointer-events: none; }
+  .field input { width: 100%; height: 44px; padding: 0 12px 0 40px; border-radius: var(--r-m); border: var(--bw) solid var(--border);
+    background: var(--input-bg); color: var(--text); font: 500 0.9375rem / 1 var(--font-body); box-shadow: var(--shadow-1); }
+  .field input::placeholder { color: var(--text-faint); }
+  .field input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--focus-ring); }
+  .view { display: flex; padding: 3px; gap: 2px; height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface); box-shadow: var(--shadow-1); }
+  .view button { width: 38px; border: 0; background: none; color: var(--text-muted); border-radius: var(--r-s); cursor: pointer; display: grid; place-items: center; }
+  .view button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+
+  .filters { display: grid; gap: 10px; margin-bottom: var(--s-3); }
+  .fgroup { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 10px; align-items: center; }
+  .flabel { font: 700 0.6875rem / 1.2 var(--font-body); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; padding-bottom: 4px; }
+  @media (max-width: 719px) { .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; } }
+  /* wider: the chips laid inline and the lines balanced (never one chip alone on the last line) */
+  @media (min-width: 720px) {
+    .chips { display: block; text-wrap: balance; padding-bottom: 0; }
+    .chips > :global(*) { margin: 0 6px 6px 0; vertical-align: middle; }
+  }
+
+  .vnote { grid-column: 2; margin: -4px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+  /* the stat, min and max on one line at any width (never three and one): the stat's select gives way */
+  .range { display: grid; grid-template-columns: minmax(0, 12rem) 5.25rem min-content 5.25rem; justify-content: start; gap: 8px; align-items: center; }
+  .range select { width: 100%; }
+  .range select, .range input { height: 36px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--input-bg); color: var(--text);
+    font: 500 var(--fs-sm) / 1 var(--font-body); padding: 0 10px; }
+  .range input { width: 100%; }
+  .range select:focus, .range input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--focus-ring); }
+  .seg .chip { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: var(--r-pill); border: var(--bw) solid var(--border);
+    background: var(--surface); color: var(--text); font: 600 var(--fs-sm) / 1 var(--font-body); cursor: pointer; white-space: nowrap; transition: background var(--t-fast), border-color var(--t-fast); }
+  .seg .chip:hover { background: var(--surface-2); border-color: var(--border-strong); }
+  tbody :global(.neg) { color: var(--danger); }
+  .seg :global(.chip[aria-pressed="true"]) { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+  .status { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 30px; margin-bottom: 8px; font-size: var(--fs-sm); color: var(--text-muted); }
+  .clear, .empty-btn { background: none; border: 0; padding: 0; color: var(--link); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+  .frame { border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); box-shadow: var(--shadow-1); overflow: clip; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+  thead th { position: sticky; top: var(--header-h); z-index: 2; background: var(--surface-2); padding: 0; text-align: left;
+    font: 700 var(--fs-xs) / 1.2 var(--font-body); color: var(--text-muted); border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+  /* one line per header (layout rules): the column icon inline before the word, the same side padding as the cells, so a
+     header's edge is its cells' edge (numbers right, text left) */
+  .th { all: unset; box-sizing: border-box; position: relative; display: flex; flex-wrap: nowrap; align-items: center; gap: 6px; width: 100%;
+    padding: 12px var(--cell-x); cursor: pointer; white-space: nowrap; }
+  span.th { cursor: default; }
+  .th:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+  .a-end .th { justify-content: flex-end; }
+  th[aria-sort] { color: var(--heading); }
+  /* the sort arrow in a fixed box (its glyph's width differs by font); on a number column it sits in the side padding,
+     so the word keeps the cells' right edge */
+  .arrow { display: inline-block; flex: none; width: 10px; text-align: center; font-size: 0.6875rem; opacity: 0.4; }
+  .a-end .arrow { position: absolute; right: max(0px, calc((var(--cell-x) - 10px) / 2)); top: 50%; transform: translateY(-50%); }
+  th[aria-sort] .arrow { opacity: 1; color: var(--accent-text); }
+  tbody :global(tr) { transition: background var(--t-fast); }
+  tbody :global(tr:hover) { background: var(--hover); }
+  .dt { --cell-x: 12px; }
+  @media (max-width: 1199px) { .dt { --cell-x: 10px; } }
+  tbody :global(td) { padding: 10px var(--cell-x); border-top: 1px solid var(--row-border); vertical-align: middle; }
+  tbody :global(tr:first-child td) { border-top: 0; }
+  tbody :global(td.a-end) { text-align: right; }
+
+  /* grid view and narrow widths (phones and tablets, below 1024 px: the names would not fit): the same rows as cards */
+  .dt[data-view="grid"] thead { display: none; }
+  .dt[data-view="grid"] .frame { border: 0; background: none; box-shadow: none; overflow: visible; }
+  .dt[data-view="grid"] table, .dt[data-view="grid"] tbody { display: block; }
+  .dt[data-view="grid"] tbody { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+  .dt[data-view="grid"] tbody :global(tr) { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: var(--card-bg); border: var(--bw) solid var(--border);
+    border-radius: var(--r-l); box-shadow: var(--shadow-1); transition: transform var(--t-fast) var(--ease), box-shadow var(--t-fast), border-color var(--t-fast); }
+  .dt[data-view="grid"] tbody :global(tr:hover) { transform: translateY(var(--lift)); box-shadow: var(--shadow-2); border-color: var(--border-strong); }
+  .dt[data-view="grid"] tbody :global(tr[hidden]) { display: none; }
+  .dt[data-view="grid"] tbody :global(td) { display: flex; justify-content: space-between; gap: 8px; padding: 0; border: 0; text-align: left; font-size: var(--fs-sm); }
+  .dt[data-view="grid"] tbody :global(td::before) { content: attr(data-label); color: var(--text-muted); font-size: var(--fs-xs); }
+  .dt[data-view="grid"] tbody :global(td.primary) { order: -1; margin-bottom: 4px; font-size: 1rem; }
+  .dt[data-view="grid"] tbody :global(td.primary::before) { display: none; }
+  @media (max-width: 1023px) {
+    thead { display: none; }
+    table, tbody { display: block; }
+    tbody :global(tr) { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; padding: 12px 14px; border-top: 1px solid var(--row-border); }
+    tbody :global(tr:first-child) { border-top: 0; }
+    tbody :global(tr[hidden]) { display: none; }
+    tbody :global(td) { display: flex; justify-content: space-between; gap: 8px; padding: 0; border: 0; font-size: var(--fs-sm); }
+    tbody :global(td::before) { content: attr(data-label); color: var(--text-muted); font-size: var(--fs-xs); }
+    tbody :global(td.primary) { grid-column: 1 / -1; font-size: 1rem; }
+    /* the last cell takes the whole line: a card never ends on one half-empty cell */
+    tbody :global(td:last-child) { grid-column: 1 / -1; }
+    tbody :global(td.primary::before), tbody :global(td.phone-hide) { display: none; }
+    .dt[data-view="grid"] tbody { grid-template-columns: 1fr; }
+  }
+
+  .empty { text-align: center; padding: var(--s-7) var(--s-5); border: var(--bw) dashed var(--border-strong); border-radius: var(--r-l); color: var(--text-muted); }
+  .empty :global(.icon) { color: var(--text-faint); margin: 0 auto 8px; display: block; }
+  .empty-title { margin: 0 0 4px; font: 700 1.25rem / 1.2 var(--font-body); color: var(--heading); }
+  .empty p { margin: 0 0 12px; }
+</style>
+<style is:global>
+  /* a group set only from a link: hidden while none of its chips is on; an off chip leaves (one tap removes it) */
+  [data-datatable] .fgroup.pick-only:not(:has(.chip[aria-pressed="true"])) { display: none; }
+  [data-datatable] .fgroup.pick-only .chip[aria-pressed="false"] { display: none; }
+</style>

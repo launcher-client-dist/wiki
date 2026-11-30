@@ -1,0 +1,244 @@
+---
+/**
+ * A questline's page (ops/wiki/quest-page.md, "Simpler"): the hero (who starts it, with portrait and link, where, the
+ * suggested level), then the steps in the game's order, each with the game's own quest-log text, who and where, its
+ * map marker, the items to hand in (small icons) and the key it gives; the rewards as one compact line at the end;
+ * "Guias" when a guide links here. A step whose text would give a secret away shows its NPC and place only.
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import Banner from "../../../components/ui/Banner.astro";
+import RenderSlot from "../../../components/ui/RenderSlot.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import InfoBox from "../../../components/ui/InfoBox.astro";
+import PlaceLine from "../../../components/ui/PlaceLine.astro";
+import MapLink from "../../../components/ui/MapLink.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import TipTag from "../../../components/ui/TipTag.astro";
+import Value from "../../../components/ui/Value.astro";
+import EntityLink from "../../../components/entity/EntityLink.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import GuidesFor from "../../../components/entity/GuidesFor.astro";
+import InGameName from "../../../components/entity/InGameName.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
+import { siteData, STUB_BY_REF } from "../../../lib/site-registry.ts";
+import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
+import { lineKeys, questsLink, placeId, stepAnchor, type QuestLine } from "../../../lib/quests/data.ts";
+
+export async function getStaticPaths() {
+  const { quests } = await siteData();
+  return quests.flatMap((q) => {
+    const slug = STUB_BY_REF.get(q.ref)!.slug;
+    return LANGS.map((lang) => ({ params: { lang, quests: SECTIONS.quest.slug[lang], slug: slug[lang] }, props: { id: q.id } }));
+  });
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const tq = t.quest;
+const ti = t.item;
+const { registry, quests, npcs } = await siteData();
+const q = quests.find((x) => x.id === Astro.props.id)! as QuestLine;
+const ent = registry.require(q.ref);
+const dn = displayName(ent.name, "quest", lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(q.ref, l)!])) as Record<Lang, string>;
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+/** A text in the page's language, or the game's English (marked). */
+const txt = (l: Record<string, unknown> & { en: string; _fb?: string[] }) => ({ text: (l[lang] as string | undefined) ?? l.en, english: !!l._fb?.includes(lang) });
+const starter = q.start.npcs?.[0];
+const starterNpc = starter ? npcs.find((n) => n.ref === starter) : undefined;
+const keys = lineKeys(q);
+const stepsLabel = q.steps.length === 1 ? tq.stepsOne : fill(tq.stepsN, { n: num(q.steps.length) });
+const stepName = (ref: string) => displayName(registry.require(ref).name, "quest", lang);
+const regionName = q.region ? (registry.get(q.region)?.name[lang] ?? placeId(q.region)) : null;
+const description = fill(tq.meta, { name: nameWithAid(dn) });
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: dn.name,
+  alternateName: allNames(ent.name).filter((x) => x !== dn.name),
+  description,
+  url: absoluteUrl(alternates[lang]),
+  inLanguage: HREFLANG[lang],
+  step: q.steps.map((s) => ({ "@type": "HowToStep", position: s.n, name: stepName(s.ref).name, ...(s.text ? { text: txt(s.text as never).text } : {}) })),
+}];
+---
+<PageShell lang={lang} title={nameWithAid(dn)} description={description} alternates={alternates} current="quest"
+  searchable={{ kind: "quest", image: starter ? registry.require(starter).icon?.src : undefined }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: tq.listTitle, href: sectionPath("quest", lang) }, { label: dn.name }]}>
+  <div class="container" id="quest-page">
+    <div class="layout">
+      <div class="hero-area">
+        <Banner>
+          <div slot="media" class="hero-render">
+            {starterNpc?.render ? <RenderSlot src={starterNpc.render.src} alt={displayName(registry.require(starter!).name, "npc", lang).name} width={starterNpc.render.size[0]} height={starterNpc.render.size[1]} size={220} eager />
+              : <PixelArt kind="quest" size={120} />}
+          </div>
+          <p class="kicker" data-pagefind-ignore>{tq.kicker} · {stepsLabel}</p>
+          <h1 lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</h1>
+          <InGameName dn={dn} lang={lang} />
+          {q.start.npcs && q.start.npcs.length > 0 && (
+            <p class="starts" data-section="start" data-flow>
+              <span class="lbl">{tq.startsWith}</span>
+              {q.start.npcs.map((r) => <EntityLink to={r} iconSize={40} />)}
+            </p>
+          )}
+          {q.start.where && (
+            <p class="where" data-flow>
+              <span class="wicon"><GameIcon name="src-map" fit={22} /></span>
+              <span><PlaceLine place={q.start.where.place} /></span>
+              <MapLink variant="inline" href={q.start.where.link} entity={starter} label={ti.mapLink} />
+            </p>
+          )}
+          <div class="tags" slot="foot" data-pagefind-ignore>
+            <TipTag icon="src-quest" tip={tq.stepsTitle}>{stepsLabel}</TipTag>
+            {q.level && <TipTag icon="xp" tip={tq.levelNote}>{fill(tq.levelTag, q.level)}</TipTag>}
+            {keys.length > 0 && <TipTag icon="key" tip={tq.keyTip}>{keys.length === 1 ? tq.keyLabel : `${tq.keyLabel} × ${num(keys.length)}`}</TipTag>}
+          </div>
+        </Banner>
+      </div>
+
+      <div class="main">
+        <section class="block" aria-labelledby="h-steps" data-section="steps">
+          <h2 id="h-steps">{tq.stepsTitle}</h2>
+          <ol class="steps">
+            {q.steps.map((s) => {
+              const sn = stepName(s.ref);
+              const text = s.text ? txt(s.text as never) : null;
+              const key = s.key ? txt(s.key as never) : null;
+              return (
+                <li class="step" id={stepAnchor(s)} data-step={s.n}>
+                  <span class="snum" aria-hidden="true">{s.n}</span>
+                  <div class="sbody">
+                    <p class="sk">{fill(tq.stepN, { n: num(s.n) })}</p>
+                    <h3 lang={sn.nameLang !== lang ? HREFLANG[sn.nameLang] : undefined}>{sn.name}</h3>
+                    {text ? <p class="log" lang={text.english ? "en" : undefined}>{text.text}</p>
+                      : s.hidden ? <p class="log hidden">{tq.hiddenStep}</p> : null}
+                    <dl class="facts">
+                      {s.npcs && s.npcs.length > 0 && (
+                        <div class="row">
+                          <dt><GameIcon name="src-shop" fit={20} /><span>{tq.talkTo}</span></dt>
+                          <dd>
+                            <span class="who" data-flow>{s.npcs.map((r) => <EntityLink to={r} iconSize={32} />)}</span>
+                            {s.where && <span class="at"><PlaceLine place={s.where.place} /> <MapLink variant="inline" href={s.where.link} entity={s.npcs[0]} label={ti.mapLink} /></span>}
+                          </dd>
+                        </div>
+                      )}
+                      {s.marker && (
+                        <div class="row">
+                          <dt><GameIcon name="src-map" fit={20} /><span title={tq.goToTip}>{tq.goTo}</span></dt>
+                          <dd><span class="at"><PlaceLine place={s.marker.place} /> <MapLink variant="inline" href={s.marker.link} label={ti.mapLink} /></span></dd>
+                        </div>
+                      )}
+                      {s.handIn && s.handIn.length > 0 && (
+                        <div class="row">
+                          <dt><GameIcon name="stack" fit={20} /><span>{tq.handIn}</span></dt>
+                          <dd><span class="items" data-flow>{s.handIn.map((h) => <span class="it">{h.item ? <EntityLink to={`item:${h.item}`} iconSize={32} />
+                            : <span class="noitem" title={h.name} role="img" aria-label={h.name} lang="en"><IconSlot icon={{ src: h.icon!, width: 32, height: 32, pixel: true }} kind="item" size={32} framed={false} /></span>}{h.n && <Value kind="amount" n={h.n} lang={lang} />}</span>)}</span></dd>
+                        </div>
+                      )}
+                      {key && (
+                        <div class="row">
+                          <dt><GameIcon name="key" fit={20} /><span>{tq.keyLabel}</span></dt>
+                          <dd><span lang={key.english ? "en" : undefined}>{key.text}</span></dd>
+                        </div>
+                      )}
+                    </dl>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+
+        {q.rewards && q.rewards.length > 0 && (
+          <section class="block" aria-labelledby="h-rewards" data-section="rewards">
+            <h2 id="h-rewards">{tq.rewardsTitle}</h2>
+            <p class="rewards" data-flow title={tq.rewardsTip}>
+              {q.rewards.map((id) => <span class="it"><EntityLink to={`item:${id}`} iconSize={32} /></span>)}
+            </p>
+          </section>
+        )}
+
+        <GuidesFor of={q.ref} lang={lang} />
+      </div>
+
+      <aside class="side">
+        <InfoBox title={tq.kicker}>
+          <ul class="sfacts">
+            {starter && <li><span class="sicon"><GameIcon name="src-shop" fit={28} /></span><span>{tq.startsWith}</span><b>{displayName(registry.require(starter).name, "npc", lang).name}</b></li>}
+            {regionName && <li><span class="sicon"><GameIcon name="src-map" fit={28} /></span><span>{tq.colRegion}</span><b><a href={questsLink(lang, { r: placeId(q.region!) })}>{regionName}</a></b></li>}
+            {q.level && <li><span class="sicon"><GameIcon name="xp" fit={28} /></span><span>{t.place.levelTitle}</span><b class="num">{`${q.level.min}–${q.level.max}`}</b></li>}
+            <li><span class="sicon"><GameIcon name="src-quest" fit={28} /></span><span>{tq.colSteps}</span><b class="num">{num(q.steps.length)}</b></li>
+            {keys.length > 0 && <li><span class="sicon"><GameIcon name="key" fit={28} /></span><span>{tq.keyLabel}</span><b class="num">{num(keys.length)}</b></li>}
+          </ul>
+        </InfoBox>
+      </aside>
+    </div>
+  </div>
+</PageShell>
+<style>
+  .hero-render { position: relative; isolation: isolate; width: 220px; margin: -12px 0; display: grid; place-items: center; }
+  .hero-render::before { content: ""; position: absolute; inset: -24px; z-index: -1; border-radius: 50%; background: var(--render-halo), var(--hero-glow); }
+  .hero-render :global(img) { filter: var(--render-rim); }
+  @media (max-width: 759px) { .hero-render { width: 180px; margin: 0; } }
+  .kicker { margin: 0; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
+  .starts, .where { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 4px 0 0; color: var(--banner-text); }
+  .lbl { font-size: var(--fs-sm); color: var(--banner-muted); }
+  .wicon { display: inline-grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 8px; background: var(--well); }
+  .tags { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+  @container foot (max-width: 679px) {
+    .tags { display: inline-grid; grid-template-columns: minmax(0, max-content); }
+    .tags :global(.tiptag) { display: block; }
+    .tags :global(.tt) { width: 100%; }
+  }
+  .tags :global(.tag) { background: var(--banner-chip-bg); color: var(--banner-text); white-space: normal; }
+
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); grid-template-areas: "hero" "side" "main"; }
+  .hero-area { grid-area: hero; min-width: 0; }
+  .main { grid-area: main; min-width: 0; container: main / inline-size; }
+  .side { grid-area: side; min-width: 0; }
+  @media (min-width: 1000px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 330px; grid-template-areas: "hero side" "main side"; align-items: start; column-gap: var(--s-6); row-gap: var(--s-7); }
+  }
+  @media (min-width: 1000px) and (max-width: 1199px) { .layout { grid-template-areas: "hero hero" "main side"; } }
+  .block + .block { margin-top: var(--s-7); }
+  .block > h2 { margin-bottom: var(--s-4); }
+  .muted { color: var(--text-muted); }
+
+  /* the steps: a numbered rail, one card each */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: none; }
+  .step { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; scroll-margin-top: 96px; }
+  .step:not(:last-child)::before { content: ""; position: absolute; left: 19px; top: 44px; bottom: -14px; width: 2px; background: var(--row-border); }
+  .snum { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--surface-2); border: var(--bw) solid var(--border-strong);
+    font: 700 var(--fs-md) / 1 var(--font-num); color: var(--heading); position: relative; z-index: 1; }
+  .step:target .snum { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .step:target .sbody { box-shadow: 0 0 0 2px var(--accent); }
+  .sbody { min-width: 0; padding: 14px 18px 12px; border-radius: var(--r-l); border: 1px solid var(--row-border); background: var(--surface); }
+  .sk { margin: 0 0 2px; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
+  .sbody h3 { margin: 0; font: 700 var(--fs-lg) / 1.3 var(--font-body); color: var(--heading); }
+  .log { margin: 8px 0 0; padding-left: 12px; border-left: 3px solid var(--accent); color: var(--text); font-style: italic; line-height: 1.55; max-width: 44rem; }
+  .log.hidden { border-left-color: var(--border-strong); color: var(--text-muted); }
+  .facts { margin: 10px 0 0; display: grid; }
+  .row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 4px 14px; align-items: center; padding: 8px 0; }
+  .row + .row { border-top: 1px solid var(--row-border); }
+  dt { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-sm); color: var(--text-muted); font-weight: 600; }
+  dd { margin: 0; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+  .who, .items { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+  .at { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: var(--fs-sm); color: var(--text-muted); }
+  .it { display: inline-flex; align-items: center; gap: 6px; }
+  /* an item with no page: its game icon, the name on hover, no link */
+  .noitem { display: inline-flex; align-items: center; cursor: help; }
+  @container main (max-width: 559px) {
+    .row { grid-template-columns: minmax(0, 1fr); }
+  }
+  .rewards { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .num { font-family: var(--font-num); }
+  .sfacts { list-style: none; margin: 0; padding: 4px 0; display: grid; }
+  .sfacts li { display: grid; grid-template-columns: 44px max-content minmax(0, 1fr); column-gap: 14px; align-items: center; padding: 10px 18px; }
+  .sfacts li + li { border-top: 1px solid var(--row-border); }
+  .sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .sfacts span:not(.sicon) { color: var(--text-muted); font-size: var(--fs-sm); }
+  .sfacts b { color: var(--heading); font-size: 1.0625rem; text-align: right; min-width: 0; overflow-wrap: anywhere; }
+  .sfacts a { color: inherit; }
+</style>

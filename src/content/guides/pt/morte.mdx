@@ -1,0 +1,82 @@
+---
+key: death
+hub: first-steps
+title: "Morte"
+description: "O que você perde ao morrer, o que cai no chão e onde você volta, com o PvP desligado e ligado, e o que o Blessed Amulet evita."
+updated: 2026-11-30
+checked: "0.2.10"
+icon: "item:small-skull"
+order: 10
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Ao morrer você perde 10% da sua experiência (5% com o PvP ligado) e volta no templo que escolheu. Com o PvP desligado nada cai; com ele ligado, suas bolsas caem onde você morreu, com tudo dentro.
+</Answer>
+
+<Facts>
+  <Fact icon="xp" title="Experiência">10% do total; 5% com o PvP ligado</Fact>
+  <Fact icon="plus" title="Nível">pode cair, e leva 3 pontos por nível</Fact>
+  <Fact icon="item:brown-backpack" title="Bolsas">caem no chão só com o PvP ligado</Fact>
+  <Fact icon="slot-body" title="Equipamento">fica com você, salvo duas exceções</Fact>
+  <Fact icon="house" title="Onde você volta">no templo que você escolheu</Fact>
+  <Fact icon="item:blessed-amulet" title="Blessed Amulet">evita toda a perda e se desfaz</Fact>
+</Facts>
+
+## O que cai e o que não cai
+
+Tudo depende do seu modo de <EntityLink to="guide:pvp" label="PvP" /> na hora da morte, em qualquer lugar do mapa. A tabela mostra os dois casos:
+
+|  | PvP desligado | PvP ligado |
+|---|---|---|
+| Experiência | perde 10% | perde 5% |
+| Mochila e bolsas que você leva | ficam com você | caem onde você morreu, com tudo dentro |
+| Arma, roupa e anéis vestidos | ficam com você | ficam com você |
+| Nível e pontos de atributo | podem cair | podem cair |
+| Fé | não muda | não muda |
+
+Duas exceções para o que está vestido: com a caveira amarela (ela aparece por um tempo depois que você ataca outro jogador) ou numa Lua de Sangue, cada peça vestida também pode cair. E na Lua de Sangue o PvP vale para todos a partir do nível em que ele libera, mesmo com o seu desligado: as bolsas caem, as peças vestidas podem cair e a perda de experiência é a do PvP ligado.
+
+## A bolsa no chão
+
+Com o PvP ligado, sua mochila fica no chão, no lugar exato da morte, com tudo o que tinha dentro. Só você a vê, e quem te matou, se foi um jogador. Ela fica lá enquanto tiver itens, sem prazo.
+
+<Callout type="tip">
+  Volte com a vida cheia e, se der, acompanhado: o que te matou pode estar lá. Se não achar a bolsa, olhe bem o quadrado; ela pode estar embaixo de outras.
+</Callout>
+
+## Onde você volta
+
+Você volta no templo que escolheu. Para escolher, clique com o botão direito no portal de um templo: o jogo avisa que ele virou o seu ponto de renascimento. Quem nunca escolheu volta no <EntityLink to="place:basile-s-temple" />.
+
+<Figure src="/renders/places/basile-s-temple.webp" alt="O templo de Basile visto de cima, com o portal azul ao fundo" width={1200} height={500}>
+  O <EntityLink to="place:basile-s-temple" />, onde volta quem nunca escolheu outro. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgCfBL4EBgEEAQEBAAAUKiLjd0oszsxJVS9WCEnNLchJBQA" entity="place:basile-s-temple" />
+</Figure>
+
+Uns 2 segundos depois da morte você é levado ao templo, e aos 4 segundos fica de pé, com a vida e a mana cheias. Como escolher o seu templo, e a lista de todos, está em <EntityLink to="guide:temples" />.
+
+## O Blessed Amulet
+
+Com o <EntityLink to="item:blessed-amulet" /> vestido, a morte não custa nada: nenhuma experiência, nenhum nível e nada no chão, mesmo com o PvP ligado. Ele se desfaz nessa morte, então vista outro para a próxima.
+
+## O que mais acaba com a morte
+
+- As poções que ainda estavam fazendo efeito param.
+- Uma troca com outro jogador é cancelada, e a conversa com um NPC termina.
+- O escudo mágico some, e a caveira amarela também.
+- Os monstros que te perseguiam desistem e voltam para casa.
+
+## Perguntas comuns
+
+<Question id="perdi-a-mochila" q="Perdi minha mochila. Dá para recuperar?">
+  Com o PvP ligado, ou numa Lua de Sangue, ela está no chão onde você morreu, com tudo dentro, e espera por você. Com o PvP desligado e fora da Lua de Sangue nada cai: confira suas bolsas.
+</Question>
+<Question id="perdi-um-nivel" q="Por que perdi um nível inteiro?">
+  Se os 10% (ou 5%) te deixam abaixo do começo do seu nível, você desce um nível, ou mais. Cada nível perdido leva 3 pontos de atributo: primeiro os livres, depois os últimos que você gastou.
+</Question>
+<Question id="voltei-em-basile" q="Morri e voltei em Basile, não no meu templo.">
+  O templo só vale depois do clique com o botão direito no portal dele, com o aviso do jogo. Sem esse clique, você volta em Basile.
+</Question>
+<Question id="morte-tira-fe" q="Morrer tira Fé?">
+  Não. A morte não muda a sua Fé (veja <EntityLink to="guide:faith" />).
+</Question>

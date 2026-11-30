@@ -1,0 +1,57 @@
+---
+key: party
+hub: first-steps
+icon: "class-squire"
+title: "组队"
+description: "如何组建队伍、经验如何在队员之间分配、首领战利品按队伍分配，以及队伍对 PvP 和你的法术伤害有什么影响。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 20
+related: ["guide:first-steps"]
+---
+
+<Answer>
+组队时，怪物的经验会在击打过它并且在附近的队员之间平均分配。打首领时，分配战利品时整个队伍算作一组。
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="队长">邀请、移交队长和踢出队员</Fact>
+  <Fact icon="xp" title="经验">在击打过并在附近的人之间平分</Fact>
+  <Fact icon="boss" title="首领">战利品最多分给 3 个队伍</Fact>
+  <Fact icon="gold" title="Loot All">队友会知道你拿了什么</Fact>
+  <Fact icon="cat-weapon" title="你的法术">不会打到自己的队友</Fact>
+  <Fact icon="time" title="重启">服务器重启后队伍会恢复</Fact>
+</Facts>
+
+## 组建队伍
+
+先发出邀请的人成为队长。被邀请的人可以接受或拒绝；只能邀请在线且没有队伍的人。队长可以移交队长或踢出队员，任何人都可以离队。
+
+## 队伍中的经验
+
+怪物死亡时，经验如何分配取决于谁打过它：
+
+| 谁打过这只怪物 | 经验如何分配 |
+|---|---|
+| 只有同一队伍的队员 | 队员之间平分 |
+| 还有队伍外的人 | 所有人按各自伤害分配 |
+| 没打过它的队员 | 不参与分配 |
+
+怪物死亡前走远、死掉或下线的人也不参与分配。之后每一份还要乘以各自的等级加成、信仰和 PvP（见 <EntityLink to="guide:xp" />）。
+
+## 首领
+
+首领的战利品只抽一次，然后分成最多 3 个袋子，给造成伤害最多的 3 个组。一个队伍算作一组；没有队伍的玩家自己算一组。见 <EntityLink to="guide:loot" />。
+
+## 队伍与 PvP
+
+你的伤害法术不会打到自己的队友，除非对方带着黄色骷髅。普通攻击和炸弹会打到队友（如果双方都开启了 PvP），而且打队友不会让你获得黄色骷髅。见 <EntityLink to="guide:pvp" />。
+
+## 常见问题
+
+<Question id="member-no-xp" q="有个队友没有得到经验。">
+  他必须打过这只怪物，并且在怪物死亡时活着、在线并在附近。
+</Question>
+<Question id="party-after-restart" q="服务器重启了，我的队伍还在吗？">
+  在：每个人重新登录后，队伍会以原来的队长和队员恢复。
+</Question>

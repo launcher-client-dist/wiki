@@ -1,0 +1,57 @@
+---
+key: attributes
+hub: first-steps
+icon: "plus"
+title: "Attributes"
+description: "The seven attributes you put your points into, how much each point gives, how your class changes it and how to redistribute."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 17
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Each level gives you 3 points to put into seven attributes: Health, Mana, Health regen, Mana regen, Ability, Magic and Capacity. Your class multiplies what each point gives.
+</Answer>
+
+<Facts>
+  <Fact icon="plus" title="Points">3 per level</Fact>
+  <Fact icon="stat-health" title="Health and Mana">5 per point, times your class</Fact>
+  <Fact icon="stat-hpRegen" title="Regens">1 per point, times your class</Fact>
+  <Fact icon="stat-magic" title="Ability and Magic">1 per point, times your class</Fact>
+  <Fact icon="stat-weight" title="Capacity">25 per point, times your class</Fact>
+  <Fact icon="item:stat-reset" title="Redistribute">with a Stat Reset</Fact>
+</Facts>
+
+## The seven attributes
+
+How much each point gives, before your class multiplier:
+
+| Attribute | Each point gives |
+|---|---|
+| <GameIcon name="stat-health" /> Health | 5 |
+| <GameIcon name="stat-mana" /> Mana | 5 |
+| <GameIcon name="stat-hpRegen" /> Health regen | 1 |
+| <GameIcon name="stat-mpRegen" /> Mana regen | 1 |
+| <GameIcon name="stat-skill" /> Ability | 1 |
+| <GameIcon name="stat-magic" /> Magic | 1 |
+| <GameIcon name="stat-weight" /> Capacity | 25 |
+
+The game adds up the points of each attribute, multiplies by your class and rounds the total up. A Knight with 3 points in Magic, for example: 3 × 1 × 0.5 = 1.5, which becomes 2. The regens say how much you recover (see <EntityLink to="guide:healing" />); Capacity, how much weight you carry.
+
+## Your class changes the value
+
+Each class multiplies each attribute its own way: a Knight gets double Health per point; a Mage, double Mana and Magic. The full table is in <EntityLink to="guide:classes" />.
+
+## Redistributing your points
+
+A <EntityLink to="item:stat-reset" /> gives all your points back to spend again. The store mages (<EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> and <EntityLink to="npc:yacht" />) sell it, and when you buy one it goes straight to your account. The game won't let you redistribute while your bag is heavier than your capacity without points. Choosing a class gives you one for free (see <EntityLink to="guide:classes" />).
+
+## Common questions
+
+<Question id="wrong-points" q="I put my points in the wrong place.">
+  Use a Stat Reset: it gives all your points back to spend again.
+</Question>
+<Question id="lost-points" q="I lost attribute points.">
+  Each level lost in a death takes 3 points. See <EntityLink to="guide:death" />.
+</Question>

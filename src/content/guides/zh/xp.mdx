@@ -1,0 +1,70 @@
+---
+key: xp
+hub: first-steps
+icon: "xp"
+title: "经验值 (XP)"
+description: "你如何获得经验：击打怪物的玩家之间如何分配、低等级加成、信仰、PvP 与血月加成，以及升到每一级需要的总经验值。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 11
+related: ["guide:first-steps"]
+---
+
+<Answer>
+击败怪物和完成任务都能获得经验。怪物的经验由击打过它并且在附近的玩家分配；低等级时经验会翻倍，你的信仰会提高或降低你得到的经验。
+</Answer>
+
+<Facts>
+  <Fact icon="stat-damage" title="分配">按伤害分给击打过并在附近的人</Fact>
+  <Fact icon="class-squire" title="组队">如果都在同一队伍，平均分配</Fact>
+  <Fact icon="plus" title="升级">每升一级得 3 个属性点</Fact>
+  <Fact icon="item:candle-lit" title="信仰">乘以怪物给的经验</Fact>
+  <Fact icon="cat-weapon" title="开启 PvP">怪物经验多 5%</Fact>
+  <Fact icon="item:small-skull" title="死亡">失去 10%（PvP 开启时 5%）</Fact>
+</Facts>
+
+## 谁能得到怪物的经验
+
+怪物死亡时，它的经验按每位玩家造成的伤害比例分给对它造成过伤害的玩家。只有活着、在线并且能看到死亡地点的玩家才参与分配；打出最后一击的人总会参与。如果所有击打过它的人都在同一队伍，就平均分配（见 <EntityLink to="guide:party" />）。
+
+## 低等级加成
+
+在前期等级，怪物和任务的经验都会乘以一个倍数。随着等级提升，加成逐渐减少，直到消失。
+
+## 还有什么会改变你得到的经验
+
+等级加成之后，怪物的经验还会乘以你的 <EntityLink to="guide:faith" />：信仰 100 时得到正常数值，高于 100 更多，低于则更少。开启 <EntityLink to="guide:pvp" /> 时再多 5%。血月期间，每只怪物还会额外给出它自身经验的 25%，不再乘以任何倍数。任务经验不受信仰和 PvP 影响：
+
+|  | 等级加成 | 信仰 | PvP（+5%） |
+|---|---|---|---|
+| 怪物 | 是 | 是 | 是 |
+| 任务 | 是 | 否 | 否 |
+
+## 离下一级还差多少
+
+经验曲线是游戏自己的。达到各个等级所需的总经验：
+
+| 等级 | 总经验 |
+|---|---|
+| 2 | 101 |
+| 5 | 1,920 |
+| 10 | 16,301 |
+| 15 | 67,620 |
+| 20 | 199,001 |
+| 30 | 968,201 |
+| 40 | 3,043,901 |
+| 50 | 7,446,101 |
+
+每升一级，你会得到 3 个点数用于 <EntityLink to="guide:attributes" />。
+
+## 常见问题
+
+<Question id="hit-but-no-xp" q="我打了怪物，却没有得到经验。">
+  怪物死亡时，你必须活着、在线并且能看到死亡地点。走得太远或先死掉的人不参与分配。
+</Question>
+<Question id="friend-got-more" q="同一只怪物，我的朋友得到的经验比我多。">
+  不在同一队伍时，每个人按自己造成的伤害比例获得经验。之后每一份还要乘以各自的等级加成、信仰和 PvP。
+</Question>
+<Question id="lose-xp" q="经验会掉吗？">
+  会，死亡时会掉。见 <EntityLink to="guide:death" />。
+</Question>

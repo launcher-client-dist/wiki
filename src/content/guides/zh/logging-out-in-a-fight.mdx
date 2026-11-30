@@ -1,0 +1,65 @@
+---
+key: logout-in-combat
+hub: first-steps
+icon: "time"
+title: "战斗中下线"
+description: "战斗中关闭游戏或掉线会怎样：你的角色会留在世界里，怪物会继续攻击它，以及在什么情况下角色会立刻离开世界。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 14
+related: ["guide:first-steps"]
+---
+
+<Answer>
+如果你在战斗中、并且不在保护区时退出游戏或掉线，你的角色会留在世界里，直到战斗状态结束。怪物会继续攻击，角色可能会死。
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="战斗状态">你打出或受到一击就开始</Fact>
+  <Fact icon="class-squire" title="你的角色">留在世界里，直到战斗结束</Fact>
+  <Fact icon="boss" title="怪物">继续攻击，角色可能会死</Fact>
+  <Fact icon="stat-defense" title="保护区">在那里，角色立刻离开</Fact>
+  <Fact icon="cat-weapon" title="黄色骷髅">也会让角色留在世界里</Fact>
+  <Fact icon="key" title="锁住的出口">有些要 10 秒不交手</Fact>
+</Facts>
+
+## 战斗状态
+
+你打中敌人，或敌人打中你，都会让你进入战斗状态，每一次新的攻击都会重新计时。
+
+## 角色什么时候会留在世界里
+
+当你关闭游戏或断线时，你的角色会：
+
+| 离开时 | 你的角色 |
+|---|---|
+| 不在战斗中 | 立刻离开 |
+| 在保护区内 | 立刻离开 |
+| 在战斗中且在保护区外 | 留到战斗结束 |
+| 带着黄色骷髅 | 留到骷髅消失 |
+
+角色留在世界里时，与其他玩家的交易会被取消，与 NPC 的对话会结束，游戏会保存角色。怪物会继续攻击：如果角色死了，就和普通死亡一样（见 <EntityLink to="guide:death" />）。
+
+<Callout type="tip">
+  要下线了？先去保护区（见 <EntityLink to="guide:temples" />）：在那里角色会立刻离开。
+</Callout>
+
+## 重新进入游戏
+
+如果角色还在世界里时你用同一个角色重新登录，你会在原地接管它。同一账号的其他角色在它离开之前无法进入：每个账号同一时间只能有一个角色在线。
+
+## 战斗中锁住的出口
+
+有些传送门和出口不让正在战斗的人通过。10 秒内不攻击也不被攻击，然后再试。
+
+## 常见问题
+
+<Question id="dropped-and-died" q="我在战斗中掉线，然后死了。">
+  在保护区外，战斗持续期间你的角色一直留在世界里，怪物也一直在攻击。
+</Question>
+<Question id="other-character-cant-enter" q="我无法用另一个角色登录。">
+  上一个角色还在世界里，正在等战斗结束。等它离开，或者用它登录。
+</Question>
+<Question id="portal-wont-let-me" q="传送门不让我通过。">
+  有些传送门在战斗中会锁住。10 秒内不攻击也不被攻击即可。
+</Question>

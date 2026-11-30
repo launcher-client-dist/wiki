@@ -1,0 +1,65 @@
+---
+key: logout-in-combat
+hub: first-steps
+icon: "time"
+title: "Salir en combate"
+description: "Qué pasa si cierras el juego o te desconectas en medio de una pelea: tu personaje se queda en el mundo, y cuándo sale al instante."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 14
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Si sales del juego, o te desconectas, en medio de una pelea y fuera de una zona de protección, tu personaje sigue en el mundo hasta que termina el estado de combate. Los monstruos siguen atacando, y puede morir.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="Estado de combate">empieza con un golpe tuyo o contra ti</Fact>
+  <Fact icon="class-squire" title="Tu personaje">sigue en el mundo hasta que acaba el combate</Fact>
+  <Fact icon="boss" title="Monstruos">siguen atacando, y puede morir</Fact>
+  <Fact icon="stat-defense" title="Zona de protección">ahí, sale al instante</Fact>
+  <Fact icon="cat-weapon" title="Calavera amarilla">también lo mantiene en el mundo</Fact>
+  <Fact icon="key" title="Salidas bloqueadas">algunas esperan 10 s sin golpes</Fact>
+</Facts>
+
+## El estado de combate
+
+Un golpe tuyo a un enemigo, o de un enemigo a ti, te pone en combate, y cada golpe nuevo reinicia la cuenta.
+
+## Cuándo tu personaje se queda en el mundo
+
+Qué pasa con tu personaje cuando cierras el juego o se cae la conexión:
+
+| Al salir | Tu personaje |
+|---|---|
+| Fuera de combate | sale al instante |
+| En una zona de protección | sale al instante |
+| En combate, fuera de la zona | se queda hasta que acaba el combate |
+| Con la calavera amarilla | se queda hasta que acaba la calavera |
+
+Mientras se queda, un intercambio con otro jugador se cancela, la charla con un NPC termina y el juego guarda el personaje. Los monstruos siguen atacando: si muere, es una muerte como cualquier otra (mira <EntityLink to="guide:death" />).
+
+<Callout type="tip">
+  ¿Vas a salir? Ve antes a una zona de protección (mira <EntityLink to="guide:temples" />): ahí tu personaje sale al instante.
+</Callout>
+
+## Volver al juego
+
+Si entras de nuevo con el mismo personaje mientras sigue en el mundo, retomas su control ahí mismo. Otro personaje de la misma cuenta no entra mientras ese siga en el mundo: solo un personaje por cuenta está conectado a la vez.
+
+## Salidas bloqueadas en combate
+
+Algunos portales y salidas no dejan pasar a quien está peleando. Pasa 10 segundos sin dar ni recibir golpes y vuelve a intentarlo.
+
+## Preguntas frecuentes
+
+<Question id="me-desconecte-y-mori" q="Se cayó mi conexión en medio de la pelea y morí.">
+  Fuera de una zona de protección, tu personaje se quedó en el mundo mientras duró el combate, y los monstruos siguieron atacando.
+</Question>
+<Question id="otro-personaje-no-entra" q="No puedo entrar con otro personaje.">
+  El personaje anterior sigue en el mundo, terminando su combate. Espera a que salga, o entra con él.
+</Question>
+<Question id="portal-no-deja" q="El portal no me deja pasar.">
+  Algunos portales se bloquean durante la pelea. Pasa 10 segundos sin dar ni recibir golpes.
+</Question>

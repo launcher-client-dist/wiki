@@ -1,0 +1,20 @@
+---
+/** A topic page's short answer (shape B): the whole answer in two or three sentences, before anything else. */
+import { ui } from "../../i18n/index.ts";
+import { isLang, DEFAULT_LANG, type Lang } from "../../lib/i18n.ts";
+const lang: Lang = isLang(Astro.params.lang) ? Astro.params.lang : DEFAULT_LANG;
+const t = ui(lang);
+---
+<div class="answer">
+  <p class="k">{t.guideShortAnswer}</p>
+  <div class="a"><slot /></div>
+</div>
+<style>
+  .answer { padding: 18px 20px; border: var(--bw) solid color-mix(in srgb, var(--accent) 45%, transparent);
+    border-left: 4px solid var(--accent); border-radius: var(--r-l);
+    background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 10%, transparent), transparent 85%), var(--surface); }
+  .k { margin: 0 0 6px; font: 800 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text); }
+  .a { font-size: var(--fs-lg); line-height: 1.55; color: var(--heading); }
+  .a :global(p) { margin: 0; }
+  .a :global(p + p) { margin-top: var(--s-2); }
+</style>

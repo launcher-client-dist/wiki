@@ -1,0 +1,47 @@
+---
+/**
+ * One topic card of a hub guide: the game icon, the title and one line. With `to` (the topic page's ref) it is a link;
+ * without it the topic's page is not written yet and the card is plain (no link, no "soon" label).
+ */
+import { getRegistry } from "../../lib/site-registry.ts";
+import { isLang, DEFAULT_LANG, type Lang } from "../../lib/i18n.ts";
+import GuideIcon from "./GuideIcon.astro";
+
+interface Props {
+  title: string;
+  icon: string;
+  /** The topic page ("guide:death"); left out while that page is not built. */
+  to?: string;
+}
+const { title, icon, to } = Astro.props;
+const lang: Lang = isLang(Astro.params.lang) ? Astro.params.lang : DEFAULT_LANG;
+const href = to ? ((await getRegistry()).url(to, lang) ?? undefined) : undefined;
+if (to && !href) throw new Error(`HubCard: ${to} has no page`);
+const Tag = href ? "a" : "div";
+---
+<li class="hub-card-li">
+  <Tag class:list={["hub-card", { "hub-card--link": !!href }]} href={href}>
+    <GuideIcon icon={icon} size={52} />
+    <span class="body">
+      <span class="title">{title}</span>
+      <span class="line"><slot /></span>
+    </span>
+  </Tag>
+</li>
+<style>
+  .hub-card-li { display: flex; margin: 0; }
+  .hub-card {
+    flex: 1; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px 16px;
+    color: var(--text); text-decoration: none; background: var(--card-bg); border: var(--bw) solid var(--border);
+    border-radius: var(--r-l); box-shadow: var(--shadow-1);
+    transition: transform var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease), border-color var(--t-fast);
+  }
+  .hub-card--link { border-color: var(--border-strong); }
+  .hub-card--link:hover { transform: translateY(var(--lift)); box-shadow: var(--shadow-2); border-color: var(--accent); color: var(--text); }
+  .hub-card--link:hover .title { color: var(--accent-text); }
+  .hub-card--link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .title { font: 700 var(--fs-lg) / 1.25 var(--font-body); color: var(--heading); transition: color var(--t-fast); }
+  .hub-card--link .title { color: var(--accent-text); }
+  .line { font-size: var(--fs-sm); line-height: 1.4; color: var(--text-muted); }
+</style>

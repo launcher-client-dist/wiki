@@ -1,0 +1,54 @@
+---
+key: loot
+hub: first-steps
+icon: "gold"
+title: "Loot"
+description: "Quem pode pegar o que um monstro deixa, por quanto tempo o saco fica no chão e como o loot de um chefe é dividido entre os grupos."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 22
+related: ["guide:first-steps"]
+---
+
+<Answer>
+O saco de loot de um monstro é de quem causou mais dano e do grupo dele. Depois de 5 segundos, qualquer um pode pegar, e o saco some 10 minutos depois.
+</Answer>
+
+<Facts>
+  <Fact icon="stat-damage" title="Dono">quem causou mais dano, e o grupo dele</Fact>
+  <Fact icon="time" title="5 segundos">depois, qualquer um pega</Fact>
+  <Fact icon="minus" title="10 minutos">depois, o saco some</Fact>
+  <Fact icon="boss" title="Chefes">até 3 sacos, um para cada grupo</Fact>
+  <Fact icon="class-squire" title="Loot All">o seu grupo fica sabendo o que você pegou</Fact>
+  <Fact icon="cat-weapon" title="PvP ligado">pega antes dos 5 segundos</Fact>
+</Facts>
+
+## De quem é o saco
+
+O saco aparece quando o corpo do monstro some. Quem pode tirar os itens dele:
+
+| Quem | Pode pegar |
+|---|---|
+| Quem causou mais dano, e o grupo dele | na hora |
+| Jogadores com PvP ligado | na hora (menos saco de chefe) |
+| Todos os outros | depois de 5 segundos |
+
+Dá para tirar os itens, um a um ou com Loot All, mas o saco em si não se move nem guarda nada. Ele some quando fica vazio ou, no máximo, 10 minutos depois, com o que sobrou.
+
+## Chefes
+
+O loot de um chefe é sorteado uma vez e dividido em até 3 sacos, para os 3 grupos que mais causaram dano; um grupo conta como um só (veja <EntityLink to="guide:party" />). Nos primeiros 5 segundos, cada saco de chefe só aparece para o seu grupo, mesmo para quem está com PvP ligado e numa Lua de Sangue; depois, todos veem.
+
+## Dicas
+
+- O contorno colorido do saco mostra a qualidade do item mais raro dentro (veja <EntityLink to="guide:rarity" />).
+- Você abre no máximo 2 sacos ou baús do mundo ao mesmo tempo: abrir o terceiro fecha o mais antigo. O depósito e as suas bolsas não contam.
+
+## Perguntas comuns
+
+<Question id="pegaram-meu-loot" q="Outra pessoa pegou o loot do meu monstro.">
+  Depois de 5 segundos qualquer um pode pegar, e quem está com PvP ligado pode pegar antes. O saco é de quem causou mais dano, não de quem deu o golpe final.
+</Question>
+<Question id="saco-sumiu" q="O saco de loot sumiu.">
+  Ele fica 10 minutos no chão e depois some, com o que sobrou dentro.
+</Question>

@@ -1,0 +1,40 @@
+---
+/**
+ * A common question, folded: the question shows, the answer opens on a click. Its `id` makes it linkable
+ * (#perdi-a-mochila), and a link to it opens it. Searchable, unlike a spoiler.
+ */
+interface Props {
+  q: string;
+  id: string;
+}
+const { q, id } = Astro.props;
+---
+<details class="question" id={id} data-question>
+  <summary><span>{q}</span></summary>
+  <div class="answer"><slot /></div>
+</details>
+<script>
+  // a link to a folded question opens it (on load and on a later in-page jump)
+  const open = () => {
+    const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    if (el instanceof HTMLDetailsElement && el.hasAttribute("data-question")) el.open = true;
+  };
+  open();
+  addEventListener("hashchange", open);
+</script>
+<style>
+  .question { background: var(--card-bg); border: var(--bw) solid var(--border); border-radius: var(--r-m);
+    scroll-margin-top: calc(var(--header-h) + var(--s-4)); }
+  .question + :global(.question) { margin-top: var(--s-2); }
+  summary { cursor: pointer; padding: 12px 16px; font-weight: 600; color: var(--heading); list-style: none;
+    display: grid; grid-template-columns: minmax(0, 1fr) 16px; gap: 12px; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid var(--text-faint); border-bottom: 2px solid var(--text-faint);
+    transform: rotate(45deg); justify-self: center; margin-top: -4px; transition: transform var(--t-fast) var(--ease); }
+  .question[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+  summary:hover { color: var(--accent-text); }
+  summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--r-m); }
+  .answer { padding: 0 16px 14px; color: var(--text-muted); }
+  .answer :global(p) { margin: 0; }
+  .answer :global(p + p) { margin-top: var(--s-2); }
+</style>

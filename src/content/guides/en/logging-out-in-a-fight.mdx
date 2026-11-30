@@ -1,0 +1,65 @@
+---
+key: logout-in-combat
+hub: first-steps
+icon: "time"
+title: "Logging out in a fight"
+description: "What happens if you close the game or drop in the middle of a fight: your character stays in the world, and when it leaves at once."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 14
+related: ["guide:first-steps"]
+---
+
+<Answer>
+If you leave the game, or drop, in the middle of a fight and outside a protection zone, your character stays in the world until the combat status ends. Monsters keep attacking, and it can die.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="Combat status">starts with a blow by you or on you</Fact>
+  <Fact icon="class-squire" title="Your character">stays in the world until combat ends</Fact>
+  <Fact icon="boss" title="Monsters">keep attacking, and it can die</Fact>
+  <Fact icon="stat-defense" title="Protection zone">there, it leaves at once</Fact>
+  <Fact icon="cat-weapon" title="Yellow skull">also keeps your character in the world</Fact>
+  <Fact icon="key" title="Locked exits">some wait for 10 s without blows</Fact>
+</Facts>
+
+## The combat status
+
+A blow from you on an enemy, or from an enemy on you, puts you in combat, and each new blow starts the count again.
+
+## When your character stays in the world
+
+What happens to your character when you close the game or the connection drops:
+
+| When you leave | Your character |
+|---|---|
+| Out of combat | leaves at once |
+| In a protection zone | leaves at once |
+| In combat, outside the zone | stays until combat ends |
+| With the yellow skull | stays until the skull ends |
+
+While it stays, a trade with another player is cancelled, a talk with an NPC ends and the game saves the character. Monsters keep attacking: if it dies, it is a death like any other (see <EntityLink to="guide:death" />).
+
+<Callout type="tip">
+  About to leave? Go to a protection zone first (see <EntityLink to="guide:temples" />): there your character leaves at once.
+</Callout>
+
+## Coming back
+
+If you log in again with the same character while it is still in the world, you take it over right where it is. Another character of the same account can't enter while that one is in the world: only one character per account is online at a time.
+
+## Exits locked in combat
+
+Some portals and exits won't let a fighting player through. Go 10 seconds without giving or taking a blow and try again.
+
+## Common questions
+
+<Question id="dropped-and-died" q="My connection dropped mid-fight and I died.">
+  Outside a protection zone, your character stayed in the world while combat lasted, and the monsters kept attacking.
+</Question>
+<Question id="other-character-cant-enter" q="I can't log in with another character.">
+  The previous character is still in the world, finishing its combat. Wait for it to leave, or log in with it.
+</Question>
+<Question id="portal-wont-let-me" q="The portal won't let me through.">
+  Some portals lock during a fight. Go 10 seconds without giving or taking a blow.
+</Question>

@@ -1,0 +1,57 @@
+---
+key: faith
+hub: first-steps
+icon: "item:candle-lit"
+title: "信仰"
+description: "信仰如何影响你从怪物身上获得的经验，它在战斗中如何下降，又在你休息时如何回升，以及哪些事情不会改变它。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 15
+related: ["guide:first-steps"]
+---
+
+<Answer>
+信仰是你能拿到的怪物经验的百分比。战斗时它会慢慢下降，离线时和做任务时会回升。
+</Answer>
+
+<Facts>
+  <Fact icon="xp" title="怪物经验">乘以你的信仰（100 = 正常）</Fact>
+  <Fact icon="time" title="战斗中">随战斗时间慢慢下降</Fact>
+  <Fact icon="house" title="离线">每离线一小时就回升</Fact>
+  <Fact icon="src-quest" title="任务">做任务也能获得信仰</Fact>
+  <Fact icon="item:small-skull" title="死亡">不改变你的信仰</Fact>
+  <Fact icon="stack" title="在哪里看">背包下方的数字</Fact>
+</Facts>
+
+## 信仰的作用
+
+怪物给你的经验会乘以你的信仰（按百分比）。例如，一只本该给 100 经验的怪物：
+
+| 你的信仰 | 你得到的经验 |
+|---|---|
+| 90 | 90 |
+| 100 | 100 |
+| 110 | 110 |
+
+信仰不影响任务经验，也不影响血月加成（见 <EntityLink to="guide:xp" />）。
+
+## 它如何下降和回升
+
+- **下降**：随着你在战斗中度过的时间慢慢下降。
+- **回升**：每离线一小时就会回升，游戏自己的提示也这么说。
+- **回升**：做任务时也会回升。
+
+它有最小值和最大值，不会超出范围。
+
+## 不会改变信仰的事
+
+死亡不会改变你的信仰（见 <EntityLink to="guide:death" />）。
+
+## 常见问题
+
+<Question id="faith-dropped" q="我的信仰掉了很多。">
+  它会随战斗时间下降。离线休息或做任务就能让它回升。
+</Question>
+<Question id="worth-keeping-high" q="值得保持高信仰吗？">
+  值得：信仰越高，每只怪物给你的经验越多。
+</Question>

@@ -1,0 +1,149 @@
+---
+/**
+ * The quest list: one row per questline (the game's own chain): its name and who starts it (portrait), the region, the
+ * suggested level, how many steps, what it pays (item icons). Filters kept in the URL (src/lib/quests/data.ts):
+ * region (?r=), suggested level (?l=) and an NPC (?n=, set by an NPC page's link: any step with that NPC).
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import DataTable from "../../../components/data/DataTable.astro";
+import DataRow from "../../../components/data/DataRow.astro";
+import DataCell from "../../../components/data/DataCell.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { displayName } from "../../../lib/names.ts";
+import { LEVEL_BANDS, levelBand, lineKeys, lineNpcs, npcId, placeId, type QuestLine } from "../../../lib/quests/data.ts";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, quests: SECTIONS.quest.slug[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const tq = t.quest;
+const { registry, quests, npcs } = await siteData();
+/** A portrait for the row: the NPC's small icon, else its list render (the NPC list's own picture). */
+const NPC_GRID = new Map<string, string>(npcs.filter((n) => n.grid).map((n) => [n.ref, n.grid!]));
+const portrait = (ref?: string) => {
+  if (!ref) return null;
+  const e = registry.require(ref);
+  return e.icon ?? (NPC_GRID.has(ref) ? { src: NPC_GRID.get(ref)!, width: 128, height: 128 } : null);
+};
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const nameOf = (ref: string) => displayName(registry.require(ref).name, ref.slice(0, ref.indexOf(":")) as "quest", lang);
+const rows = [...quests].sort((a, b) => nameOf(a.ref).name.localeCompare(nameOf(b.ref).name, lang));
+/** The region: the town page's own name (the place pages' names in each language). */
+const regionName = (ref: string) => registry.get(ref)?.name[lang] ?? placeId(ref);
+const REGION = new Map<string, number>();
+for (const q of quests) if (q.region) REGION.set(q.region, (REGION.get(q.region) ?? 0) + 1);
+const regionOpts = [...REGION.entries()].sort((a, b) => b[1] - a[1] || regionName(a[0]).localeCompare(regionName(b[0]), lang))
+  .map(([ref, n]) => ({ value: placeId(ref), label: regionName(ref), count: n, icon: "src-map" }));
+const levelOpts = LEVEL_BANDS.map((b) => ({ value: b.key, label: b.key === "town" ? tq.levelNone : tq.levelBand[b.key], count: quests.filter((q) => levelBand(q) === b.key).length, icon: "xp" }))
+  .filter((o) => o.count);
+/** Every NPC of every line, for the link-only "with this NPC" filter (its chip shows only while on). */
+const NPCS = new Map<string, number>();
+for (const q of quests) for (const n of lineNpcs(q)) NPCS.set(n, (NPCS.get(n) ?? 0) + 1);
+const npcOpts = [...NPCS.entries()].map(([ref, n]) => {
+  const e = registry.require(ref);
+  const label = fill(tq.withNpc, { name: displayName(e.name, "npc", lang).name });
+  return e.icon ? { value: npcId(ref), label, count: n, img: e.icon } : { value: npcId(ref), label, count: n, icon: "src-quest" };
+});
+const steps = (q: QuestLine) => (q.steps.length === 1 ? tq.stepsOne : fill(tq.stepsN, { n: num(q.steps.length) }));
+---
+<PageShell lang={lang} title={tq.listTitle} description={tq.listDescription} alternates={sectionAlternates("quest")} current="quest"
+  searchable={{ kind: "quest" }}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: tq.listTitle, href: sectionPath("quest", lang) }]}>
+  <div class="container quests-page">
+    <header class="page-head">
+      <PixelArt kind="quest" size={64} />
+      <div>
+        <h1>{tq.listTitle}</h1>
+        <p>{tq.listIntro}</p>
+      </div>
+    </header>
+    <DataTable id="quests" lang={lang} caption={tq.listTitle} total={quests.length} sort={{ key: "sortname", dir: "asc" }}
+      columns={[
+        { key: "sortname", label: tq.colName },
+        { key: "region", label: tq.colRegion, hideOnPhone: true },
+        { key: "level", label: tq.colLevel, align: "end", icon: "xp" },
+        { key: "steps", label: tq.colSteps, align: "end", icon: "src-quest" },
+        { key: "rewards", label: tq.colRewards, sortable: false, hideOnPhone: true },
+      ]}
+      filters={[
+        { key: "region", label: tq.filterRegion, param: "r", options: regionOpts },
+        { key: "level", label: tq.filterLevel, param: "l", options: levelOpts },
+        { key: "npc", label: tq.filterNpc, param: "n", pickOnly: true, options: npcOpts },
+      ]}>
+      {rows.map((q) => {
+        const dn = nameOf(q.ref);
+        const href = registry.url(q.ref, lang)!;
+        const starter = q.start.npcs?.[0];
+        const se = starter ? registry.require(starter) : null;
+        const sn = starter ? displayName(se!.name, "npc", lang) : null;
+        const npcs = lineNpcs(q);
+        const rw = q.rewards ?? [];
+        const keys = lineKeys(q).length;
+        return (
+          <DataRow search={[...LANGS.map((l) => registry.require(q.ref).name[l]), ...npcs.flatMap((n) => LANGS.map((l) => registry.require(n).name[l]))].join(" ")}
+            sort={{ sortname: dn.name, region: q.region ? regionName(q.region) : "~", level: q.level?.min ?? 0, steps: q.steps.length }}
+            filters={{ region: q.region ? [placeId(q.region)] : [], level: [levelBand(q)], npc: npcs.map(npcId) }}>
+            <DataCell label={tq.colName} primary>
+              <span class="name">
+                <IconSlot icon={portrait(starter)} kind="npc" size={44} />
+                <span class="ntext">
+                  <a href={href} title={dn.name} lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</a>
+                  {sn && <span class="sub" title={tq.startsWith}>{sn.name}</span>}
+                </span>
+              </span>
+            </DataCell>
+            <DataCell label={tq.colRegion} hideOnPhone>{q.region ? <span class="v v-map">{regionName(q.region)}</span> : <span class="nil">—</span>}</DataCell>
+            <DataCell label={tq.colLevel} align="end">{q.level ? <span class="num v v-xp">{`${q.level.min}–${q.level.max}`}</span> : <span class="nil">—</span>}</DataCell>
+            <DataCell label={tq.colSteps} align="end"><span class="num v v-quest" title={steps(q)}>{num(q.steps.length)}</span></DataCell>
+            <DataCell label={tq.colRewards} hideOnPhone>
+              {rw.length || keys ? (
+                <span class="rw" title={tq.rewardsTip}>
+                  {rw.slice(0, 3).map((id) => { const e = registry.get(`item:${id}`); return e?.icon ? <img src={e.icon.src} width={e.icon.width} height={e.icon.height} alt="" class="px" /> : null; })}
+                  {keys > 0 && <img src="/ui/key.png" width="9" height="9" alt="" class="px key" />}
+                  {rw.length > 3 && <span class="more">+{rw.length - 3}</span>}
+                </span>
+              ) : <span class="nil">—</span>}
+            </DataCell>
+          </DataRow>
+        );
+      })}
+    </DataTable>
+  </div>
+</PageShell>
+<style is:global>
+  .quests-page.container { max-width: 1400px; }
+  .quests-page .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .quests-page .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 46rem; font-size: var(--fs-lg); }
+  .quests-page .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .quests-page .ntext { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; }
+  .quests-page .name a { display: block; font-weight: 700; line-height: 1.25; color: var(--heading); text-decoration: none; }
+  .quests-page .name a::after { content: ""; position: absolute; inset: 0; }
+  .quests-page tr { position: relative; }
+  .quests-page .name a:hover { color: var(--link); text-decoration: underline; }
+  .quests-page .sub { font-size: var(--fs-sm); color: var(--text-muted); }
+  .quests-page .nil { color: var(--text-faint); }
+  .quests-page .v { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .quests-page .v::before { content: ""; flex: none; width: 18px; height: 18px; image-rendering: pixelated; background: center / contain no-repeat; }
+  .quests-page .v-map::before { background-image: url(/ui/src-map.png); }
+  .quests-page .v-xp::before { background-image: url(/ui/xp.png); }
+  .quests-page .v-quest::before { background-image: url(/ui/src-quest.png); }
+  /* the icons never shrink below their row (the table sizes the column by it) */
+  .quests-page .rw { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; min-width: max-content; }
+  .quests-page .rw img { flex: none; }
+  .quests-page .rw img { width: 28px; height: 28px; object-fit: contain; }
+  .quests-page .rw img.key { width: 20px; height: 20px; }
+  .quests-page .px { image-rendering: pixelated; }
+  .quests-page .more { display: inline-flex; align-items: center; height: 20px; padding: 0 5px; border-radius: 6px; font: 700 var(--fs-xs) / 1 var(--font-num); color: var(--text-muted); border: 1px dashed var(--border-strong); }
+  /* the start NPC shows under the name (its portrait beside it) */
+  @media (min-width: 1024px) {
+    .quests-page .dt[data-view="table"] td.primary { width: 100%; max-width: 0; }
+    .quests-page .dt[data-view="table"] td:not(.primary) { white-space: nowrap; }
+  }
+  @media (max-width: 520px) { .quests-page .page-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); } }
+</style>

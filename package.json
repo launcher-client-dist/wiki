@@ -1,0 +1,28 @@
+{
+  "name": "opengea-wiki",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check:types": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "astro": "^7.4.13",
+    "leaflet": "1.9.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/leaflet": "1.9.12",
+    "@types/node": "^26.6.11",
+    "pagefind": "^1.6.0",
+    "playwright-core": "^1.57.0",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,67 @@
+---
+key: classes
+hub: first-steps
+icon: "class"
+title: "职业"
+description: "侍从、骑士、法师和盗贼：如何不再做侍从、谁来传授每个职业、需要花多少金币，以及每个职业对各项属性的倍数。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 18
+related: ["guide:first-steps"]
+---
+
+<Answer>
+每个角色一开始都是侍从（Squire）。想成为骑士（Knight）、法师（Mage）或盗贼（Rogue），找该职业的导师并支付 100 金币。选择后永久有效。
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="开始">每个角色都是侍从</Fact>
+  <Fact icon="gold" title="价格">找导师，100 金币</Fact>
+  <Fact icon="class-knight" title="骑士">每点生命翻倍</Fact>
+  <Fact icon="class-mage" title="法师">法力和法术强度翻倍</Fact>
+  <Fact icon="class-rogue" title="盗贼">武技和法术强度 1.5 倍</Fact>
+  <Fact icon="item:stat-reset" title="赠品">一个 Stat Reset 和一个 Trait Reset</Fact>
+</Facts>
+
+## 谁传授每个职业
+
+以侍从身份、包里带着 100 金币，去找下面任意一位导师：
+
+### <GameIcon name="class-knight" /> 骑士（Knight）
+
+<EntityList cols={3} refs={["npc:ulrich", "npc:gareth", "npc:guri"]} />
+
+### <GameIcon name="class-mage" /> 法师（Mage）
+
+<EntityList cols={3} refs={["npc:aldric", "npc:bresenham", "npc:kari"]} />
+
+### <GameIcon name="class-rogue" /> 盗贼（Rogue）
+
+<EntityList cols={3} refs={["npc:eofor", "npc:sabrina", "npc:balder"]} />
+
+只有侍从可以选择职业：已经有职业的角色不能更换。选错了就新建一个角色。选择职业时，你会免费得到一个 <EntityLink to="item:stat-reset" /> 和一个 <EntityLink to="item:trait-reset" />，用来重新分配属性点和天赋。
+
+## 每个职业的倍数
+
+每个属性点都会乘以你的职业倍数（见 <EntityLink to="guide:attributes" />）：
+
+| 属性 | 侍从 | 骑士 | 法师 | 盗贼 |
+|---|---|---|---|---|
+| 生命 | 1 | 2 | 0.75 | 1 |
+| 法力 | 1 | 0.5 | 2 | 1.25 |
+| 生命恢复 | 1 | 1.25 | 0.75 | 1 |
+| 法力恢复 | 1 | 0.5 | 2 | 1.25 |
+| 武技 | 1 | 1.25 | 0.75 | 1.5 |
+| 法术强度 | 1 | 0.5 | 2 | 1.5 |
+| 负重 | 1 | 1.5 | 0.75 | 1 |
+
+装备带来的生命、法力和恢复也使用同样的倍数。
+
+## 常见问题
+
+<Question id="change-class" q="可以更换职业吗？">
+  不可以。只有侍从能选择职业；想要其他职业，就新建一个角色。
+</Question>
+<Question id="level-for-class" q="选择职业需要等级吗？">
+  不需要：只要是侍从并有 100 金币就行。
+</Question>

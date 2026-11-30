@@ -1,0 +1,58 @@
+---
+key: healing
+hub: first-steps
+icon: "stat-health"
+title: "Healing"
+description: "How health and mana come back: the food that keeps regeneration going, potions and the wait between them, and what doesn't help."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 16
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Health and mana only come back on their own while you are fed: every 10 seconds you recover half of your regeneration. To heal faster, use potions.
+</Answer>
+
+<Facts>
+  <Fact icon="food" title="Food">without being fed, nothing regenerates</Fact>
+  <Fact icon="stat-hpRegen" title="Every 10 s">half of your health and mana regen</Fact>
+  <Fact icon="time" title="Satiety">the foods added up, up to 20 minutes</Fact>
+  <Fact icon="item:health-potion" title="Potions">heal bit by bit, over the seconds they state</Fact>
+  <Fact icon="item:empty-pot" title="Bottle">the empty one goes back to your bag</Fact>
+  <Fact icon="class-squire" title="Sitting">doesn't regenerate faster</Fact>
+</Facts>
+
+## Regeneration
+
+While you are fed, every 10 seconds you recover half of your Health regen and half of your Mana regen. Those numbers come from your <EntityLink to="guide:attributes" />, your items and your food. Without food, regeneration stops.
+
+<Callout type="tip">
+  Eat before hunting: without being fed, you recover nothing on your own.
+</Callout>
+
+## Food and satiety
+
+Each food adds its time to your satiety, up to 20 minutes in total. A food that doesn't fit whole under that limit isn't eaten: the game tells you that you are full. Each food's effect lasts only its own time, and the strongest one counts; you stay fed, and regenerating, even after the last effect ends.
+
+## Potions
+
+Each potion says in its description how much it heals and over how many seconds, and heals bit by bit over that time. After one, wait 7.5 seconds before drinking another of the same kind. The empty bottle goes back to your bag; with the bags full, it lands at your feet.
+
+<EntityList refs={["item:health-potion", "item:mana-potion", "item:big-health-potion", "item:big-mana-potion"]} />
+
+## What doesn't help
+
+Sitting doesn't speed up regeneration. While dead nothing heals, and potions still working on you stop (see <EntityLink to="guide:death" />).
+
+## Common questions
+
+<Question id="health-wont-come-back" q="My health doesn't come back on its own.">
+  You aren't fed. Eat something: regeneration starts again at once.
+</Question>
+<Question id="two-potions" q="Can I drink two potions in a row?">
+  Of the same kind, only after 7.5 seconds.
+</Question>
+<Question id="you-are-full" q="The game says I'm full.">
+  Satiety tops out at 20 minutes. Wait until it drops enough for the whole food to fit.
+</Question>

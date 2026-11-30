@@ -1,0 +1,33 @@
+---
+/**
+ * The full-body picture of a creature or character on a soft ground shadow (transparent PNG renders, coming with
+ * the monster pages). Until a render exists only the glow and the ground shadow hold the space (no placeholder image).
+ */
+import { ui } from "../../i18n/index.ts";
+import { isLang, DEFAULT_LANG } from "../../lib/i18n.ts";
+interface Props {
+  src?: string;
+  alt: string;
+  width?: number;
+  height?: number;
+  size?: number;
+  eager?: boolean;
+}
+const t = ui(isLang(Astro.params.lang) ? Astro.params.lang : DEFAULT_LANG);
+const { src, alt, width = 512, height = 512, size = 280, eager = false } = Astro.props;
+---
+<div class="render" style={`--size:${size}px`}>
+  {src ? (
+    <img src={src} alt={alt} width={width} height={height} loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} decoding={eager ? "sync" : "async"} />
+  ) : (
+    <div class="placeholder" role="img" aria-label={`${alt} (${t.renderPlaceholder})`}></div>
+  )}
+</div>
+<style>
+  .render { position: relative; width: min(var(--size), 100%); aspect-ratio: 1; display: grid; place-items: end center; isolation: isolate; margin: 0 auto; }
+  .render::before { content: ""; position: absolute; inset: auto 14% 3% 14%; height: 14%; border-radius: 50%; z-index: -1;
+    background: radial-gradient(closest-side, var(--render-shadow), transparent); }
+  img { width: 100%; height: 100%; object-fit: contain; }
+  /* no render yet: only the glow and the ground shadow hold the space (the user, 2026-11-27: no placeholder image) */
+  .placeholder { width: 80%; height: 90%; }
+</style>

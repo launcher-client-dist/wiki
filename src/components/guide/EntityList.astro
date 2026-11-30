@@ -1,0 +1,26 @@
+---
+/**
+ * A short list of game things as links with their icons: one per row on a phone, then 2 per row (or 3 with `cols={3}`
+ * from 720 px). Choose the count so no row is left with one: 2 columns for an even count (the 8 temples, the 14
+ * depots), 3 for 3 or 9 (a class's trainers).
+ *   <EntityList refs={["place:basile-s-temple", "place:nordha"]} />
+ */
+import EntityLink from "../entity/EntityLink.astro";
+interface Props {
+  refs: string[];
+  cols?: 2 | 3;
+}
+const { refs, cols = 2 } = Astro.props;
+---
+<ul class:list={["elist", `elist--${cols}`]} role="list">
+  {refs.map((r) => <li><EntityLink to={r} iconSize={32} /></li>)}
+</ul>
+<style>
+  .elist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 520px) { .elist--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 720px) { .elist--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .elist li { margin: 0; display: flex; align-items: center; min-height: 48px; padding: 6px 12px; background: var(--card-bg);
+    border: var(--bw) solid var(--border); border-radius: var(--r-m); }
+  .prose .elist li + li { margin-top: 0; }
+  .elist li::marker { content: none; }
+</style>

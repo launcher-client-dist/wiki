@@ -1,0 +1,13 @@
+---
+/**
+ * A hub guide's cards (shape B): one card per topic, in reading order. A catalog grid: every card keeps its width and
+ * the last row may be partial ("No orphans").
+ *   <HubCards><HubCard to="guide:death" icon="item:small-skull" title="Morte">O que cai e o que não cai</HubCard>…</HubCards>
+ */
+---
+<ul class="hub-cards" data-catalog role="list"><slot /></ul>
+<style>
+  .hub-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+  .prose .hub-cards { max-width: none; }
+</style>

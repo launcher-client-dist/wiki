@@ -1,0 +1,66 @@
+---
+key: temples
+hub: first-steps
+icon: "house"
+title: "Templos e zona de proteção"
+description: "Como escolher o templo onde você volta depois de morrer, e o que uma zona de proteção faz: sem ataques, monstros parados, e quem não entra."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 12
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Clique com o botão direito no portal de um templo para voltar lá quando morrer. Numa zona de proteção ninguém ataca nem é atacado, e os monstros param de te atacar.
+</Answer>
+
+<Facts>
+  <Fact icon="house" title="Seu templo">o do último portal que você escolheu</Fact>
+  <Fact icon="src-map" title="Sem escolha">você volta no templo de Basile</Fact>
+  <Fact icon="stat-defense" title="Na zona">ninguém ataca nem é atacado</Fact>
+  <Fact icon="boss" title="Monstros">param de atacar quem está na zona</Fact>
+  <Fact icon="time" title="Ao sair da zona">1,5 s sem poder atacar</Fact>
+  <Fact icon="cat-weapon" title="Caveira amarela">não entra numa zona de proteção</Fact>
+</Facts>
+
+## Escolher o seu templo
+
+Clique com o botão direito no portal de um templo: o jogo avisa que ele virou o seu ponto de renascimento, e é lá que você volta quando morrer. Quem nunca escolheu volta no <EntityLink to="place:basile-s-temple" />.
+
+<Figure src="/renders/places/vecan-hospital.webp" alt="O Hospital de Vecan visto de cima" width={1200} height={500}>
+  O <EntityLink to="place:vecan-hospital" />, um dos lugares com templo. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgDxBM8DBgECAQEBAAAUjQjjC0tNTsxT8MgvLsgsScwBAA" entity="place:vecan-hospital" />
+</Figure>
+
+Estes são os lugares com o portal de um templo:
+
+<EntityList refs={["place:basile-s-temple", "place:basile-west-tower", "place:vecan-hospital", "place:seymour-s-mausoleum", "place:nordha", "place:townhall", "place:trident-passage", "place:salazar-shop"]} />
+
+## O que é uma zona de proteção
+
+Algumas áreas do mapa são zonas de proteção, como em volta da maioria dos templos (não de todos). Dentro de uma:
+
+- você não começa um ataque, e nenhum jogador ataca você;
+- os monstros que te perseguiam param de atacar;
+- as magias dos monstros não te acertam.
+
+Fechar o jogo dentro de uma zona de proteção tira o seu personagem do mundo na hora (veja <EntityLink to="guide:logout-in-combat" />).
+
+## Ao sair da zona
+
+Depois de sair de uma zona de proteção, você passa 1,5 segundo sem poder atacar: nem ataque normal, nem magias e runas de ataque, nem acender uma bomba. Assim ninguém sai, bate e volta para dentro.
+
+<Callout type="warn">
+  Duas coisas te deixam do lado de fora: a caveira amarela, que aparece depois que você ataca outro jogador (veja <EntityLink to="guide:pvp" />), e uma carroça carregada puxada pela sua montaria.
+</Callout>
+
+## Perguntas comuns
+
+<Question id="monstro-perto-do-templo" q="Um monstro me atacou perto do templo.">
+  Nem todo templo fica numa zona de proteção, e cada zona tem limites: fora dela os monstros atacam normalmente.
+</Question>
+<Question id="nao-entro-na-zona" q="Não consigo entrar na zona de proteção.">
+  Você está com a caveira amarela ou puxando uma carroça carregada. Espere a caveira acabar, ou descarregue a carroça.
+</Question>
+<Question id="voltei-no-templo-errado" q="Morri e voltei em outro templo.">
+  Você volta no último templo cujo portal você escolheu. Sem escolha nenhuma, volta em Basile.
+</Question>

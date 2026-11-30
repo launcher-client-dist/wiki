@@ -1,0 +1,66 @@
+---
+key: temples
+hub: first-steps
+icon: "house"
+title: "Temples and the protection zone"
+description: "How to choose the temple you come back to after dying, and what a protection zone does: no attacks, monsters stop, and who can't enter."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 12
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Right-click a temple's portal to come back there when you die. In a protection zone nobody attacks or is attacked, and monsters stop attacking you.
+</Answer>
+
+<Facts>
+  <Fact icon="house" title="Your temple">the last portal you chose</Fact>
+  <Fact icon="src-map" title="Never chose one">you come back at Basile's temple</Fact>
+  <Fact icon="stat-defense" title="In the zone">nobody attacks or is attacked</Fact>
+  <Fact icon="boss" title="Monsters">stop attacking whoever is in the zone</Fact>
+  <Fact icon="time" title="Leaving the zone">1.5 s without attacking</Fact>
+  <Fact icon="cat-weapon" title="Yellow skull">can't enter a protection zone</Fact>
+</Facts>
+
+## Choosing your temple
+
+Right-click a temple's portal: the game tells you it is now your respawn point, and that is where you come back when you die. If you never chose one, you come back at <EntityLink to="place:basile-s-temple" />.
+
+<Figure src="/renders/places/vecan-hospital.webp" alt="Vecan Hospital seen from above" width={1200} height={500}>
+  <EntityLink to="place:vecan-hospital" />, one of the places with a temple. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgDxBM8DBgECAQEBAAAUjQjjC0tNTsxT8MgvLsgsScwBAA" entity="place:vecan-hospital" />
+</Figure>
+
+These are the places with a temple portal:
+
+<EntityList refs={["place:basile-s-temple", "place:basile-west-tower", "place:vecan-hospital", "place:seymour-s-mausoleum", "place:nordha", "place:townhall", "place:trident-passage", "place:salazar-shop"]} />
+
+## What a protection zone is
+
+Some areas of the map are protection zones, such as around most temples (not all of them). Inside one:
+
+- you can't start an attack, and no player can attack you;
+- the monsters chasing you stop attacking;
+- monster spells don't hit you.
+
+Closing the game inside a protection zone takes your character out of the world at once (see <EntityLink to="guide:logout-in-combat" />).
+
+## Leaving the zone
+
+After you step out of a protection zone, you can't attack for 1.5 seconds: no normal attack, no attack spells or runes, no lighting a bomb. That way nobody steps out, hits and steps back in.
+
+<Callout type="warn">
+  Two things keep you outside: the yellow skull, which you get after attacking another player (see <EntityLink to="guide:pvp" />), and a loaded cart pulled by your mount.
+</Callout>
+
+## Common questions
+
+<Question id="monster-near-temple" q="A monster attacked me near the temple.">
+  Not every temple is in a protection zone, and each zone has edges: outside it monsters attack as usual.
+</Question>
+<Question id="cant-enter-zone" q="I can't enter the protection zone.">
+  You have the yellow skull or you are pulling a loaded cart. Wait for the skull to end, or unload the cart.
+</Question>
+<Question id="wrong-temple" q="I died and came back at another temple.">
+  You come back at the last temple whose portal you chose. With no choice at all, you come back in Basile.
+</Question>

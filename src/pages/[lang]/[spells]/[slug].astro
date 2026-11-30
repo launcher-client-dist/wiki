@@ -1,0 +1,341 @@
+---
+/**
+ * A spell's page (ops/wiki/spell-page.md): the hero (the game's icon, name and text, school and tab), the game's Skills
+ * tooltip as facts (mana, cooldown, reach, area: the side box), the spell formula and the buff line in the game's own
+ * words, the area drawn as the game's grid; how to learn it (every class, the Magic, the book and where it comes
+ * from); the monsters that cast it (links only); what changes it (runes, items, traits as the game's text); "Guias"
+ * when a guide links here. Only what the game shows: never a server number the tooltip doesn't print.
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import Banner from "../../../components/ui/Banner.astro";
+import InfoBox from "../../../components/ui/InfoBox.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import TipTag from "../../../components/ui/TipTag.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import EntityLink from "../../../components/entity/EntityLink.astro";
+import GuidesFor from "../../../components/entity/GuidesFor.astro";
+import InGameName from "../../../components/entity/InGameName.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
+import { siteData, STUB_BY_REF } from "../../../lib/site-registry.ts";
+import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
+import { gameText, spellsLink, TRAIT_BY_ID, type SpellData } from "../../../lib/spells/data.ts";
+
+export async function getStaticPaths() {
+  const { spells } = await siteData();
+  return spells.flatMap((s) => {
+    const slug = STUB_BY_REF.get(s.ref)!.slug;
+    return LANGS.map((lang) => ({ params: { lang, spells: SECTIONS.spell.slug[lang], slug: slug[lang] }, props: { id: s.id } }));
+  });
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const ts = t.spell;
+const { registry, spells, items } = await siteData();
+const s = spells.find((x) => x.id === Astro.props.id)! as SpellData;
+const ent = registry.require(s.ref);
+const dn = displayName(ent.name, "spell", lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(s.ref, l)!])) as Record<Lang, string>;
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const sec = (v: number) => fill(ts.seconds, { s: v.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 }) });
+const text = gameText(s.text, lang);
+const school = gameText(s.school.name, lang);
+const tab = s.tab ? gameText(s.tab.name, lang) : null;
+const description = fill(ts.meta, { name: nameWithAid(dn) });
+/** The buff line's icon, by the game's buff type. */
+const BUFF_ICON: Record<number, string> = { 5: "stat-moveSpeed", 6: "stat-attackSpeed", 7: "stat-defense", 8: "stat-health", 12: "stat-damage", 13: "stat-armor" };
+const PART_ICON = { base: s.formula?.heal ? "stat-health" : "stat-damage", damage: "stat-damage", magic: "stat-magic" } as const;
+/** The area as the game's grid: cells within the shape, the caster (self) or the target in the middle. */
+const grid = (() => {
+  const a = s.area;
+  if (!a) return null;
+  if (a.shape === "line") {
+    const len = Math.min(a.reach ?? 6, 9);
+    const half = Math.min(a.half ?? 0, 3);
+    const cols = len + 1, rows = 2 * half + 1;
+    const cells = [] as { x: number; y: number; on: boolean; origin?: boolean; center?: boolean }[];
+    for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) cells.push({ x, y, on: x > 0, origin: x === 0 && y === half });
+    return { cols, rows, cells };
+  }
+  const n = a.shape === "cell" ? 0 : a.n ?? 0;
+  const r = n + 1;
+  const size = 2 * r + 1;
+  const cells = [] as { x: number; y: number; on: boolean; origin?: boolean; center?: boolean }[];
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
+    const dx = Math.abs(x - r), dy = Math.abs(y - r);
+    const on = a.shape === "square" ? dx <= n && dy <= n : dx + dy <= n;
+    cells.push({ x, y, on, center: dx === 0 && dy === 0 });
+  }
+  return { cols: size, rows: size, cells };
+})();
+const areaLabel = s.area ? fill(ts.area[s.area.shape], { n: s.area.n ?? 0 }) + (s.area.on && s.area.shape !== "cell" ? ` · ${ts.areaOn[s.area.on]}` : "") : null;
+/** A book's sources, for the "how to learn" row: shops (not behind a quest), drops, map spots. */
+const bookInfo = s.books.map((id) => {
+  const it = items.find((i) => i.id === id)!;
+  const src = it.sources;
+  const shops = [...new Set(src.shops.filter((x) => !x.spoiler && !(x.afterQuests?.length)).map((x) => x.npc))];
+  const drops = [...new Set(src.drops.map((d) => d.monster))];
+  return { id, shops, drops, map: src.map.length };
+});
+const MAX = 4;
+const traits = s.traits.map((id) => TRAIT_BY_ID.get(id)!).filter(Boolean);
+const hasChanges = s.runes.length + s.items.length + traits.length > 0;
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Thing",
+  name: dn.name,
+  alternateName: allNames(ent.name).filter((x) => x !== dn.name),
+  description: text.text,
+  url: absoluteUrl(alternates[lang]),
+  inLanguage: HREFLANG[lang],
+  ...(ent.icon ? { image: absoluteUrl(ent.icon.src) } : {}),
+}];
+---
+<PageShell lang={lang} title={nameWithAid(dn)} description={description} alternates={alternates} current="spell"
+  searchable={{ kind: "spell", image: ent.icon?.src }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: ts.listTitle, href: sectionPath("spell", lang) }, { label: dn.name }]}>
+  <div class="container" id="spell-page" style={`--sc: var(--school-${s.school.id})`}>
+    <div class="layout">
+      <div class="hero-area">
+        <Banner>
+          <div slot="media" class="hero-icon"><IconSlot icon={ent.icon ?? null} kind="spell" size={132} /></div>
+          <p class="kicker" data-pagefind-ignore>{ts.kicker} · <a href={spellsLink(lang, { s: s.school.id })} class="school" lang={school.english ? "en" : undefined}>{school.text}</a></p>
+          <h1 lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</h1>
+          {dn.aid && !dn.aidInGame && <p class="aid" lang={dn.aidLang ? HREFLANG[dn.aidLang] : undefined}>{dn.aid}</p>}
+          <InGameName dn={dn} lang={lang} />
+          {text.text && <p class="gtext" lang={text.english ? "en" : undefined}>{text.text}</p>}
+          {s.self && <div class="tags" slot="foot" data-pagefind-ignore><TipTag icon="class" tip={ts.selfTip}>{ts.self}</TipTag></div>}
+        </Banner>
+      </div>
+
+      <div class="main">
+        {(s.formula || s.buff || grid) && (
+          <section class="block" aria-labelledby="h-game" data-section="tooltip">
+            <h2 id="h-game">{ts.effectTitle}</h2>
+            <p class="muted">{ts.inGameNote}</p>
+            <div class="tooltip">
+              {s.formula && (
+                <div class="frow" data-section="formula">
+                  <span class="flabel" lang={gameText(s.formula.label, lang).english ? "en" : undefined}>{gameText(s.formula.label, lang).text}</span>
+                  <span class="parts" data-flow>
+                    {s.formula.parts.map((p) => { const g = gameText(p.text, lang); return <span class:list={["part", `p-${p.kind}`]} lang={g.english ? "en" : undefined}><GameIcon name={PART_ICON[p.kind]} fit={20} /><span>{g.text}</span></span>; })}
+                  </span>
+                </div>
+              )}
+              {s.buff && (
+                <div class="frow" data-section="buff">
+                  <span class="part buff" lang={gameText(s.buff.text, lang).english ? "en" : undefined}><GameIcon name={BUFF_ICON[s.buff.type] ?? "time"} fit={20} /><span>{gameText(s.buff.text, lang).text}</span></span>
+                </div>
+              )}
+              {grid && (
+                <div class="frow area" data-section="area">
+                  <span class="grid" role="img" aria-label={`${ts.areaTitle}: ${areaLabel}`} title={ts.areaTip} style={`--cols:${grid.cols}`}>
+                    {grid.cells.map((c) => <span class:list={["cell", { on: c.on, origin: c.origin, center: c.center, self: c.center && s.area?.on === "self" }]} />)}
+                  </span>
+                  <span class="alabel"><span class="al1"><GameIcon name="stat-range" fit={20} /><span>{areaLabel}</span></span>{s.reach && s.area?.on !== "self" && <span class="muted al2">{ts.reach}: {fill(ts.reachN, { n: num(s.reach) })}</span>}</span>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+
+        <section class="block" aria-labelledby="h-learn" data-section="learn">
+          <h2 id="h-learn">{ts.learnTitle}</h2>
+          <div class="learn">
+            <div class="lrow">
+              <span class="classes" title={ts.allClassesTip}>
+                {(["knight", "mage", "rogue", "squire"] as const).map((c) => <span class="cls" title={t.item.classes[c]}><GameIcon name={`class-${c}`} fit={28} /></span>)}
+              </span>
+              <span><b>{ts.allClasses}</b><span class="muted lsub">{ts.allClassesTip}</span></span>
+            </div>
+            <div class="lrow">
+              <span class="lic"><GameIcon name="stat-magic" fit={28} /></span>
+              <span>
+                <b>{s.needs?.magic ? fill(ts.learnMagic, { n: num(s.needs.magic) }) : ts.learnFree}</b>
+                {s.needs && <span class="muted lsub" lang={gameText(s.needs.text, lang).english ? "en" : undefined}>{gameText(s.needs.text, lang).text}</span>}
+              </span>
+            </div>
+            {bookInfo.map((b) => (
+              <div class="lrow book" data-section="book">
+                <span class="lic"><GameIcon name="cat-book" fit={28} /></span>
+                <span class="bbody">
+                  <span class="bt"><span class="muted">{ts.booksTitle}</span> <EntityLink to={`item:${b.id}`} iconSize={32} /></span>
+                  <span class="bsrc" data-flow>
+                    {b.shops.length > 0 && <span class="src"><span class="sic"><GameIcon name="src-shop" fit={24} /></span>{b.shops.slice(0, MAX).map((r) => <EntityLink to={r} iconSize={24} />)}{b.shops.length > MAX && <span class="more">+{b.shops.length - MAX}</span>}</span>}
+                    {b.drops.length > 0 && <span class="src"><span class="sic"><GameIcon name="src-drop" fit={24} /></span>{b.drops.slice(0, MAX).map((r) => <EntityLink to={r} iconSize={24} />)}{b.drops.length > MAX && <span class="more">+{b.drops.length - MAX}</span>}</span>}
+                  </span>
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {s.casters.length > 0 && (
+          <section class="block" aria-labelledby="h-casters" data-section="casters">
+            <h2 id="h-casters">{ts.castersTitle}</h2>
+            <p class="muted">{ts.castersIntro}</p>
+            <p class="casters" data-flow>{s.casters.map((r) => <span class="it"><EntityLink to={r} iconSize={40} /></span>)}</p>
+          </section>
+        )}
+
+        {hasChanges && (
+          <section class="block" aria-labelledby="h-changes" data-section="changes">
+            <h2 id="h-changes">{ts.changesTitle}</h2>
+            {s.runes.length > 0 && (
+              <div class="group" data-section="runes">
+                <h3><GameIcon name="rune" fit={24} /><span>{ts.runesTitle}</span><span class="n">{s.runes.length}</span></h3>
+                <p class="muted">{ts.runesIntro}</p>
+                <ul class="rows">
+                  {s.runes.map((id) => {
+                    const it = items.find((i) => i.id === id)!;
+                    const g = gameText(it.versions[0]!.text as never, lang);
+                    return <li><EntityLink to={`item:${id}`} iconSize={32} /><span class="rtext" lang={g.english ? "en" : undefined}>{g.text}</span></li>;
+                  })}
+                </ul>
+              </div>
+            )}
+            {s.items.length > 0 && (
+              <div class="group" data-section="items">
+                <h3><GameIcon name="cat-other" fit={24} /><span>{ts.itemsTitle}</span><span class="n">{s.items.length}</span></h3>
+                <ul class="rows">
+                  {s.items.map((id) => {
+                    const it = items.find((i) => i.id === id)!;
+                    const g = gameText(it.versions[0]!.text as never, lang);
+                    return <li><EntityLink to={`item:${id}`} iconSize={32} /><span class="rtext" lang={g.english ? "en" : undefined}>{g.text}</span></li>;
+                  })}
+                </ul>
+              </div>
+            )}
+            {traits.length > 0 && (
+              <div class="group" data-section="traits">
+                <h3><GameIcon name="class" fit={24} /><span>{ts.traitsTitle}</span><span class="n">{traits.length}</span></h3>
+                <p class="muted">{ts.traitsIntro}</p>
+                <ul class="rows traits">
+                  {traits.map((tr) => {
+                    const n = gameText(tr.name, lang);
+                    const x = gameText(tr.text, lang);
+                    return (
+                      <li>
+                        <span class="tname" lang={n.english ? "en" : undefined}><GameIcon name="plus" fit={18} />{n.text}</span>
+                        <span class="rtext" lang={x.english ? "en" : undefined}>{x.text}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            )}
+          </section>
+        )}
+
+        <GuidesFor of={s.ref} lang={lang} />
+      </div>
+
+      <aside class="side">
+        <InfoBox title={ts.inGameTitle}>
+          <ul class="sfacts">
+            <li><span class="sicon"><span class="dot" /></span><span>{ts.school}</span><b><a href={spellsLink(lang, { s: s.school.id })} lang={school.english ? "en" : undefined}>{school.text}</a></b></li>
+            <li class:list={{ wide: !!s.mana.step }}><span class="sicon"><GameIcon name="stat-mana" fit={28} /></span><span>{ts.mana}</span><b class="num">{num(s.mana.n)}</b>
+              {s.mana.step && <small class="note">{fill(ts.manaAbility, { step: num(s.mana.step), min: num(s.mana.min!), at: num(s.mana.minAt!) })}</small>}</li>
+            {s.cooldown !== undefined && <li><span class="sicon"><GameIcon name="time" fit={28} /></span><span>{ts.cooldown}</span><b class="num">{sec(s.cooldown)}</b></li>}
+            {tab && <li><span class="sicon"><GameIcon name={s.tab!.id % 2 ? "stat-damage" : "stat-defense"} fit={28} /></span><span>{ts.tab}</span><b><a href={spellsLink(lang, { t: s.tab!.id })} lang={tab.english ? "en" : undefined}>{tab.text}</a></b></li>}
+            {s.needs?.magic ? <li><span class="sicon"><GameIcon name="stat-magic" fit={28} /></span><span>{t.spell.colMagic}</span><b class="num">{num(s.needs.magic)}</b></li> : null}
+            {s.needs?.ability ? <li><span class="sicon"><GameIcon name="stat-skill" fit={28} /></span><span>{ts.ability}</span><b class="num">{num(s.needs.ability)}</b></li> : null}
+            {s.reach ? <li><span class="sicon"><GameIcon name="stat-range" fit={28} /></span><span>{ts.reach}</span><b class="num">{fill(ts.reachN, { n: num(s.reach) })}</b></li> : null}
+          </ul>
+        </InfoBox>
+      </aside>
+    </div>
+  </div>
+</PageShell>
+<style>
+  .hero-icon { position: relative; isolation: isolate; display: grid; place-items: center; }
+  .hero-icon::before { content: ""; position: absolute; inset: -18px; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--sc) 35%, transparent), transparent); }
+  .kicker { margin: 0; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
+  .kicker .school { color: var(--sc); text-decoration: none; }
+  .kicker .school:hover { text-decoration: underline; }
+  .aid { margin: 0; color: var(--banner-muted); font-size: var(--fs-md); }
+  .gtext { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--sc); color: var(--banner-text); line-height: 1.55; max-width: 44rem; white-space: pre-line; }
+  .tags { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+  @container foot (max-width: 679px) {
+    .tags { display: inline-grid; grid-template-columns: minmax(0, max-content); }
+    .tags :global(.tiptag) { display: block; }
+    .tags :global(.tt) { width: 100%; }
+  }
+  .tags :global(.tag) { background: var(--banner-chip-bg); color: var(--banner-text); white-space: normal; }
+
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); grid-template-areas: "hero" "side" "main"; }
+  .hero-area { grid-area: hero; min-width: 0; }
+  .main { grid-area: main; min-width: 0; container: main / inline-size; }
+  .side { grid-area: side; min-width: 0; }
+  @media (min-width: 1000px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 330px; grid-template-areas: "hero side" "main side"; align-items: start; column-gap: var(--s-6); row-gap: var(--s-7); }
+  }
+  @media (min-width: 1000px) and (max-width: 1199px) { .layout { grid-template-areas: "hero hero" "main side"; } }
+  .block + .block { margin-top: var(--s-7); }
+  .block > h2 { margin-bottom: var(--s-4); }
+  .block > .muted { margin: calc(-1 * var(--s-2)) 0 var(--s-4); }
+  .muted { color: var(--text-muted); }
+
+  /* the game's tooltip, as rows: the formula, the buff line, the area grid */
+  .tooltip { display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .frow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 18px; }
+  .frow + .frow { border-top: 1px solid var(--row-border); }
+  .flabel { font-weight: 700; color: var(--heading); }
+  .parts { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .part { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border-radius: 999px; background: var(--well); border: 1px solid var(--row-border); font-weight: 600; color: var(--heading); }
+  .part.p-base { border-color: color-mix(in srgb, var(--sc) 60%, var(--row-border)); }
+  .part.buff { font-weight: 500; }
+  .area { flex-wrap: nowrap; gap: 18px; }
+  @container main (max-width: 459px) { .area { flex-wrap: wrap; } }
+  .grid { display: inline-grid; grid-template-columns: repeat(var(--cols), 14px); grid-auto-rows: 14px; gap: 2px; padding: 6px; border-radius: 8px; background: var(--well); flex: none; }
+  .cell { border-radius: 2px; background: color-mix(in srgb, var(--text-faint) 18%, transparent); }
+  .cell.on { background: color-mix(in srgb, var(--sc) 75%, transparent); }
+  .cell.origin, .cell.self { box-shadow: inset 0 0 0 2px var(--heading); }
+  .alabel { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 4px; font-weight: 600; color: var(--heading); }
+  .al1 { display: inline-flex; align-items: center; gap: 8px; }
+  .al2 { padding-left: 28px; font-weight: 500; font-size: var(--fs-sm); }
+
+  .learn { display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .lrow { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: 14px; padding: 12px 18px; }
+  .lrow + .lrow { border-top: 1px solid var(--row-border); }
+  .lrow > span:last-child { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .lrow b { color: var(--heading); }
+  .lsub { font-size: var(--fs-sm); }
+  .classes { display: inline-flex; gap: 2px; }
+  .cls, .lic { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; background: var(--well); }
+  .lic { width: 44px; height: 44px; border-radius: 10px; }
+  .sic { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; background: var(--well); }
+  .bt { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .bsrc { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+  .src { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: var(--fs-sm); }
+  .more { display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border-radius: 6px; font: 700 var(--fs-xs) / 1 var(--font-num); color: var(--text-muted); border: 1px dashed var(--border-strong); }
+  @container main (max-width: 559px) {
+    .lrow { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  .casters { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+  .it { display: inline-flex; align-items: center; }
+
+  .group + .group { margin-top: var(--s-6); }
+  .group h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--s-3); font: 700 var(--fs-lg) / 1.3 var(--font-body); color: var(--heading); }
+  .group h3 .n { display: inline-grid; place-items: center; min-width: 26px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--well); font: 700 var(--fs-xs) / 1 var(--font-num); color: var(--text-muted); }
+  .group > .muted { margin: 0 0 var(--s-3); font-size: var(--fs-sm); }
+  .rows { list-style: none; margin: 0; padding: 0; display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .rows li { display: grid; grid-template-columns: minmax(12rem, 16rem) minmax(0, 1fr); align-items: center; gap: 6px 18px; padding: 10px 16px; }
+  .rows li + li { border-top: 1px solid var(--row-border); }
+  .rtext { color: var(--text); line-height: 1.5; }
+  .tname { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--heading); }
+  @container main (max-width: 559px) { .rows li { grid-template-columns: minmax(0, 1fr); } }
+
+  .num { font-family: var(--font-num); }
+  .sfacts { list-style: none; margin: 0; padding: 4px 0; display: grid; }
+  .sfacts li { display: grid; grid-template-columns: 44px max-content minmax(0, 1fr); column-gap: 14px; align-items: center; padding: 10px 18px; }
+  .sfacts li + li { border-top: 1px solid var(--row-border); }
+  .sfacts .note { grid-column: 2 / -1; margin-top: 2px; color: var(--text-muted); font-size: var(--fs-xs); line-height: 1.35; }
+  .sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .sicon .dot { width: 16px; height: 16px; border-radius: 50%; background: var(--sc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sc) 30%, transparent); }
+  .sfacts span:not(.sicon):not(.dot) { color: var(--text-muted); font-size: var(--fs-sm); }
+  .sfacts b { color: var(--heading); font-size: 1.0625rem; text-align: right; min-width: 0; overflow-wrap: anywhere; }
+  .sfacts a { color: inherit; }
+</style>

@@ -1,0 +1,68 @@
+---
+key: depot
+hub: first-steps
+icon: "item:depot-space"
+title: "Depósito"
+description: "Dónde se abre el depósito, quién de tu cuenta usa el mismo, cuántos espacios tiene y cómo conseguir más, y el depósito de tu casa."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 13
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Hay un solo depósito para toda la cuenta: todos tus personajes ven los mismos objetos. Se abre en una casilla de depósito, en las ciudades, y empieza con 48 espacios.
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="Uno por cuenta">todos tus personajes lo comparten</Fact>
+  <Fact icon="stack" title="Espacios">48 al principio, 25 más por Depot Space</Fact>
+  <Fact icon="src-map" title="Dónde se abre">en una casilla de depósito</Fact>
+  <Fact icon="key" title="Uno a la vez">un jugador por casilla</Fact>
+  <Fact icon="gold" title="Mercado">el buzón del Mercado se abre ahí también</Fact>
+  <Fact icon="item:house-depot" title="En tu casa">un depósito solo tuyo</Fact>
+</Facts>
+
+## Dónde abrirlo
+
+El depósito solo se abre contigo encima de una casilla de depósito, y sigue abierto mientras estés cerca. Cada casilla acepta un jugador a la vez: si ya hay alguien, usa otra.
+
+<Figure src="/renders/places/nordha-depot.webp" alt="El Depósito de Nordha visto desde arriba" width={1200} height={500}>
+  El <EntityLink to="place:nordha-depot" />. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgDOA8gDBgEGAQEBAAAUOiLj8csvSslIVHBJLcgvAQA" entity="place:nordha-depot" />
+</Figure>
+
+Estos son los lugares con depósito:
+
+<EntityList refs={["place:basile", "place:basile-west-tower", "place:blue-tunnel-exit", "place:dorosam", "place:east-nordha", "place:east-tower", "place:nordha-depot", "place:road-to-basile", "place:sigurd-s-pub", "place:the-caravan", "place:the-depot", "place:the-sewers", "place:townhall", "place:vecan"]} />
+
+## Un depósito para toda la cuenta
+
+Todos los personajes de tu cuenta abren el mismo depósito. Para pasar un objeto de un personaje tuyo a otro, guárdalo con uno y sácalo con el otro.
+
+## Más espacio
+
+El depósito empieza con 48 espacios. Cada <EntityLink to="item:depot-space" /> suma 25 más, para siempre; los magos de la tienda (<EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> y <EntityLink to="npc:yacht" />) lo venden, y al comprarlo va directo a tu cuenta.
+
+| Depot Space en la cuenta | Espacios del depósito |
+|---|---|
+| ninguno | 48 |
+| 1 | 73 |
+| 2 | 98 |
+| 3 | 123 |
+
+## El Mercado
+
+El buzón del Mercado se abre en la casilla del depósito, y se cierra cuando sales de ella.
+
+## El depósito de tu casa
+
+Un <EntityLink to="item:house-depot" /> colocado en tu casa funciona como el depósito de la ciudad, solo para quien vive en ella: abre el mismo depósito de la cuenta, con el Mercado, en las casillas a su alrededor. <EntityLink to="npc:reginald" /> y <EntityLink to="npc:hobart" /> lo venden.
+
+## Preguntas frecuentes
+
+<Question id="deposito-no-abre" q="El depósito no se abre.">
+  Ponte encima de una casilla de depósito. Si ya hay alguien en ella, usa otra.
+</Question>
+<Question id="objetos-en-otro-personaje" q="Mis objetos aparecieron en el depósito de otro personaje.">
+  El depósito es de la cuenta: todos tus personajes ven los mismos objetos.
+</Question>

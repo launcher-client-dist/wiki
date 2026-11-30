@@ -1,0 +1,70 @@
+---
+key: xp
+hub: first-steps
+icon: "xp"
+title: "Experience (XP)"
+description: "How you gain experience: the split between everyone who hit the monster, the early-level bonus, Faith, PvP and the Blood Moon."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 11
+related: ["guide:first-steps"]
+---
+
+<Answer>
+You gain XP by defeating monsters and finishing quests. A monster's XP is split between everyone who hit it and was nearby; in the first levels it is multiplied, and your Faith raises or lowers what you get.
+</Answer>
+
+<Facts>
+  <Fact icon="stat-damage" title="Split">by damage, among those who hit and were nearby</Fact>
+  <Fact icon="class-squire" title="Party">evenly, if everyone is in the same party</Fact>
+  <Fact icon="plus" title="New level">3 attribute points per level</Fact>
+  <Fact icon="item:candle-lit" title="Faith">multiplies the XP from monsters</Fact>
+  <Fact icon="cat-weapon" title="PvP on">5% more XP from monsters</Fact>
+  <Fact icon="item:small-skull" title="Death">you lose 10% (5% with PvP on)</Fact>
+</Facts>
+
+## Who gets a monster's XP
+
+When a monster dies, its XP is split between the players who damaged it, in proportion to each one's damage. Only those alive, online and with the kill in view take part; whoever landed the last blow always does. If everyone who hit it is in the same party, the split is even (see <EntityLink to="guide:party" />).
+
+## The early-level bonus
+
+At the first levels, the XP from monsters and quests is multiplied. The bonus shrinks as you level up, until it ends.
+
+## What else changes what you get
+
+After the level bonus, a monster's XP goes through your <EntityLink to="guide:faith" />: at Faith 100 you get the normal amount, above it more, below it less. With <EntityLink to="guide:pvp" /> on, you get 5% more. During a Blood Moon, each monster also gives 25% of its own XP on top, not multiplied by anything. Quests go through neither Faith nor PvP:
+
+|  | Level bonus | Faith | PvP (+5%) |
+|---|---|---|---|
+| Monsters | yes | yes | yes |
+| Quests | yes | no | no |
+
+## How much to the next level
+
+The curve is the game's own. The total XP you need to reach each level:
+
+| Level | Total XP |
+|---|---|
+| 2 | 101 |
+| 5 | 1,920 |
+| 10 | 16,301 |
+| 15 | 67,620 |
+| 20 | 199,001 |
+| 30 | 968,201 |
+| 40 | 3,043,901 |
+| 50 | 7,446,101 |
+
+Each new level gives you 3 points for your <EntityLink to="guide:attributes" />.
+
+## Common questions
+
+<Question id="hit-but-no-xp" q="I hit the monster but got no XP.">
+  When it dies, you must be alive, online and have the kill in view. Anyone who walked too far away or died first is left out of the split.
+</Question>
+<Question id="friend-got-more" q="My friend got more XP than me from the same monster.">
+  Outside a party, each player gets the share of the damage they dealt. Then each share goes through that player's level bonus, Faith and PvP.
+</Question>
+<Question id="lose-xp" q="Can I lose XP?">
+  Yes, when you die. See <EntityLink to="guide:death" />.
+</Question>

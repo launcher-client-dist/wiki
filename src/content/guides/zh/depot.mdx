@@ -1,0 +1,68 @@
+---
+key: depot
+hub: first-steps
+icon: "item:depot-space"
+title: "仓库"
+description: "仓库在哪里打开、账号里哪些角色共用、一共有多少格子以及如何增加，还有放在你自己房子里、只给房子主人使用的仓库。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 13
+related: ["guide:first-steps"]
+---
+
+<Answer>
+整个账号只有一个仓库：你所有的角色看到的都是同样的物品。仓库在城镇里的仓库格上打开，一开始有 48 个格子。
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="每个账号一个">你所有的角色共用</Fact>
+  <Fact icon="stack" title="格子">开始 48 个，每个 Depot Space 加 25</Fact>
+  <Fact icon="src-map" title="在哪打开">站在仓库格上</Fact>
+  <Fact icon="key" title="一次一人">每个仓库格只能站一人</Fact>
+  <Fact icon="gold" title="市场">市场收件箱也在那里打开</Fact>
+  <Fact icon="item:house-depot" title="你的房子">一个只属于你的仓库</Fact>
+</Facts>
+
+## 在哪里打开
+
+只有站在仓库格上才能打开仓库，只要你待在附近，它就一直开着。每个仓库格一次只能站一名玩家：如果有人站着，换一个格子。
+
+<Figure src="/renders/places/nordha-depot.webp" alt="从上方看 Nordha 仓库" width={1200} height={500}>
+  <EntityLink to="place:nordha-depot" />。<MapLink variant="inline" href="https://map.opengea.tech/#2.AgDOA8gDBgEGAQEBAAAUOiLj8csvSslIVHBJLcgvAQA" entity="place:nordha-depot" />
+</Figure>
+
+以下是有仓库的地点：
+
+<EntityList refs={["place:basile", "place:basile-west-tower", "place:blue-tunnel-exit", "place:dorosam", "place:east-nordha", "place:east-tower", "place:nordha-depot", "place:road-to-basile", "place:sigurd-s-pub", "place:the-caravan", "place:the-depot", "place:the-sewers", "place:townhall", "place:vecan"]} />
+
+## 整个账号共用一个仓库
+
+你账号里的每个角色打开的都是同一个仓库。想把物品从一个角色转给另一个角色，用一个角色存进去，再用另一个角色取出来即可。
+
+## 更多格子
+
+仓库开始有 48 个格子。每个 <EntityLink to="item:depot-space" /> 永久增加 25 个；商店法师（<EntityLink to="npc:newell" />、<EntityLink to="npc:gabe" />、<EntityLink to="npc:logan" /> 和 <EntityLink to="npc:yacht" />）出售，买下后直接加到你的账号上。
+
+| 账号上的 Depot Space | 仓库格子 |
+|---|---|
+| 没有 | 48 |
+| 1 | 73 |
+| 2 | 98 |
+| 3 | 123 |
+
+## 市场
+
+市场收件箱在仓库格上打开，离开仓库格就会关闭。
+
+## 你房子里的仓库
+
+放在你房子里的 <EntityLink to="item:house-depot" /> 和城里的仓库一样，但只给住在里面的人用：在它周围的格子上打开同一个账号仓库，也能用市场。<EntityLink to="npc:reginald" /> 和 <EntityLink to="npc:hobart" /> 有售。
+
+## 常见问题
+
+<Question id="depot-wont-open" q="仓库打不开。">
+  站到仓库格上。如果已经有人站着，换一个格子。
+</Question>
+<Question id="items-on-other-character" q="我的物品出现在另一个角色的仓库里。">
+  仓库属于账号：你所有的角色看到的都是同样的物品。
+</Question>

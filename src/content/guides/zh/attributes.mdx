@@ -1,0 +1,57 @@
+---
+key: attributes
+hub: first-steps
+icon: "plus"
+title: "属性"
+description: "你可以加点的七种属性、每一点能加多少、职业如何改变这个数值，以及如何用 Stat Reset 重新分配全部属性点。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 17
+related: ["guide:first-steps"]
+---
+
+<Answer>
+每升一级你会得到 3 个点数，可以加在七种属性上：生命、法力、生命恢复、法力恢复、武技、法术强度和负重。你的职业会乘以每一点带来的数值。
+</Answer>
+
+<Facts>
+  <Fact icon="plus" title="点数">每级 3 点</Fact>
+  <Fact icon="stat-health" title="生命和法力">每点 5，再乘以职业倍数</Fact>
+  <Fact icon="stat-hpRegen" title="恢复">每点 1，再乘以职业倍数</Fact>
+  <Fact icon="stat-magic" title="武技和法术强度">每点 1，再乘以职业倍数</Fact>
+  <Fact icon="stat-weight" title="负重">每点 25，再乘以职业倍数</Fact>
+  <Fact icon="item:stat-reset" title="重新分配">使用 Stat Reset</Fact>
+</Facts>
+
+## 七种属性
+
+每一点在乘以职业倍数之前能带来的数值：
+
+| 属性 | 每点带来 |
+|---|---|
+| <GameIcon name="stat-health" /> 生命 | 5 |
+| <GameIcon name="stat-mana" /> 法力 | 5 |
+| <GameIcon name="stat-hpRegen" /> 生命恢复 | 1 |
+| <GameIcon name="stat-mpRegen" /> 法力恢复 | 1 |
+| <GameIcon name="stat-skill" /> 武技 | 1 |
+| <GameIcon name="stat-magic" /> 法术强度 | 1 |
+| <GameIcon name="stat-weight" /> 负重 | 25 |
+
+游戏会把每种属性的点数相加，乘以职业倍数，再把总数向上取整。例如骑士在法术强度上加 3 点：3 × 1 × 0.5 = 1.5，取整为 2。恢复属性决定你能恢复多少（见 <EntityLink to="guide:healing" />）；负重决定你能背多重的东西。
+
+## 职业会改变数值
+
+每个职业对每种属性的倍数都不同：骑士每点生命翻倍；法师的法力和法术强度翻倍。完整的表格见 <EntityLink to="guide:classes" />。
+
+## 重新分配点数
+
+<EntityLink to="item:stat-reset" /> 会把你所有的点数还给你，让你重新分配。商店法师（<EntityLink to="npc:newell" />、<EntityLink to="npc:gabe" />、<EntityLink to="npc:logan" /> 和 <EntityLink to="npc:yacht" />）有售，买下后直接加到你的账号上。如果你的背包比不加点时的负重还重，游戏不允许重新分配。选择职业时会免费得到一个（见 <EntityLink to="guide:classes" />）。
+
+## 常见问题
+
+<Question id="wrong-points" q="我把点数加错了。">
+  使用 Stat Reset：它会把所有点数还给你，让你重新分配。
+</Question>
+<Question id="lost-points" q="我的属性点少了。">
+  死亡时每掉一级会扣 3 点。见 <EntityLink to="guide:death" />。
+</Question>

@@ -1,0 +1,70 @@
+---
+key: xp
+hub: first-steps
+icon: "xp"
+title: "Experiencia (XP)"
+description: "Cómo ganas experiencia: el reparto entre quienes golpearon al monstruo, el bono de los primeros niveles, la Fe, el PvP y la Luna de Sangre."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 11
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Ganas XP derrotando monstruos y terminando misiones. La XP de un monstruo se reparte entre quienes lo golpearon y estaban cerca; en los primeros niveles viene multiplicada, y tu Fe sube o baja lo que recibes.
+</Answer>
+
+<Facts>
+  <Fact icon="stat-damage" title="Reparto">por daño, entre quienes golpearon y estaban cerca</Fact>
+  <Fact icon="class-squire" title="Grupo">a partes iguales, si todos son del mismo grupo</Fact>
+  <Fact icon="plus" title="Nivel nuevo">3 puntos de atributo por nivel</Fact>
+  <Fact icon="item:candle-lit" title="Fe">multiplica la XP de los monstruos</Fact>
+  <Fact icon="cat-weapon" title="PvP encendido">5% más de XP de los monstruos</Fact>
+  <Fact icon="item:small-skull" title="Muerte">pierdes el 10% (el 5% con PvP)</Fact>
+</Facts>
+
+## Quién gana la XP de un monstruo
+
+Cuando un monstruo muere, su XP se reparte entre los jugadores que le hicieron daño, en proporción al daño de cada uno. Solo entran quienes están vivos, conectados y con el lugar de la muerte a la vista; quien dio el golpe final siempre entra. Si todos los que lo golpearon son del mismo grupo, el reparto es a partes iguales (mira <EntityLink to="guide:party" />).
+
+## El bono de los primeros niveles
+
+En los primeros niveles, la XP de los monstruos y de las misiones viene multiplicada. El bono baja a medida que subes de nivel, hasta terminar.
+
+## Qué más cambia lo que recibes
+
+Después del bono de nivel, la XP de un monstruo pasa por tu <EntityLink to="guide:faith" />: con Fe 100 recibes lo normal, por encima más y por debajo menos. Con el <EntityLink to="guide:pvp" /> encendido, un 5% más. En una Luna de Sangre, cada monstruo da además un 25% de su propia XP, sin multiplicar por nada. Las misiones no pasan por la Fe ni por el PvP:
+
+|  | Bono de nivel | Fe | PvP (+5%) |
+|---|---|---|---|
+| Monstruos | sí | sí | sí |
+| Misiones | sí | no | no |
+
+## Cuánto falta para el próximo nivel
+
+La curva es la del propio juego. La XP total que necesitas para llegar a cada nivel:
+
+| Nivel | XP total |
+|---|---|
+| 2 | 101 |
+| 5 | 1.920 |
+| 10 | 16.301 |
+| 15 | 67.620 |
+| 20 | 199.001 |
+| 30 | 968.201 |
+| 40 | 3.043.901 |
+| 50 | 7.446.101 |
+
+Cada nivel nuevo te da 3 puntos para tus <EntityLink to="guide:attributes" />.
+
+## Preguntas frecuentes
+
+<Question id="golpee-sin-xp" q="Golpeé al monstruo, pero no gané XP.">
+  Cuando muere, tienes que estar vivo, conectado y con el lugar de la muerte a la vista. Quien se alejó demasiado o murió antes queda fuera del reparto.
+</Question>
+<Question id="amigo-gano-mas" q="Mi amigo ganó más XP que yo del mismo monstruo.">
+  Fuera de un grupo, cada uno recibe la parte del daño que hizo. Después, cada parte pasa por el bono de nivel, la Fe y el PvP de cada uno.
+</Question>
+<Question id="perder-xp" q="¿Se puede perder XP?">
+  Sí, al morir. Mira <EntityLink to="guide:death" />.
+</Question>

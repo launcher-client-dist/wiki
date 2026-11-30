@@ -1,0 +1,65 @@
+---
+key: logout-in-combat
+hub: first-steps
+icon: "time"
+title: "Sair em combate"
+description: "O que acontece se você fechar o jogo ou cair no meio de uma luta: o personagem fica no mundo, e quando ele sai na hora."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 14
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Se você sair do jogo, ou cair, no meio de uma luta e fora de uma zona de proteção, o seu personagem continua no mundo até o estado de combate acabar. Os monstros continuam atacando, e ele pode morrer.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="Estado de combate">começa com um golpe seu ou em você</Fact>
+  <Fact icon="class-squire" title="O personagem">fica no mundo até o combate acabar</Fact>
+  <Fact icon="boss" title="Monstros">continuam atacando, e ele pode morrer</Fact>
+  <Fact icon="stat-defense" title="Zona de proteção">lá, ele sai na hora</Fact>
+  <Fact icon="cat-weapon" title="Caveira amarela">também segura o personagem no mundo</Fact>
+  <Fact icon="key" title="Saídas travadas">algumas esperam 10 s sem golpes</Fact>
+</Facts>
+
+## O estado de combate
+
+Um golpe seu num inimigo, ou de um inimigo em você, põe você em combate, e cada golpe novo recomeça a contagem.
+
+## Quando o personagem fica no mundo
+
+O que acontece com o seu personagem quando você fecha o jogo ou a conexão cai:
+
+| Ao sair | O personagem |
+|---|---|
+| Fora de combate | sai na hora |
+| Numa zona de proteção | sai na hora |
+| Em combate, fora da zona | fica até o combate acabar |
+| Com a caveira amarela | fica até a caveira acabar |
+
+Enquanto ele fica, uma troca com outro jogador é cancelada, a conversa com um NPC termina e o jogo salva o personagem. Os monstros continuam atacando: se ele morrer, é uma morte como outra qualquer (veja <EntityLink to="guide:death" />).
+
+<Callout type="tip">
+  Vai sair? Vá antes para uma zona de proteção (veja <EntityLink to="guide:temples" />): lá o personagem sai na hora.
+</Callout>
+
+## Voltar ao jogo
+
+Se você entrar de novo com o mesmo personagem enquanto ele ainda está no mundo, retoma o controle dele ali mesmo. Outro personagem da mesma conta não entra enquanto esse estiver no mundo: só um personagem por conta fica online de cada vez.
+
+## Saídas travadas em combate
+
+Alguns portais e saídas não deixam passar quem está lutando. Fique 10 segundos sem dar nem levar golpe e tente de novo.
+
+## Perguntas comuns
+
+<Question id="cai-e-morri" q="Minha conexão caiu no meio da luta e eu morri.">
+  Fora de uma zona de proteção, o personagem ficou no mundo enquanto o combate durava, e os monstros continuaram atacando.
+</Question>
+<Question id="outro-personagem-nao-entra" q="Não consigo entrar com outro personagem.">
+  O personagem anterior ainda está no mundo, terminando o combate. Espere ele sair, ou entre com ele mesmo.
+</Question>
+<Question id="portal-nao-deixa" q="O portal não me deixa passar.">
+  Alguns portais travam durante a luta. Fique 10 segundos sem dar nem levar golpe.
+</Question>

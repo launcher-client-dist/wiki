@@ -1,0 +1,147 @@
+---
+import { render } from "astro:content";
+import PageShell from "../../../components/layout/PageShell.astro";
+import Toc from "../../../components/layout/Toc.astro";
+import Card from "../../../components/ui/Card.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import Icon from "../../../components/ui/Icon.astro";
+import Callout from "../../../components/ui/Callout.astro";
+import Spoiler from "../../../components/ui/Spoiler.astro";
+import Tabs from "../../../components/ui/Tabs.astro";
+import TierBadge from "../../../components/ui/TierBadge.astro";
+import Tag from "../../../components/ui/Tag.astro";
+import Figure from "../../../components/ui/Figure.astro";
+import MapLink from "../../../components/ui/MapLink.astro";
+import EntityLink from "../../../components/entity/EntityLink.astro";
+import Answer from "../../../components/guide/Answer.astro";
+import EntityList from "../../../components/guide/EntityList.astro";
+import Fact from "../../../components/guide/Fact.astro";
+import Facts from "../../../components/guide/Facts.astro";
+import HubCard from "../../../components/guide/HubCard.astro";
+import HubCards from "../../../components/guide/HubCards.astro";
+import Question from "../../../components/guide/Question.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+
+export async function getStaticPaths() {
+  const { guides } = await siteData();
+  return guides.map((g) => ({ params: { lang: g.lang, guides: SECTIONS.guide.slug[g.lang], slug: g.slug }, props: { ref: g.ref } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const { registry, guides } = await siteData();
+const page = guides.find((g) => g.ref === Astro.props.ref && g.lang === lang)!;
+const { entry } = page;
+const { Content, headings } = await render(entry);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(page.ref, l)!])) as Record<Lang, string>;
+const words = (entry.body ?? "").split(/\s+/).filter(Boolean).length;
+const minutes = Math.max(1, Math.round(words / 200));
+const fmt = new Intl.DateTimeFormat(LOCALE[lang], { dateStyle: "long", timeZone: "UTC" });
+const updated = entry.data.updated.toISOString().slice(0, 10);
+const related = entry.data.related.map((r) => registry.link(r, lang));
+// a topic page of a hub guide (shape B) sits under its hub
+const hub = entry.data.hub ? guides.find((g) => g.ref === `guide:${entry.data.hub}` && g.lang === lang) : undefined;
+if (entry.data.hub && !hub) throw new Error(`guide ${page.ref}: no hub guide "${entry.data.hub}"`);
+const hubCrumb = hub ? [{ label: hub.entry.data.title, href: registry.url(hub.ref, lang)! }] : [];
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: entry.data.title,
+  description: entry.data.description,
+  inLanguage: HREFLANG[lang],
+  dateModified: updated,
+  mainEntityOfPage: absoluteUrl(alternates[lang]),
+  image: absoluteUrl("/og/default.png"),
+  publisher: { "@type": "Organization", name: t.siteName, url: absoluteUrl("/") },
+}];
+---
+<PageShell lang={lang} title={entry.data.title} description={entry.data.description} alternates={alternates} current="guide" ogType="article"
+  searchable={{ kind: "guide" }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: t.kindPlural.guide, href: sectionPath("guide", lang) }, ...hubCrumb, { label: entry.data.title }]}>
+  <div class="container layout">
+    <article class="article">
+      <header class="head">
+        <p class="kicker"><PixelArt kind="guide" size={20} /> {t.kindSingular.guide}</p>
+        <h1>{entry.data.title}</h1>
+        <p class="desc">{entry.data.description}</p>
+        <p class="meta">
+          <span><Icon name="calendar" size={15} /> {t.updated} <time datetime={updated}>{fmt.format(entry.data.updated)}</time></span>
+          <span><Icon name="clock" size={15} /> {fill(t.readingTime, { n: minutes })}</span>
+          {entry.data.checked && <span><Icon name="check" size={15} /> {fill(t.guideChecked, { v: entry.data.checked })}</span>}
+        </p>
+      </header>
+      <div class="prose" data-anchors={t.guideAnchor}>
+        <Content components={{ Callout, Spoiler, Tabs, TierBadge, Tag, Figure, MapLink, EntityLink, GameIcon, Answer, EntityList, Fact, Facts, HubCard, HubCards, Question }} />
+      </div>
+      {related.length > 0 && (
+        <section class="related" aria-labelledby="related-title">
+          <h2 id="related-title">{t.relatedGuides}</h2>
+          <div class="related-grid">
+            {related.map((r) => (
+              <Card href={r.href ?? undefined} title={r.name} kicker={t.kindSingular[r.kind]} layout="row" soon={r.href ? undefined : t.soon}>
+                <PixelArt slot="emblem" kind={r.kind} size={32} />
+                {r.summary}
+              </Card>
+            ))}
+          </div>
+        </section>
+      )}
+    </article>
+    <aside class="side">
+      <Toc headings={headings} label={t.onThisPage} />
+      {hub && <a class="all" href={registry.url(hub.ref, lang)!}><Icon name="arrowRight" size={16} /> {fill(t.guideHubBack, { hub: hub.entry.data.title })}</a>}
+      <a class="all" href={sectionPath("guide", lang)}><Icon name="arrowRight" size={16} /> {t.allGuides}</a>
+    </aside>
+  </div>
+</PageShell>
+<script>
+  // every h2/h3 of a guide gets a "#" link to itself, so a reply can point at the exact part
+  for (const prose of document.querySelectorAll<HTMLElement>(".prose[data-anchors]")) {
+    for (const h of prose.querySelectorAll<HTMLElement>("h2[id], h3[id]")) {
+      const a = document.createElement("a");
+      a.className = "h-anchor";
+      a.href = `#${h.id}`;
+      a.setAttribute("aria-label", `${prose.dataset.anchors}: ${h.textContent ?? ""}`);
+      h.append(a);
+    }
+  }
+</script>
+<style>
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 1060px) { .layout { grid-template-columns: minmax(0, 1fr) 240px; } .side { position: sticky; top: calc(var(--header-h) + var(--s-5)); align-self: start; } }
+  .head { margin-bottom: var(--s-6); padding-bottom: var(--s-5); border-bottom: var(--bw) solid var(--border); max-width: var(--prose-w); }
+  .kicker { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 var(--s-3); font: 800 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-text); }
+  h1 { margin-bottom: var(--s-3); }
+  .desc { font-size: var(--fs-lg); color: var(--text-muted); margin-bottom: var(--s-3); }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; font-size: var(--fs-sm); color: var(--text-faint); }
+  .meta span { display: inline-flex; align-items: center; gap: 6px; }
+  /* three facts (date, reading time, client checked) never wrap 2+1: on a phone they stack */
+  @media (max-width: 560px) { .meta { flex-direction: column; gap: 4px; } }
+  .related { margin-top: var(--s-7); max-width: var(--prose-w); }
+  .related h2 { margin-bottom: var(--s-4); }
+  .related-grid { display: grid; gap: 14px; }
+  .side { display: grid; gap: var(--s-5); align-content: start; }
+  .all { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: var(--fs-sm); text-decoration: none; }
+  @media (max-width: 1059px) { .side :global(.toc) { display: none; } }
+  /* text, visual, text, visual: a visual (table, picture, tiles, list, tip) gets more room than a line of text, so the
+     sentence that introduces it and the one after it read as separate steps */
+  .prose > :global(:is(table, figure, .facts, .elist, .callout, .hub-cards)) { margin-block: var(--s-5); }
+  .prose > :global(.answer + .facts) { margin-top: var(--s-4); }
+  /* a game icon written in a heading or a table cell sits on the line, before its word */
+  .prose :global(:is(h2, h3, th, td) > .gicon) { display: inline-block; margin: -4px 6px 0 0; }
+  /* a 5-column table (the classes' multipliers, an item's qualities) fits a phone: tighter cells, smaller numbers */
+  @media (max-width: 520px) {
+    .prose :global(table) { font-size: var(--fs-xs); }
+    .prose :global(th), .prose :global(td) { padding: 6px 7px; }
+  }
+  /* the "#" after a heading (added by the script above): quiet until the heading is hovered or the link focused */
+  .prose :global(.h-anchor) { margin-left: 0.4em; color: var(--text-faint); text-decoration: none; font-weight: 400; opacity: 0;
+    transition: opacity var(--t-fast); }
+  .prose :global(.h-anchor)::before { content: "#"; }
+  .prose :global(:is(h2, h3):hover .h-anchor), .prose :global(.h-anchor:focus-visible) { opacity: 1; }
+  .prose :global(.h-anchor:hover) { color: var(--accent-text); }
+  @media (hover: none) { .prose :global(.h-anchor) { opacity: 0.6; } }
+</style>

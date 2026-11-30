@@ -1,0 +1,12 @@
+---
+/**
+ * A topic page's facts as icon tiles (shape B). Three columns, two, then one: write 6 tiles (or 2) so no row is left
+ * with one tile (3 would leave one alone on two columns).
+ */
+---
+<div class="facts"><slot /></div>
+<style>
+  .facts { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+  @media (min-width: 520px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>

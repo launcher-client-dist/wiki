@@ -1,0 +1,57 @@
+---
+key: attributes
+hub: first-steps
+icon: "plus"
+title: "Atributos"
+description: "Os sete atributos onde você põe seus pontos, quanto cada ponto dá, como a classe muda o valor e como redistribuir os pontos."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 17
+related: ["guide:first-steps"]
+---
+
+<Answer>
+A cada nível você ganha 3 pontos para pôr em sete atributos: Vida, Mana, Regen. de vida, Regen. de mana, Habilidade, Magia e Capacidade. A sua classe multiplica o que cada ponto dá.
+</Answer>
+
+<Facts>
+  <Fact icon="plus" title="Pontos">3 a cada nível</Fact>
+  <Fact icon="stat-health" title="Vida e Mana">5 por ponto, vezes a classe</Fact>
+  <Fact icon="stat-hpRegen" title="Regenerações">1 por ponto, vezes a classe</Fact>
+  <Fact icon="stat-magic" title="Habilidade e Magia">1 por ponto, vezes a classe</Fact>
+  <Fact icon="stat-weight" title="Capacidade">25 por ponto, vezes a classe</Fact>
+  <Fact icon="item:stat-reset" title="Redistribuir">com um Stat Reset</Fact>
+</Facts>
+
+## Os sete atributos
+
+Quanto cada ponto dá, antes do multiplicador da sua classe:
+
+| Atributo | Cada ponto dá |
+|---|---|
+| <GameIcon name="stat-health" /> Vida | 5 |
+| <GameIcon name="stat-mana" /> Mana | 5 |
+| <GameIcon name="stat-hpRegen" /> Regen. de vida | 1 |
+| <GameIcon name="stat-mpRegen" /> Regen. de mana | 1 |
+| <GameIcon name="stat-skill" /> Habilidade | 1 |
+| <GameIcon name="stat-magic" /> Magia | 1 |
+| <GameIcon name="stat-weight" /> Capacidade | 25 |
+
+O jogo soma os pontos de cada atributo, multiplica pela classe e arredonda o total para cima. Um Knight com 3 pontos em Magia, por exemplo: 3 × 1 × 0,5 = 1,5, que vira 2. As regenerações dizem quanto você recupera (veja <EntityLink to="guide:healing" />); a Capacidade, quanto peso você carrega.
+
+## A classe muda o valor
+
+Cada classe multiplica cada atributo de um jeito: um Knight ganha o dobro de Vida por ponto; um Mage, o dobro de Mana e de Magia. A tabela completa está em <EntityLink to="guide:classes" />.
+
+## Redistribuir os pontos
+
+Um <EntityLink to="item:stat-reset" /> devolve todos os seus pontos para você distribuir de novo. Os magos da loja (<EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> e <EntityLink to="npc:yacht" />) vendem, e ao comprar ele vai direto para a sua conta. O jogo não deixa redistribuir se a sua bolsa estiver mais pesada que a sua capacidade sem pontos. Quem escolhe a classe ganha um de presente (veja <EntityLink to="guide:classes" />).
+
+## Perguntas comuns
+
+<Question id="pontos-errados" q="Coloquei os pontos errado.">
+  Use um Stat Reset: ele devolve todos os pontos para você distribuir de novo.
+</Question>
+<Question id="perdi-pontos" q="Perdi pontos de atributo.">
+  Cada nível perdido numa morte leva 3 pontos. Veja <EntityLink to="guide:death" />.
+</Question>

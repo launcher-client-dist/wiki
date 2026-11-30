@@ -1,0 +1,82 @@
+---
+key: death
+hub: first-steps
+title: "Death"
+description: "What you lose when you die, what drops on the ground and where you come back, with PvP off and on, and what the Blessed Amulet prevents."
+updated: 2026-11-30
+checked: "0.2.10"
+icon: "item:small-skull"
+order: 10
+related: ["guide:first-steps"]
+---
+
+<Answer>
+When you die you lose 10% of your experience (5% with PvP on) and come back at the temple you chose. With PvP off nothing drops; with it on, your bags drop where you died, with everything inside.
+</Answer>
+
+<Facts>
+  <Fact icon="xp" title="Experience">10% of the total; 5% with PvP on</Fact>
+  <Fact icon="plus" title="Level">can drop, taking 3 points per level</Fact>
+  <Fact icon="item:brown-backpack" title="Bags">drop on the ground only with PvP on</Fact>
+  <Fact icon="slot-body" title="Equipment">stays with you, with two exceptions</Fact>
+  <Fact icon="house" title="Where you come back">at the temple you chose</Fact>
+  <Fact icon="item:blessed-amulet" title="Blessed Amulet">prevents every loss, then breaks</Fact>
+</Facts>
+
+## What drops and what doesn't
+
+It all depends on your <EntityLink to="guide:pvp" label="PvP" /> mode at the moment you die, anywhere on the map. The table shows both cases:
+
+|  | PvP off | PvP on |
+|---|---|---|
+| Experience | you lose 10% | you lose 5% |
+| Backpack and bags you carry | stay with you | drop where you died, with everything inside |
+| Worn weapon, clothes and rings | stay with you | stay with you |
+| Level and attribute points | can drop | can drop |
+| Faith | doesn't change | doesn't change |
+
+Two exceptions for what you wear: with the yellow skull (it shows for a while after you attack another player) or during a Blood Moon, each worn piece can drop too. And during a Blood Moon PvP counts for everyone from the level where it unlocks, even with yours off: bags drop, worn pieces can drop and the experience loss is the PvP-on one.
+
+## The bag on the ground
+
+With PvP on, your backpack lies on the exact spot where you died, with everything that was in it. Only you can see it, and your killer if it was a player. It stays there as long as it holds items, with no time limit.
+
+<Callout type="tip">
+  Go back at full health and, if you can, with company: whatever killed you may still be there. If you can't find the bag, look closely at the square; it may be under other bags.
+</Callout>
+
+## Where you come back
+
+You come back at the temple you chose. To choose one, right-click a temple's portal: the game tells you it is now your respawn point. If you never chose one, you come back at <EntityLink to="place:basile-s-temple" />.
+
+<Figure src="/renders/places/basile-s-temple.webp" alt="Basile's temple seen from above, with the blue portal at the back" width={1200} height={500}>
+  <EntityLink to="place:basile-s-temple" />, where you come back if you never chose another. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgCfBL4EBgEEAQEBAAAUKiLjd0oszsxJVS9WCEnNLchJBQA" entity="place:basile-s-temple" />
+</Figure>
+
+About 2 seconds after the death you are taken to the temple, and at 4 seconds you stand up with full health and mana. How to choose your temple, and the list of all of them, is in <EntityLink to="guide:temples" />.
+
+## The Blessed Amulet
+
+With the <EntityLink to="item:blessed-amulet" /> worn, a death costs nothing: no experience, no level and nothing on the ground, even with PvP on. It breaks in that death, so wear another one for the next.
+
+## What else ends when you die
+
+- Potions still working on you stop.
+- A trade with another player is cancelled, and a talk with an NPC ends.
+- Your magic shield goes, and so does the yellow skull.
+- The monsters chasing you give up and go home.
+
+## Common questions
+
+<Question id="lost-my-backpack" q="I lost my backpack. Can I get it back?">
+  With PvP on, or during a Blood Moon, it lies where you died, with everything inside, waiting for you. With PvP off and no Blood Moon nothing drops: check your bags.
+</Question>
+<Question id="lost-a-level" q="Why did I lose a whole level?">
+  If the 10% (or 5%) takes you below the start of your level, you go down a level, or more. Each level lost takes 3 attribute points: the free ones first, then the last ones you spent.
+</Question>
+<Question id="back-in-basile" q="I died and came back in Basile, not at my temple.">
+  A temple only counts after you right-click its portal and the game confirms it. Without that click, you come back in Basile.
+</Question>
+<Question id="death-faith" q="Does dying cost Faith?">
+  No. A death doesn't change your Faith (see <EntityLink to="guide:faith" />).
+</Question>

@@ -1,0 +1,58 @@
+---
+key: healing
+hub: first-steps
+icon: "stat-health"
+title: "治疗"
+description: "生命和法力如何恢复：让恢复持续的食物、药水以及两瓶药水之间的等待时间，还有哪些常见做法其实没有任何帮助。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 16
+related: ["guide:first-steps"]
+---
+
+<Answer>
+只有在吃饱的时候，生命和法力才会自己恢复：每 10 秒恢复你恢复值的一半。想更快恢复，就用药水。
+</Answer>
+
+<Facts>
+  <Fact icon="food" title="食物">不吃东西就不会恢复</Fact>
+  <Fact icon="stat-hpRegen" title="每 10 秒">恢复一半的生命和法力恢复值</Fact>
+  <Fact icon="time" title="饱食度">食物时间相加，最多 20 分钟</Fact>
+  <Fact icon="item:health-potion" title="药水">按说明里的秒数慢慢治疗</Fact>
+  <Fact icon="item:empty-pot" title="瓶子">空瓶会回到你的包里</Fact>
+  <Fact icon="class-squire" title="坐下">不会恢复得更快</Fact>
+</Facts>
+
+## 恢复
+
+只要吃饱，每 10 秒你就会恢复一半的生命恢复值和一半的法力恢复值。这些数值来自你的 <EntityLink to="guide:attributes" />、装备和食物。没有食物，恢复就会停止。
+
+<Callout type="tip">
+  打猎前先吃东西：没吃饱的话，你自己什么都恢复不了。
+</Callout>
+
+## 食物与饱食度
+
+每种食物会把自己的时间加到饱食度上，总共最多 20 分钟。整份放不进这个上限的食物不会被吃掉：游戏会提示你已经吃饱了。每种食物的效果只持续它自己的时间，只算最强的那一种；即使最后一个效果结束了，你仍然是吃饱的状态，也仍在恢复。
+
+## 药水
+
+每瓶药水的说明里写着能治疗多少、持续几秒，并在这段时间内慢慢治疗。喝完一瓶后，要等 7.5 秒才能再喝同一种。空瓶会回到包里；包满了就掉在你脚下。
+
+<EntityList refs={["item:health-potion", "item:mana-potion", "item:big-health-potion", "item:big-mana-potion"]} />
+
+## 没有帮助的做法
+
+坐下不会加快恢复。死亡时什么都不会治疗，仍在生效的药水也会停止（见 <EntityLink to="guide:death" />）。
+
+## 常见问题
+
+<Question id="health-wont-come-back" q="我的生命不会自己恢复。">
+  你没吃饱。吃点东西，恢复马上就会开始。
+</Question>
+<Question id="two-potions" q="可以连续喝两瓶药水吗？">
+  同一种药水，要等 7.5 秒。
+</Question>
+<Question id="you-are-full" q="游戏说我已经吃饱了。">
+  饱食度最多 20 分钟。等它降到能放下整份食物为止。
+</Question>

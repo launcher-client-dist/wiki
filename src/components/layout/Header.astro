@@ -1,0 +1,200 @@
+---
+/** The site header: brand, sections (shipped ones are links, the rest "em breve"), search, language, theme, phone menu. */
+import { ui } from "../../i18n/index.ts";
+import { LANGS, HREFLANG, type Lang } from "../../lib/i18n.ts";
+import { homePath, NAV_KINDS, sectionPath, SHIPPED_KINDS, type Alternates } from "../../lib/routes.ts";
+import type { EntityKind } from "../../lib/entities/types.ts";
+import Icon from "../ui/Icon.astro";
+import PixelArt from "../ui/PixelArt.astro";
+import Badge from "../ui/Badge.astro";
+import { mapPath } from "../../lib/map/links.ts";
+import { recipesPath } from "../../lib/recipes/data.ts";
+import { RECIPE_ART } from "../../lib/kind-art.ts";
+interface Props {
+  lang: Lang;
+  alternates: Alternates;
+  /** The section the page belongs to; "map" for the map, "recipes" for the Recipes page. */
+  current?: EntityKind | "map" | "recipes";
+}
+const { lang, alternates, current } = Astro.props;
+const t = ui(lang);
+const shipped = (k: EntityKind) => SHIPPED_KINDS.includes(k);
+/** The Recipes page (a list page, not an entity kind) sits with the page types, after Places. */
+const ENTRIES: (EntityKind | "recipes")[] = NAV_KINDS.flatMap((k) => (k === "place" ? [k, "recipes" as const] : [k]));
+---
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href={homePath(lang)}>
+      <PixelArt logo size={34} />
+      <span class="brand-name">Opengea <small>Wiki</small></span>
+    </a>
+    <nav class="main-nav" aria-label={t.navLabel}>
+      {ENTRIES.map((k) => k === "recipes" ? (
+        <a href={recipesPath(lang)} aria-current={current === "recipes" ? "page" : undefined}>{t.recipesNav}</a>
+      ) : shipped(k) ? (
+        <a href={sectionPath(k, lang)} aria-current={current === k ? "page" : undefined}>{t.kindPlural[k]}</a>
+      ) : (
+        <span class="soon" title={t.soon} aria-disabled="true">{t.kindPlural[k]}</span>
+      ))}
+      <a href={mapPath(lang)} aria-current={current === "map" ? "page" : undefined}>{t.mapNav}</a>
+    </nav>
+    <div class="tools">
+      <button class="search-trigger" type="button" data-open-search aria-keyshortcuts="Control+K /">
+        <Icon name="search" /><span class="label">{t.searchShort}</span><kbd>Ctrl K</kbd>
+      </button>
+      <nav class="lang" aria-label={t.langSwitchLabel}>
+        {LANGS.map((l) => (
+          <a href={alternates[l]} hreflang={HREFLANG[l]} lang={HREFLANG[l]} aria-current={l === lang ? "true" : undefined} title={ui(l).readIn}>{ui(l).langShort}</a>
+        ))}
+      </nav>
+      {/* phones: one button with the current language, opening the list of all of them (room for any number) */}
+      <details class="lang-pick">
+        <summary aria-label={`${t.langShort}, ${t.langSwitchLabel}`}><span>{t.langShort}</span><Icon name="chevron" size={14} /></summary>
+        <ul>
+          {LANGS.map((l) => (
+            <li><a href={alternates[l]} hreflang={HREFLANG[l]} lang={HREFLANG[l]} aria-current={l === lang ? "true" : undefined}><b>{ui(l).langShort}</b>{ui(l).langName}</a></li>
+          ))}
+        </ul>
+      </details>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle data-to-dark={t.themeToDark} data-to-light={t.themeToLight} aria-label={t.themeToLight}>
+        <span class="moon"><Icon name="moon" /></span><span class="sun"><Icon name="sun" /></span>
+      </button>
+      <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="wiki-mobile-nav" data-menu data-open-label={t.menuOpen} data-close-label={t.menuClose} aria-label={t.menuOpen}>
+        <span class="open-i"><Icon name="menu" /></span><span class="close-i"><Icon name="close" /></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="wiki-mobile-nav" aria-label={t.navLabel} hidden>
+    <ul class="container">
+      {ENTRIES.map((k) => (
+        <li>
+          {k === "recipes" ? (
+            <a href={recipesPath(lang)} aria-current={current === "recipes" ? "page" : undefined}><PixelArt art={RECIPE_ART} size={28} />{t.recipesNav}</a>
+          ) : shipped(k) ? (
+            <a href={sectionPath(k, lang)} aria-current={current === k ? "page" : undefined}><PixelArt kind={k} size={28} />{t.kindPlural[k]}</a>
+          ) : (
+            <span class="soon-row"><PixelArt kind={k} size={28} />{t.kindPlural[k]}<Badge tone="soon" icon="clock">{t.soon}</Badge></span>
+          )}
+        </li>
+      ))}
+      <li><a href={mapPath(lang)} aria-current={current === "map" ? "page" : undefined}><span class="nav-map-i" aria-hidden="true"><Icon name="map" size={22} /></span>{t.mapNav}</a></li>
+    </ul>
+  </nav>
+</header>
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>("[data-theme-toggle]");
+  const root = document.documentElement;
+  const label = () => {
+    if (!toggle) return;
+    const light = root.dataset.theme === "light";
+    toggle.setAttribute("aria-label", (light ? toggle.dataset.toDark : toggle.dataset.toLight) ?? "");
+  };
+  label();
+  toggle?.addEventListener("click", () => {
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    root.dataset.theme = next;
+    try { localStorage.setItem("wiki-theme", next); } catch { /* private mode: the choice lasts this page */ }
+    label();
+  });
+
+  const menuBtn = document.querySelector<HTMLButtonElement>("[data-menu]");
+  const menu = document.getElementById("wiki-mobile-nav");
+  const setMenu = (open: boolean) => {
+    if (!menuBtn || !menu) return;
+    menu.hidden = !open;
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", (open ? menuBtn.dataset.closeLabel : menuBtn.dataset.openLabel) ?? "");
+  };
+  menuBtn?.addEventListener("click", () => setMenu(menu?.hidden === true));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu?.isConnected && !menu.hidden) { setMenu(false); menuBtn?.focus(); } });
+  matchMedia("(min-width: 1280px)").addEventListener("change", (e) => e.matches && setMenu(false));
+</script>
+<style>
+  .site-header { position: sticky; top: 0; z-index: 50; background: var(--header-bg); border-bottom: var(--bw) solid var(--border);
+    backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); }
+  .bar { display: flex; align-items: center; gap: var(--s-3); height: var(--header-h); }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--heading); flex-shrink: 0; }
+  .brand-name { font: 600 1.375rem / 1 var(--font-display); letter-spacing: 0.01em; }
+  .brand-name small { display: block; margin-top: 3px; font: 700 0.625rem / 1 var(--font-body); letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-muted); }
+
+  .main-nav { display: none; gap: 2px; margin-left: var(--s-4); }
+  .main-nav a, .main-nav .soon { padding: 8px 11px; border-radius: var(--r-m); font-weight: 600; font-size: 0.9375rem; text-decoration: none; }
+  .main-nav a { color: var(--text-muted); }
+  .main-nav a:hover { color: var(--text); background: var(--hover-strong); }
+  .main-nav a[aria-current="page"] { color: var(--heading); background: var(--surface-2); box-shadow: inset 0 -2px 0 var(--accent); }
+  .main-nav .soon { color: var(--text-faint); cursor: default; }
+  /* the whole nav from 1280 px (eight entries since the Recipes page; the menu button below that) */
+  @media (min-width: 1280px) { .main-nav { display: flex; } .menu-btn { display: none !important; } }
+  /* nine entries plus the search, languages and theme (the header's width is capped, es and pt are the longest): a
+     tighter nav, and the search box as wide as its words; below 1440 px without its Ctrl K hint */
+  @media (min-width: 1280px) {
+    .main-nav { margin-left: var(--s-3); }
+    .main-nav a, .main-nav .soon { padding: 8px 8px; }
+  }
+
+  .tools { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+  .search-trigger, .icon-btn, .lang {
+    height: 40px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--surface); color: var(--text-muted);
+    cursor: pointer;
+  }
+  .search-trigger { display: flex; align-items: center; gap: 10px; padding: 0 10px; font: 500 var(--fs-sm) / 1 var(--font-body); }
+  .search-trigger:hover, .icon-btn:hover { color: var(--text); background: var(--surface-2); }
+  .search-trigger kbd { display: none; }
+  .search-trigger .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (min-width: 720px) {
+    .search-trigger { min-width: 220px; padding: 0 8px 0 12px; }
+    .search-trigger .label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+    .search-trigger kbd { display: inline-block; margin-left: auto; }
+  }
+  @media (min-width: 1280px) { .search-trigger { min-width: 0; } }
+  @media (min-width: 1280px) and (max-width: 1439px) {
+    .search-trigger kbd { display: none; }
+  }
+  .icon-btn { width: 40px; display: grid; place-items: center; }
+  .lang { display: flex; padding: 3px; gap: 2px; cursor: default; }
+  .lang a { display: grid; place-items: center; padding: 0 8px; border-radius: var(--r-s); font: 800 0.75rem / 1 var(--font-body); letter-spacing: 0.05em; color: var(--text-muted); text-decoration: none; white-space: nowrap; }
+  .lang a:hover { color: var(--text); background: var(--hover-strong); }
+  .lang a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+  .lang-pick { display: none; position: relative; }
+  .lang-pick summary { list-style: none; display: flex; align-items: center; gap: 4px; height: 36px; padding: 0 8px; border: var(--bw) solid var(--border);
+    border-radius: var(--r-m); background: var(--surface); cursor: pointer; font: 700 0.75rem / 1 var(--font-body); letter-spacing: 0.05em; color: var(--heading); }
+  .lang-pick summary::-webkit-details-marker { display: none; }
+  .lang-pick[open] summary { background: var(--surface-2); }
+  .lang-pick summary :global(.icon) { transform: rotate(90deg); transition: transform 0.15s; }
+  .lang-pick[open] summary :global(.icon) { transform: rotate(-90deg); }
+  @media (prefers-reduced-motion: reduce) { .lang-pick summary :global(.icon) { transition: none; } }
+  .lang-pick ul { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 170px; list-style: none; margin: 0; padding: 6px;
+    background: var(--popover-bg); border: var(--bw) solid var(--border-strong); border-radius: var(--r-l); box-shadow: var(--shadow-3); }
+  .lang-pick a:hover { background: var(--hover-strong); }
+  .lang-pick a { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: var(--r-m); color: var(--text); text-decoration: none; font-weight: 600; }
+  .lang-pick a b { min-width: 2em; font-size: 0.75rem; letter-spacing: 0.05em; color: var(--text-muted); }
+  .lang-pick a[aria-current="true"] { background: var(--accent); color: var(--on-accent); }
+  .lang-pick a[aria-current="true"] b { color: var(--on-accent); }
+
+  .theme-toggle .sun, :global(:root[data-theme="light"]) .theme-toggle .moon { display: none; }
+  :global(:root[data-theme="light"]) .theme-toggle .sun { display: contents; }
+  .menu-btn .close-i, .menu-btn[aria-expanded="true"] .open-i { display: none; }
+  .menu-btn[aria-expanded="true"] .close-i { display: contents; }
+  .menu-btn[aria-expanded="true"] { background: var(--surface-2); color: var(--heading); }
+
+  .mobile-nav { border-top: var(--bw) solid var(--border); background: var(--bg); box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3); }
+  .mobile-nav ul { list-style: none; margin: 0; padding-top: 10px; padding-bottom: 14px; display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+  .mobile-nav a, .soon-row { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: var(--r-m); font-weight: 700; text-decoration: none; border: var(--bw) solid var(--border); background: var(--surface); }
+  .mobile-nav a { color: var(--heading); }
+  .nav-map-i { display: inline-grid; place-items: center; width: 28px; height: 28px; flex: none; color: var(--accent-text); }
+  .mobile-nav a[aria-current="page"] { border-color: var(--accent); }
+  .soon-row { color: var(--text-faint); border-style: dashed; }
+  .soon-row :global(.badge) { margin-left: auto; }
+  .soon-row :global(.pixel-art) { opacity: 0.55; filter: saturate(0.3); }
+  @media (max-width: 479px) {
+    .bar { gap: 8px; }
+    .tools { gap: 5px; }
+    .brand { gap: 8px; }
+    .brand :global(.pixel-art) { --size: 28px !important; }
+    .brand-name { font-size: 1.1875rem; }
+    .search-trigger, .icon-btn { width: 36px; height: 36px; padding: 0; justify-content: center; }
+    .lang { display: none; }
+    .lang-pick { display: block; }
+  }
+  @media (max-width: 359px) { .brand-name small { display: none; } }
+</style>

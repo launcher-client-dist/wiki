@@ -1,0 +1,40 @@
+---
+/**
+ * A guide's icon from the game: an entity's own icon by ref ("item:small-skull") or one of the game's UI icons by name
+ * ("xp", "house"), drawn in a dark well of `size` px. Decorative: the words beside it say what it is.
+ * Both are pixel art at a whole scale: the largest that fits the well (a 16 px item sprite at 3x in a 52 px well, a
+ * 24 px backpack at 2x), so a card's item icon reads as large as its neighbours' UI icons.
+ */
+import { getRegistry } from "../../lib/site-registry.ts";
+import { isLang, DEFAULT_LANG, type Lang } from "../../lib/i18n.ts";
+import GameIcon from "../ui/GameIcon.astro";
+import { artNudge } from "../../lib/art-centre.ts";
+
+interface Props {
+  icon: string;
+  size?: number;
+}
+const { icon, size = 52 } = Astro.props;
+const lang: Lang = isLang(Astro.params.lang) ? Astro.params.lang : DEFAULT_LANG;
+const isRef = icon.includes(":");
+const pic = isRef ? (await getRegistry()).link(icon, lang).icon : undefined;
+if (isRef && !pic) throw new Error(`GuideIcon: ${icon} has no icon`);
+const scale = pic ? Math.max(1, Math.floor((size - 4) / Math.max(pic.width, pic.height))) : 1;
+// an item sprite's art centred in the well (the Small Skull sits a pixel up and left): lib/art-centre.ts
+const [nx, ny] = pic?.pixel ? await artNudge(pic.src) : [0, 0];
+const nudge = nx || ny ? `translate:${nx * scale}px ${ny * scale}px` : undefined;
+// a UI sprite (9-16 px) leaves a thin inset, like the item pages' icon slots
+const inner = size - 2 * Math.max(4, Math.round(size * 0.08));
+---
+<span class="gi" style={`--gi:${size}px`} aria-hidden="true">
+  {pic ? (
+    <img src={pic.src} alt="" width={pic.width * scale} height={pic.height * scale} class:list={{ px: pic.pixel }} decoding="async" style={nudge} />
+  ) : (
+    <GameIcon name={icon} fit={inner} />
+  )}
+</span>
+<style>
+  .gi { width: var(--gi); height: var(--gi); flex: none; display: grid; place-items: center; border-radius: var(--r-m);
+    background: var(--icon-slot-bg); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .px { image-rendering: pixelated; }
+</style>

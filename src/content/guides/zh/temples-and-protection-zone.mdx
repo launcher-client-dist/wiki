@@ -1,0 +1,66 @@
+---
+key: temples
+hub: first-steps
+icon: "house"
+title: "神殿与保护区"
+description: "如何选择死亡后复活的神殿，以及保护区的作用：不能攻击也不会被攻击，怪物停止攻击，还有哪些人进不去保护区。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 12
+related: ["guide:first-steps"]
+---
+
+<Answer>
+右键点击神殿的传送门，死亡后就会在那里复活。在保护区里，谁都不能攻击也不会被攻击，怪物也会停止攻击你。
+</Answer>
+
+<Facts>
+  <Fact icon="house" title="你的神殿">最后选择的那座神殿的传送门</Fact>
+  <Fact icon="src-map" title="从未选择">在 Basile 的神殿复活</Fact>
+  <Fact icon="stat-defense" title="保护区内">不能攻击也不会被攻击</Fact>
+  <Fact icon="boss" title="怪物">停止攻击保护区里的人</Fact>
+  <Fact icon="time" title="离开保护区">1.5 秒内不能攻击</Fact>
+  <Fact icon="cat-weapon" title="黄色骷髅">进不了保护区</Fact>
+</Facts>
+
+## 选择你的神殿
+
+右键点击神殿的传送门：游戏会提示它已成为你的复活点，死亡后你就会回到那里。如果从未选择过，你会在 <EntityLink to="place:basile-s-temple" /> 复活。
+
+<Figure src="/renders/places/vecan-hospital.webp" alt="从上方看 Vecan 医院" width={1200} height={500}>
+  <EntityLink to="place:vecan-hospital" />：有神殿的地点之一。<MapLink variant="inline" href="https://map.opengea.tech/#2.AgDxBM8DBgECAQEBAAAUjQjjC0tNTsxT8MgvLsgsScwBAA" entity="place:vecan-hospital" />
+</Figure>
+
+以下是有神殿传送门的地点：
+
+<EntityList refs={["place:basile-s-temple", "place:basile-west-tower", "place:vecan-hospital", "place:seymour-s-mausoleum", "place:nordha", "place:townhall", "place:trident-passage", "place:salazar-shop"]} />
+
+## 什么是保护区
+
+地图上有些区域是保护区，例如大多数神殿的周围（不是全部）。在保护区内：
+
+- 你不能发起攻击，其他玩家也不能攻击你；
+- 追着你的怪物会停止攻击；
+- 怪物的法术打不到你。
+
+在保护区内关闭游戏，你的角色会立刻离开世界（见 <EntityLink to="guide:logout-in-combat" />）。
+
+## 离开保护区
+
+离开保护区后，你在 1.5 秒内不能攻击：普通攻击、攻击法术和符文、点燃炸弹都不行。这样就没人能走出去打一下再躲回来。
+
+<Callout type="warn">
+  有两种情况会让你进不去：攻击其他玩家后出现的黄色骷髅（见 <EntityLink to="guide:pvp" />），以及坐骑拉着装满东西的车。
+</Callout>
+
+## 常见问题
+
+<Question id="monster-near-temple" q="我在神殿附近被怪物攻击了。">
+  不是每座神殿都在保护区里，而且每个保护区都有边界：在边界外，怪物照常攻击。
+</Question>
+<Question id="cant-enter-zone" q="我进不了保护区。">
+  你带着黄色骷髅，或者正拉着装满东西的车。等骷髅消失，或者把车卸空。
+</Question>
+<Question id="wrong-temple" q="我死后在另一座神殿复活了。">
+  你会回到最后选择的那座神殿。如果从未选择，就回到 Basile。
+</Question>

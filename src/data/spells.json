@@ -1,0 +1,4532 @@
+{
+ "spells": [
+  {
+   "books": [
+    "blue-spellbook-light"
+   ],
+   "casters": [],
+   "cooldown": 2.0,
+   "id": "light",
+   "items": [],
+   "key": 1,
+   "mana": {
+    "n": 20
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic to use this spell.",
+     "es": "Necesitas 1 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia para usar este feitiço.",
+     "zh": "你需要1点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s1",
+   "runes": [],
+   "school": {
+    "id": 10,
+    "name": {
+     "en": "Light Spell",
+     "es": "Hechizo de Luz",
+     "pt": "Magia de Luz",
+     "zh": "光明法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 0,
+    "name": {
+     "en": "Basic Support",
+     "es": "Apoyo Básico",
+     "pt": "Suporte Básico",
+     "zh": "初级辅助"
+    }
+   },
+   "text": {
+    "en": "Conjures a light that attaches to your character for 10 minutes.",
+    "es": "Conjura una luz que se adhiere a tu personaje durante 10 minutos.",
+    "pt": "Conjura uma luz que se prende ao seu personagem por 10 minutos.",
+    "zh": "凝聚出一团光，附着在你的角色身上，持续10分钟。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "friend-of-apogea",
+    "royal-marks",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "area": {
+    "n": 3,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "red-spellbook-fireball"
+   ],
+   "casters": [],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 40,
+      "text": {
+       "en": "40 Base Damage",
+       "es": "40 de Daño Base",
+       "pt": "40 Dano Base",
+       "zh": "40基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 140,
+      "text": {
+       "en": "+ 140% of Magic",
+       "es": "+ 140% de la Magia",
+       "pt": "+ 140% de Magia",
+       "zh": "+ 140%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "fireball",
+   "items": [],
+   "key": 2,
+   "mana": {
+    "n": 200
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 30,
+    "text": {
+     "en": "You need 30 Magic to use this spell.",
+     "es": "Necesitas 30 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 30 Magia para usar este feitiço.",
+     "zh": "你需要30点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s2",
+   "runes": [
+    "red-rune-kenaz",
+    "red-rune-laguz",
+    "red-rune-raido",
+    "red-rune-uruz"
+   ],
+   "school": {
+    "id": 2,
+    "name": {
+     "en": "Fire Spell",
+     "es": "Hechizo de Fuego",
+     "pt": "Magia de Fogo",
+     "zh": "火焰法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Shoots a projectile that on impact creates a fire spell in an area of 3x3 that damages enemies.",
+    "es": "Dispara un proyectil que al impactar crea un hechizo de fuego en un área de 3x3 que daña enemigos.",
+    "pt": "Dispara um projétil que ao impactar cria um feitiço de fogo em uma área 3x3 que causa dano aos inimigos.",
+    "zh": "发射一枚弹体，命中时在3x3范围内形成火焰法术，对敌人造成伤害。"
+   },
+   "traits": [
+    "conflagrated-mind",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "blue-spellbook-magic-wall"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "magic-wall",
+   "items": [],
+   "key": 3,
+   "mana": {
+    "n": 175
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 12,
+    "text": {
+     "en": "You need 12 Magic to use this spell.",
+     "es": "Necesitas 12 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 12 Magia para usar este feitiço.",
+     "zh": "你需要12点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 9,
+   "ref": "spell:s3",
+   "runes": [
+    "purple-rune-algiz",
+    "purple-rune-hagalaz"
+   ],
+   "school": {
+    "id": 8,
+    "name": {
+     "en": "Mystic Spell",
+     "es": "Hechizo Místico",
+     "pt": "Magia Mística",
+     "zh": "神秘法术"
+    }
+   },
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Creates a magic impenetrable wall that lasts for 30 seconds.",
+    "es": "Crea un muro mágico impenetrable que dura 30 segundos.",
+    "pt": "Cria uma parede mágica impenetrável que dura 30 segundos.",
+    "zh": "创造一面无法穿越的魔法墙，持续30秒。"
+   },
+   "traits": [
+    "arcane-trickster",
+    "chrono-conversion",
+    "gaff-hack",
+    "hunt-prep",
+    "meditation"
+   ]
+  },
+  {
+   "books": [
+    "blue-spellbook-heal"
+   ],
+   "casters": [],
+   "cooldown": 2.0,
+   "id": "heal",
+   "items": [],
+   "key": 4,
+   "mana": {
+    "n": 25
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 2,
+    "text": {
+     "en": "You need 2 Magic to use this spell.",
+     "es": "Necesitas 2 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 2 Magia para usar este feitiço.",
+     "zh": "你需要2点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s4",
+   "runes": [
+    "blue-rune-algiz",
+    "blue-rune-hagalaz"
+   ],
+   "school": {
+    "id": 12,
+    "name": {
+     "en": "Heal Spell",
+     "es": "Hechizo de Curación",
+     "pt": "Magia de Cura",
+     "zh": "治疗法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 0,
+    "name": {
+     "en": "Basic Support",
+     "es": "Apoyo Básico",
+     "pt": "Suporte Básico",
+     "zh": "初级辅助"
+    }
+   },
+   "text": {
+    "en": "Heals your character. \nWill heal 5% of your missing Health.",
+    "es": "Cura tu personaje. Curará el 5% de tu vida perdida.",
+    "pt": "Cura seu personagem. Irá curar 5% de sua vida perdida.",
+    "zh": "治疗你的角色。\n将恢复你已损失生命的5%。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "magic-touch",
+    "power-contact",
+    "royal-marks",
+    "shining-front",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "square"
+   },
+   "books": [
+    "red-spellbook-water-pillar"
+   ],
+   "casters": [
+    "monster:conquest-oracle",
+    "monster:tomb-diviner"
+   ],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": true,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 35,
+      "text": {
+       "en": "35 Base Healing",
+       "es": "35 de Curación Base",
+       "pt": "35 Cura Base",
+       "zh": "35基础治疗"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 140,
+      "text": {
+       "en": "+ 140% of Magic",
+       "es": "+ 140% de la Magia",
+       "pt": "+ 140% de Magia",
+       "zh": "+ 140%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "water-pillar",
+   "items": [],
+   "key": 5,
+   "mana": {
+    "n": 200
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 30,
+    "text": {
+     "en": "You need 30 Magic to use this spell.",
+     "es": "Necesitas 30 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 30 Magia para usar este feitiço.",
+     "zh": "你需要30点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 7,
+   "ref": "spell:s5",
+   "runes": [
+    "blue-rune-kenaz",
+    "blue-rune-laguz",
+    "blue-rune-raido",
+    "blue-rune-uruz"
+   ],
+   "school": {
+    "id": 7,
+    "name": {
+     "en": "Water Spell",
+     "es": "Hechizo de Agua",
+     "pt": "Magia de Água",
+     "zh": "水系法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts a 1x1 square area water spell that damages enemies and heals players.",
+    "es": "Lanza un hechizo de agua en área cuadrada de 1x1 que daña enemigos y cura jugadores.",
+    "pt": "Lança um feitiço de água em área quadrada 1x1 que causa dano aos inimigos e cura jogadores.",
+    "zh": "施放一个1x1方形范围的水系法术，对敌人造成伤害并治疗玩家。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "area": {
+    "half": 3,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-energy-hull"
+   ],
+   "casters": [
+    "monster:omen",
+    "monster:pestilence-knight",
+    "monster:swamp-tentacle"
+   ],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 35,
+      "text": {
+       "en": "35 Base Damage",
+       "es": "35 de Daño Base",
+       "pt": "35 Dano Base",
+       "zh": "35基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 145,
+      "text": {
+       "en": "+ 145% of Magic",
+       "es": "+ 145% de la Magia",
+       "pt": "+ 145% de Magia",
+       "zh": "+ 145%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "energy-hull",
+   "items": [],
+   "key": 6,
+   "mana": {
+    "n": 200
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 25,
+    "text": {
+     "en": "You need 25 Magic to use this spell.",
+     "es": "Necesitas 25 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 25 Magia para usar este feitiço.",
+     "zh": "你需要25点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s6",
+   "runes": [
+    "purple-rune-kenaz",
+    "purple-rune-laguz",
+    "purple-rune-raido",
+    "purple-rune-uruz"
+   ],
+   "school": {
+    "id": 1,
+    "name": {
+     "en": "Energy Spell",
+     "es": "Hechizo de Energía",
+     "pt": "Magia de Energia",
+     "zh": "能量法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Conjures a large and slow projectile that passes through enemies, damaging them.",
+    "es": "Conjura un proyectil grande y lento que atraviesa enemigos, dañándolos.",
+    "pt": "Conjura um projétil grande e lento que atravessa inimigos, causando dano.",
+    "zh": "凝聚出一枚巨大而缓慢的弹体，它会穿过敌人并对其造成伤害。"
+   },
+   "traits": [
+    "charged-body",
+    "diamond-skin",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "green-spellbook-dash"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "dash",
+   "items": [],
+   "key": 7,
+   "mana": {
+    "min": 20,
+    "minAt": 16,
+    "n": 100,
+    "step": 5
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic to use this spell.",
+     "es": "Necesitas 1 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia para usar este feitiço.",
+     "zh": "你需要1点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 5,
+   "ref": "spell:s7",
+   "runes": [
+    "green-rune-algiz",
+    "white-rune-hagalaz"
+   ],
+   "school": {
+    "id": 9,
+    "name": {
+     "en": "Time Spell",
+     "es": "Hechizo de Tiempo",
+     "pt": "Magia do Tempo",
+     "zh": "时间法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Dash towards location.\nThe cost of this spell is lowered based on your Ability.",
+    "es": "Avanza hacia la ubicación.\nEl coste de este hechizo se reduce según tu habilidad.",
+    "pt": "Avança em direção ao local.\nO custo desta magia é reduzido baseado em sua habilidade.",
+    "zh": "向目标位置冲刺。\n此法术的消耗会根据你的武技降低。"
+   },
+   "traits": [
+    "arcane-trickster",
+    "chrono-conversion",
+    "gaff-hack",
+    "hunt-prep",
+    "meditation",
+    "razor-sprint",
+    "shift-wardens"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "yellow-spellbook-magic-growth"
+   ],
+   "buff": {
+    "seconds": 60,
+    "text": {
+     "en": "Buffs Max Health by 135 for 60 seconds.",
+     "es": "Aumenta la Vida Máxima en 135 por 60 segundos.",
+     "pt": "Adiciona 135 à Vida Máxima por 60 segundos.",
+     "zh": "使生命上限提升135，持续60秒。"
+    },
+    "type": 8,
+    "value": 135
+   },
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "magic-growth",
+   "items": [],
+   "key": 8,
+   "mana": {
+    "n": 375
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 30,
+    "text": {
+     "en": "You need 30 Magic to use this spell.",
+     "es": "Necesitas 30 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 30 Magia para usar este feitiço.",
+     "zh": "你需要30点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s8",
+   "runes": [
+    "amber-rune-algiz",
+    "amber-rune-hagalaz",
+    "green-rune-othila"
+   ],
+   "school": {
+    "id": 5,
+    "name": {
+     "en": "Earth Spell",
+     "es": "Hechizo de Tierra",
+     "pt": "Magia de Terra",
+     "zh": "大地法术"
+    }
+   },
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Adds maximum Health to the affected target for one minute.",
+    "es": "Añade vida máxima al objetivo afectado durante un minuto.",
+    "pt": "Adiciona vida máxima ao alvo afetado por um minuto.",
+    "zh": "使受影响的目标增加最大生命，持续一分钟。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "books": [
+    "yellow-spellbook-shield-block"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "shield-block",
+   "items": [],
+   "key": 9,
+   "mana": {
+    "n": 50
+   },
+   "needs": {
+    "ability": 10,
+    "magic": 2,
+    "text": {
+     "en": "You need 2 Magic and 10 Ability to use this spell.",
+     "es": "Necesitas 2 de Magia y 10 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 2 Magia e 10 Habilidade para usar este feitiço.",
+     "zh": "你需要2点法术强度和10点武技才能使用此法术。"
+    }
+   },
+   "ref": "spell:s9",
+   "runes": [
+    "yellow-rune-algiz",
+    "yellow-rune-hagalaz"
+   ],
+   "school": {
+    "id": 16,
+    "name": {
+     "en": "Defense Spell",
+     "es": "Hechizo de Defensa",
+     "pt": "Magia de Defesa",
+     "zh": "防御法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Creates a Magic Shield equals to twice your current Defense, capped at 100.",
+    "es": "Crea un escudo mágico igual al doble de tu Defensa actual, limitado a 100.",
+    "pt": "Cria um escudo mágico igual ao dobro da sua Defesa atual, limitado a 100.",
+    "zh": "创造一个等于你当前防御两倍的魔法护盾，上限为100。"
+   },
+   "traits": [
+    "guard-training",
+    "royal-shield",
+    "shield-throw"
+   ]
+  },
+  {
+   "area": {
+    "half": 0,
+    "reach": 2,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-fierce-thrust"
+   ],
+   "casters": [],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 35,
+      "text": {
+       "en": "35 Base Damage",
+       "es": "35 de Daño Base",
+       "pt": "35 Dano Base",
+       "zh": "35基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 75,
+      "text": {
+       "en": "+ 75% of Damage",
+       "es": "+ 75% del Daño",
+       "pt": "+ 75% de Dano",
+       "zh": "+ 75%伤害"
+      }
+     }
+    ]
+   },
+   "id": "fierce-thrust",
+   "items": [],
+   "key": 15,
+   "mana": {
+    "n": 75
+   },
+   "needs": {
+    "ability": 30,
+    "magic": 2,
+    "text": {
+     "en": "You need 2 Magic and 30 Ability to use this spell.",
+     "es": "Necesitas 2 de Magia y 30 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 2 Magia e 30 Habilidade para usar este feitiço.",
+     "zh": "你需要2点法术强度和30点武技才能使用此法术。"
+    }
+   },
+   "reach": 2,
+   "ref": "spell:s15",
+   "runes": [
+    "white-rune-kenaz",
+    "white-rune-laguz",
+    "white-rune-raido",
+    "white-rune-uruz"
+   ],
+   "school": {
+    "id": 14,
+    "name": {
+     "en": "Blade Spell",
+     "es": "Hechizo de Filo",
+     "pt": "Magia de Lâmina",
+     "zh": "刀刃法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Damages all enemies towards direction.",
+    "es": "Daña a todos los enemigos hacia la dirección.",
+    "pt": "Causa dano a todos os inimigos na direção.",
+    "zh": "对某个方向上的所有敌人造成伤害。"
+   },
+   "traits": [
+    "bullseye",
+    "call-to-arms",
+    "deferred-reverence",
+    "fancing-classes",
+    "highlander",
+    "prima-draw"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "red-spellbook-conjure-fire"
+   ],
+   "casters": [],
+   "cooldown": 2.5,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Damage",
+       "es": "25 de Daño Base",
+       "pt": "25 Dano Base",
+       "zh": "25基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 65,
+      "text": {
+       "en": "+ 65% of Magic",
+       "es": "+ 65% de la Magia",
+       "pt": "+ 65% de Magia",
+       "zh": "+ 65%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "conjure-fire",
+   "items": [],
+   "key": 16,
+   "mana": {
+    "n": 30
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 5,
+    "text": {
+     "en": "You need 5 Magic to use this spell.",
+     "es": "Necesitas 5 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 5 Magia para usar este feitiço.",
+     "zh": "你需要5点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s16",
+   "runes": [
+    "red-rune-kenaz",
+    "red-rune-laguz",
+    "red-rune-raido",
+    "red-rune-uruz"
+   ],
+   "school": {
+    "id": 2,
+    "name": {
+     "en": "Fire Spell",
+     "es": "Hechizo de Fuego",
+     "pt": "Magia de Fogo",
+     "zh": "火焰法术"
+    }
+   },
+   "tab": {
+    "id": 1,
+    "name": {
+     "en": "Basic Offensive",
+     "es": "Ofensivo Básico",
+     "pt": "Ofensivo Básico",
+     "zh": "初级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts a single square area fire spell that damages enemies.",
+    "es": "Lanza un hechizo de fuego en área de un cuadrado que daña a los enemigos.",
+    "pt": "Lança uma magia de fogo em área de um quadrado que causa dano aos inimigos.",
+    "zh": "施放一个单格范围的火焰法术，对敌人造成伤害。"
+   },
+   "traits": [
+    "conflagrated-mind",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "half": 0,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-precise-shot"
+   ],
+   "casters": [],
+   "cooldown": 2.5,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Damage",
+       "es": "15 de Daño Base",
+       "pt": "15 Dano Base",
+       "zh": "15基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 20,
+      "text": {
+       "en": "+ 20% of Damage",
+       "es": "+ 20% del Daño",
+       "pt": "+ 20% de Dano",
+       "zh": "+ 20%伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 80,
+      "text": {
+       "en": "+ 80% of Magic",
+       "es": "+ 80% de la Magia",
+       "pt": "+ 80% de Magia",
+       "zh": "+ 80%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "precise-shot",
+   "items": [],
+   "key": 17,
+   "mana": {
+    "n": 40
+   },
+   "needs": {
+    "ability": 10,
+    "magic": 5,
+    "text": {
+     "en": "You need 5 Magic and 10 Ability to use this spell.",
+     "es": "Necesitas 5 de Magia y 10 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 5 Magia e 10 Habilidade para usar este feitiço.",
+     "zh": "你需要5点法术强度和10点武技才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s17",
+   "runes": [
+    "green-rune-kenaz",
+    "green-rune-laguz",
+    "green-rune-raido",
+    "green-rune-uruz"
+   ],
+   "school": {
+    "id": 15,
+    "name": {
+     "en": "Arrow Spell",
+     "es": "Hechizo de Flecha",
+     "pt": "Magia de Flecha",
+     "zh": "箭矢法术"
+    }
+   },
+   "tab": {
+    "id": 1,
+    "name": {
+     "en": "Basic Offensive",
+     "es": "Ofensivo Básico",
+     "pt": "Ofensivo Básico",
+     "zh": "初级攻势"
+    }
+   },
+   "text": {
+    "en": "Shoots an arrow projectile that damages on impact.",
+    "es": "Dispara un proyectil de flecha que daña al impactar.",
+    "pt": "Dispara um projétil de flecha que causa dano ao atingir.",
+    "zh": "射出一支箭矢，命中时造成伤害。"
+   },
+   "traits": [
+    "bullseye",
+    "deferred-reverence",
+    "diamond-skin",
+    "mothers-embrace",
+    "swiftstride"
+   ]
+  },
+  {
+   "area": {
+    "half": 0,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-energy-bolt"
+   ],
+   "casters": [
+    "monster:conquest-champion",
+    "monster:conquest-fowler",
+    "monster:imp",
+    "monster:mateo-the-bandit",
+    "monster:obelisk",
+    "monster:the-blackhat"
+   ],
+   "cooldown": 2.5,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Damage",
+       "es": "25 de Daño Base",
+       "pt": "25 Dano Base",
+       "zh": "25基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 90,
+      "text": {
+       "en": "+ 90% of Magic",
+       "es": "+ 90% de la Magia",
+       "pt": "+ 90% de Magia",
+       "zh": "+ 90%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "energy-bolt",
+   "items": [],
+   "key": 18,
+   "mana": {
+    "n": 45
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 7,
+    "text": {
+     "en": "You need 7 Magic to use this spell.",
+     "es": "Necesitas 7 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 7 Magia para usar este feitiço.",
+     "zh": "你需要7点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s18",
+   "runes": [
+    "purple-rune-kenaz",
+    "purple-rune-laguz",
+    "purple-rune-raido",
+    "purple-rune-uruz"
+   ],
+   "school": {
+    "id": 1,
+    "name": {
+     "en": "Energy Spell",
+     "es": "Hechizo de Energía",
+     "pt": "Magia de Energia",
+     "zh": "能量法术"
+    }
+   },
+   "tab": {
+    "id": 1,
+    "name": {
+     "en": "Basic Offensive",
+     "es": "Ofensivo Básico",
+     "pt": "Ofensivo Básico",
+     "zh": "初级攻势"
+    }
+   },
+   "text": {
+    "en": "Shoots a projectile that damages on impact.",
+    "es": "Dispara un proyectil que daña al impactar.",
+    "pt": "Dispara um projétil que causa dano ao atingir.",
+    "zh": "发射一枚弹体，命中时造成伤害。"
+   },
+   "traits": [
+    "charged-body",
+    "diamond-skin",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "self",
+    "shape": "square"
+   },
+   "books": [
+    "red-spellbook-berserk"
+   ],
+   "casters": [
+    "monster:crazed-occultist"
+   ],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Damage",
+       "es": "15 de Daño Base",
+       "pt": "15 Dano Base",
+       "zh": "15基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 40,
+      "text": {
+       "en": "+ 40% of Damage",
+       "es": "+ 40% del Daño",
+       "pt": "+ 40% de Dano",
+       "zh": "+ 40%伤害"
+      }
+     }
+    ]
+   },
+   "id": "berserk",
+   "items": [],
+   "key": 19,
+   "mana": {
+    "n": 40
+   },
+   "needs": {
+    "ability": 20,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic and 20 Ability to use this spell.",
+     "es": "Necesitas 1 de Magia y 20 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia e 20 Habilidade para usar este feitiço.",
+     "zh": "你需要1点法术强度和20点武技才能使用此法术。"
+    }
+   },
+   "ref": "spell:s19",
+   "runes": [
+    "white-rune-kenaz",
+    "white-rune-laguz",
+    "white-rune-raido",
+    "white-rune-uruz"
+   ],
+   "school": {
+    "id": 14,
+    "name": {
+     "en": "Blade Spell",
+     "es": "Hechizo de Filo",
+     "pt": "Magia de Lâmina",
+     "zh": "刀刃法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Damages around you in a 3x3 square area.\nThis spell can be cast using Health.",
+    "es": "Daña alrededor tuyo en un área cuadrada de 3x3.\nEste hechizo puede ser lanzado usando vida.",
+    "pt": "Causa dano ao seu redor em uma área quadrada de 3x3.\nEsta magia pode ser lançada usando vida.",
+    "zh": "对你周围3x3方形范围内造成伤害。\n此法术可以消耗生命施放。"
+   },
+   "traits": [
+    "bullseye",
+    "call-to-arms",
+    "deferred-reverence",
+    "fancing-classes",
+    "highlander",
+    "prima-draw"
+   ]
+  },
+  {
+   "area": {
+    "half": 2,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-crying-arrow"
+   ],
+   "casters": [],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Damage",
+       "es": "25 de Daño Base",
+       "pt": "25 Dano Base",
+       "zh": "25基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 40,
+      "text": {
+       "en": "+ 40% of Damage",
+       "es": "+ 40% del Daño",
+       "pt": "+ 40% de Dano",
+       "zh": "+ 40%伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 90,
+      "text": {
+       "en": "+ 90% of Magic",
+       "es": "+ 90% de la Magia",
+       "pt": "+ 90% de Magia",
+       "zh": "+ 90%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "crying-arrow",
+   "items": [],
+   "key": 20,
+   "mana": {
+    "n": 100
+   },
+   "needs": {
+    "ability": 30,
+    "magic": 10,
+    "text": {
+     "en": "You need 10 Magic and 30 Ability to use this spell.",
+     "es": "Necesitas 10 de Magia y 30 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 10 Magia e 30 Habilidade para usar este feitiço.",
+     "zh": "你需要10点法术强度和30点武技才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s20",
+   "runes": [
+    "green-rune-kenaz",
+    "green-rune-laguz",
+    "green-rune-raido",
+    "green-rune-uruz"
+   ],
+   "school": {
+    "id": 15,
+    "name": {
+     "en": "Arrow Spell",
+     "es": "Hechizo de Flecha",
+     "pt": "Magia de Flecha",
+     "zh": "箭矢法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts multiple arrows towards direction.",
+    "es": "Lanza múltiples flechas hacia la dirección.",
+    "pt": "Lança múltiplas flechas na direção.",
+    "zh": "朝某个方向射出多支箭矢。"
+   },
+   "traits": [
+    "bullseye",
+    "deferred-reverence",
+    "diamond-skin",
+    "mothers-embrace",
+    "swiftstride"
+   ]
+  },
+  {
+   "books": [
+    "red-spellbook-quick-attack"
+   ],
+   "buff": {
+    "seconds": 4,
+    "text": {
+     "en": "Buffs Attackspeed by 6 for 4 seconds.",
+     "es": "Aumenta la Velocidad de Ataque en 6 por 4 segundos.",
+     "pt": "Adiciona 6 à Velocidade de Ataque por 4 segundos.",
+     "zh": "使攻击速度提升6，持续4秒。"
+    },
+    "type": 6,
+    "value": 6
+   },
+   "casters": [],
+   "cooldown": 10.0,
+   "id": "quick-attack",
+   "items": [],
+   "key": 21,
+   "mana": {
+    "n": 70
+   },
+   "needs": {
+    "ability": 35,
+    "magic": 6,
+    "text": {
+     "en": "You need 6 Magic and 35 Ability to use this spell.",
+     "es": "Necesitas 6 de Magia y 35 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 6 Magia e 35 Habilidade para usar este feitiço.",
+     "zh": "你需要6点法术强度和35点武技才能使用此法术。"
+    }
+   },
+   "ref": "spell:s21",
+   "runes": [
+    "purple-rune-algiz",
+    "purple-rune-hagalaz"
+   ],
+   "school": {
+    "id": 8,
+    "name": {
+     "en": "Mystic Spell",
+     "es": "Hechizo Místico",
+     "pt": "Magia Mística",
+     "zh": "神秘法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Increases your Attackspeed by 7 for 4 seconds.",
+    "es": "Aumenta tu Velocidad de Ataque en 7 durante 4 segundos.",
+    "pt": "Aumenta sua Velocidade de Ataque em 7 por 4 segundos.",
+    "zh": "使你的攻击速度提升7，持续4秒。"
+   },
+   "traits": [
+    "arcane-trickster",
+    "chrono-conversion",
+    "gaff-hack",
+    "hunt-prep",
+    "meditation"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "red-spellbook-lightning"
+   ],
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 35,
+      "text": {
+       "en": "35 Base Damage",
+       "es": "35 de Daño Base",
+       "pt": "35 Dano Base",
+       "zh": "35基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 120,
+      "text": {
+       "en": "+ 120% of Magic",
+       "es": "+ 120% de la Magia",
+       "pt": "+ 120% de Magia",
+       "zh": "+ 120%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "lightning",
+   "items": [],
+   "key": 22,
+   "mana": {
+    "n": 100
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 25,
+    "text": {
+     "en": "You need 25 Magic to use this spell.",
+     "es": "Necesitas 25 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 25 Magia para usar este feitiço.",
+     "zh": "你需要25点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 7,
+   "ref": "spell:s22",
+   "runes": [
+    "purple-rune-kenaz",
+    "purple-rune-laguz",
+    "purple-rune-raido",
+    "purple-rune-uruz"
+   ],
+   "school": {
+    "id": 1,
+    "name": {
+     "en": "Energy Spell",
+     "es": "Hechizo de Energía",
+     "pt": "Magia de Energia",
+     "zh": "能量法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts a 3x3 round area energy spell that damages enemies.",
+    "es": "Lanza un hechizo de energía en área redonda de 3x3 que daña a los enemigos.",
+    "pt": "Lança uma magia de energia em área redonda de 3x3 que causa dano aos inimigos.",
+    "zh": "施放一个3x3圆形范围的能量法术，对敌人造成伤害。"
+   },
+   "traits": [
+    "charged-body",
+    "diamond-skin",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "red-spellbook-charge"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 15 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 15 por 3 segundos.",
+     "pt": "Remove 15 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低15，持续3秒。"
+    },
+    "type": 5,
+    "value": -15
+   },
+   "casters": [],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Damage",
+       "es": "25 de Daño Base",
+       "pt": "25 Dano Base",
+       "zh": "25基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 60,
+      "text": {
+       "en": "+ 60% of Damage",
+       "es": "+ 60% del Daño",
+       "pt": "+ 60% de Dano",
+       "zh": "+ 60%伤害"
+      }
+     }
+    ]
+   },
+   "id": "charge",
+   "items": [],
+   "key": 23,
+   "mana": {
+    "min": 50,
+    "minAt": 40,
+    "n": 250,
+    "step": 5
+   },
+   "needs": {
+    "ability": 30,
+    "magic": 3,
+    "text": {
+     "en": "You need 3 Magic and 30 Ability to use this spell.",
+     "es": "Necesitas 3 de Magia y 30 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 3 Magia e 30 Habilidade para usar este feitiço.",
+     "zh": "你需要3点法术强度和30点武技才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s23",
+   "runes": [
+    "white-rune-kenaz",
+    "white-rune-laguz",
+    "white-rune-othila",
+    "white-rune-raido",
+    "white-rune-uruz"
+   ],
+   "school": {
+    "id": 14,
+    "name": {
+     "en": "Blade Spell",
+     "es": "Hechizo de Filo",
+     "pt": "Magia de Lâmina",
+     "zh": "刀刃法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Jump towards target location, dealing damage and slowing targets.\nThe cost of this spell is lowered based on your Ability.",
+    "es": "Salta hacia la ubicación objetivo, causando daño y ralentizando objetivos.\nEl coste de este hechizo se reduce según tu habilidad.",
+    "pt": "Salta em direção ao local alvo, causando dano e desacelerando alvos.\nO custo deste feitiço é reduzido com base na sua habilidade.",
+    "zh": "跃向目标位置，造成伤害并使目标减速。\n此法术的消耗会根据你的武技降低。"
+   },
+   "traits": [
+    "bullseye",
+    "call-to-arms",
+    "deferred-reverence",
+    "fancing-classes",
+    "highlander",
+    "prima-draw"
+   ]
+  },
+  {
+   "books": [
+    "yellow-spellbook-starlight"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "starlight",
+   "items": [],
+   "key": 24,
+   "mana": {
+    "n": 75
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 6,
+    "text": {
+     "en": "You need 6 Magic to use this spell.",
+     "es": "Necesitas 6 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 6 Magia para usar este feitiço.",
+     "zh": "你需要6点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s24",
+   "runes": [],
+   "school": {
+    "id": 10,
+    "name": {
+     "en": "Light Spell",
+     "es": "Hechizo de Luz",
+     "pt": "Magia de Luz",
+     "zh": "光明法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Conjures a big light that attaches to your character for 10 minutes.",
+    "es": "Conjura una gran luz que se adhiere a tu personaje durante 10 minutos.",
+    "pt": "Conjura uma grande luz que se prende ao seu personagem por 10 minutos.",
+    "zh": "凝聚出一团巨大的光，附着在你的角色身上，持续10分钟。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "friend-of-apogea",
+    "royal-marks",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "books": [
+    "yellow-spellbook-find-person"
+   ],
+   "casters": [],
+   "cooldown": 2.0,
+   "id": "find-person",
+   "items": [],
+   "key": 26,
+   "mana": {
+    "n": 20
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic to use this spell.",
+     "es": "Necesitas 1 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia para usar este feitiço.",
+     "zh": "你需要1点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s26",
+   "runes": [],
+   "school": {
+    "id": 11,
+    "name": {
+     "en": "Conjure Spell",
+     "es": "Hechizo de Conjuración",
+     "pt": "Magia de Conjuração",
+     "zh": "凝聚法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 0,
+    "name": {
+     "en": "Basic Support",
+     "es": "Apoyo Básico",
+     "pt": "Suporte Básico",
+     "zh": "初级辅助"
+    }
+   },
+   "text": {
+    "en": "Finds a person using a name.",
+    "es": "Encuentra una persona usando un nombre.",
+    "pt": "Encontra uma pessoa usando um nome.",
+    "zh": "通过名字寻找一个人。"
+   },
+   "traits": [
+    "royal-shield"
+   ]
+  },
+  {
+   "books": [
+    "blue-spellbook-adjure"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "formula": {
+    "heal": true,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 50,
+      "text": {
+       "en": "50 Base Healing",
+       "es": "50 de Curación Base",
+       "pt": "50 Cura Base",
+       "zh": "50基础治疗"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 100,
+      "text": {
+       "en": "+ 100% of Magic",
+       "es": "+ 100% de la Magia",
+       "pt": "+ 100% de Magia",
+       "zh": "+ 100%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "adjure",
+   "items": [],
+   "key": 27,
+   "mana": {
+    "n": 125
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 9,
+    "text": {
+     "en": "You need 9 Magic to use this spell.",
+     "es": "Necesitas 9 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 9 Magia para usar este feitiço.",
+     "zh": "你需要9点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s27",
+   "runes": [
+    "blue-rune-algiz",
+    "blue-rune-hagalaz"
+   ],
+   "school": {
+    "id": 12,
+    "name": {
+     "en": "Heal Spell",
+     "es": "Hechizo de Curación",
+     "pt": "Magia de Cura",
+     "zh": "治疗法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Heal your character. Will heal 15% of your missing Health.",
+    "es": "Cura tu personaje. Curará el 15% de tu vida faltante.",
+    "pt": "Cura seu personagem. Curará 15% da sua vida ausente.",
+    "zh": "治疗你的角色。将恢复你已损失生命的15%。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "magic-touch",
+    "royal-marks",
+    "shining-front",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "books": [
+    "green-spellbook-haste"
+   ],
+   "buff": {
+    "seconds": 10,
+    "text": {
+     "en": "Buffs Movespeed by 4 for 10 seconds.",
+     "es": "Aumenta la Velocidad de Movimiento en 4 por 10 segundos.",
+     "pt": "Adiciona 4 à Velocidade de Movimento por 10 segundos.",
+     "zh": "使移动速度提升4，持续10秒。"
+    },
+    "type": 5,
+    "value": 4
+   },
+   "casters": [
+    "monster:huntsman",
+    "monster:mireling",
+    "monster:tock"
+   ],
+   "cooldown": 7.5,
+   "id": "haste",
+   "items": [],
+   "key": 43,
+   "mana": {
+    "min": 25,
+    "minAt": 20,
+    "n": 125,
+    "step": 5
+   },
+   "needs": {
+    "ability": 5,
+    "magic": 2,
+    "text": {
+     "en": "You need 2 Magic and 5 Ability to use this spell.",
+     "es": "Necesitas 2 de Magia y 5 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 2 Magia e 5 Habilidade para usar este feitiço.",
+     "zh": "你需要2点法术强度和5点武技才能使用此法术。"
+    }
+   },
+   "ref": "spell:s43",
+   "runes": [
+    "green-rune-algiz",
+    "white-rune-hagalaz"
+   ],
+   "school": {
+    "id": 9,
+    "name": {
+     "en": "Time Spell",
+     "es": "Hechizo de Tiempo",
+     "pt": "Magia do Tempo",
+     "zh": "时间法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Increases your Movespeed by 4 for 10 seconds.\nThe cost of this spell is lowered based on your Ability.",
+    "es": "Aumenta tu velocidad en 4 durante 10 segundos y elimina ralentización.\nEl coste de este hechizo se reduce según tu habilidad.",
+    "pt": "Aumenta sua velocidade em 4 por 10 segundos e remove lentidão.\nO custo desta magia é reduzido baseado em sua habilidade.",
+    "zh": "使你的移动速度提升4，持续10秒，并解除缓速效果。\n此法术的消耗会根据你的武技降低。"
+   },
+   "traits": [
+    "arcane-trickster",
+    "chrono-conversion",
+    "gaff-hack",
+    "hunt-prep",
+    "meditation",
+    "slash-and-dash",
+    "swiftstride"
+   ]
+  },
+  {
+   "area": {
+    "half": 0,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "blue-spellbook-light-missile"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "formula": {
+    "heal": true,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Healing",
+       "es": "25 de Curación Base",
+       "pt": "25 Cura Base",
+       "zh": "25基础治疗"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 85,
+      "text": {
+       "en": "+ 85% of Magic",
+       "es": "+ 85% de la Magia",
+       "pt": "+ 85% de Magia",
+       "zh": "+ 85%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "light-missile",
+   "items": [],
+   "key": 44,
+   "mana": {
+    "n": 70
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 10,
+    "text": {
+     "en": "You need 10 Magic to use this spell.",
+     "es": "Necesitas 10 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 10 Magia para usar este feitiço.",
+     "zh": "你需要10点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s44",
+   "runes": [
+    "blue-rune-algiz",
+    "blue-rune-hagalaz"
+   ],
+   "school": {
+    "id": 12,
+    "name": {
+     "en": "Heal Spell",
+     "es": "Hechizo de Curación",
+     "pt": "Magia de Cura",
+     "zh": "治疗法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Shoots a light projectile that heals players it passes by.",
+    "es": "Dispara un proyectil de luz que cura a los jugadores por los que pasa.",
+    "pt": "Dispara um projétil de luz que cura jogadores que ele passa.",
+    "zh": "发射一枚光弹，治疗它所经过的玩家。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "magic-touch",
+    "royal-marks",
+    "shining-front",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "red-spellbook-slow"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 30 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 30 por 3 segundos.",
+     "pt": "Remove 30 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低30，持续3秒。"
+    },
+    "type": 5,
+    "value": -30
+   },
+   "casters": [
+    "monster:pestilence-widow",
+    "monster:profaner",
+    "monster:queen-zoe",
+    "monster:terror-spider",
+    "monster:the-black-knight",
+    "monster:the-gardener"
+   ],
+   "cooldown": 20.0,
+   "id": "slow",
+   "items": [],
+   "key": 45,
+   "mana": {
+    "n": 250
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 35,
+    "text": {
+     "en": "You need 35 Magic to use this spell.",
+     "es": "Necesitas 35 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 35 Magia para usar este feitiço.",
+     "zh": "你需要35点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 7,
+   "ref": "spell:s45",
+   "runes": [
+    "green-rune-algiz",
+    "white-rune-hagalaz"
+   ],
+   "school": {
+    "id": 9,
+    "name": {
+     "en": "Time Spell",
+     "es": "Hechizo de Tiempo",
+     "pt": "Magia do Tempo",
+     "zh": "时间法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "en": "Reduces target's Movespeed in a 1x1 round area by 30 for 3 seconds.",
+    "es": "Reduce la Velocidad de Movimiento del objetivo en 30 durante 3 segundos, en área redonda de 1x1.",
+    "pt": "Reduz a Velocidade de Movimento do alvo em uma área redonda de 1x1 em 30 por 3 segundos.",
+    "zh": "使1x1圆形范围内目标的移动速度降低30，持续3秒。"
+   },
+   "traits": [
+    "arcane-trickster",
+    "chrono-conversion",
+    "gaff-hack",
+    "hunt-prep",
+    "meditation"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "red-spellbook-rock-throw"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 15 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 15 por 3 segundos.",
+     "pt": "Remove 15 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低15，持续3秒。"
+    },
+    "type": 5,
+    "value": -15
+   },
+   "casters": [
+    "monster:tomb-worker"
+   ],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 30,
+      "text": {
+       "en": "30 Base Damage",
+       "es": "30 de Daño Base",
+       "pt": "30 Dano Base",
+       "zh": "30基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 110,
+      "text": {
+       "en": "+ 110% of Magic",
+       "es": "+ 110% de la Magia",
+       "pt": "+ 110% de Magia",
+       "zh": "+ 110%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "rock-throw",
+   "items": [],
+   "key": 46,
+   "mana": {
+    "n": 90
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s46",
+   "runes": [
+    "amber-rune-algiz",
+    "amber-rune-hagalaz",
+    "red-rune-hagalaz"
+   ],
+   "school": {
+    "id": 5,
+    "name": {
+     "en": "Earth Spell",
+     "es": "Hechizo de Tierra",
+     "pt": "Magia de Terra",
+     "zh": "大地法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Shoots a projectile that on impact creates an earth spell in a 1x1 round area that damages and slows enemies.",
+    "es": "Dispara un proyectil que al impactar crea un hechizo de tierra en área redonda de 1x1 que daña y ralentiza a los enemigos.",
+    "pt": "Dispara um projétil que ao impacto cria uma magia de terra em área redonda de 1x1 que causa dano e lentidão aos inimigos.",
+    "zh": "发射一枚弹体，命中时在1x1圆形范围内形成大地法术，对敌人造成伤害并使其减速。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "yellow-spellbook-holy"
+   ],
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": true,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Healing",
+       "es": "15 de Curación Base",
+       "pt": "15 Cura Base",
+       "zh": "15基础治疗"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 90,
+      "text": {
+       "en": "+ 90% of Magic",
+       "es": "+ 90% de la Magia",
+       "pt": "+ 90% de Magia",
+       "zh": "+ 90%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "holy",
+   "items": [],
+   "key": 48,
+   "mana": {
+    "n": 75
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 10,
+    "text": {
+     "en": "You need 10 Magic to use this spell.",
+     "es": "Necesitas 10 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 10 Magia para usar este feitiço.",
+     "zh": "你需要10点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s48",
+   "runes": [
+    "yellow-rune-kenaz",
+    "yellow-rune-laguz",
+    "yellow-rune-raido",
+    "yellow-rune-uruz"
+   ],
+   "school": {
+    "id": 6,
+    "name": {
+     "en": "Holy Spell",
+     "es": "Hechizo Sagrado",
+     "pt": "Magia Sagrada",
+     "zh": "神圣法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts a single square area spell that damages enemies and heals players.",
+    "es": "Lanza un hechizo en área de un cuadrado que daña a los enemigos y cura a los jugadores.",
+    "pt": "Lança uma magia em área de um quadrado que causa dano aos inimigos e cura jogadores.",
+    "zh": "施放一个单格范围的法术，对敌人造成伤害并治疗玩家。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "thorough-judgment"
+   ]
+  },
+  {
+   "area": {
+    "n": 2,
+    "on": "self",
+    "shape": "diamond"
+   },
+   "books": [
+    "green-spellbook-taunt"
+   ],
+   "casters": [],
+   "cooldown": 2.5,
+   "id": "taunt",
+   "items": [],
+   "key": 49,
+   "mana": {
+    "n": 25
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic to use this spell.",
+     "es": "Necesitas 1 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia para usar este feitiço.",
+     "zh": "你需要1点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s49",
+   "runes": [
+    "red-rune-othila"
+   ],
+   "school": {
+    "id": 11,
+    "name": {
+     "en": "Conjure Spell",
+     "es": "Hechizo de Conjuración",
+     "pt": "Magia de Conjuração",
+     "zh": "凝聚法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 1,
+    "name": {
+     "en": "Basic Offensive",
+     "es": "Ofensivo Básico",
+     "pt": "Ofensivo Básico",
+     "zh": "初级攻势"
+    }
+   },
+   "text": {
+    "en": "Monsters around a 2x2 round area will target you. \nCasting this spell consecutively will create the opposite effect.\nThis spell can be cast using Health.",
+    "es": "Los monstruos en un área de 2x2 te atacarán.\nLanzar este hechizo consecutivamente creará el efecto opuesto.\nEste hechizo puede ser lanzado usando vida.",
+    "pt": "Monstros em uma área 2x2 irão mirar em você.\nLançar esta magia consecutivamente criará o efeito oposto.\nEsta magia pode ser lançada usando vida.",
+    "zh": "2x2圆形范围内的怪物会以你为目标。\n连续施放此法术会产生相反的效果。\n此法术可以消耗生命施放。"
+   },
+   "traits": [
+    "divine-pull",
+    "indecent-gesture",
+    "royal-shield"
+   ]
+  },
+  {
+   "books": [
+    "green-spellbook-conjure-arrow"
+   ],
+   "casters": [],
+   "cooldown": 2.0,
+   "id": "conjure-arrow",
+   "items": [],
+   "key": 50,
+   "mana": {
+    "min": 50,
+    "minAt": 40,
+    "n": 250,
+    "step": 5
+   },
+   "needs": {
+    "ability": 3,
+    "magic": 3,
+    "text": {
+     "en": "You need 3 Magic and 3 Ability to use this spell.",
+     "es": "Necesitas 3 de Magia y 3 de Habilidad para usar este hechizo.",
+     "pt": "Você precisa de 3 Magia e 3 Habilidade para usar este feitiço.",
+     "zh": "你需要3点法术强度和3点武技才能使用此法术。"
+    }
+   },
+   "ref": "spell:s50",
+   "runes": [],
+   "school": {
+    "id": 11,
+    "name": {
+     "en": "Conjure Spell",
+     "es": "Hechizo de Conjuración",
+     "pt": "Magia de Conjuração",
+     "zh": "凝聚法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 0,
+    "name": {
+     "en": "Basic Support",
+     "es": "Apoyo Básico",
+     "pt": "Suporte Básico",
+     "zh": "初级辅助"
+    }
+   },
+   "text": {
+    "en": "Conjures magic arrows.\nThe cost of this spell is lowered based on your Ability.",
+    "es": "Conjura flechas mágicas.\nEl coste de este hechizo se reduce según tu habilidad.",
+    "pt": "Conjura flechas mágicas.\nO custo desta magia é reduzido baseado em sua habilidade.",
+    "zh": "凝聚出魔法箭矢。\n此法术的消耗会根据你的武技降低。"
+   },
+   "traits": [
+    "royal-shield"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "self",
+    "shape": "square"
+   },
+   "books": [
+    "blue-spellbook-ice-berserk"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 15 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 15 por 3 segundos.",
+     "pt": "Remove 15 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低15，持续3秒。"
+    },
+    "type": 5,
+    "value": -15
+   },
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 30,
+      "text": {
+       "en": "30 Base Damage",
+       "es": "30 de Daño Base",
+       "pt": "30 Dano Base",
+       "zh": "30基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 115,
+      "text": {
+       "en": "+ 115% of Magic",
+       "es": "+ 115% de la Magia",
+       "pt": "+ 115% de Magia",
+       "zh": "+ 115%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "ice-berserk",
+   "items": [],
+   "key": 55,
+   "mana": {
+    "n": 75
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s55",
+   "runes": [
+    "amber-rune-kenaz",
+    "amber-rune-laguz",
+    "amber-rune-raido",
+    "amber-rune-uruz"
+   ],
+   "school": {
+    "id": 0,
+    "name": {
+     "en": "Physical Spell",
+     "es": "Hechizo Físico",
+     "pt": "Magia Física",
+     "zh": "物理法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Damages and slows around you in a 3x3 square area.",
+    "es": "Daña y ralentiza alrededor tuyo en un área cuadrada de 3x3.",
+    "pt": "Causa dano e lentidão ao seu redor em uma área quadrada de 3x3.",
+    "zh": "对你周围3x3方形范围内造成伤害并使其减速。"
+   },
+   "traits": [
+    "call-to-arms",
+    "diamond-skin",
+    "prima-draw"
+   ]
+  },
+  {
+   "books": [
+    "blue-spellbook-mana-shield"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "mana-shield",
+   "items": [],
+   "key": 61,
+   "mana": {
+    "n": 20
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s61",
+   "runes": [
+    "blue-rune-kenaz",
+    "blue-rune-laguz",
+    "blue-rune-raido",
+    "blue-rune-uruz"
+   ],
+   "school": {
+    "id": 7,
+    "name": {
+     "en": "Water Spell",
+     "es": "Hechizo de Agua",
+     "pt": "Magia de Água",
+     "zh": "水系法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Soak incoming damage through Mana for 30 seconds.\nWhen doing so, all Damage is doubled.",
+    "es": "Absorbe el daño recibido a través de maná durante 30 segundos.\nAl hacerlo, todo el daño se duplica.",
+    "pt": "Absorve dano recebido através de mana por 30 segundos.\nAo fazer isso, todo dano é dobrado.",
+    "zh": "用法力抵挡受到的伤害，持续30秒。\n此时，所有伤害翻倍。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer",
+    "seer-apparel"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "red-spellbook-thrash"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 10 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 10 por 3 segundos.",
+     "pt": "Remove 10 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低10，持续3秒。"
+    },
+    "type": 5,
+    "value": -10
+   },
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Damage",
+       "es": "15 de Daño Base",
+       "pt": "15 Dano Base",
+       "zh": "15基础伤害"
+      }
+     },
+     {
+      "kind": "damage",
+      "n": 20,
+      "text": {
+       "en": "+ 20% of Damage",
+       "es": "+ 20% del Daño",
+       "pt": "+ 20% de Dano",
+       "zh": "+ 20%伤害"
+      }
+     }
+    ]
+   },
+   "id": "thrash",
+   "items": [],
+   "key": 70,
+   "mana": {
+    "min": 25,
+    "minAt": 20,
+    "n": 125,
+    "step": 5
+   },
+   "reach": 4,
+   "ref": "spell:s70",
+   "runes": [
+    "amber-rune-kenaz",
+    "amber-rune-laguz",
+    "amber-rune-othila",
+    "amber-rune-raido",
+    "amber-rune-uruz"
+   ],
+   "school": {
+    "id": 0,
+    "name": {
+     "en": "Physical Spell",
+     "es": "Hechizo Físico",
+     "pt": "Magia Física",
+     "zh": "物理法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Jump towards target location, dealing physical damage, slowing targets and taunting them.\nThis spell can be cast using Health.\nThe cost of this spell is lowered based on your Ability.",
+    "es": "Salta hacia la ubicación objetivo, causando daño físico, ralentizando objetivos y provocándolos.\nEste hechizo puede ser lanzado usando vida.\nEl coste de este hechizo se reduce según tu habilidad.",
+    "pt": "Salta em direção ao local alvo, causando dano físico, reduzindo velocidade e provocando alvos.\nEsta magia pode ser lançada usando vida.\nO custo desta magia é reduzido baseado em sua habilidade.",
+    "zh": "跃向目标位置，造成物理伤害，使目标减速并嘲讽它们。\n此法术可以消耗生命施放。\n此法术的消耗会根据你的武技降低。"
+   },
+   "traits": [
+    "call-to-arms",
+    "cannon-ball",
+    "diamond-skin",
+    "prima-draw"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "evil-spellbook-conjure-death"
+   ],
+   "casters": [],
+   "cooldown": 2.5,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 20,
+      "text": {
+       "en": "20 Base Damage",
+       "es": "20 de Daño Base",
+       "pt": "20 Dano Base",
+       "zh": "20基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 85,
+      "text": {
+       "en": "+ 85% of Magic",
+       "es": "+ 85% de la Magia",
+       "pt": "+ 85% de Magia",
+       "zh": "+ 85%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "conjure-death",
+   "items": [],
+   "key": 78,
+   "mana": {
+    "n": 400
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 5,
+    "text": {
+     "en": "You need 5 Magic to use this spell.",
+     "es": "Necesitas 5 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 5 Magia para usar este feitiço.",
+     "zh": "你需要5点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s78",
+   "runes": [
+    "dark-rune-kenaz",
+    "dark-rune-laguz",
+    "dark-rune-raido",
+    "dark-rune-uruz"
+   ],
+   "school": {
+    "id": 4,
+    "name": {
+     "en": "Death Spell",
+     "es": "Hechizo de Muerte",
+     "pt": "Magia de Morte",
+     "zh": "死亡法术"
+    }
+   },
+   "tab": {
+    "id": 1,
+    "name": {
+     "en": "Basic Offensive",
+     "es": "Ofensivo Básico",
+     "pt": "Ofensivo Básico",
+     "zh": "初级攻势"
+    }
+   },
+   "text": {
+    "en": "Casts a single square area death spell that damages enemies and leeches life.\nThis spell can be cast using Health.",
+    "es": "Lanza un hechizo de muerte en área de un cuadrado que daña a los enemigos.\nEste hechizo puede ser lanzado usando vida.",
+    "pt": "Lança uma magia de morte em área de um quadrado que causa dano aos inimigos.\nEsta magia pode ser lançada usando vida.",
+    "zh": "施放一个单格范围的死亡法术，对敌人造成伤害并汲取生命。\n此法术可以消耗生命施放。"
+   },
+   "traits": [
+    "darkness-embrace"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "evil-spellbook-vampiric-bite"
+   ],
+   "buff": {
+    "seconds": 3,
+    "text": {
+     "en": "Debuffs Movespeed by 15 for 3 seconds.",
+     "es": "Reduce la Velocidad de Movimiento en 15 por 3 segundos.",
+     "pt": "Remove 15 de Velocidade de Movimento por 3 segundos.",
+     "zh": "使移动速度降低15，持续3秒。"
+    },
+    "type": 5,
+    "value": -15
+   },
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 20,
+      "text": {
+       "en": "20 Base Damage",
+       "es": "20 de Daño Base",
+       "pt": "20 Dano Base",
+       "zh": "20基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 120,
+      "text": {
+       "en": "+ 120% of Magic",
+       "es": "+ 120% de la Magia",
+       "pt": "+ 120% de Magia",
+       "zh": "+ 120%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "vampiric-bite",
+   "items": [],
+   "key": 79,
+   "mana": {
+    "n": 750
+   },
+   "reach": 6,
+   "ref": "spell:s79",
+   "runes": [
+    "dark-rune-kenaz",
+    "dark-rune-laguz",
+    "dark-rune-othila",
+    "dark-rune-raido",
+    "dark-rune-uruz"
+   ],
+   "school": {
+    "id": 4,
+    "name": {
+     "en": "Death Spell",
+     "es": "Hechizo de Muerte",
+     "pt": "Magia de Morte",
+     "zh": "死亡法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Jump towards target location, dealing death damage, slowing targets and leeching life.\nThis spell can be cast using Health.",
+    "es": "Salta hacia la ubicación objetivo, causando daño de muerte, ralentizando objetivos y drenando vida.\nEste hechizo puede ser lanzado usando vida.",
+    "pt": "Salta em direção ao local alvo, causando dano de morte, reduzindo velocidade e drenando vida.\nEsta magia pode ser lançada usando vida.",
+    "zh": "跃向目标位置，造成死亡伤害，使目标减速并汲取生命。\n此法术可以消耗生命施放。"
+   },
+   "traits": [
+    "darkness-embrace"
+   ]
+  },
+  {
+   "area": {
+    "half": 1,
+    "reach": 6,
+    "shape": "line"
+   },
+   "books": [
+    "evil-spellbook-dark-beam"
+   ],
+   "casters": [],
+   "cooldown": 20.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 35,
+      "text": {
+       "en": "35 Base Damage",
+       "es": "35 de Daño Base",
+       "pt": "35 Dano Base",
+       "zh": "35基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 150,
+      "text": {
+       "en": "+ 150% of Magic",
+       "es": "+ 150% de la Magia",
+       "pt": "+ 150% de Magia",
+       "zh": "+ 150%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "dark-beam",
+   "items": [],
+   "key": 80,
+   "mana": {
+    "n": 1750
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 35,
+    "text": {
+     "en": "You need 35 Magic to use this spell.",
+     "es": "Necesitas 35 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 35 Magia para usar este feitiço.",
+     "zh": "你需要35点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 6,
+   "ref": "spell:s80",
+   "runes": [
+    "dark-rune-kenaz",
+    "dark-rune-laguz",
+    "dark-rune-raido",
+    "dark-rune-uruz"
+   ],
+   "school": {
+    "id": 4,
+    "name": {
+     "en": "Death Spell",
+     "es": "Hechizo de Muerte",
+     "pt": "Magia de Morte",
+     "zh": "死亡法术"
+    }
+   },
+   "tab": {
+    "id": 5,
+    "name": {
+     "en": "Major Offensive",
+     "es": "Ofensivo Mayor",
+     "pt": "Ofensivo Maior",
+     "zh": "高级攻势"
+    }
+   },
+   "text": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Shoots a dark beam that damages and pushes small enemies in the way.\nThis spell can be cast using Health.",
+    "es": "Shoots a dark beam that damages and pushes small enemies in the way.\nThis spell can be cast using Health.",
+    "pt": "Shoots a dark beam that damages and pushes small enemies in the way.\nThis spell can be cast using Health.",
+    "zh": "Shoots a dark beam that damages and pushes small enemies in the way.\nThis spell can be cast using Health."
+   },
+   "traits": [
+    "darkness-embrace"
+   ]
+  },
+  {
+   "area": {
+    "n": 1,
+    "on": "target",
+    "shape": "diamond"
+   },
+   "books": [
+    "blue-spellbook-windfall"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "formula": {
+    "heal": true,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Healing",
+       "es": "25 de Curación Base",
+       "pt": "25 Cura Base",
+       "zh": "25基础治疗"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 110,
+      "text": {
+       "en": "+ 110% of Magic",
+       "es": "+ 110% de la Magia",
+       "pt": "+ 110% de Magia",
+       "zh": "+ 110%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "windfall",
+   "items": [],
+   "key": 85,
+   "mana": {
+    "n": 150
+   },
+   "reach": 7,
+   "ref": "spell:s85",
+   "runes": [
+    "blue-rune-algiz",
+    "blue-rune-hagalaz"
+   ],
+   "school": {
+    "id": 12,
+    "name": {
+     "en": "Heal Spell",
+     "es": "Hechizo de Curación",
+     "pt": "Magia de Cura",
+     "zh": "治疗法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Casts a 1x1 round area heal spell that heals players.",
+    "es": "Lanza un hechizo de curación en área redonda de 1x1 que cura a los jugadores.",
+    "pt": "Lança uma magia de cura em área redonda de 1x1 que cura jogadores.",
+    "zh": "施放一个1x1圆形范围的治疗法术，治疗玩家。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "magic-touch",
+    "royal-marks",
+    "shining-front",
+    "unfathomable-rage"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "evil-spellbook-summon-death"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "summon-death",
+   "items": [],
+   "key": 101,
+   "mana": {
+    "n": 2500
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 25,
+    "text": {
+     "en": "You need 25 Magic to use this spell.",
+     "es": "Necesitas 25 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 25 Magia para usar este feitiço.",
+     "zh": "你需要25点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 4,
+   "ref": "spell:s101",
+   "runes": [
+    "dark-rune-kenaz",
+    "dark-rune-laguz",
+    "dark-rune-raido",
+    "dark-rune-uruz"
+   ],
+   "school": {
+    "id": 4,
+    "name": {
+     "en": "Death Spell",
+     "es": "Hechizo de Muerte",
+     "pt": "Magia de Morte",
+     "zh": "死亡法术"
+    }
+   },
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "en": "Summons a Pestilence Stinger that lasts for 30 seconds on target location.",
+    "es": "Invoca un Pestilence Stinger que dura 30 segundos en la ubicación objetivo.",
+    "pt": "Invoca um Pestilence Stinger que dura 30 segundos no local alvo.",
+    "zh": "在目标位置召唤一只瘟疫毒刺，持续30秒。"
+   },
+   "traits": [
+    "darkness-embrace"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "green-spellbook-summon-nature"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "summon-nature",
+   "items": [],
+   "key": 102,
+   "mana": {
+    "n": 175
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 20,
+    "text": {
+     "en": "You need 20 Magic to use this spell.",
+     "es": "Necesitas 20 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 20 Magia para usar este feitiço.",
+     "zh": "你需要20点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 5,
+   "ref": "spell:s102",
+   "runes": [
+    "amber-rune-algiz",
+    "amber-rune-hagalaz"
+   ],
+   "school": {
+    "id": 5,
+    "name": {
+     "en": "Earth Spell",
+     "es": "Hechizo de Tierra",
+     "pt": "Magia de Terra",
+     "zh": "大地法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Summons an Aggressive Bear that lasts for 30 seconds on target location.",
+    "es": "Invoca un Oso Agresivo que dura 30 segundos en la ubicación objetivo.",
+    "pt": "Invoca um Urso Agressivo que dura 30 segundos no local alvo.",
+    "zh": "在目标位置召唤一只好斗的熊，持续30秒。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "area": {
+    "half": 1,
+    "reach": 2,
+    "shape": "line"
+   },
+   "books": [
+    "red-spellbook-fire-gale"
+   ],
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 30,
+      "text": {
+       "en": "30 Base Damage",
+       "es": "30 de Daño Base",
+       "pt": "30 Dano Base",
+       "zh": "30基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 115,
+      "text": {
+       "en": "+ 115% of Magic",
+       "es": "+ 115% de la Magia",
+       "pt": "+ 115% de Magia",
+       "zh": "+ 115%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "fire-gale",
+   "items": [],
+   "key": 103,
+   "mana": {
+    "n": 80
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 2,
+   "ref": "spell:s103",
+   "runes": [
+    "red-rune-kenaz",
+    "red-rune-laguz",
+    "red-rune-raido",
+    "red-rune-uruz"
+   ],
+   "school": {
+    "id": 2,
+    "name": {
+     "en": "Fire Spell",
+     "es": "Hechizo de Fuego",
+     "pt": "Magia de Fogo",
+     "zh": "火焰法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Conjures a fire wave that damages enemies.",
+    "es": "Conjura olas de fuego que dañan a los enemigos.",
+    "pt": "Conjura ondas de fogo que causam dano aos inimigos.",
+    "zh": "凝聚出火焰波，对敌人造成伤害。"
+   },
+   "traits": [
+    "conflagrated-mind",
+    "frantic-conjury"
+   ]
+  },
+  {
+   "area": {
+    "n": 2,
+    "on": "self",
+    "shape": "diamond"
+   },
+   "books": [
+    "yellow-spellbook-surge"
+   ],
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Damage",
+       "es": "15 de Daño Base",
+       "pt": "15 Dano Base",
+       "zh": "15基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 70,
+      "text": {
+       "en": "+ 70% of Magic",
+       "es": "+ 70% de la Magia",
+       "pt": "+ 70% de Magia",
+       "zh": "+ 70%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "surge",
+   "items": [],
+   "key": 104,
+   "mana": {
+    "n": 125
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s104",
+   "runes": [
+    "yellow-rune-kenaz",
+    "yellow-rune-laguz",
+    "yellow-rune-raido",
+    "yellow-rune-uruz"
+   ],
+   "school": {
+    "id": 6,
+    "name": {
+     "en": "Holy Spell",
+     "es": "Hechizo Sagrado",
+     "pt": "Magia Sagrada",
+     "zh": "神圣法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Monsters around a 2x2 area will be blind towards you, searching other targets.",
+    "es": "Los monstruos en un área de 2x2 quedarán ciegos hacia ti, buscando otros objetivos.",
+    "pt": "Monstros em uma área 2x2 ficarão cegos em relação a você, procurando outros alvos.",
+    "zh": "2x2范围内的怪物会对你失去视野，转而寻找其他目标。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "quicken-mismatch",
+    "thorough-judgment"
+   ]
+  },
+  {
+   "area": {
+    "half": 1,
+    "reach": 2,
+    "shape": "line"
+   },
+   "books": [
+    "blue-spellbook-water-wave"
+   ],
+   "casters": [],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 25,
+      "text": {
+       "en": "25 Base Damage",
+       "es": "25 de Daño Base",
+       "pt": "25 Dano Base",
+       "zh": "25基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 110,
+      "text": {
+       "en": "+ 110% of Magic",
+       "es": "+ 110% de la Magia",
+       "pt": "+ 110% de Magia",
+       "zh": "+ 110%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "water-wave",
+   "items": [],
+   "key": 105,
+   "mana": {
+    "n": 75
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 15,
+    "text": {
+     "en": "You need 15 Magic to use this spell.",
+     "es": "Necesitas 15 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 15 Magia para usar este feitiço.",
+     "zh": "你需要15点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 2,
+   "ref": "spell:s105",
+   "runes": [
+    "blue-rune-kenaz",
+    "blue-rune-laguz",
+    "blue-rune-raido",
+    "blue-rune-uruz"
+   ],
+   "school": {
+    "id": 7,
+    "name": {
+     "en": "Water Spell",
+     "es": "Hechizo de Agua",
+     "pt": "Magia de Água",
+     "zh": "水系法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Conjures a large wave that damages enemies and pushes them back if they're small.",
+    "es": "Conjura una gran ola que daña a los enemigos y los empuja hacia atrás si no son demasiado grandes.",
+    "pt": "Conjura uma grande onda que causa dano aos inimigos e os empurra para trás se não forem muito grandes.",
+    "zh": "凝聚出一道巨浪，对敌人造成伤害，并将体型较小的敌人击退。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "books": [
+    "blue-spellbook-cleanse"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "cleanse",
+   "items": [],
+   "key": 106,
+   "mana": {
+    "n": 70
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 9,
+    "text": {
+     "en": "You need 9 Magic to use this spell.",
+     "es": "Necesitas 9 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 9 Magia para usar este feitiço.",
+     "zh": "你需要9点法术强度才能使用此法术。"
+    }
+   },
+   "ref": "spell:s106",
+   "runes": [
+    "blue-rune-kenaz",
+    "blue-rune-laguz",
+    "blue-rune-raido",
+    "blue-rune-uruz"
+   ],
+   "school": {
+    "id": 7,
+    "name": {
+     "en": "Water Spell",
+     "es": "Hechizo de Agua",
+     "pt": "Magia de Água",
+     "zh": "水系法术"
+    }
+   },
+   "self": true,
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Removes all debuffs from your character.",
+    "es": "Elimina todos los efectos de mejora de tu personaje.",
+    "pt": "Remove todos os efeitos de fortalecimento do seu personagem.",
+    "zh": "移除你角色身上的所有减益效果。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "yellow-spellbook-blink"
+   ],
+   "casters": [
+    "monster:tomb-diviner"
+   ],
+   "cooldown": 10.0,
+   "formula": {
+    "heal": false,
+    "label": {
+     "en": "Spell Formula",
+     "es": "Fórmula del Hechizo",
+     "pt": "Fórmula de Feitiço",
+     "zh": "法术公式"
+    },
+    "parts": [
+     {
+      "kind": "base",
+      "n": 15,
+      "text": {
+       "en": "15 Base Damage",
+       "es": "15 de Daño Base",
+       "pt": "15 Dano Base",
+       "zh": "15基础伤害"
+      }
+     },
+     {
+      "kind": "magic",
+      "n": 100,
+      "text": {
+       "en": "+ 100% of Magic",
+       "es": "+ 100% de la Magia",
+       "pt": "+ 100% de Magia",
+       "zh": "+ 100%法术强度"
+      }
+     }
+    ]
+   },
+   "id": "blink",
+   "items": [],
+   "key": 108,
+   "mana": {
+    "n": 90
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 7,
+    "text": {
+     "en": "You need 7 Magic to use this spell.",
+     "es": "Necesitas 7 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 7 Magia para usar este feitiço.",
+     "zh": "你需要7点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 5,
+   "ref": "spell:s108",
+   "runes": [
+    "yellow-rune-kenaz",
+    "yellow-rune-laguz",
+    "yellow-rune-raido",
+    "yellow-rune-uruz"
+   ],
+   "school": {
+    "id": 6,
+    "name": {
+     "en": "Holy Spell",
+     "es": "Hechizo Sagrado",
+     "pt": "Magia Sagrada",
+     "zh": "神圣法术"
+    }
+   },
+   "tab": {
+    "id": 3,
+    "name": {
+     "en": "Great Offensive",
+     "es": "Gran Ofensivo",
+     "pt": "Grande Ofensivo",
+     "zh": "中级攻势"
+    }
+   },
+   "text": {
+    "en": "Teleports to location dealing damage.",
+    "es": "Se teletransporta a la ubicación causando daño.",
+    "pt": "Teleporta para o local causando dano.",
+    "zh": "传送到目标位置并造成伤害。"
+   },
+   "traits": [
+    "darkness-embrace",
+    "thorough-judgment"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "green-spellbook-summon-rat"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "summon-rat",
+   "items": [],
+   "key": 117,
+   "mana": {
+    "n": 35
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 1,
+    "text": {
+     "en": "You need 1 Magic to use this spell.",
+     "es": "Necesitas 1 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 1 Magia para usar este feitiço.",
+     "zh": "你需要1点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 5,
+   "ref": "spell:s117",
+   "runes": [
+    "amber-rune-algiz",
+    "amber-rune-hagalaz"
+   ],
+   "school": {
+    "id": 5,
+    "name": {
+     "en": "Earth Spell",
+     "es": "Hechizo de Tierra",
+     "pt": "Magia de Terra",
+     "zh": "大地法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Summons an Aggressive Rat that lasts for 30 seconds on target location.",
+    "es": "Invoca una Rata Agresiva que dura 30 segundos en la ubicación objetivo.",
+    "pt": "Invoca um Rato Agressivo que dura 30 segundos no local alvo.",
+    "zh": "在目标位置召唤一只好斗的老鼠，持续30秒。"
+   },
+   "traits": [
+    "friend-of-apogea",
+    "gallops-fall",
+    "geomancer"
+   ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "yellow-spellbook-summon-wisp"
+   ],
+   "casters": [],
+   "cooldown": 15.0,
+   "id": "summon-wisp",
+   "items": [],
+   "key": 144,
+   "mana": {
+    "n": 250
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 30,
+    "text": {
+     "en": "You need 30 Magic to use this spell.",
+     "es": "Necesitas 30 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 30 Magia para usar este feitiço.",
+     "zh": "你需要30点法术强度才能使用此法术。"
+    }
+   },
+   "reach": 7,
+   "ref": "spell:s144",
+   "runes": [],
+   "school": {
+    "id": 10,
+    "name": {
+     "en": "Light Spell",
+     "es": "Hechizo de Luz",
+     "pt": "Magia de Luz",
+     "zh": "光明法术"
+    }
+   },
+   "tab": {
+    "id": 4,
+    "name": {
+     "en": "Major Support",
+     "es": "Apoyo Mayor",
+     "pt": "Suporte Maior",
+     "zh": "高级辅助"
+    }
+   },
+   "text": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Summons a Wisp that lasts for 30 seconds on target location.",
+    "es": "Summons a Wisp that lasts for 30 seconds on target location.",
+    "pt": "Summons a Wisp that lasts for 30 seconds on target location.",
+    "zh": "Summons a Wisp that lasts for 30 seconds on target location."
+   },
+   "traits": [
+    "darkness-embrace",
+    "friend-of-apogea",
+    "royal-marks",
+    "unfathomable-rage"
+   ]
+  }
+ ],
+ "traits": [
+  {
+   "id": "magic-touch",
+   "name": {
+    "en": "Magic Touch",
+    "es": "Toque Mágico",
+    "pt": "Toque Mágico",
+    "zh": "魔法之触"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s4",
+    "spell:s27",
+    "spell:s44",
+    "spell:s85"
+   ],
+   "text": {
+    "en": "Heal spells are 15/20/35% stronger",
+    "es": "Los hechizos de Curación son 15/20/35% más fuertes",
+    "pt": "Magias de Cura são 15/20/35% mais fortes",
+    "zh": "治疗法术的效果提升15/20/35%"
+   }
+  },
+  {
+   "id": "gallops-fall",
+   "name": {
+    "en": "Gallop's Fall",
+    "es": "La Caída de Gallop",
+    "pt": "Queda do Galope",
+    "zh": "疾驰陨落"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s5",
+    "spell:s8",
+    "spell:s46",
+    "spell:s61",
+    "spell:s102",
+    "spell:s105",
+    "spell:s106",
+    "spell:s117"
+   ],
+   "text": {
+    "en": "While holding a Staff or Wand, reduces the cooldown of Earth and Water spells by 15/20/30%",
+    "es": "Mientras sostienes un Bastón o Varita, reduce la recarga de los hechizos de Tierra y Agua en 15/20/30%",
+    "pt": "Enquanto segura um Cajado ou Varinha, reduz o tempo de recarga de magias de Terra e Água em 15/20/30%",
+    "zh": "手持法杖或魔杖时，大地和水系法术的冷却时间缩短15/20/30%"
+   }
+  },
+  {
+   "id": "frantic-conjury",
+   "name": {
+    "en": "Frantic Conjury",
+    "es": "Conjuración Frenética",
+    "pt": "Conjuração Frenética",
+    "zh": "狂乱咒术"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s2",
+    "spell:s6",
+    "spell:s16",
+    "spell:s18",
+    "spell:s22",
+    "spell:s103"
+   ],
+   "text": {
+    "en": "Hitting a Fire or Energy spell on a target has a 20/25/35% chance that your next attack will cast \"Conjure Fire\" on the target's location",
+    "es": "Acertar un hechizo de Fuego o Energía en un objetivo tiene un 20/25/35% de probabilidad de que tu próximo ataque lance \"Conjure Fire\" en la ubicación del objetivo",
+    "pt": "Acertar uma magia de Fogo ou Energia em um alvo tem 20/25/35% de chance de fazer seu próximo ataque lançar \"Conjurar Fogo\" na localização do alvo",
+    "zh": "火焰或能量法术命中目标后，你的下一次攻击有20/25/35%的几率在目标位置施放“凝聚火焰”"
+   }
+  },
+  {
+   "id": "swiftstride",
+   "name": {
+    "en": "Swiftstride",
+    "es": "Paso Veloz",
+    "pt": "Passo Veloz",
+    "zh": "疾行"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s17",
+    "spell:s20",
+    "spell:s43"
+   ],
+   "text": {
+    "en": "Casting an Arrow spell while using a Bow or Crossbow has a 15/22/35% chance of casting \"Haste\"",
+    "es": "Lanzar un hechizo de Flecha mientras usas un Arco o Ballesta tiene un 15/22/35% de probabilidad de lanzar \"Haste\"",
+    "pt": "Lançar uma magia de Flecha enquanto usa um Arco ou Besta tem 15/22/35% de chance de lançar \"Pressa\"",
+    "zh": "使用弓或弩施放箭矢法术时，有15/22/35%的几率施放“加速”"
+   }
+  },
+  {
+   "id": "bullseye",
+   "name": {
+    "en": "Bullseye",
+    "es": "Diana",
+    "pt": "Na Mosca",
+    "zh": "正中靶心"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s15",
+    "spell:s17",
+    "spell:s19",
+    "spell:s20",
+    "spell:s23"
+   ],
+   "text": {
+    "en": "Hitting a target with an Arrow or Blade spell will deal +(Ability / 3) as True Damage, doubled if you hit your current target",
+    "es": "Acertar a un objetivo con un hechizo de Flecha o Filo infligirá +(Habilidad / 3) de Daño Verdadero, el doble si aciertas a tu objetivo actual",
+    "pt": "Acertar um alvo com uma magia de Flecha ou Lâmina causa +(Habilidade / 3) de Dano Verdadeiro, em dobro se você acertar seu alvo atual",
+    "zh": "用箭矢或刀刃法术命中目标时，额外造成+（武技 / 3）的真实伤害，命中当前目标时翻倍"
+   }
+  },
+  {
+   "id": "royal-shield",
+   "name": {
+    "en": "Royal Attire",
+    "es": "Atuendo Real",
+    "pt": "Traje Real",
+    "zh": "王室礼服"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s9",
+    "spell:s26",
+    "spell:s49",
+    "spell:s50"
+   ],
+   "text": {
+    "en": "Reduces the cooldown of Defense and Conjure spells by 15/20/30%",
+    "es": "Reduce la recarga de los hechizos de Defensa y Conjuración en 15/20/30%",
+    "pt": "Reduz o tempo de recarga de magias de Defesa e Conjuração em 15/20/30%",
+    "zh": "防御和凝聚法术的冷却时间缩短15/20/30%"
+   }
+  },
+  {
+   "id": "diamond-skin",
+   "name": {
+    "en": "Diamond Skin",
+    "es": "Piel de Diamante",
+    "pt": "Pele de Diamante",
+    "zh": "钻石之肤"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s6",
+    "spell:s17",
+    "spell:s18",
+    "spell:s20",
+    "spell:s22",
+    "spell:s55",
+    "spell:s70"
+   ],
+   "text": {
+    "en": "Hitting an Energy, Physical or Arrow spell on an enemy will give you 25/35/50 shield, capping at 100",
+    "es": "Acertar un hechizo de Energía, Físico o de Flecha a un enemigo te dará 25/35/50 de escudo, con tope de 100",
+    "pt": "Acertar uma magia de Energia, Física ou de Flecha em um inimigo te dará 25/35/50 de escudo, limitado a 100",
+    "zh": "用能量、物理或箭矢法术命中敌人时，你获得25/35/50点护盾，上限为100"
+   }
+  },
+  {
+   "id": "conflagrated-mind",
+   "name": {
+    "en": "Conflagrated Mind",
+    "es": "Mente Conflagrada",
+    "pt": "Mente Incendiada",
+    "zh": "燃烧的心智"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s2",
+    "spell:s16",
+    "spell:s103"
+   ],
+   "text": {
+    "en": "Fire spells have +10 Base Damage and +1 Area of Effect",
+    "es": "Los hechizos de Fuego tienen +10 de Daño Base y +1 de Área de Efecto",
+    "pt": "Magias de Fogo têm +10 de Dano Base e +1 de Área de Efeito",
+    "zh": "火焰法术拥有+10基础伤害和+1作用范围"
+   }
+  },
+  {
+   "id": "fancing-classes",
+   "name": {
+    "en": "Fencing Classes",
+    "es": "Clases de Esgrima",
+    "pt": "Aulas de Esgrima",
+    "zh": "击剑课程"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s15",
+    "spell:s19",
+    "spell:s23"
+   ],
+   "text": {
+    "en": "Blade spells cost 5/7/10 less Mana",
+    "es": "Los hechizos de Filo cuestan 5/7/10 menos Maná",
+    "pt": "Magias de Lâmina custam 5/7/10 a menos de Mana",
+    "zh": "刀刃法术少消耗5/7/10法力"
+   }
+  },
+  {
+   "id": "prima-draw",
+   "name": {
+    "en": "Prima Draw",
+    "es": "Desenfunde Primero",
+    "pt": "Prima Draw",
+    "zh": "先手拔刀"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s15",
+    "spell:s19",
+    "spell:s23",
+    "spell:s55",
+    "spell:s70"
+   ],
+   "text": {
+    "en": "While holding one Regular Weapon with no Shield, reduces the cooldown of Blade and Physical spells by 50% and gain 10% Spellvamp",
+    "es": "Mientras sostienes un Arma Regular sin Escudo, reduce la recarga de los hechizos de Filo y Físicos en un 50% y gana 10% de Vampirismo Mágico",
+    "pt": "While holding one Regular Weapon with no Shield, reduces the cooldown of Blade and Physical spells by 50% and gain 10% Spellvamp",
+    "zh": "手持一件常规武器且不持盾牌时，刀刃和物理法术的冷却时间缩短50%，并获得10%法术吸血"
+   }
+  },
+  {
+   "id": "highlander",
+   "name": {
+    "en": "Highlander",
+    "es": "Highlander",
+    "pt": "Montanhês",
+    "zh": "高地人"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s15",
+    "spell:s19",
+    "spell:s23"
+   ],
+   "text": {
+    "en": "Blade spells cost 50% less Mana, lose the ability to auto-attack. Also gain +1 Damage per extra Attackspeed point",
+    "es": "Los hechizos de Filo cuestan 50% menos Maná, pierdes la capacidad de atacar automáticamente. Además, gana +1 de Daño por cada punto extra de Velocidad de Ataque",
+    "pt": "Magias de Lâmina custam 50% menos Mana, mas você perde a capacidade de atacar automaticamente. Além disso, ganhe +1 de Dano para cada ponto extra de Velocidade de Ataque",
+    "zh": "刀刃法术少消耗50%法力，但失去普通攻击的能力。此外，每多1点攻击速度，获得+1伤害"
+   }
+  },
+  {
+   "id": "shining-front",
+   "name": {
+    "en": "Shining Front",
+    "es": "Shining Front",
+    "pt": "Shining Front",
+    "zh": "闪耀前线"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s4",
+    "spell:s27",
+    "spell:s44",
+    "spell:s85"
+   ],
+   "text": {
+    "en": "Casting a Heal spell will also cast \"Healing Wind\". Also, Heal spells cost 25% less Mana",
+    "es": "Heal spells are amplified and cost 25% less Mana",
+    "pt": "Casting a Heal spell will also cast \"Healing Wind\". Also, Heal spells cost 25% less Mana",
+    "zh": "施放治疗法术时，还会施放“治愈之风”。此外，治疗法术少消耗25%法力"
+   }
+  },
+  {
+   "id": "thorough-judgment",
+   "name": {
+    "en": "Thorough Judgment",
+    "es": "Juicio Exhaustivo",
+    "pt": "Thorough Judgment",
+    "zh": "彻底审判"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s48",
+    "spell:s104",
+    "spell:s108"
+   ],
+   "text": {
+    "en": "Holy spells have +10 Base Damage and +1 Area of Effect",
+    "es": "Los hechizos Sagrados tienen +10 de Daño Base y +1 de Área de Efecto",
+    "pt": "Holy spells have +10 Base Damage and +1 Area of Effect",
+    "zh": "神圣法术拥有+10基础伤害和+1作用范围"
+   }
+  },
+  {
+   "id": "gaff-hack",
+   "name": {
+    "en": "Gaff Hack",
+    "es": "Truco de Gaff",
+    "pt": "Truque de Gaff",
+    "zh": "钩斧劈砍"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s3",
+    "spell:s7",
+    "spell:s21",
+    "spell:s43",
+    "spell:s45"
+   ],
+   "text": {
+    "en": "Casting a Time or Mystic spell will give your next attack have +15/20/30 Range and Dash you to your target causing a Backstab",
+    "es": "Lanzar un hechizo de Tiempo o Místico dará a tu próximo ataque +15/20/30 de Alcance y te lanzará hacia tu objetivo causando una Puñalada por la Espalda",
+    "pt": "Lançar uma magia de Tempo ou Mística dá +15/20/30 de Alcance ao seu próximo ataque e faz você avançar até o alvo, causando um Ataque pelas Costas",
+    "zh": "施放时间或神秘法术后，你的下一次攻击获得+15/20/30射程，并让你冲刺到目标身边发动背刺"
+   }
+  },
+  {
+   "id": "arcane-trickster",
+   "name": {
+    "en": "Arcane Trickster",
+    "es": "Embaucador Arcano",
+    "pt": "Trapaceiro Arcano",
+    "zh": "奥术诡术师"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s3",
+    "spell:s7",
+    "spell:s21",
+    "spell:s43",
+    "spell:s45"
+   ],
+   "text": {
+    "en": "Casting a Time or Mystic spell will give you a Magic Shield equal to (Max Mana / 10) capping at 100",
+    "es": "Lanzar un hechizo de Tiempo o Místico te dará un Escudo Mágico igual a (Maná Máx. / 10), con tope de 100",
+    "pt": "Lançar uma magia de Tempo ou Mística te dá um Escudo Mágico igual a (Mana Máxima / 10), limitado a 100",
+    "zh": "施放时间或神秘法术后，你获得一个等于（最大法力 / 10）的魔法护盾，上限为100"
+   }
+  },
+  {
+   "id": "darkness-embrace",
+   "name": {
+    "en": "Darkness Embrace",
+    "es": "Abrazo de la Oscuridad",
+    "pt": "Abraço das Trevas",
+    "zh": "黑暗拥抱"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s1",
+    "spell:s4",
+    "spell:s24",
+    "spell:s27",
+    "spell:s44",
+    "spell:s48",
+    "spell:s78",
+    "spell:s79",
+    "spell:s80",
+    "spell:s85",
+    "spell:s101",
+    "spell:s104",
+    "spell:s108",
+    "spell:s144"
+   ],
+   "text": {
+    "en": "Death spells are 10 times cheaper. Heal, Light and Holy spells are 10 times more expensive",
+    "es": "Los hechizos de Muerte son 10 veces más baratos. Los hechizos de Curación, Luz y Sagrados son 10 veces más caros",
+    "pt": "Magias de Morte são 10 vezes mais baratas. Magias de Cura, Luz e Sagradas são 10 vezes mais caras",
+    "zh": "死亡法术的消耗降低为十分之一。治疗、光明和神圣法术的消耗变为十倍"
+   }
+  },
+  {
+   "id": "unfathomable-rage",
+   "name": {
+    "en": "Unfathomable Rage",
+    "es": "Furia Insondable",
+    "pt": "Fúria Insondável",
+    "zh": "深不可测的狂怒"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s1",
+    "spell:s4",
+    "spell:s24",
+    "spell:s27",
+    "spell:s44",
+    "spell:s85",
+    "spell:s144"
+   ],
+   "text": {
+    "en": "All spells are castable using Health, but Heal and Light spells cost twice as much",
+    "es": "Todos los hechizos se pueden lanzar usando Vida, pero los hechizos de Curación y Luz cuestan el doble",
+    "pt": "Todas as magias podem ser lançadas usando Vida, mas magias de Cura e Luz custam o dobro",
+    "zh": "所有法术都可以消耗生命施放，但治疗和光明法术的消耗翻倍"
+   }
+  },
+  {
+   "id": "royal-marks",
+   "name": {
+    "en": "Royal Marks",
+    "es": "Marcas Reales",
+    "pt": "Marcas Reais",
+    "zh": "王室印记"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s1",
+    "spell:s4",
+    "spell:s24",
+    "spell:s27",
+    "spell:s44",
+    "spell:s85",
+    "spell:s144"
+   ],
+   "text": {
+    "en": "Heal and Light spells cost 2/3/5 less Mana",
+    "es": "Los hechizos de Curación y Luz cuestan 2/3/5 menos Maná",
+    "pt": "Magias de Cura e Luz custam 2/3/5 a menos de Mana",
+    "zh": "治疗和光明法术少消耗2/3/5法力"
+   }
+  },
+  {
+   "id": "geomancer",
+   "name": {
+    "en": "Geomancer",
+    "es": "Geomante",
+    "pt": "Geomancer",
+    "zh": "土占师"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s5",
+    "spell:s8",
+    "spell:s46",
+    "spell:s61",
+    "spell:s102",
+    "spell:s105",
+    "spell:s106",
+    "spell:s117"
+   ],
+   "text": {
+    "en": "While in water, Water spells will also cast \"Geyser\". While not, Earth spells will also cast \"Rock Shield\"",
+    "es": "En el agua, los hechizos de Agua también lanzarán \"Geyser\". Fuera de ella, los hechizos de Tierra también lanzarán \"Rock Shield\"",
+    "pt": "While in water, Water spells will also cast \"Geyser\". While not, Earth spells will also cast \"Rock Shield\"",
+    "zh": "身处水中时，水系法术还会施放“间歇泉”。不在水中时，大地法术还会施放“岩盾”"
+   }
+  },
+  {
+   "id": "friend-of-apogea",
+   "name": {
+    "en": "Friend of Apogea",
+    "es": "Amigo de Apogea",
+    "pt": "Amigo de Apogea",
+    "zh": "阿波吉亚之友"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s1",
+    "spell:s5",
+    "spell:s8",
+    "spell:s24",
+    "spell:s46",
+    "spell:s61",
+    "spell:s102",
+    "spell:s105",
+    "spell:s106",
+    "spell:s117",
+    "spell:s144"
+   ],
+   "text": {
+    "en": "Earth, Water and Light spells cost 35% less Mana, but spells deal 25% less damage",
+    "es": "Los hechizos de Tierra, Agua y Luz cuestan 35% menos Maná, pero los hechizos infligen 25% menos daño",
+    "pt": "Magias de Terra, Água e Luz custam 35% menos Mana, mas as magias causam 25% menos dano",
+    "zh": "大地、水系和光明法术少消耗35%法力，但法术伤害降低25%"
+   }
+  },
+  {
+   "id": "meditation",
+   "name": {
+    "en": "Meditation",
+    "es": "Meditación",
+    "pt": "Meditation",
+    "zh": "冥想"
+   },
+   "ranks": 3,
+   "spells": [
+    "spell:s3",
+    "spell:s7",
+    "spell:s21",
+    "spell:s43",
+    "spell:s45"
+   ],
+   "text": {
+    "en": "Time and Mystic spells cost 7/13/20% less Mana",
+    "es": "Los hechizos de Tiempo y Místicos cuestan 7/13/20% menos Maná",
+    "pt": "Time and Mystic spells cost 7/13/20% less Mana",
+    "zh": "时间和神秘法术少消耗7/13/20%法力"
+   }
+  },
+  {
+   "id": "hunt-prep",
+   "name": {
+    "en": "Hunt Prep",
+    "es": "Preparación de Caza",
+    "pt": "Hunt Prep",
+    "zh": "狩猎准备"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s3",
+    "spell:s7",
+    "spell:s21",
+    "spell:s43",
+    "spell:s45"
+   ],
+   "text": {
+    "en": "Casting a Time or Mystic spell will cast \"Grand Trap\" before it",
+    "es": "Lanzar un hechizo de Tiempo o Místico lanzará \"Grand Trap\" antes de él",
+    "pt": "Casting a Time or Mystic spell will cast \"Grand Trap\" before it",
+    "zh": "施放时间或神秘法术时，会先施放“巨型陷阱”"
+   }
+  },
+  {
+   "id": "quicken-mismatch",
+   "name": {
+    "en": "Quicken Mismatch",
+    "es": "Desajuste Acelerado",
+    "pt": "Incompatibilidade Acelerada",
+    "zh": "错位加速"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s104"
+   ],
+   "text": {
+    "en": "Taking damage equal or greater than 15% of your Max Health will cast Surge",
+    "es": "Recibir daño igual o mayor al 15% de tu Vida Máxima lanzará Surge",
+    "pt": "Receber dano igual ou superior a 15% da sua Vida Máxima lançará Ímpeto",
+    "zh": "受到的伤害达到或超过最大生命的15%时，会施放涌动"
+   }
+  },
+  {
+   "id": "guard-training",
+   "name": {
+    "en": "Guard Training",
+    "es": "Entrenamiento de Guardia",
+    "pt": "Treinamento de Guarda",
+    "zh": "护卫训练"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s9"
+   ],
+   "text": {
+    "en": "Casting a Defense spell will also cast \"Knight's Vow\"",
+    "es": "Lanzar un hechizo de Defensa también lanzará \"Knight's Vow\"",
+    "pt": "Lançar uma magia de Defesa também lançará \"Knight's Vow\"",
+    "zh": "施放防御法术时，同时施放“骑士誓言”"
+   }
+  },
+  {
+   "id": "divine-pull",
+   "name": {
+    "en": "Divine Pull",
+    "es": "Atracción Divina",
+    "pt": "Divine Pull",
+    "zh": "神圣牵引"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s49"
+   ],
+   "text": {
+    "en": "Taunt gains +1 Area of Effect and will also cast \"Divine Pull\"",
+    "es": "Provocar gana +1 de Área de Efecto y también lanzará \"Divine Pull\"",
+    "pt": "Taunt gains +1 Area of Effect and will also cast \"Divine Pull\"",
+    "zh": "嘲讽获得+1作用范围，并且还会施放“神圣牵引”"
+   }
+  },
+  {
+   "id": "shield-throw",
+   "name": {
+    "en": "Shield Throw",
+    "es": "Lanzamiento de Escudo",
+    "pt": "Shield Throw",
+    "zh": "盾牌投掷"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s9"
+   ],
+   "text": {
+    "en": "Casting a Defense spell will give your next attack +40 Range and cast \"Shield Throw\" towards your target",
+    "es": "Lanzar un hechizo de Defensa dará a tu próximo ataque +40 de Alcance y lanzará \"Shield Throw\" hacia tu objetivo",
+    "pt": "Casting a Defense spell will give your next attack +40 Range and cast \"Shield Throw\" towards your target",
+    "zh": "施放防御法术会使你的下一次攻击获得+40射程，并朝目标施放“盾牌投掷”"
+   }
+  },
+  {
+   "id": "indecent-gesture",
+   "name": {
+    "en": "Indecent Gesture",
+    "es": "Gesto Indecente",
+    "pt": "Indecent Gesture",
+    "zh": "不雅手势"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s49"
+   ],
+   "text": {
+    "en": "Taunt gains +1 Area of Effect and will debuff target's Movespeed by 5 for 5 seconds",
+    "es": "Provocar gana +1 de Área de Efecto y reducirá la Velocidad de Movimiento del objetivo en 5 por 5 segundos",
+    "pt": "Taunt gains +1 Area of Effect and will debuff target's Movespeed by 5 for 5 seconds",
+    "zh": "嘲讽获得+1作用范围，并使目标的移动速度降低5，持续5秒"
+   }
+  },
+  {
+   "id": "cannon-ball",
+   "name": {
+    "en": "Cannon Ball",
+    "es": "Bala de Cañón",
+    "pt": "Cannon Ball",
+    "zh": "炮弹"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s70"
+   ],
+   "text": {
+    "en": "Thrash gains +10 Base Damage, +1 Area of Effect and +1 Range",
+    "es": "Embestida gana +10 de Daño Base, +1 de Área de Efecto y +1 de Alcance",
+    "pt": "Thrash gains +10 Base Damage, +1 Area of Effect and +1 Range",
+    "zh": "跃击获得+10基础伤害、+1作用范围和+1射程"
+   }
+  },
+  {
+   "id": "razor-sprint",
+   "name": {
+    "en": "Razor Sprint",
+    "es": "Sprint Cortante",
+    "pt": "Razor Sprint",
+    "zh": "剃刀疾跑"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s7"
+   ],
+   "text": {
+    "en": "Dashing or Teleporting will Damage enemies it passes through. Also gives the spell \"Dash\" extended range",
+    "es": "Avanzar o teletransportarte dañará a los enemigos que atraviese. También da al hechizo \"Dash\" un alcance extendido",
+    "pt": "Dashing or Teleporting will Damage enemies it passes through. Also gives the spell \"Dash\" extended range",
+    "zh": "冲刺或传送会对途经的敌人造成伤害。同时让法术“冲刺”获得更远的射程"
+   }
+  },
+  {
+   "id": "charged-body",
+   "name": {
+    "en": "Charged Body",
+    "es": "Cuerpo Cargado",
+    "pt": "Charged Body",
+    "zh": "带电之躯"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s6",
+    "spell:s18",
+    "spell:s22"
+   ],
+   "text": {
+    "en": "Casting an Energy spell will also cast \"Charged Ground\". Also, Frantic Conjury will now cast \"Conjure Energy\"",
+    "es": "Lanzar un hechizo de Energía también lanzará \"Charged Ground\". Además, Conjuración Frenética ahora lanzará \"Conjure Energy\"",
+    "pt": "Casting an Energy spell will also cast \"Charged Ground\". Also, Frantic Conjury will now cast \"Conjure Energy\"",
+    "zh": "施放能量法术时，还会施放“带电大地”。此外，狂乱咒术现在会施放“凝聚能量”"
+   }
+  },
+  {
+   "id": "shift-wardens",
+   "name": {
+    "en": "Shift Wardens",
+    "es": "Shift Wardens",
+    "pt": "Shift Wardens",
+    "zh": "变换守卫"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s7"
+   ],
+   "text": {
+    "en": "Gain +5 Attackspeed if you have 15 or more extra Magic. Additionally, Dash and Teleporting spells cost 25% less mana",
+    "es": "Gain 1 Attackspeed per 10 Magic points. Additionally, Dash and Teleporting spells cost 25% less mana",
+    "pt": "Gain +5 Attackspeed if you have 15 or more extra Magic. Additionally, Dash and Teleporting spells cost 25% less mana",
+    "zh": "如果你拥有15点或以上额外法术强度，获得+5攻击速度。此外，冲刺和传送法术少消耗25%法力"
+   }
+  },
+  {
+   "id": "chrono-conversion",
+   "name": {
+    "en": "Chrono Conversion",
+    "es": "Conversión Crónica",
+    "pt": "Chrono Conversion",
+    "zh": "时序转换"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s3",
+    "spell:s7",
+    "spell:s21",
+    "spell:s43",
+    "spell:s45"
+   ],
+   "text": {
+    "en": "Gain +15 Magic if you have 5 or more extra Movespeed. Additionally, reduces the cooldown of Time and Mystic spells by 35%",
+    "es": "Gana +15 de Magia si tienes 5 o más de Velocidad de Movimiento extra. Además, reduce la recarga de los hechizos de Tiempo y Místicos en 35%",
+    "pt": "Gain +15 Magic if you have 5 or more extra Movespeed. Additionally, reduces the cooldown of Time and Mystic spells by 35%",
+    "zh": "如果你拥有5点或以上额外移动速度，获得+15法术强度。此外，时间和神秘法术的冷却时间缩短35%"
+   }
+  },
+  {
+   "id": "deferred-reverence",
+   "name": {
+    "en": "Deferred Reverence",
+    "es": "Reverencia Diferida",
+    "pt": "Deferred Reverence",
+    "zh": "延迟的敬畏"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s15",
+    "spell:s17",
+    "spell:s19",
+    "spell:s20",
+    "spell:s23"
+   ],
+   "text": {
+    "en": "Hitting a target with an Arrow or Blade spell will heal you by (Magic / 3), doubled if you hit your current target",
+    "es": "Acertar a un objetivo con un hechizo de Flecha o Filo te curará (Magia / 3), el doble si aciertas a tu objetivo actual",
+    "pt": "Hitting a target with an Arrow or Blade spell will heal you by (Magic / 3), doubled if you hit your current target",
+    "zh": "用箭矢或刀刃法术命中目标时，会为你恢复（法术强度 / 3）点生命，命中当前目标时翻倍"
+   }
+  },
+  {
+   "id": "mothers-embrace",
+   "name": {
+    "en": "Mother's Embrace",
+    "es": "Abrazo de Madre",
+    "pt": "Mother's Embrace",
+    "zh": "母亲的拥抱"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s17",
+    "spell:s20"
+   ],
+   "text": {
+    "en": "Arrow spells will be cast twice, but they both deal half the damage",
+    "es": "Los hechizos de Flecha se lanzarán dos veces, pero ambos infligen la mitad del daño",
+    "pt": "Arrow spells will be cast twice, but they both deal half the damage",
+    "zh": "箭矢法术会施放两次，但两次都只造成一半伤害"
+   }
+  },
+  {
+   "id": "slash-and-dash",
+   "name": {
+    "en": "Slash And Dash",
+    "es": "Tajo y Carrera",
+    "pt": "Slash And Dash",
+    "zh": "斩击冲刺"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s43"
+   ],
+   "text": {
+    "en": "When you Backstab a target, deal 1.5x Damage and cast \"Haste\"",
+    "es": "Cuando apuñalas por la espalda a un objetivo, inflige 1.5x de Daño y lanza \"Haste\"",
+    "pt": "When you Backstab a target, deal 1.5x Damage and cast \"Haste\"",
+    "zh": "背刺目标时，造成1.5倍伤害并施放“加速”"
+   }
+  },
+  {
+   "id": "seer-apparel",
+   "name": {
+    "en": "Seer Apparel",
+    "es": "Vestimenta de Vidente",
+    "pt": "Seer Apparel",
+    "zh": "先知服饰"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s61"
+   ],
+   "text": {
+    "en": "While wearing Gloves all Mana Shield damage is cut in half. Additionally, your attacks deal +5 True Damage",
+    "es": "Mientras llevas Guantes, todo el daño al Escudo de Maná se reduce a la mitad. Además, tus ataques infligen +5 de Daño Verdadero",
+    "pt": "While wearing Gloves all Mana Shield damage is cut in half. Additionally, your attacks deal +5 True Damage",
+    "zh": "佩戴手套时，所有法力护盾受到的伤害减半。此外，你的攻击额外造成+5真实伤害"
+   }
+  },
+  {
+   "id": "call-to-arms",
+   "name": {
+    "en": "Call To Arms",
+    "es": "Llamado a las Armas",
+    "pt": "Call To Arms",
+    "zh": "战争号召"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s15",
+    "spell:s19",
+    "spell:s23",
+    "spell:s55",
+    "spell:s70"
+   ],
+   "text": {
+    "en": "While holding one Regular Weapon with no Shield, hitting a target with a Blade or Physical spell will make your next spell also cast \"Call To Arms\"",
+    "es": "Mientras sostienes un Arma Regular sin Escudo, acertar a un objetivo con un hechizo de Filo o Físico hará que tu próximo hechizo también lance \"Call To Arms\"",
+    "pt": "While holding one Regular Weapon with no Shield, hitting a target with a Blade or Physical spell will make your next spell also cast \"Call To Arms\"",
+    "zh": "手持一件常规武器且不持盾牌时，用刀刃或物理法术命中目标会使你的下一个法术同时施放“战争号召”"
+   }
+  },
+  {
+   "id": "power-contact",
+   "name": {
+    "en": "Power Contact",
+    "es": "Contacto de Poder",
+    "pt": "Power Contact",
+    "zh": "力量接触"
+   },
+   "ranks": 1,
+   "spells": [
+    "spell:s4"
+   ],
+   "text": {
+    "en": "After not attacking for 2 seconds your next attack will make you cast \"Heal\"",
+    "es": "Tras no atacar durante 2 segundos, tu próximo ataque te hará lanzar \"Heal\"",
+    "pt": "After not attacking for 2 seconds your next attack will make you cast \"Heal\"",
+    "zh": "2秒没有攻击后，你的下一次攻击会让你施放“治疗”"
+   }
+  }
+ ]
+}

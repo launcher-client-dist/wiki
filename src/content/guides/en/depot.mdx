@@ -1,0 +1,68 @@
+---
+key: depot
+hub: first-steps
+icon: "item:depot-space"
+title: "Depot"
+description: "Where the depot opens, who on your account shares it, how many slots it has and how to get more, and the depot inside your house."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 13
+related: ["guide:first-steps"]
+---
+
+<Answer>
+There is one depot for your whole account: all your characters see the same items. It opens on a depot square in the towns, and starts with 48 slots.
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="One per account">all your characters share it</Fact>
+  <Fact icon="stack" title="Slots">48 to start, 25 more per Depot Space</Fact>
+  <Fact icon="src-map" title="Where it opens">on a depot square</Fact>
+  <Fact icon="key" title="One at a time">one player per square</Fact>
+  <Fact icon="gold" title="Market">the Market inbox opens there too</Fact>
+  <Fact icon="item:house-depot" title="In your house">a depot of your own</Fact>
+</Facts>
+
+## Where to open it
+
+The depot only opens while you stand on a depot square, and stays open while you stay close. Each square takes one player at a time: if someone is on it, use another.
+
+<Figure src="/renders/places/nordha-depot.webp" alt="Nordha Depot seen from above" width={1200} height={500}>
+  <EntityLink to="place:nordha-depot" />. <MapLink variant="inline" href="https://map.opengea.tech/#2.AgDOA8gDBgEGAQEBAAAUOiLj8csvSslIVHBJLcgvAQA" entity="place:nordha-depot" />
+</Figure>
+
+These are the places with a depot:
+
+<EntityList refs={["place:basile", "place:basile-west-tower", "place:blue-tunnel-exit", "place:dorosam", "place:east-nordha", "place:east-tower", "place:nordha-depot", "place:road-to-basile", "place:sigurd-s-pub", "place:the-caravan", "place:the-depot", "place:the-sewers", "place:townhall", "place:vecan"]} />
+
+## One depot for the whole account
+
+Every character on your account opens the same depot. To pass an item from one of your characters to another, store it with one and take it with the other.
+
+## More slots
+
+The depot starts with 48 slots. Each <EntityLink to="item:depot-space" /> adds 25 more, for good; the store mages (<EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> and <EntityLink to="npc:yacht" />) sell it, and when you buy one it goes straight to your account.
+
+| Depot Space on the account | Depot slots |
+|---|---|
+| none | 48 |
+| 1 | 73 |
+| 2 | 98 |
+| 3 | 123 |
+
+## The Market
+
+The Market inbox opens on the depot square, and closes when you step off it.
+
+## The depot in your house
+
+A <EntityLink to="item:house-depot" /> placed in your house works like the town depot, only for whoever lives there: it opens the same account depot, with the Market, on the squares around it. <EntityLink to="npc:reginald" /> and <EntityLink to="npc:hobart" /> sell it.
+
+## Common questions
+
+<Question id="depot-wont-open" q="The depot won't open.">
+  Stand on a depot square. If someone is already on it, use another square.
+</Question>
+<Question id="items-on-other-character" q="My items showed up in another character's depot.">
+  The depot belongs to the account: all your characters see the same items.
+</Question>

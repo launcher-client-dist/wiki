@@ -1,0 +1,58 @@
+---
+key: healing
+hub: first-steps
+icon: "stat-health"
+title: "Curación"
+description: "Cómo vuelven la vida y el maná: la comida que mantiene la regeneración, las pociones y la espera entre ellas, y lo que no ayuda."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 16
+related: ["guide:first-steps"]
+---
+
+<Answer>
+La vida y el maná solo vuelven solos mientras estás alimentado: cada 10 segundos recuperas la mitad de tu regeneración. Para curarte más rápido, usa pociones.
+</Answer>
+
+<Facts>
+  <Fact icon="food" title="Comida">sin estar alimentado, nada se regenera</Fact>
+  <Fact icon="stat-hpRegen" title="Cada 10 s">la mitad de tu regeneración de vida y maná</Fact>
+  <Fact icon="time" title="Saciedad">la suma de las comidas, hasta 20 minutos</Fact>
+  <Fact icon="item:health-potion" title="Pociones">curan poco a poco, en los segundos que indican</Fact>
+  <Fact icon="item:empty-pot" title="Frasco">el vacío vuelve a tu bolsa</Fact>
+  <Fact icon="class-squire" title="Sentarse">no regenera más rápido</Fact>
+</Facts>
+
+## Regeneración
+
+Mientras estás alimentado, cada 10 segundos recuperas la mitad de tu Regen. de vida y la mitad de tu Regen. de maná. Esos números vienen de tus <EntityLink to="guide:attributes" />, de los objetos y de la comida. Sin comida, la regeneración se detiene.
+
+<Callout type="tip">
+  Come antes de cazar: sin estar alimentado, no recuperas nada por tu cuenta.
+</Callout>
+
+## Comida y saciedad
+
+Cada comida suma su tiempo a tu saciedad, hasta 20 minutos en total. Una comida que no cabe entera en ese límite no se come: el juego avisa que estás lleno. El efecto de cada comida dura solo su tiempo, y vale el de la más fuerte; sigues alimentado, y regenerando, aunque el efecto de la última termine.
+
+## Pociones
+
+Cada poción dice en su descripción cuánto cura y en cuántos segundos, y cura poco a poco en ese tiempo. Después de una, espera 7,5 segundos para tomar otra del mismo tipo. El frasco vacío vuelve a la bolsa; con la bolsa llena, cae a tus pies.
+
+<EntityList refs={["item:health-potion", "item:mana-potion", "item:big-health-potion", "item:big-mana-potion"]} />
+
+## Lo que no ayuda
+
+Sentarse no acelera la regeneración. Muerto, nada cura, y las pociones que aún hacían efecto se detienen (mira <EntityLink to="guide:death" />).
+
+## Preguntas frecuentes
+
+<Question id="vida-no-vuelve" q="Mi vida no vuelve sola.">
+  No estás alimentado. Come algo: la regeneración vuelve al instante.
+</Question>
+<Question id="dos-pociones" q="¿Puedo tomar dos pociones seguidas?">
+  Del mismo tipo, solo después de 7,5 segundos.
+</Question>
+<Question id="estoy-lleno" q="El juego dice que estoy lleno.">
+  La saciedad llega a 20 minutos. Espera a que baje lo suficiente para que quepa la comida entera.
+</Question>

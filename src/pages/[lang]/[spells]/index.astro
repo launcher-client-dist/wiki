@@ -1,0 +1,121 @@
+---
+/**
+ * The spell list: one row per player spell: its icon and name, the school, the Skills window's tab, the Magic it
+ * needs, its mana and cooldown (what the game's tooltip shows). Filters kept in the URL (src/lib/spells/data.ts):
+ * school (?s=), the Skills tab (?t=) and the Magic band (?m=).
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import DataTable from "../../../components/data/DataTable.astro";
+import DataRow from "../../../components/data/DataRow.astro";
+import DataCell from "../../../components/data/DataCell.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { displayName } from "../../../lib/names.ts";
+import { gameText, MAGIC_BANDS, magicBand, type SpellData } from "../../../lib/spells/data.ts";
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, spells: SECTIONS.spell.slug[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const ts = t.spell;
+const { registry, spells } = await siteData();
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const nameOf = (s: SpellData) => displayName(registry.require(s.ref).name, "spell", lang);
+const rows = [...spells].sort((a, b) => nameOf(a).name.localeCompare(nameOf(b).name, lang));
+const count = <K,>(key: (s: SpellData) => K) => { const m = new Map<K, number>(); for (const s of spells) m.set(key(s), (m.get(key(s)) ?? 0) + 1); return m; };
+const SCHOOL = count((s) => s.school.id);
+const schoolName = (id: number) => gameText(spells.find((s) => s.school.id === id)!.school.name, lang).text;
+const schoolOpts = [...SCHOOL.entries()].sort((a, b) => b[1] - a[1] || schoolName(a[0]).localeCompare(schoolName(b[0]), lang))
+  .map(([id, n]) => ({ value: String(id), label: schoolName(id), count: n, icon: "stat-magic" }));
+const TAB = count((s) => s.tab?.id ?? -1);
+const tabName = (id: number) => gameText(spells.find((s) => s.tab?.id === id)!.tab!.name, lang).text;
+const tabOpts = [...TAB.keys()].filter((id) => id >= 0).sort((a, b) => a - b)
+  .map((id) => ({ value: String(id), label: tabName(id), count: TAB.get(id)!, icon: id % 2 ? "stat-damage" : "stat-defense" }));
+const magicOpts = MAGIC_BANDS.map((b) => ({ value: b.key, label: ts.magicBand[b.key], count: spells.filter((s) => magicBand(s) === b.key).length, icon: "stat-magic" }))
+  .filter((o) => o.count);
+const sec = (v: number) => fill(ts.seconds, { s: v.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 }) });
+---
+<PageShell lang={lang} title={ts.listTitle} description={ts.listDescription} alternates={sectionAlternates("spell")} current="spell"
+  searchable={{ kind: "spell" }}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: ts.listTitle, href: sectionPath("spell", lang) }]}>
+  <div class="container spells-page">
+    <header class="page-head">
+      <PixelArt kind="spell" size={64} />
+      <div>
+        <h1>{ts.listTitle}</h1>
+        <p>{ts.listIntro}</p>
+      </div>
+    </header>
+    <DataTable id="spells" lang={lang} caption={ts.listTitle} total={spells.length} sort={{ key: "sortname", dir: "asc" }}
+      columns={[
+        { key: "sortname", label: ts.colName },
+        { key: "school", label: ts.colSchool, hideOnPhone: true },
+        { key: "magic", label: ts.colMagic, align: "end", icon: "stat-magic" },
+        { key: "mana", label: ts.colMana, align: "end", icon: "stat-mana" },
+        { key: "cooldown", label: ts.colCooldown, align: "end", icon: "time", hideOnPhone: true },
+      ]}
+      filters={[
+        { key: "school", label: ts.filterSchool, param: "s", options: schoolOpts },
+        { key: "tab", label: ts.filterTab, param: "t", options: tabOpts },
+        { key: "magic", label: ts.filterMagic, param: "m", options: magicOpts },
+      ]}>
+      {rows.map((s) => {
+        const dn = nameOf(s);
+        const e = registry.require(s.ref);
+        const href = registry.url(s.ref, lang)!;
+        const school = gameText(s.school.name, lang);
+        const tab = s.tab ? gameText(s.tab.name, lang) : null;
+        return (
+          <DataRow search={LANGS.map((l) => e.name[l]).join(" ")}
+            sort={{ sortname: dn.name, school: school.text, magic: s.needs?.magic ?? 0, mana: s.mana.n, cooldown: s.cooldown ?? 0 }}
+            filters={{ school: [String(s.school.id)], tab: s.tab ? [String(s.tab.id)] : [], magic: [magicBand(s)] }}>
+            <DataCell label={ts.colName} primary>
+              <span class="name">
+                <IconSlot icon={e.icon ?? null} kind="spell" size={44} />
+                <span class="ntext">
+                  <a href={href} title={dn.name} lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</a>
+                  {(dn.aid || tab) && <span class="sub">{dn.aid && <span lang={dn.aidLang ? HREFLANG[dn.aidLang] : undefined}>{dn.aid}</span>}{dn.aid && tab && " · "}{tab && <span title={ts.tabTip} lang={tab.english ? "en" : undefined}>{tab.text}</span>}</span>}
+                </span>
+              </span>
+            </DataCell>
+            <DataCell label={ts.colSchool} hideOnPhone><span class="school" style={`--sc: var(--school-${s.school.id})`} lang={school.english ? "en" : undefined}>{school.text}</span></DataCell>
+            <DataCell label={ts.colMagic} align="end">{s.needs?.magic ? <span class="num v v-magic">{num(s.needs.magic)}</span> : <span class="nil">—</span>}</DataCell>
+            <DataCell label={ts.colMana} align="end"><span class="num v v-mana" title={s.mana.step ? fill(ts.manaAbility, { step: s.mana.step, min: s.mana.min!, at: s.mana.minAt! }) : ts.manaTip}>{num(s.mana.n)}{s.mana.step ? <span class="down" aria-hidden="true">↓</span> : null}</span></DataCell>
+            <DataCell label={ts.colCooldown} align="end" hideOnPhone>{s.cooldown ? <span class="num v v-time">{sec(s.cooldown)}</span> : <span class="nil">—</span>}</DataCell>
+          </DataRow>
+        );
+      })}
+    </DataTable>
+  </div>
+</PageShell>
+<style is:global>
+  .spells-page.container { max-width: 1400px; }
+  .spells-page .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .spells-page .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 46rem; font-size: var(--fs-lg); }
+  .spells-page .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .spells-page .ntext { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; }
+  .spells-page .name a { display: block; font-weight: 700; line-height: 1.25; color: var(--heading); text-decoration: none; }
+  .spells-page .name a::after { content: ""; position: absolute; inset: 0; }
+  .spells-page tr { position: relative; }
+  .spells-page .name a:hover { color: var(--link); text-decoration: underline; }
+  .spells-page .sub { font-size: var(--fs-sm); color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .spells-page .nil { color: var(--text-faint); }
+  .spells-page .school { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .spells-page .school::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--sc); box-shadow: 0 0 0 2px color-mix(in srgb, var(--sc) 30%, transparent); }
+  .spells-page .v { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .spells-page .v::before { content: ""; flex: none; width: 18px; height: 18px; image-rendering: pixelated; background: center / contain no-repeat; }
+  .spells-page .v-magic::before { background-image: url(/ui/stat-magic.png); }
+  .spells-page .v-mana::before { background-image: url(/ui/stat-mana.png); }
+  .spells-page .v-time::before { background-image: url(/ui/time.png); }
+  .spells-page .down { font-size: var(--fs-xs); color: var(--text-muted); }
+  @media (min-width: 1024px) {
+    .spells-page .dt[data-view="table"] td.primary { width: 100%; max-width: 0; }
+    .spells-page .dt[data-view="table"] td:not(.primary) { white-space: nowrap; }
+  }
+  @media (max-width: 520px) { .spells-page .page-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); } }
+</style>

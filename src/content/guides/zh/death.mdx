@@ -1,0 +1,82 @@
+---
+key: death
+hub: first-steps
+title: "死亡与掉落"
+description: "死亡时你会失去什么、什么会掉在地上、你会在哪里复活：分别说明 PvP 关闭和开启时的情况，以及祝福护身符能避免什么。"
+updated: 2026-11-30
+checked: "0.2.10"
+icon: "item:small-skull"
+order: 10
+related: ["guide:first-steps"]
+---
+
+<Answer>
+死亡时你会失去 10% 的经验（PvP 开启时为 5%），并在你选定的神殿复活。PvP 关闭时什么都不会掉落；PvP 开启时，你的包会连同里面的所有东西掉在你死亡的地方。
+</Answer>
+
+<Facts>
+  <Fact icon="xp" title="经验">总经验的 10%；PvP 开启时 5%</Fact>
+  <Fact icon="plus" title="等级">可能下降，每降一级扣 3 点</Fact>
+  <Fact icon="item:brown-backpack" title="背包">只有 PvP 开启时才会掉在地上</Fact>
+  <Fact icon="slot-body" title="装备">留在你身上，有两个例外</Fact>
+  <Fact icon="house" title="复活地点">你选定的神殿</Fact>
+  <Fact icon="item:blessed-amulet" title="祝福护身符">避免所有损失，随后碎裂</Fact>
+</Facts>
+
+## 什么会掉落，什么不会
+
+一切取决于你死亡那一刻的 <EntityLink to="guide:pvp" label="PvP" /> 模式，地图上任何地方都一样。下表列出两种情况：
+
+|  | PvP 关闭 | PvP 开启 |
+|---|---|---|
+| 经验 | 失去 10% | 失去 5% |
+| 随身的背包和袋子 | 留在你身上 | 连同里面的东西掉在死亡地点 |
+| 穿戴的武器、衣服和戒指 | 留在你身上 | 留在你身上 |
+| 等级和属性点 | 可能下降 | 可能下降 |
+| 信仰 | 不变 | 不变 |
+
+穿戴的装备有两个例外：带着黄色骷髅（攻击其他玩家后会出现一段时间）时，或在血月期间，每件穿戴的装备也可能掉落。血月期间，达到 PvP 解锁等级的所有人都算作 PvP 开启，即使你自己关闭了 PvP：背包会掉落，穿戴的装备可能掉落，经验损失按 PvP 开启计算。
+
+## 地上的背包
+
+PvP 开启时，你的背包会留在你死亡的那一格，里面的东西都在。只有你能看到它；如果杀死你的是玩家，对方也能看到。只要里面还有物品，它就会一直留在那里，没有时限。
+
+<Callout type="tip">
+  回去时请保持满血，最好有同伴：杀死你的东西可能还在那里。如果找不到背包，仔细看看那一格，它可能压在别的包下面。
+</Callout>
+
+## 在哪里复活
+
+你会在自己选定的神殿复活。选择方法：右键点击神殿的传送门，游戏会提示它已成为你的复活点。如果从未选择过，你会在 <EntityLink to="place:basile-s-temple" /> 复活。
+
+<Figure src="/renders/places/basile-s-temple.webp" alt="从上方看 Basile 的神殿，后方是蓝色传送门" width={1200} height={500}>
+  <EntityLink to="place:basile-s-temple" />：从未选择其他神殿的玩家会在这里复活。<MapLink variant="inline" href="https://map.opengea.tech/#2.AgCfBL4EBgEEAQEBAAAUKiLjd0oszsxJVS9WCEnNLchJBQA" entity="place:basile-s-temple" />
+</Figure>
+
+死亡约 2 秒后你会被送到神殿，4 秒时站起来，生命和法力全满。如何选择神殿以及所有神殿的列表，见 <EntityLink to="guide:temples" />。
+
+## 祝福护身符
+
+戴着 <EntityLink to="item:blessed-amulet" /> 时，死亡没有任何代价：不掉经验、不掉等级，地上也什么都不会留下，即使 PvP 开启。它会在这次死亡中碎裂，所以下一次请再戴一个。
+
+## 死亡还会结束什么
+
+- 仍在生效的药水会停止。
+- 与其他玩家的交易会被取消，与 NPC 的对话会结束。
+- 魔法护盾消失，黄色骷髅也会消失。
+- 追着你的怪物会放弃并回到原处。
+
+## 常见问题
+
+<Question id="lost-my-backpack" q="我的背包丢了，还能找回来吗？">
+  PvP 开启时或血月期间，它就在你死亡的地方，里面的东西都在，等着你回去拿。PvP 关闭且不在血月期间时，什么都不会掉落：检查一下你的包。
+</Question>
+<Question id="lost-a-level" q="为什么我掉了一整级？">
+  如果 10%（或 5%）的损失让你的经验低于当前等级的起点，你就会降一级，甚至更多。每降一级扣 3 个属性点：先扣未分配的，再扣你最后加的。
+</Question>
+<Question id="back-in-basile" q="我死后在 Basile 复活，而不是在我的神殿。">
+  只有右键点击神殿的传送门并看到游戏提示后，那座神殿才算数。没有这一步，你会在 Basile 复活。
+</Question>
+<Question id="death-faith" q="死亡会扣信仰吗？">
+  不会。死亡不会改变你的信仰（见 <EntityLink to="guide:faith" />）。
+</Question>

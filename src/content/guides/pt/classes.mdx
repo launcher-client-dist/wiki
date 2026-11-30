@@ -1,0 +1,67 @@
+---
+key: classes
+hub: first-steps
+icon: "class"
+title: "Classes"
+description: "Squire, Knight, Mage e Rogue: como deixar de ser Squire, quem ensina cada classe, quanto custa e o que cada uma multiplica."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 18
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Todo personagem começa como Squire. Para virar Knight, Mage ou Rogue, fale com um instrutor dessa classe e pague 100 de ouro. A escolha é para sempre.
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="Começo">todo personagem é Squire</Fact>
+  <Fact icon="gold" title="Preço">100 de ouro, com um instrutor</Fact>
+  <Fact icon="class-knight" title="Knight">o dobro de Vida por ponto</Fact>
+  <Fact icon="class-mage" title="Mage">o dobro de Mana e de Magia</Fact>
+  <Fact icon="class-rogue" title="Rogue">1,5 vez Habilidade e Magia</Fact>
+  <Fact icon="item:stat-reset" title="Presente">um Stat Reset e um Trait Reset</Fact>
+</Facts>
+
+## Quem ensina cada classe
+
+Fale com um destes instrutores, sendo Squire e com 100 de ouro na bolsa:
+
+### <GameIcon name="class-knight" /> Knight
+
+<EntityList cols={3} refs={["npc:ulrich", "npc:gareth", "npc:guri"]} />
+
+### <GameIcon name="class-mage" /> Mage
+
+<EntityList cols={3} refs={["npc:aldric", "npc:bresenham", "npc:kari"]} />
+
+### <GameIcon name="class-rogue" /> Rogue
+
+<EntityList cols={3} refs={["npc:eofor", "npc:sabrina", "npc:balder"]} />
+
+Só um Squire pode escolher: quem já tem classe não troca. Quem escolheu errado faz um personagem novo. Ao escolher, você ganha um <EntityLink to="item:stat-reset" /> e um <EntityLink to="item:trait-reset" /> de presente, para refazer seus pontos e talentos.
+
+## O que cada classe multiplica
+
+Cada ponto de atributo é multiplicado pela classe (veja <EntityLink to="guide:attributes" />):
+
+| Atributo | Squire | Knight | Mage | Rogue |
+|---|---|---|---|---|
+| Vida | 1 | 2 | 0,75 | 1 |
+| Mana | 1 | 0,5 | 2 | 1,25 |
+| Regen. de vida | 1 | 1,25 | 0,75 | 1 |
+| Regen. de mana | 1 | 0,5 | 2 | 1,25 |
+| Habilidade | 1 | 1,25 | 0,75 | 1,5 |
+| Magia | 1 | 0,5 | 2 | 1,5 |
+| Capacidade | 1 | 1,5 | 0,75 | 1 |
+
+O mesmo multiplicador vale para a Vida, a Mana e as regenerações que vêm dos itens.
+
+## Perguntas comuns
+
+<Question id="trocar-de-classe" q="Posso trocar de classe?">
+  Não. Só um Squire escolhe uma classe; para outra classe, faça um personagem novo.
+</Question>
+<Question id="nivel-para-classe" q="Preciso de um nível para escolher?">
+  Não: basta ser Squire e ter 100 de ouro.
+</Question>

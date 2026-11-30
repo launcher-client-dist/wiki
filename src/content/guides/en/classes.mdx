@@ -1,0 +1,67 @@
+---
+key: classes
+hub: first-steps
+icon: "class"
+title: "Classes"
+description: "Squire, Knight, Mage and Rogue: how to stop being a Squire, who teaches each class, what it costs and what each class multiplies."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 18
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Every character starts as a Squire. To become a Knight, Mage or Rogue, talk to a trainer of that class and pay 100 gold. The choice is for good.
+</Answer>
+
+<Facts>
+  <Fact icon="class-squire" title="Start">every character is a Squire</Fact>
+  <Fact icon="gold" title="Price">100 gold, with a trainer</Fact>
+  <Fact icon="class-knight" title="Knight">double Health per point</Fact>
+  <Fact icon="class-mage" title="Mage">double Mana and Magic</Fact>
+  <Fact icon="class-rogue" title="Rogue">1.5 times Ability and Magic</Fact>
+  <Fact icon="item:stat-reset" title="Gift">a Stat Reset and a Trait Reset</Fact>
+</Facts>
+
+## Who teaches each class
+
+Talk to one of these trainers while you are a Squire with 100 gold in your bag:
+
+### <GameIcon name="class-knight" /> Knight
+
+<EntityList cols={3} refs={["npc:ulrich", "npc:gareth", "npc:guri"]} />
+
+### <GameIcon name="class-mage" /> Mage
+
+<EntityList cols={3} refs={["npc:aldric", "npc:bresenham", "npc:kari"]} />
+
+### <GameIcon name="class-rogue" /> Rogue
+
+<EntityList cols={3} refs={["npc:eofor", "npc:sabrina", "npc:balder"]} />
+
+Only a Squire can choose: a character with a class doesn't change it. If you chose wrong, make a new character. When you choose, you get a <EntityLink to="item:stat-reset" /> and a <EntityLink to="item:trait-reset" /> as a gift, to redo your points and traits.
+
+## What each class multiplies
+
+Each attribute point is multiplied by your class (see <EntityLink to="guide:attributes" />):
+
+| Attribute | Squire | Knight | Mage | Rogue |
+|---|---|---|---|---|
+| Health | 1 | 2 | 0.75 | 1 |
+| Mana | 1 | 0.5 | 2 | 1.25 |
+| Health regen | 1 | 1.25 | 0.75 | 1 |
+| Mana regen | 1 | 0.5 | 2 | 1.25 |
+| Ability | 1 | 1.25 | 0.75 | 1.5 |
+| Magic | 1 | 0.5 | 2 | 1.5 |
+| Capacity | 1 | 1.5 | 0.75 | 1 |
+
+The same multiplier applies to the Health, Mana and regens that come from your items.
+
+## Common questions
+
+<Question id="change-class" q="Can I change my class?">
+  No. Only a Squire chooses a class; for another class, make a new character.
+</Question>
+<Question id="level-for-class" q="Do I need a level to choose?">
+  No: being a Squire with 100 gold is enough.
+</Question>

@@ -1,0 +1,22 @@
+---
+/**
+ * The name the player sees in game, under a page title written in the page's own language (zh: the Chinese name is
+ * the title, the game's English name is this line). Renders nothing where the title already is the game's name.
+ */
+import { ui } from "../../i18n/index.ts";
+import { HREFLANG, type Lang } from "../../lib/i18n.ts";
+import type { DisplayName } from "../../lib/names.ts";
+interface Props {
+  dn: DisplayName;
+  lang: Lang;
+}
+const { dn, lang } = Astro.props;
+const t = ui(lang);
+---
+{dn.aidInGame && dn.aid && (
+  <p class="in-game"><span class="in-game-label">{t.inGameName}</span><span data-pagefind-meta="alt" lang={dn.aidLang && dn.aidLang !== lang ? HREFLANG[dn.aidLang] : undefined}>{dn.aid}</span></p>
+)}
+<style>
+  .in-game { margin: 0; color: var(--banner-muted); font-size: var(--fs-md); }
+  .in-game-label { font-size: var(--fs-sm); }
+</style>

@@ -1,0 +1,62 @@
+---
+key: pvp
+hub: first-steps
+icon: "cat-weapon"
+title: "PvP"
+description: "Ligar e desligar o PvP, quem pode atacar quem, a caveira amarela, o bônus de experiência e o que muda na morte e na Lua de Sangue."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:first-steps"]
+---
+
+<Answer>
+O PvP é escolha sua: um jogador só ataca outro quando os dois estão com o PvP ligado. Em troca do risco, você ganha 5% a mais de XP dos monstros.
+</Answer>
+
+<Facts>
+  <Fact icon="cat-weapon" title="Ataque">só entre dois jogadores com PvP ligado</Fact>
+  <Fact icon="xp" title="Bônus">5% a mais de XP dos monstros</Fact>
+  <Fact icon="item:small-skull" title="Morte">perde 5% de XP, e as bolsas caem</Fact>
+  <Fact icon="boss" title="Caveira amarela">aparece quando você ataca alguém</Fact>
+  <Fact icon="item:pvp-swap" title="Trocar">cada troca gasta um PvP Swap</Fact>
+  <Fact icon="time" title="Desligar">só 1 dia depois de ligar</Fact>
+</Facts>
+
+## Ligar e desligar
+
+Você mesmo liga ou desliga o seu PvP, a partir de um nível mínimo. Cada troca gasta um <EntityLink to="item:pvp-swap" />; os magos da loja (<EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> e <EntityLink to="npc:yacht" />) vendem. Depois de ligar, você só pode desligar 1 dia depois.
+
+|  | PvP desligado | PvP ligado |
+|---|---|---|
+| Outros jogadores te atacam | não | sim, se também estiverem com PvP ligado |
+| XP dos monstros | normal | 5% a mais |
+| XP perdida ao morrer | 10% | 5% |
+| Bolsas ao morrer | ficam com você | caem onde você morreu |
+
+O que cai numa morte está em <EntityLink to="guide:death" />.
+
+## Quem pode atacar quem
+
+Um jogador só ataca outro quando os dois estão com o PvP ligado (ou numa Lua de Sangue) e nenhum dos dois está numa zona de proteção. As suas magias de dano pegam os jogadores que o seu ataque pegaria, menos os do seu grupo (veja <EntityLink to="guide:party" />).
+
+## A caveira amarela
+
+Atacar outro jogador te dá a caveira amarela por um tempo; bater em alguém do seu grupo não dá. Com ela:
+
+- você não entra numa zona de proteção (veja <EntityLink to="guide:temples" />);
+- se morrer, o que está vestido também pode cair;
+- se sair do jogo, o personagem fica no mundo enquanto ela durar (veja <EntityLink to="guide:logout-in-combat" />).
+
+## Lua de Sangue
+
+Numa Lua de Sangue, o PvP vale para todos a partir do nível em que ele libera, mesmo com o seu desligado: você pode ser atacado, ganha os 5% a mais de XP e, se morrer, perde como quem está com o PvP ligado.
+
+## Perguntas comuns
+
+<Question id="liguei-sem-querer" q="Liguei o PvP sem querer.">
+  Você só pode desligar 1 dia depois de ligar, e a troca gasta um PvP Swap.
+</Question>
+<Question id="nao-consigo-atacar" q="Não consigo atacar aquele jogador.">
+  Os dois precisam estar com o PvP ligado, e nenhum numa zona de proteção.
+</Question>

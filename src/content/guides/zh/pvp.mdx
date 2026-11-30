@@ -1,0 +1,62 @@
+---
+key: pvp
+hub: first-steps
+icon: "cat-weapon"
+title: "PvP"
+description: "如何开启和关闭 PvP、谁能攻击谁、黄色骷髅、经验加成，以及死亡时和血月期间分别会有什么不同之处，以及如何避免误开。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:first-steps"]
+---
+
+<Answer>
+PvP 由你自己决定：只有双方都开启了 PvP，一名玩家才能攻击另一名玩家。作为承担风险的回报，你从怪物身上获得的经验会多 5%。
+</Answer>
+
+<Facts>
+  <Fact icon="cat-weapon" title="攻击">只在两名开启 PvP 的玩家之间</Fact>
+  <Fact icon="xp" title="加成">怪物经验多 5%</Fact>
+  <Fact icon="item:small-skull" title="死亡">失去 5% 经验，背包会掉落</Fact>
+  <Fact icon="boss" title="黄色骷髅">攻击别人时出现</Fact>
+  <Fact icon="item:pvp-swap" title="切换">每次切换消耗一个 PvP Swap</Fact>
+  <Fact icon="time" title="关闭">开启 1 天后才能关闭</Fact>
+</Facts>
+
+## 开启和关闭
+
+达到最低等级后，你可以自己开启或关闭 PvP。每次切换都会消耗一个 <EntityLink to="item:pvp-swap" />；商店法师（<EntityLink to="npc:newell" />、<EntityLink to="npc:gabe" />、<EntityLink to="npc:logan" /> 和 <EntityLink to="npc:yacht" />）有售。开启之后，要等 1 天才能关闭。
+
+|  | PvP 关闭 | PvP 开启 |
+|---|---|---|
+| 其他玩家能攻击你 | 不能 | 能，如果对方也开启了 PvP |
+| 怪物经验 | 正常 | 多 5% |
+| 死亡时失去的经验 | 10% | 5% |
+| 死亡时你的背包 | 留在身上 | 掉在死亡地点 |
+
+死亡时会掉什么，见 <EntityLink to="guide:death" />。
+
+## 谁能攻击谁
+
+只有双方都开启了 PvP（或在血月期间），并且都不在保护区里，一名玩家才能攻击另一名玩家。你的伤害法术会打到你的攻击能打到的玩家，但不包括你的队友（见 <EntityLink to="guide:party" />）。
+
+## 黄色骷髅
+
+攻击其他玩家会让你在一段时间内带上黄色骷髅；打自己的队友不会。带着它时：
+
+- 你进不了保护区（见 <EntityLink to="guide:temples" />）；
+- 如果你死了，身上穿戴的东西也可能掉落；
+- 如果你退出游戏，角色会在骷髅持续期间留在世界里（见 <EntityLink to="guide:logout-in-combat" />）。
+
+## 血月
+
+血月期间，达到 PvP 解锁等级的所有人都算作开启 PvP，即使你自己关闭了：你可能被攻击，你也能获得多出的 5% 经验，死亡时按开启 PvP 的规则损失。
+
+## 常见问题
+
+<Question id="turned-on-by-mistake" q="我不小心开启了 PvP。">
+  开启 1 天后才能关闭，而且切换会消耗一个 PvP Swap。
+</Question>
+<Question id="cant-attack" q="我打不了那名玩家。">
+  双方都需要开启 PvP，而且都不能在保护区里。
+</Question>

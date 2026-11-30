@@ -1,0 +1,840 @@
+{
+ "recipes": [
+  {
+   "id": "cook-cooked-whole-fish-blue-gill-iron-pan",
+   "ingredients": [
+    {
+     "item": "blue-gill",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-whole-fish"
+  },
+  {
+   "id": "cut-fish-steak-blue-gill-knife",
+   "ingredients": [
+    {
+     "item": "blue-gill",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "fish-steak"
+  },
+  {
+   "id": "join-spicy-stew-bowl-of-water-cooked-fish-steak",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "cooked-fish-steak",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "spicy-stew"
+  },
+  {
+   "id": "join-meaty-stew-bowl-of-water-game-meat",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "game-meat",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "meaty-stew"
+  },
+  {
+   "id": "join-spicy-stew-bowl-of-water-garlic",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "garlic",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "spicy-stew"
+  },
+  {
+   "id": "join-meaty-stew-bowl-of-water-lamb-meat",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "lamb-meat",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "meaty-stew"
+  },
+  {
+   "id": "join-rice-dish-bowl-of-water-rice",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "rice",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "rice-dish"
+  },
+  {
+   "id": "join-dough-bowl-of-water-wheat",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "wheat",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "dough",
+   "returns": [
+    "wooden-bowl"
+   ]
+  },
+  {
+   "id": "join-spring-stew-bowl-of-water-white-mushroom",
+   "ingredients": [
+    {
+     "item": "bowl-of-water",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "white-mushroom",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "spring-stew"
+  },
+  {
+   "id": "cut-bread-piece-bread-loaf-knife",
+   "ingredients": [
+    {
+     "item": "bread-loaf",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "bread-piece"
+  },
+  {
+   "id": "join-bread-bowl-stew-bread-loaf-meaty-stew",
+   "ingredients": [
+    {
+     "item": "bread-loaf",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "meaty-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "bread-bowl-stew"
+  },
+  {
+   "id": "join-bread-bowl-stew-bread-loaf-spicy-stew",
+   "ingredients": [
+    {
+     "item": "bread-loaf",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "spicy-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "bread-bowl-stew"
+  },
+  {
+   "id": "join-bread-bowl-stew-bread-loaf-spring-stew",
+   "ingredients": [
+    {
+     "item": "bread-loaf",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "spring-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "bread-bowl-stew"
+  },
+  {
+   "id": "join-sandwich-bread-piece-cooked-fish-steak",
+   "ingredients": [
+    {
+     "item": "bread-piece",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "cooked-fish-steak",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "sandwich"
+  },
+  {
+   "id": "join-sandwich-bread-piece-cooked-lamb",
+   "ingredients": [
+    {
+     "item": "bread-piece",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "cooked-lamb",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "sandwich"
+  },
+  {
+   "id": "join-grilled-cheese-cheese-slice-bread-piece",
+   "ingredients": [
+    {
+     "item": "cheese-slice",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "bread-piece",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "grilled-cheese"
+  },
+  {
+   "id": "cut-cheese-slice-cheese-wheel-knife",
+   "ingredients": [
+    {
+     "item": "cheese-wheel",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "cheese-slice"
+  },
+  {
+   "id": "cook-bread-loaf-dough-iron-pan",
+   "ingredients": [
+    {
+     "item": "dough",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "bread-loaf"
+  },
+  {
+   "id": "join-doughpot-dough-wooden-bowl",
+   "ingredients": [
+    {
+     "item": "dough",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "wooden-bowl",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "doughpot"
+  },
+  {
+   "id": "join-apple-pie-doughpot-apple",
+   "ingredients": [
+    {
+     "item": "doughpot",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "apple",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "apple-pie"
+  },
+  {
+   "id": "join-blueberry-muffin-doughpot-blueberries",
+   "ingredients": [
+    {
+     "item": "doughpot",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "blueberries",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "blueberry-muffin"
+  },
+  {
+   "id": "join-quiche-doughpot-cheese-slice",
+   "ingredients": [
+    {
+     "item": "doughpot",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "cheese-slice",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "quiche"
+  },
+  {
+   "id": "join-pumpkin-pie-doughpot-pumpkin-slice",
+   "ingredients": [
+    {
+     "item": "doughpot",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "pumpkin-slice",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "pumpkin-pie"
+  },
+  {
+   "id": "join-quiche-doughpot-tomatoes",
+   "ingredients": [
+    {
+     "item": "doughpot",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "tomatoes",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "quiche"
+  },
+  {
+   "id": "cook-roasted-eggplant-eggplant-iron-pan",
+   "ingredients": [
+    {
+     "item": "eggplant",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "roasted-eggplant"
+  },
+  {
+   "id": "cook-cooked-fish-steak-fish-steak-iron-pan",
+   "ingredients": [
+    {
+     "item": "fish-steak",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-fish-steak"
+  },
+  {
+   "id": "cook-cooked-game-meat-game-meat-iron-pan",
+   "ingredients": [
+    {
+     "item": "game-meat",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-game-meat"
+  },
+  {
+   "id": "join-garlic-bread-garlic-bread-loaf",
+   "ingredients": [
+    {
+     "item": "garlic",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "bread-loaf",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "garlic-bread"
+  },
+  {
+   "id": "cook-cooked-lamb-lamb-meat-iron-pan",
+   "ingredients": [
+    {
+     "item": "lamb-meat",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-lamb"
+  },
+  {
+   "id": "cut-salmon-steak-nordhic-salmon-knife",
+   "ingredients": [
+    {
+     "item": "nordhic-salmon",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "salmon-steak"
+  },
+  {
+   "id": "cook-onion-rings-onion-iron-pan",
+   "ingredients": [
+    {
+     "item": "onion",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "onion-rings"
+  },
+  {
+   "id": "cook-baked-potato-potato-iron-pan",
+   "ingredients": [
+    {
+     "item": "potato",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "baked-potato"
+  },
+  {
+   "id": "cut-pumpkin-slice-pumpkin-knife",
+   "ingredients": [
+    {
+     "item": "pumpkin",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "pumpkin-slice"
+  },
+  {
+   "id": "join-pumpkin-puree-pumpkin-slice-wooden-bowl",
+   "ingredients": [
+    {
+     "item": "pumpkin-slice",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "wooden-bowl",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "pumpkin-puree"
+  },
+  {
+   "id": "cook-cooked-whole-fish-red-breast-iron-pan",
+   "ingredients": [
+    {
+     "item": "red-breast",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-whole-fish"
+  },
+  {
+   "id": "cut-fish-steak-red-breast-knife",
+   "ingredients": [
+    {
+     "item": "red-breast",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "fish-steak"
+  },
+  {
+   "id": "join-meaty-dish-rice-dish-meaty-stew",
+   "ingredients": [
+    {
+     "item": "rice-dish",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "meaty-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "meaty-dish"
+  },
+  {
+   "id": "join-sushi-rice-dish-salmon-steak",
+   "ingredients": [
+    {
+     "item": "rice-dish",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "salmon-steak",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "sushi"
+  },
+  {
+   "id": "join-salmon-rice-bowl-rice-dish-smoked-salmon",
+   "ingredients": [
+    {
+     "item": "rice-dish",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "smoked-salmon",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "salmon-rice-bowl"
+  },
+  {
+   "id": "join-spicy-rice-rice-dish-spicy-stew",
+   "ingredients": [
+    {
+     "item": "rice-dish",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "spicy-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "spicy-rice"
+  },
+  {
+   "id": "join-spring-dish-rice-dish-spring-stew",
+   "ingredients": [
+    {
+     "item": "rice-dish",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "spring-stew",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "spring-dish"
+  },
+  {
+   "id": "cook-smoked-salmon-salmon-steak-iron-pan",
+   "ingredients": [
+    {
+     "item": "salmon-steak",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "smoked-salmon"
+  },
+  {
+   "id": "cook-cooked-snapper-snapper-iron-pan",
+   "ingredients": [
+    {
+     "item": "snapper",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-snapper"
+  },
+  {
+   "id": "cut-fish-steak-snapper-knife",
+   "ingredients": [
+    {
+     "item": "snapper",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "fish-steak"
+  },
+  {
+   "id": "cook-cooked-whole-fish-swamp-cod-iron-pan",
+   "ingredients": [
+    {
+     "item": "swamp-cod",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-whole-fish"
+  },
+  {
+   "id": "cut-fish-steak-swamp-cod-knife",
+   "ingredients": [
+    {
+     "item": "swamp-cod",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "knife",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cut",
+   "result": "fish-steak"
+  },
+  {
+   "id": "cook-cooked-white-mushroom-white-mushroom-iron-pan",
+   "ingredients": [
+    {
+     "item": "white-mushroom",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "iron-pan",
+     "n": 1,
+     "tool": true
+    }
+   ],
+   "method": "cook",
+   "result": "cooked-white-mushroom"
+  },
+  {
+   "id": "join-sandworm-meal-wooden-bowl-sandworm",
+   "ingredients": [
+    {
+     "item": "wooden-bowl",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "item": "sandworm",
+     "n": 1,
+     "tool": false
+    }
+   ],
+   "method": "join",
+   "result": "sandworm-meal"
+  },
+  {
+   "id": "join-bowl-of-water-wooden-bowl-well",
+   "ingredients": [
+    {
+     "item": "wooden-bowl",
+     "n": 1,
+     "tool": false
+    },
+    {
+     "n": 1,
+     "object": "well",
+     "tool": true
+    }
+   ],
+   "method": "join",
+   "result": "bowl-of-water"
+  }
+ ]
+}

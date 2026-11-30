@@ -1,0 +1,70 @@
+---
+key: xp
+hub: first-steps
+icon: "xp"
+title: "Experiência (XP)"
+description: "Como você ganha experiência: a divisão entre quem bateu no monstro, o bônus dos primeiros níveis, a Fé, o PvP e a Lua de Sangue."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 11
+related: ["guide:first-steps"]
+---
+
+<Answer>
+Você ganha XP derrotando monstros e terminando missões. A XP de um monstro é dividida entre quem bateu nele e estava perto; nos primeiros níveis ela vem multiplicada, e a sua Fé aumenta ou diminui o que você recebe.
+</Answer>
+
+<Facts>
+  <Fact icon="stat-damage" title="Divisão">pelo dano de quem bateu e estava perto</Fact>
+  <Fact icon="class-squire" title="Grupo">por igual, se todos são do mesmo grupo</Fact>
+  <Fact icon="plus" title="Nível novo">3 pontos de atributo a cada nível</Fact>
+  <Fact icon="item:candle-lit" title="Fé">multiplica a XP dos monstros</Fact>
+  <Fact icon="cat-weapon" title="PvP ligado">5% a mais de XP dos monstros</Fact>
+  <Fact icon="item:small-skull" title="Morte">perde 10% (5% com o PvP ligado)</Fact>
+</Facts>
+
+## Quem ganha a XP de um monstro
+
+Quando um monstro morre, a XP dele é dividida entre os jogadores que causaram dano, na proporção do dano de cada um. Só entra na divisão quem está vivo, online e com o lugar da morte à vista; quem deu o golpe final sempre entra. Se todos que bateram são do mesmo grupo, a divisão é por igual (veja <EntityLink to="guide:party" />).
+
+## O bônus dos primeiros níveis
+
+Nos primeiros níveis, a XP dos monstros e das missões vem multiplicada. O bônus diminui conforme você sobe de nível, até acabar.
+
+## O que mais muda o que você recebe
+
+Depois do bônus de nível, a XP de um monstro passa pela sua <EntityLink to="guide:faith" />: com Fé 100 você recebe o normal, acima disso mais, abaixo menos. Com o <EntityLink to="guide:pvp" /> ligado, ganha mais 5%. Numa Lua de Sangue, cada monstro ainda dá 25% da própria XP por cima, sem multiplicar por nada. As missões não passam pela Fé nem pelo PvP:
+
+|  | Bônus de nível | Fé | PvP (+5%) |
+|---|---|---|---|
+| Monstros | sim | sim | sim |
+| Missões | sim | não | não |
+
+## Quanto falta para o próximo nível
+
+A curva é a do próprio jogo. A XP total que você precisa ter para chegar a cada nível:
+
+| Nível | XP total |
+|---|---|
+| 2 | 101 |
+| 5 | 1.920 |
+| 10 | 16.301 |
+| 15 | 67.620 |
+| 20 | 199.001 |
+| 30 | 968.201 |
+| 40 | 3.043.901 |
+| 50 | 7.446.101 |
+
+A cada nível novo você ganha 3 pontos para os seus <EntityLink to="guide:attributes" />.
+
+## Perguntas comuns
+
+<Question id="bati-e-nao-ganhei" q="Bati no monstro, mas não ganhei XP.">
+  Quando ele morre, você precisa estar vivo, online e com o lugar da morte à vista. Quem se afastou demais ou morreu antes fica fora da divisão.
+</Question>
+<Question id="amigo-ganhou-mais" q="Meu amigo ganhou mais XP que eu do mesmo monstro.">
+  Fora de um grupo, cada um recebe pela parte do dano que causou. Depois, cada parte passa pelo bônus de nível, pela Fé e pelo PvP de cada um.
+</Question>
+<Question id="perder-xp" q="Dá para perder XP?">
+  Sim, ao morrer. Veja <EntityLink to="guide:death" />.
+</Question>
