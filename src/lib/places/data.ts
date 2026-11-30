@@ -94,6 +94,8 @@ export interface PlaceData {
   /** A town: the places of the town itself (their NPCs and services gather on the town's page). */
   core?: EntityRef[];
   render?: { src: string; size: [number, number] };
+  /** It has a fishing spot (only this: no spot, count or position is published). */
+  fishing?: boolean;
 }
 
 export interface PlacesFile {

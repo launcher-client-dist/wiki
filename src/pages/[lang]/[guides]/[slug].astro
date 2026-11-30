@@ -20,6 +20,7 @@ import Facts from "../../../components/guide/Facts.astro";
 import HubCard from "../../../components/guide/HubCard.astro";
 import HubCards from "../../../components/guide/HubCards.astro";
 import Question from "../../../components/guide/Question.astro";
+import FishingPlaces from "../../../components/guide/FishingPlaces.astro";
 import GameIcon from "../../../components/ui/GameIcon.astro";
 import { ui, fill } from "../../../i18n/index.ts";
 import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
@@ -74,7 +75,7 @@ const jsonLd = [{
         </p>
       </header>
       <div class="prose" data-anchors={t.guideAnchor}>
-        <Content components={{ Callout, Spoiler, Tabs, TierBadge, Tag, Figure, MapLink, EntityLink, GameIcon, Answer, EntityList, Fact, Facts, HubCard, HubCards, Question }} />
+        <Content components={{ Callout, Spoiler, Tabs, TierBadge, Tag, Figure, MapLink, EntityLink, GameIcon, Answer, EntityList, Fact, Facts, HubCard, HubCards, Question, FishingPlaces }} />
       </div>
       {related.length > 0 && (
         <section class="related" aria-labelledby="related-title">

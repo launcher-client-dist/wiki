@@ -1,0 +1,65 @@
+---
+key: fishing-how
+hub: fishing
+icon: "src-fish"
+title: "Cómo pescar"
+description: "Lanzar el sedal en un punto de pesca, la barra que aparece cuando pica un pez, la tecla de pesca, lo que trae cada resultado y lo que corta la pesca."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 31
+related: ["guide:fishing", "guide:fishing-gear"]
+---
+
+<Answer>
+Lleva una caña de pescar en la mano, acércate al agua y haz clic derecho en un punto de pesca. Cuando pica un pez, aparece una barra sobre tu cabeza: pulsa la tecla de pesca (F al principio) con el marcador dentro de la zona.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="La caña">en la mano, no en la mochila</Fact>
+  <Fact icon="src-map" title="El agua">acércate al punto de pesca</Fact>
+  <Fact icon="key" title="La tecla">F, o la que elijas en Opciones</Fact>
+  <Fact icon="quality-4" title="Perfect! y Good">el pez sale en el sedal</Fact>
+  <Fact icon="minus" title="Missed y Too late">solo basura, o el pez más común de allí</Fact>
+  <Fact icon="time" title="El punto se agota">y vuelve después de un rato</Fact>
+</Facts>
+
+## Lanzar el sedal
+
+Los puntos de pesca aparecen en el agua cerca de ti. Con la caña en la mano, haz clic derecho en uno. Sin caña, el juego avisa "You need a fishing rod in your hand" (necesitas una caña en la mano). Demasiado lejos, pide "Move closer to the water to fish" (acércate al agua para pescar).
+
+<EntityList refs={["item:bamboo-rod", "item:worm-bait"]} />
+
+## El tirón
+
+Tras una espera, el pez pica y aparece una barra sobre tu cabeza. Pulsa la tecla de pesca, **Hook fish**, con el marcador dentro de la zona: cuanto más al centro, mejor. La tecla empieza siendo F y se cambia en Opciones, al final de las otras opciones.
+
+| El juego dice | Lo que sale |
+|---|---|
+| <GameIcon name="quality-4" /> Perfect! | el pez, con más opción de los raros |
+| <GameIcon name="quality-2" /> Good | el pez |
+| <GameIcon name="minus" /> Missed | solo basura, o el pez más común del punto |
+| <GameIcon name="time" /> Too late | no pulsaste a tiempo: lo mismo que fallar |
+
+## El punto se agota
+
+Cada punto de pesca aguanta unos cuantos tirones y se agota ("This fishing spot has run dry"). Vuelve después de un rato; mientras tanto, busca otro en la misma agua o en otro lugar.
+
+<Figure src="/renders/places/east-nordha-port.webp" alt="El Puerto de Nordha Este, con agua a los dos lados" width={1200} height={500}>
+  <EntityLink to="place:east-nordha-port" />: uno de los lugares con pesca. Si un punto se agota, camina por la orilla hasta el siguiente.
+</Figure>
+
+## Lo que corta la pesca
+
+La pesca se corta si te mueves, recibes daño, atacas, empiezas otra cosa, se llena la mochila, se agota el punto o la caña sale de tu mano. Para seguir, solo lanza otra vez.
+
+## Preguntas frecuentes
+
+<Question id="cana-debil" q="El juego dice que mi caña no aguanta esta agua.">
+  Algunas aguas piden una caña más fuerte ("Your rod is too weak for this water"). Pesca en otro punto o cambia de caña: mira <EntityLink to="guide:fishing-gear" />.
+</Question>
+<Question id="nivel-de-la-cana" q="El juego pide un nivel de Pesca para usar la caña.">
+  Cada pez que sacas entrena tu Pesca, en la ventana de habilidades. Pesca con la caña que ya tienes hasta llegar.
+</Question>
+<Question id="solo-basura" q="Solo sale basura en el sedal.">
+  La basura sale cuando fallas o pulsas tarde. Espera a que el marcador entre en la zona de la barra para pulsar la tecla.
+</Question>

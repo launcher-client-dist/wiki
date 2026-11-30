@@ -63,6 +63,7 @@ const qualityKeys = qualities ? STAT_KEYS.filter((k) => qualities.some((q) => q.
 const src = item.sources;
 const shopsOpen = src.shops.filter((s) => !s.spoiler);
 const shopsGated = src.shops.filter((s) => s.spoiler);
+const shopPrices = shopsOpen.flatMap((s) => (s.price === null ? [] : [s.price]));
 const buyersOpen = src.buyers.filter((s) => !s.spoiler);
 const buyersGated = src.buyers.filter((s) => s.spoiler);
 const anyQualityDrop = src.drops.some((d) => d.quality);
@@ -217,7 +218,7 @@ const jsonLd = [{
                           </li>
                         );
                       })}
-                      <li class="meta"><GameIcon name="stat-weight" /><span class="sr-only">{ti.weight}</span><span class="num">{oz(q.weight, lang)}</span></li>
+                      {q.weight !== null && <li class="meta"><GameIcon name="stat-weight" /><span class="sr-only">{ti.weight}</span><span class="num">{oz(q.weight, lang)}</span></li>}
                       {v.lifetime && <li class="meta"><GameIcon name="time" /><span class="sr-only">{ti.secondsCol}</span><span class="num">{q.lifetime ?? "—"} s</span></li>}
                     </ul>
                   </li>
@@ -227,10 +228,11 @@ const jsonLd = [{
           </section>
         )}
 
-        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0 || src.world) && (
+        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0 || src.world || src.fished) && (
           <section class="block" aria-labelledby="h-where">
             <h2 id="h-where">{ti.whereTitle}</h2>
             {src.world && <p class="world" data-section="world"><GameIcon name="src-map" fit={22} /><span>{ti.worldLine}</span></p>}
+            {src.fished && <p class="world" data-section="fished"><GameIcon name="src-fish" fit={22} /><span>{ti.fishedLine} <EntityLink to="guide:fishing" /></span></p>}
             <div class="panels">
               {src.drops.length > 0 && (
                 <ListPanel title={ti.dropsTitle} count={src.drops.length} gicon="src-drop" id="drops" note={anyQualityDrop ? ti.qualityNote : undefined}>
@@ -267,7 +269,7 @@ const jsonLd = [{
                       <EntityLink to={s.npc} iconSize={40} />
                       {s.where && <Fragment slot="sub"><span>{placeText(s.where.place)}</span><MapLink variant="inline" href={s.where.link} entity={s.npc} label={ti.mapLink} /></Fragment>}
                       <Fragment slot="end">
-                        <Value kind="gold" n={s.price} lang={lang} best={s.price === Math.min(...shopsOpen.map((x) => x.price)) && shopsOpen.some((x) => x.price !== s.price)} />
+                        {s.price !== null && <Value kind="gold" n={s.price} lang={lang} best={s.price === Math.min(...shopPrices) && shopPrices.some((x) => x !== s.price)} />}
                         {s.stock.kind === "unlimited" ? <Value kind="stockUnlimited" lang={lang} /> : s.stock.kind === "limited" ? <Value kind="stock" n={s.stock.n ?? 0} lang={lang} /> : <Value kind="blackMarket" n={s.stock.n ?? 0} lang={lang} />}
                       </Fragment>
                     </ListRow>
@@ -277,7 +279,7 @@ const jsonLd = [{
               {shopsGated.length > 0 && (
                 <Spoiler title={shopsOpen.length ? ti.spoilerShop : ti.spoilerShopOnly}>
                   <ul class="plain gated" data-section="shops-after-quest">
-                    {shopsGated.map((s) => <li><EntityLink to={s.npc} /> · <Value kind="gold" n={s.price} lang={lang} />{s.where && <> · <MapLink variant="inline" href={s.where.link} entity={s.npc} label={ti.mapLink} /></>}{s.afterQuests.length > 0 && <span class="q">{ti.afterQuest}: {s.afterQuests.map((q, i) => <>{i > 0 && ` ${ti.or} `}<EntityLink to={q} /></>)}</span>}</li>)}
+                    {shopsGated.map((s) => <li><EntityLink to={s.npc} />{s.price !== null && <> · <Value kind="gold" n={s.price} lang={lang} /></>}{s.where && <> · <MapLink variant="inline" href={s.where.link} entity={s.npc} label={ti.mapLink} /></>}{s.afterQuests.length > 0 && <span class="q">{ti.afterQuest}: {s.afterQuests.map((q, i) => <>{i > 0 && ` ${ti.or} `}<EntityLink to={q} /></>)}</span>}</li>)}
                   </ul>
                 </Spoiler>
               )}
@@ -539,10 +541,10 @@ const jsonLd = [{
             </ul>
           ) : <ul class="statlist" data-section="no-stats"><li class="stat nostats"><span class="sicon"><GameIcon name={`cat-${item.category}`} fit={30} /></span><span class="sname plain">{ti.noStatsWhy}</span></li></ul>}
           <ul class="facts">
-            <li><span class="sicon"><GameIcon name="stat-weight" fit={28} /></span><span>{ti.weight}</span><b class="num">{oz(v.weight, lang)}</b></li>
+            {v.weight !== null && <li><span class="sicon"><GameIcon name="stat-weight" fit={28} /></span><span>{ti.weight}</span><b class="num">{oz(v.weight, lang)}</b></li>}
             {v.stack > 1 && <li><span class="sicon"><GameIcon name="stack" fit={28} /></span><span>{ti.stack}</span><b class="num">{v.stack}</b></li>}
             {v.slots && <li><span class="sicon"><GameIcon name="slot-back" fit={28} /></span><span>{ti.slots}</span><b class="num">{v.slots}</b></li>}
-            <li><span class="sicon"><GameIcon name="gold" fit={28} /></span><span>{ti.sellValue}</span><b>{item.value.npcPays ? <Value kind="gold" n={item.value.npcPays} lang={lang} size="big" noIcon /> : <span class="nil">—</span>}</b></li>
+            {!item.fishing && <li><span class="sicon"><GameIcon name="gold" fit={28} /></span><span>{ti.sellValue}</span><b>{item.value.npcPays ? <Value kind="gold" n={item.value.npcPays} lang={lang} size="big" noIcon /> : <span class="nil">—</span>}</b></li>}
             {goldPerOz(item) && <li><span class="sicon"><GameIcon name="gold" fit={28} /></span><span>{ti.goldPerOz}</span><b><Value kind="goldoz" n={goldPerOz(item)!} lang={lang} size="big" noIcon /></b></li>}
           </ul>
           {states && <p slot="footer">{statesIntro}</p>}

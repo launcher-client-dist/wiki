@@ -62079,6 +62079,13 @@
        }
       },
       {
+       "item": "oak-rod",
+       "price": null,
+       "stock": {
+        "kind": "unlimited"
+       }
+      },
+      {
        "item": "red-breast",
        "price": 100,
        "stock": {
@@ -85612,6 +85619,13 @@
        }
       },
       {
+       "item": "bamboo-rod",
+       "price": null,
+       "stock": {
+        "kind": "unlimited"
+       }
+      },
+      {
        "item": "blue-gill",
        "price": 20,
        "stock": {
@@ -85665,6 +85679,13 @@
        "stock": {
         "kind": "limited",
         "n": 10
+       }
+      },
+      {
+       "item": "worm-bait",
+       "price": null,
+       "stock": {
+        "kind": "unlimited"
        }
       }
      ],

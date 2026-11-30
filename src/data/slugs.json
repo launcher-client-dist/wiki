@@ -1907,6 +1907,12 @@
   "pt": "cemiterio-de-yordin-subsolo-profaner",
   "zh": "yordin-s-cemetery-underground-profaner"
  },
+ "item:abyssal-octopus": {
+  "en": "abyssal-octopus",
+  "es": "abyssal-octopus",
+  "pt": "abyssal-octopus",
+  "zh": "abyssal-octopus"
+ },
  "item:ale-mug": {
   "en": "ale-mug",
   "es": "jarra-de-cerveza",
@@ -2039,6 +2045,12 @@
   "pt": "batata-assada",
   "zh": "baked-potato"
  },
+ "item:bamboo-rod": {
+  "en": "bamboo-rod",
+  "es": "bamboo-rod",
+  "pt": "bamboo-rod",
+  "zh": "bamboo-rod"
+ },
  "item:battle-axe": {
   "en": "battle-axe",
   "es": "hacha-de-batalla",
@@ -2111,11 +2123,23 @@
   "pt": "la-preta",
   "zh": "black-wool"
  },
+ "item:bladefin-swordfish": {
+  "en": "bladefin-swordfish",
+  "es": "bladefin-swordfish",
+  "pt": "bladefin-swordfish",
+  "zh": "bladefin-swordfish"
+ },
  "item:blessed-amulet": {
   "en": "blessed-amulet",
   "es": "amuleto-bendito",
   "pt": "amuleto-abencoado",
   "zh": "blessed-amulet"
+ },
+ "item:bloodfin": {
+  "en": "bloodfin",
+  "es": "bloodfin",
+  "pt": "bloodfin",
+  "zh": "bloodfin"
  },
  "item:bloody-handkerchief": {
   "en": "bloody-handkerchief",
@@ -2627,6 +2651,24 @@
   "pt": "panela-de-cobre",
   "zh": "copper-pan"
  },
+ "item:coralback-lobster": {
+  "en": "coralback-lobster",
+  "es": "coralback-lobster",
+  "pt": "coralback-lobster",
+  "zh": "coralback-lobster"
+ },
+ "item:coralwood-rod": {
+  "en": "coralwood-rod",
+  "es": "coralwood-rod",
+  "pt": "coralwood-rod",
+  "zh": "coralwood-rod"
+ },
+ "item:crimson-maw": {
+  "en": "crimson-maw",
+  "es": "crimson-maw",
+  "pt": "crimson-maw",
+  "zh": "crimson-maw"
+ },
  "item:crooked-vest": {
   "en": "crooked-vest",
   "es": "chaleco-torcido",
@@ -2951,6 +2993,12 @@
   "pt": "cruz-abandonada",
   "zh": "forsaken-cross"
  },
+ "item:frostcoil-eel": {
+  "en": "frostcoil-eel",
+  "es": "frostcoil-eel",
+  "pt": "frostcoil-eel",
+  "zh": "frostcoil-eel"
+ },
  "item:fur": {
   "en": "fur",
   "es": "pelaje",
@@ -2998,6 +3046,18 @@
   "es": "anillo-de-granate",
   "pt": "anel-de-granada",
   "zh": "garnet-ring"
+ },
+ "item:glimmer-trout": {
+  "en": "glimmer-trout",
+  "es": "glimmer-trout",
+  "pt": "glimmer-trout",
+  "zh": "glimmer-trout"
+ },
+ "item:gloomlantern": {
+  "en": "gloomlantern",
+  "es": "gloomlantern",
+  "pt": "gloomlantern",
+  "zh": "gloomlantern"
  },
  "item:gold": {
   "en": "gold",
@@ -3149,6 +3209,12 @@
   "pt": "grimorio-verde-provocar",
   "zh": "green-spellbook-taunt"
  },
+ "item:greyjaw-shark": {
+  "en": "greyjaw-shark",
+  "es": "greyjaw-shark",
+  "pt": "greyjaw-shark",
+  "zh": "greyjaw-shark"
+ },
  "item:grilled-cheese": {
   "en": "grilled-cheese",
   "es": "queso-a-la-plancha",
@@ -3257,6 +3323,12 @@
   "pt": "voucher-de-casa",
   "zh": "house-voucher"
  },
+ "item:inkhorn-squid": {
+  "en": "inkhorn-squid",
+  "es": "inkhorn-squid",
+  "pt": "inkhorn-squid",
+  "zh": "inkhorn-squid"
+ },
  "item:invisibility-ring": {
   "en": "invisibility-ring",
   "es": "anillo-de-invisibilidad",
@@ -3298,6 +3370,12 @@
   "es": "sarten-de-hierro",
   "pt": "panela-de-ferro",
   "zh": "iron-pan"
+ },
+ "item:ironbound-rod": {
+  "en": "ironbound-rod",
+  "es": "ironbound-rod",
+  "pt": "ironbound-rod",
+  "zh": "ironbound-rod"
  },
  "item:ironsword": {
   "en": "ironsword",
@@ -3388,6 +3466,12 @@
   "es": "guantes-de-cuero",
   "pt": "luvas-de-couro",
   "zh": "leather-gloves"
+ },
+ "item:leviathan-rod": {
+  "en": "leviathan-rod",
+  "es": "leviathan-rod",
+  "pt": "leviathan-rod",
+  "zh": "leviathan-rod"
  },
  "item:light-wand": {
   "en": "light-wand",
@@ -3521,6 +3605,12 @@
   "pt": "estrela-da-manha",
   "zh": "morning-star"
  },
+ "item:mudslick-eel": {
+  "en": "mudslick-eel",
+  "es": "mudslick-eel",
+  "pt": "mudslick-eel",
+  "zh": "mudslick-eel"
+ },
  "item:mysterious-proof": {
   "en": "mysterious-proof",
   "es": "prueba-misteriosa",
@@ -3556,6 +3646,12 @@
   "es": "libro-de-novela",
   "pt": "livro-de-romance",
   "zh": "novel-book"
+ },
+ "item:oak-rod": {
+  "en": "oak-rod",
+  "es": "oak-rod",
+  "pt": "oak-rod",
+  "zh": "oak-rod"
  },
  "item:occultist-book": {
   "en": "occultist-book",
@@ -3796,6 +3892,12 @@
   "es": "prisma",
   "pt": "prisma",
   "zh": "prism"
+ },
+ "item:puffbelly": {
+  "en": "puffbelly",
+  "es": "puffbelly",
+  "pt": "puffbelly",
+  "zh": "puffbelly"
  },
  "item:pumpkin": {
   "en": "pumpkin",
@@ -4181,6 +4283,12 @@
   "pt": "livro-de-runas-como-encantar-itens",
   "zh": "runebook-how-to-enchant-items"
  },
+ "item:rustshell-crab": {
+  "en": "rustshell-crab",
+  "es": "rustshell-crab",
+  "pt": "rustshell-crab",
+  "zh": "rustshell-crab"
+ },
  "item:rusty-sword": {
   "en": "rusty-sword",
   "es": "espada-oxidada",
@@ -4204,6 +4312,12 @@
   "es": "filete-de-salmon",
   "pt": "file-de-salmao",
   "zh": "salmon-steak"
+ },
+ "item:sand-shrimp": {
+  "en": "sand-shrimp",
+  "es": "sand-shrimp",
+  "pt": "sand-shrimp",
+  "zh": "sand-shrimp"
  },
  "item:sandwich": {
   "en": "sandwich",
@@ -4288,6 +4402,12 @@
   "es": "varita-de-plata",
   "pt": "varinha-de-prata",
   "zh": "silver-wand"
+ },
+ "item:silverfin-sardine": {
+  "en": "silverfin-sardine",
+  "es": "silverfin-sardine",
+  "pt": "silverfin-sardine",
+  "zh": "silverfin-sardine"
  },
  "item:simple-bag": {
   "en": "simple-bag",
@@ -4427,6 +4547,12 @@
   "pt": "clava-com-espinhos",
   "zh": "spiked-club"
  },
+ "item:spinebrush-urchin": {
+  "en": "spinebrush-urchin",
+  "es": "spinebrush-urchin",
+  "pt": "spinebrush-urchin",
+  "zh": "spinebrush-urchin"
+ },
  "item:spring-dish": {
   "en": "spring-dish",
   "es": "plato-primaveral",
@@ -4522,6 +4648,12 @@
   "es": "bolsa-de-talismanes",
   "pt": "bolsa-de-talismas",
   "zh": "talisman-pouch"
+ },
+ "item:thunder-ray": {
+  "en": "thunder-ray",
+  "es": "thunder-ray",
+  "pt": "thunder-ray",
+  "zh": "thunder-ray"
  },
  "item:tin-ingot": {
   "en": "tin-ingot",
@@ -4630,6 +4762,12 @@
   "es": "trigo",
   "pt": "trigo",
   "zh": "wheat"
+ },
+ "item:whiskered-catfish": {
+  "en": "whiskered-catfish",
+  "es": "whiskered-catfish",
+  "pt": "whiskered-catfish",
+  "zh": "whiskered-catfish"
  },
  "item:white-mushroom": {
   "en": "white-mushroom",
@@ -4768,6 +4906,12 @@
   "es": "chat-mundial",
   "pt": "chat-mundial",
   "zh": "world-chat"
+ },
+ "item:worm-bait": {
+  "en": "worm-bait",
+  "es": "worm-bait",
+  "pt": "worm-bait",
+  "zh": "worm-bait"
  },
  "item:worn-paper": {
   "en": "worn-paper",

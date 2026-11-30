@@ -1,0 +1,53 @@
+---
+key: fishing-gear
+hub: fishing
+icon: "item:worm-bait"
+title: "Rods and bait"
+description: "The fishing rods, who sells each one, why some waters need a stronger rod, and how the bait in your bag is used by itself."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 32
+related: ["guide:fishing", "guide:fishing-how"]
+---
+
+<Answer>
+Wolfram sells the Bamboo Rod and the Worm Bait, on the pier south of the capital. Otis sells the Oak Rod to those who already have some fishing behind them. Bait is optional: if your bag holds one that suits the spot, it is used by itself.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="Bamboo Rod">the first rod, from Wolfram</Fact>
+  <Fact icon="item:oak-rod" title="Oak Rod">from Otis, once you have fished a while</Fact>
+  <Fact icon="item:worm-bait" title="Worm Bait">from Wolfram</Fact>
+  <Fact icon="src-map" title="Hard waters">need a stronger rod</Fact>
+  <Fact icon="stack" title="The bait">one per bite, from your bag</Fact>
+  <Fact icon="quality-4" title="With bait">the rarer fish bite more</Fact>
+</Facts>
+
+## The rods
+
+Each rod suits some waters: the Bamboo Rod is "a light rod for calm waters", and the strongest ones handle the open sea. On water that is too hard, the game says "Your rod is too weak for this water". Some rods also ask for a Fishing level.
+
+<EntityList refs={["item:bamboo-rod", "item:coralwood-rod", "item:ironbound-rod", "item:leviathan-rod", "item:oak-rod"]} cols={3} />
+
+The Bamboo Rod and the Oak Rod can be bought; the other three are found in the world.
+
+## Who sells them
+
+<EntityList refs={["npc:wolfram", "npc:otis"]} />
+
+<EntityLink to="npc:wolfram" /> stands on the pier south of the capital and sells the Bamboo Rod and the Worm Bait. <EntityLink to="npc:otis" /> sells the Oak Rod, but only to those who have fished enough; before that he turns you down.
+
+## The bait
+
+Bait stays in your bag: you don't hold it. When a fish bites, the game uses the best bait you carry that suits that spot, and spends one. Worm Bait makes the rarer fish bite more ("Fish bite better on them"). Without bait you fish all the same.
+
+<EntityList refs={["item:worm-bait"]} />
+
+## Common questions
+
+<Question id="otis-wont-sell" q="Otis won't sell me the Oak Rod.">
+  He only sells it to those who already have some fishing behind them. Fish with the Bamboo Rod and come back later.
+</Question>
+<Question id="bait-in-hand" q="Do I need to hold the bait?">
+  No: the bait stays in your bag and is used by itself. The rod goes in your hand.
+</Question>

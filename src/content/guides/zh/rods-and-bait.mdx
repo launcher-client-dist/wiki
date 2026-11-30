@@ -1,0 +1,53 @@
+---
+key: fishing-gear
+hub: fishing
+icon: "item:worm-bait"
+title: "鱼竿和鱼饵"
+description: "游戏里的各种鱼竿、每根鱼竿由谁出售、为什么有些水域需要更结实的鱼竿，以及背包里的鱼饵是怎么自动使用的。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 32
+related: ["guide:fishing", "guide:fishing-how"]
+---
+
+<Answer>
+首都南边码头上的沃尔弗拉姆卖 Bamboo Rod 和 Worm Bait。奥蒂斯把 Oak Rod 卖给已经有钓鱼经验的人。鱼饵不是必需的：背包里有适合这个钓鱼点的鱼饵时，会自动使用。
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="Bamboo Rod">第一根鱼竿，找沃尔弗拉姆</Fact>
+  <Fact icon="item:oak-rod" title="Oak Rod">找奥蒂斯，钓过一段时间之后</Fact>
+  <Fact icon="item:worm-bait" title="Worm Bait">找沃尔弗拉姆</Fact>
+  <Fact icon="src-map" title="难钓的水域">需要更结实的鱼竿</Fact>
+  <Fact icon="stack" title="鱼饵">每次咬钩用一个，从背包里扣</Fact>
+  <Fact icon="quality-4" title="用鱼饵">稀有的鱼更容易咬钩</Fact>
+</Facts>
+
+## 鱼竿
+
+每根鱼竿适合某些水域：Bamboo Rod 是 "a light rod for calm waters"（适合平静水域的轻便鱼竿），最结实的鱼竿能对付开阔的大海。水域太难时，游戏会提示 "Your rod is too weak for this water"。有些鱼竿还需要一定的钓鱼等级。
+
+<EntityList refs={["item:bamboo-rod", "item:coralwood-rod", "item:ironbound-rod", "item:leviathan-rod", "item:oak-rod"]} cols={3} />
+
+Bamboo Rod 和 Oak Rod 可以买到；另外三根要在世界里找到。
+
+## 谁在卖
+
+<EntityList refs={["npc:wolfram", "npc:otis"]} />
+
+<EntityLink to="npc:wolfram" /> 在首都南边的码头上，卖 Bamboo Rod 和 Worm Bait。<EntityLink to="npc:otis" /> 卖 Oak Rod，但只卖给钓鱼钓得够多的人；在那之前他会拒绝。
+
+## 鱼饵
+
+鱼饵放在背包里就行，不用拿在手上。鱼咬钩时，游戏会用你身上最适合这个钓鱼点的鱼饵，并扣掉一个。Worm Bait 能让稀有的鱼更容易咬钩（"Fish bite better on them"）。没有鱼饵也一样能钓鱼。
+
+<EntityList refs={["item:worm-bait"]} />
+
+## 常见问题
+
+<Question id="otis-wont-sell" q="奥蒂斯不肯卖 Oak Rod 给我。">
+  他只卖给已经有钓鱼经验的人。先用 Bamboo Rod 钓一阵子再回来。
+</Question>
+<Question id="bait-in-hand" q="鱼饵要拿在手上吗？">
+  不用：鱼饵放在背包里，会自动使用。手上拿的是鱼竿。
+</Question>

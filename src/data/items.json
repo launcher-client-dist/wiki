@@ -243,6 +243,85 @@
  ],
  "items": [
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61014.png",
+   "id": "abyssal-octopus",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Abyssal Octopus",
+    "es": "Abyssal Octopus",
+    "pt": "Abyssal Octopus",
+    "zh": "Abyssal Octopus"
+   },
+   "primary": 61014,
+   "slots": [],
+   "slug": {
+    "en": "abyssal-octopus",
+    "es": "abyssal-octopus",
+    "pt": "abyssal-octopus",
+    "zh": "abyssal-octopus"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61014
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61014.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 10,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "An octopus from the dark abyss.",
+      "es": "An octopus from the dark abyss.",
+      "pt": "An octopus from the dark abyss.",
+      "zh": "An octopus from the dark abyss."
+     },
+     "type": 61014,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "drink",
    "forgeable": true,
    "icon": "/icons/items/178.png",
@@ -794,11 +873,13 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -816,14 +897,17 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -5748,6 +5832,180 @@
   },
   {
    "category": "weapon",
+   "fishing": "rod",
+   "forgeable": true,
+   "icon": "/icons/items/61101.png",
+   "id": "bamboo-rod",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Bamboo Rod",
+    "es": "Bamboo Rod",
+    "pt": "Bamboo Rod",
+    "zh": "Bamboo Rod"
+   },
+   "primary": 61101,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "bamboo-rod",
+    "es": "bamboo-rod",
+    "pt": "bamboo-rod",
+    "zh": "bamboo-rod"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:wolfram",
+      "price": null,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
+       "place": {
+        "near": {
+         "en": "Lurleen's Flower Shop",
+         "es": "Floristería de Lurleen",
+         "pt": "Floricultura da Lurleen",
+         "zh": "勒琳的花店"
+        },
+        "ref": "place:lurleen-s-flower-shop",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Magic Weapons",
+    "es": "Armas Mágicas",
+    "key": "MagicWeapon",
+    "pt": "Armas Mágicas",
+    "zh": "魔法武器"
+   },
+   "types": [
+    61101
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61101.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {},
+       "weight": 25.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {},
+       "weight": 20.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {},
+       "weight": 17.5
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {},
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {},
+       "weight": 12.5
+      }
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A light rod for calm waters.",
+      "es": "A light rod for calm waters.",
+      "pt": "A light rod for calm waters.",
+      "zh": "A light rod for calm waters."
+     },
+     "type": 61101,
+     "weight": 25.0
+    }
+   ]
+  },
+  {
+   "category": "weapon",
    "forgeable": true,
    "icon": "/icons/items/452.png",
    "id": "battle-axe",
@@ -10146,6 +10404,85 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61012.png",
+   "id": "bladefin-swordfish",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Bladefin Swordfish",
+    "es": "Bladefin Swordfish",
+    "pt": "Bladefin Swordfish",
+    "zh": "Bladefin Swordfish"
+   },
+   "primary": 61012,
+   "slots": [],
+   "slug": {
+    "en": "bladefin-swordfish",
+    "es": "bladefin-swordfish",
+    "pt": "bladefin-swordfish",
+    "zh": "bladefin-swordfish"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61012
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61012.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 10,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A swordfish with a blade-like fin.",
+      "es": "A swordfish with a blade-like fin.",
+      "pt": "A swordfish with a blade-like fin.",
+      "zh": "A swordfish with a blade-like fin."
+     },
+     "type": 61012,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "jewellery",
    "icon": "/icons/items/43.png",
    "id": "blessed-amulet",
@@ -10403,6 +10740,85 @@
      },
      "type": 453,
      "weight": 4.2
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61018.png",
+   "id": "bloodfin",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Bloodfin",
+    "es": "Bloodfin",
+    "pt": "Bloodfin",
+    "zh": "Bloodfin"
+   },
+   "primary": 61018,
+   "slots": [],
+   "slug": {
+    "en": "bloodfin",
+    "es": "bloodfin",
+    "pt": "bloodfin",
+    "zh": "bloodfin"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61018
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61018.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 10,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A fish that rises only under the blood moon.",
+      "es": "A fish that rises only under the blood moon.",
+      "pt": "A fish that rises only under the blood moon.",
+      "zh": "A fish that rises only under the blood moon."
+     },
+     "type": 61018,
+     "weight": null
     }
    ]
   },
@@ -12283,10 +12699,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -12303,13 +12721,16 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -12798,10 +13219,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -12818,13 +13241,16 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -13232,6 +13658,7 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -13240,6 +13667,7 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -13252,16 +13680,19 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
+     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -13481,12 +13912,14 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -13500,15 +13933,18 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -39609,6 +40045,309 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61010.png",
+   "id": "coralback-lobster",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Coralback Lobster",
+    "es": "Coralback Lobster",
+    "pt": "Coralback Lobster",
+    "zh": "Coralback Lobster"
+   },
+   "primary": 61010,
+   "slots": [],
+   "slug": {
+    "en": "coralback-lobster",
+    "es": "coralback-lobster",
+    "pt": "coralback-lobster",
+    "zh": "coralback-lobster"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61010
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61010.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 15,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A lobster with a coral-red back.",
+      "es": "A lobster with a coral-red back.",
+      "pt": "A lobster with a coral-red back.",
+      "zh": "A lobster with a coral-red back."
+     },
+     "type": 61010,
+     "weight": null
+    }
+   ]
+  },
+  {
+   "category": "weapon",
+   "fishing": "rod",
+   "forgeable": true,
+   "icon": "/icons/items/61104.png",
+   "id": "coralwood-rod",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Coralwood Rod",
+    "es": "Coralwood Rod",
+    "pt": "Coralwood Rod",
+    "zh": "Coralwood Rod"
+   },
+   "primary": 61104,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "coralwood-rod",
+    "es": "coralwood-rod",
+    "pt": "coralwood-rod",
+    "zh": "coralwood-rod"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Magic Weapons",
+    "es": "Armas Mágicas",
+    "key": "MagicWeapon",
+    "pt": "Armas Mágicas",
+    "zh": "魔法武器"
+   },
+   "types": [
+    61104
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61104.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {},
+       "weight": 25.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {},
+       "weight": 20.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {},
+       "weight": 17.5
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {},
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {},
+       "weight": 12.5
+      }
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A rod of coral wood for the open sea.",
+      "es": "A rod of coral wood for the open sea.",
+      "pt": "A rod of coral wood for the open sea.",
+      "zh": "A rod of coral wood for the open sea."
+     },
+     "type": 61104,
+     "weight": 25.0
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61019.png",
+   "id": "crimson-maw",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Crimson Maw",
+    "es": "Crimson Maw",
+    "pt": "Crimson Maw",
+    "zh": "Crimson Maw"
+   },
+   "primary": 61019,
+   "slots": [],
+   "slug": {
+    "en": "crimson-maw",
+    "es": "crimson-maw",
+    "pt": "crimson-maw",
+    "zh": "crimson-maw"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61019
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61019.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 5,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A huge red maw from the abyss, hunting under the blood moon.",
+      "es": "A huge red maw from the abyss, hunting under the blood moon.",
+      "pt": "A huge red maw from the abyss, hunting under the blood moon.",
+      "zh": "A huge red maw from the abyss, hunting under the blood moon."
+     },
+     "type": 61019,
+     "weight": null
+    }
+   ]
+  },
+  {
    "armourClass": "light",
    "category": "armour",
    "forgeable": true,
@@ -44372,10 +45111,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -44392,13 +45133,16 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -44938,6 +45682,7 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -44946,6 +45691,7 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -44958,16 +45704,19 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
+     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -45148,12 +45897,14 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -45167,15 +45918,18 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -52576,6 +53330,85 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61011.png",
+   "id": "frostcoil-eel",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Frostcoil Eel",
+    "es": "Frostcoil Eel",
+    "pt": "Frostcoil Eel",
+    "zh": "Frostcoil Eel"
+   },
+   "primary": 61011,
+   "slots": [],
+   "slug": {
+    "en": "frostcoil-eel",
+    "es": "frostcoil-eel",
+    "pt": "frostcoil-eel",
+    "zh": "frostcoil-eel"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61011
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61011.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 15,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A pale eel from icy depths.",
+      "es": "A pale eel from icy depths.",
+      "pt": "A pale eel from icy depths.",
+      "zh": "A pale eel from icy depths."
+     },
+     "type": 61011,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "material",
    "icon": "/icons/items/454.png",
    "id": "fur",
@@ -54955,6 +55788,164 @@
      },
      "type": 124,
      "weight": 1.2
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61004.png",
+   "id": "glimmer-trout",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Glimmer Trout",
+    "es": "Glimmer Trout",
+    "pt": "Glimmer Trout",
+    "zh": "Glimmer Trout"
+   },
+   "primary": 61004,
+   "slots": [],
+   "slug": {
+    "en": "glimmer-trout",
+    "es": "glimmer-trout",
+    "pt": "glimmer-trout",
+    "zh": "glimmer-trout"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61004
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61004.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 20,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A trout whose scales glimmer in the light.",
+      "es": "A trout whose scales glimmer in the light.",
+      "pt": "A trout whose scales glimmer in the light.",
+      "zh": "A trout whose scales glimmer in the light."
+     },
+     "type": 61004,
+     "weight": null
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61016.png",
+   "id": "gloomlantern",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Gloomlantern",
+    "es": "Gloomlantern",
+    "pt": "Gloomlantern",
+    "zh": "Gloomlantern"
+   },
+   "primary": 61016,
+   "slots": [],
+   "slug": {
+    "en": "gloomlantern",
+    "es": "gloomlantern",
+    "pt": "gloomlantern",
+    "zh": "gloomlantern"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61016
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61016.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 10,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A deep fish with a light of its own. Seen only at night.",
+      "es": "A deep fish with a light of its own. Seen only at night.",
+      "pt": "A deep fish with a light of its own. Seen only at night.",
+      "zh": "A deep fish with a light of its own. Seen only at night."
+     },
+     "type": 61016,
+     "weight": null
     }
    ]
   },
@@ -60339,10 +61330,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -60359,13 +61352,16 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -62858,6 +63854,85 @@
      },
      "type": 115,
      "weight": 13.0
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61015.png",
+   "id": "greyjaw-shark",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Greyjaw Shark",
+    "es": "Greyjaw Shark",
+    "pt": "Greyjaw Shark",
+    "zh": "Greyjaw Shark"
+   },
+   "primary": 61015,
+   "slots": [],
+   "slug": {
+    "en": "greyjaw-shark",
+    "es": "greyjaw-shark",
+    "pt": "greyjaw-shark",
+    "zh": "greyjaw-shark"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61015
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61015.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 5,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A shark with a grey, iron-hard jaw.",
+      "es": "A shark with a grey, iron-hard jaw.",
+      "pt": "A shark with a grey, iron-hard jaw.",
+      "zh": "A shark with a grey, iron-hard jaw."
+     },
+     "type": 61015,
+     "weight": null
     }
    ]
   },
@@ -66723,6 +67798,85 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61009.png",
+   "id": "inkhorn-squid",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Inkhorn Squid",
+    "es": "Inkhorn Squid",
+    "pt": "Inkhorn Squid",
+    "zh": "Inkhorn Squid"
+   },
+   "primary": 61009,
+   "slots": [],
+   "slug": {
+    "en": "inkhorn-squid",
+    "es": "inkhorn-squid",
+    "pt": "inkhorn-squid",
+    "zh": "inkhorn-squid"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61009
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61009.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 15,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A squid that spills black ink.",
+      "es": "A squid that spills black ink.",
+      "pt": "A squid that spills black ink.",
+      "zh": "A squid that spills black ink."
+     },
+     "type": 61009,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "jewellery",
    "forgeable": true,
    "icon": "/icons/items/581.png",
@@ -69270,6 +70424,151 @@
      },
      "type": 18,
      "weight": 18.0
+    }
+   ]
+  },
+  {
+   "category": "weapon",
+   "fishing": "rod",
+   "forgeable": true,
+   "icon": "/icons/items/61103.png",
+   "id": "ironbound-rod",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Ironbound Rod",
+    "es": "Ironbound Rod",
+    "pt": "Ironbound Rod",
+    "zh": "Ironbound Rod"
+   },
+   "primary": 61103,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "ironbound-rod",
+    "es": "ironbound-rod",
+    "pt": "ironbound-rod",
+    "zh": "ironbound-rod"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Magic Weapons",
+    "es": "Armas Mágicas",
+    "key": "MagicWeapon",
+    "pt": "Armas Mágicas",
+    "zh": "魔法武器"
+   },
+   "types": [
+    61103
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61103.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {},
+       "weight": 25.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {},
+       "weight": 20.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {},
+       "weight": 17.5
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {},
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {},
+       "weight": 12.5
+      }
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A rod bound with iron for deep waters.",
+      "es": "A rod bound with iron for deep waters.",
+      "pt": "A rod bound with iron for deep waters.",
+      "zh": "A rod bound with iron for deep waters."
+     },
+     "type": 61103,
+     "weight": 25.0
     }
    ]
   },
@@ -76638,6 +77937,151 @@
      },
      "type": 61,
      "weight": 11.0
+    }
+   ]
+  },
+  {
+   "category": "weapon",
+   "fishing": "rod",
+   "forgeable": true,
+   "icon": "/icons/items/61105.png",
+   "id": "leviathan-rod",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Leviathan Rod",
+    "es": "Leviathan Rod",
+    "pt": "Leviathan Rod",
+    "zh": "Leviathan Rod"
+   },
+   "primary": 61105,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "leviathan-rod",
+    "es": "leviathan-rod",
+    "pt": "leviathan-rod",
+    "zh": "leviathan-rod"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Magic Weapons",
+    "es": "Armas Mágicas",
+    "key": "MagicWeapon",
+    "pt": "Armas Mágicas",
+    "zh": "魔法武器"
+   },
+   "types": [
+    61105
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61105.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {},
+       "weight": 25.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {},
+       "weight": 20.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {},
+       "weight": 17.5
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {},
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {},
+       "weight": 12.5
+      }
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A master angler's rod, strong enough for the abyss.",
+      "es": "A master angler's rod, strong enough for the abyss.",
+      "pt": "A master angler's rod, strong enough for the abyss.",
+      "zh": "A master angler's rod, strong enough for the abyss."
+     },
+     "type": 61105,
+     "weight": 25.0
     }
    ]
   },
@@ -88302,6 +89746,85 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61003.png",
+   "id": "mudslick-eel",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Mudslick Eel",
+    "es": "Mudslick Eel",
+    "pt": "Mudslick Eel",
+    "zh": "Mudslick Eel"
+   },
+   "primary": 61003,
+   "slots": [],
+   "slug": {
+    "en": "mudslick-eel",
+    "es": "mudslick-eel",
+    "pt": "mudslick-eel",
+    "zh": "mudslick-eel"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61003
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61003.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 20,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A slippery eel from the swamp mud.",
+      "es": "A slippery eel from the swamp mud.",
+      "pt": "A slippery eel from the swamp mud.",
+      "zh": "A slippery eel from the swamp mud."
+     },
+     "type": 61003,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "quest",
    "icon": "/icons/items/592.png",
    "id": "mysterious-proof",
@@ -89319,6 +90842,180 @@
      },
      "type": 197,
      "weight": 3.5
+    }
+   ]
+  },
+  {
+   "category": "weapon",
+   "fishing": "rod",
+   "forgeable": true,
+   "icon": "/icons/items/61102.png",
+   "id": "oak-rod",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Oak Rod",
+    "es": "Oak Rod",
+    "pt": "Oak Rod",
+    "zh": "Oak Rod"
+   },
+   "primary": 61102,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "oak-rod",
+    "es": "oak-rod",
+    "pt": "oak-rod",
+    "zh": "oak-rod"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:otis",
+      "price": null,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCVApwBBgEAAQEBAADQCVcpwBkQQPBElzYH",
+       "place": {
+        "near": {
+         "en": "The Caravan",
+         "es": "La Caravana",
+         "pt": "A Caravana",
+         "zh": "商队"
+        },
+        "ref": "place:the-caravan",
+        "town": {
+         "en": "Plains Cathedral",
+         "es": "Catedral de la Llanura",
+         "pt": "Catedral da Planície",
+         "zh": "平原大教堂"
+        },
+        "townRef": "place:plains-cathedral",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Magic Weapons",
+    "es": "Armas Mágicas",
+    "key": "MagicWeapon",
+    "pt": "Armas Mágicas",
+    "zh": "魔法武器"
+   },
+   "types": [
+    61102
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61102.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {},
+       "weight": 25.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {},
+       "weight": 20.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {},
+       "weight": 17.5
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {},
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {},
+       "weight": 12.5
+      }
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A sturdy oak rod for the coast and the swamp.",
+      "es": "A sturdy oak rod for the coast and the swamp.",
+      "pt": "A sturdy oak rod for the coast and the swamp.",
+      "zh": "A sturdy oak rod for the coast and the swamp."
+     },
+     "type": 61102,
+     "weight": 25.0
     }
    ]
   },
@@ -101821,6 +103518,85 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61007.png",
+   "id": "puffbelly",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Puffbelly",
+    "es": "Puffbelly",
+    "pt": "Puffbelly",
+    "zh": "Puffbelly"
+   },
+   "primary": 61007,
+   "slots": [],
+   "slug": {
+    "en": "puffbelly",
+    "es": "puffbelly",
+    "pt": "puffbelly",
+    "zh": "puffbelly"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61007
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61007.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 20,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A round fish. Badly cooked, it is poisonous.",
+      "es": "A round fish. Badly cooked, it is poisonous.",
+      "pt": "A round fish. Badly cooked, it is poisonous.",
+      "zh": "A round fish. Badly cooked, it is poisonous."
+     },
+     "type": 61007,
+     "weight": null
+    }
+   ]
+  },
+  {
+   "category": "food",
    "icon": "/icons/items/239.png",
    "id": "pumpkin",
    "name": {
@@ -103505,10 +105281,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -103525,13 +105303,16 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -104007,11 +105788,13 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -104029,14 +105812,17 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -104465,6 +106251,7 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -104473,6 +106260,7 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -104485,16 +106273,19 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
+     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -104665,12 +106456,14 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -104684,15 +106477,18 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -109807,11 +111603,13 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
+     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -109829,14 +111627,17 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -110522,6 +112323,7 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -110530,6 +112332,7 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -110542,16 +112345,19 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
+     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -110749,12 +112555,14 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -110768,15 +112576,18 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -120078,6 +121889,85 @@
    ]
   },
   {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61005.png",
+   "id": "rustshell-crab",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Rustshell Crab",
+    "es": "Rustshell Crab",
+    "pt": "Rustshell Crab",
+    "zh": "Rustshell Crab"
+   },
+   "primary": 61005,
+   "slots": [],
+   "slug": {
+    "en": "rustshell-crab",
+    "es": "rustshell-crab",
+    "pt": "rustshell-crab",
+    "zh": "rustshell-crab"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61005
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61005.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 20,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A crab with a rust-coloured shell.",
+      "es": "A crab with a rust-coloured shell.",
+      "pt": "A crab with a rust-coloured shell.",
+      "zh": "A crab with a rust-coloured shell."
+     },
+     "type": 61005,
+     "weight": null
+    }
+   ]
+  },
+  {
    "category": "weapon",
    "forgeable": true,
    "icon": "/icons/items/188.png",
@@ -120970,6 +122860,85 @@
      },
      "type": 566,
      "weight": 7.0
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61001.png",
+   "id": "sand-shrimp",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Sand Shrimp",
+    "es": "Sand Shrimp",
+    "pt": "Sand Shrimp",
+    "zh": "Sand Shrimp"
+   },
+   "primary": 61001,
+   "slots": [],
+   "slug": {
+    "en": "sand-shrimp",
+    "es": "sand-shrimp",
+    "pt": "sand-shrimp",
+    "zh": "sand-shrimp"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61001
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61001.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 50,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A handful of tiny shrimp from the shallows.",
+      "es": "A handful of tiny shrimp from the shallows.",
+      "pt": "A handful of tiny shrimp from the shallows.",
+      "zh": "A handful of tiny shrimp from the shallows."
+     },
+     "type": 61001,
+     "weight": null
     }
    ]
   },
@@ -126058,6 +128027,85 @@
      },
      "type": 544,
      "weight": 7.0
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61002.png",
+   "id": "silverfin-sardine",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Silverfin Sardine",
+    "es": "Silverfin Sardine",
+    "pt": "Silverfin Sardine",
+    "zh": "Silverfin Sardine"
+   },
+   "primary": 61002,
+   "slots": [],
+   "slug": {
+    "en": "silverfin-sardine",
+    "es": "silverfin-sardine",
+    "pt": "silverfin-sardine",
+    "zh": "silverfin-sardine"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61002
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61002.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 40,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A small silvery fish that swims in shoals.",
+      "es": "A small silvery fish that swims in shoals.",
+      "pt": "A small silvery fish that swims in shoals.",
+      "zh": "A small silvery fish that swims in shoals."
+     },
+     "type": 61002,
+     "weight": null
     }
    ]
   },
@@ -141966,6 +144014,85 @@
   },
   {
    "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61006.png",
+   "id": "spinebrush-urchin",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Spinebrush Urchin",
+    "es": "Spinebrush Urchin",
+    "pt": "Spinebrush Urchin",
+    "zh": "Spinebrush Urchin"
+   },
+   "primary": 61006,
+   "slots": [],
+   "slug": {
+    "en": "spinebrush-urchin",
+    "es": "spinebrush-urchin",
+    "pt": "spinebrush-urchin",
+    "zh": "spinebrush-urchin"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61006
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61006.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 30,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A black sea urchin covered in spines.",
+      "es": "A black sea urchin covered in spines.",
+      "pt": "A black sea urchin covered in spines.",
+      "zh": "A black sea urchin covered in spines."
+     },
+     "type": 61006,
+     "weight": null
+    }
+   ]
+  },
+  {
+   "category": "food",
    "icon": "/icons/items/74.png",
    "id": "spring-dish",
    "name": {
@@ -146902,6 +149029,85 @@
      },
      "type": 464,
      "weight": 3.5
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61013.png",
+   "id": "thunder-ray",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Thunder Ray",
+    "es": "Thunder Ray",
+    "pt": "Thunder Ray",
+    "zh": "Thunder Ray"
+   },
+   "primary": 61013,
+   "slots": [],
+   "slug": {
+    "en": "thunder-ray",
+    "es": "thunder-ray",
+    "pt": "thunder-ray",
+    "zh": "thunder-ray"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61013
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61013.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 10,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A ray that crackles at night.",
+      "es": "A ray that crackles at night.",
+      "pt": "A ray that crackles at night.",
+      "zh": "A ray that crackles at night."
+     },
+     "type": 61013,
+     "weight": null
     }
    ]
   },
@@ -152706,6 +154912,85 @@
      },
      "type": 103,
      "weight": 1.0
+    }
+   ]
+  },
+  {
+   "category": "food",
+   "fishing": "fish",
+   "icon": "/icons/items/61008.png",
+   "id": "whiskered-catfish",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Whiskered Catfish",
+    "es": "Whiskered Catfish",
+    "pt": "Whiskered Catfish",
+    "zh": "Whiskered Catfish"
+   },
+   "primary": 61008,
+   "slots": [],
+   "slug": {
+    "en": "whiskered-catfish",
+    "es": "whiskered-catfish",
+    "pt": "whiskered-catfish",
+    "zh": "whiskered-catfish"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "fished": true,
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Raw Foods",
+    "es": "Alimentos Crudos",
+    "key": "RawFood",
+    "pt": "Alimentos Crus",
+    "zh": "生食"
+   },
+   "types": [
+    61008
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61008.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 15,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A big catfish with long whiskers.",
+      "es": "A big catfish with long whiskers.",
+      "pt": "A big catfish with long whiskers.",
+      "zh": "A big catfish with long whiskers."
+     },
+     "type": 61008,
+     "weight": null
     }
    ]
   },
@@ -162256,6 +164541,114 @@
    ]
   },
   {
+   "category": "material",
+   "fishing": "bait",
+   "icon": "/icons/items/61121.png",
+   "id": "worm-bait",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Worm Bait",
+    "es": "Worm Bait",
+    "pt": "Worm Bait",
+    "zh": "Worm Bait"
+   },
+   "primary": 61121,
+   "slots": [],
+   "slug": {
+    "en": "worm-bait",
+    "es": "worm-bait",
+    "pt": "worm-bait",
+    "zh": "worm-bait"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:wolfram",
+      "price": null,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgDdA5ADBgEAAQEBAADQCd09ADkQcHD1xmYmF9YG",
+       "place": {
+        "near": {
+         "en": "Lurleen's Flower Shop",
+         "es": "Floristería de Lurleen",
+         "pt": "Floricultura da Lurleen",
+         "zh": "勒琳的花店"
+        },
+        "ref": "place:lurleen-s-flower-shop",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Plains Products",
+    "es": "Productos de la Llanura",
+    "key": "PlainsProducts",
+    "pt": "Produtos das Planícies",
+    "zh": "平原特产"
+   },
+   "types": [
+    61121
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61121.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 100,
+     "stats": {},
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "Wriggling worms. Fish bite better on them.",
+      "es": "Wriggling worms. Fish bite better on them.",
+      "pt": "Wriggling worms. Fish bite better on them.",
+      "zh": "Wriggling worms. Fish bite better on them."
+     },
+     "type": 61121,
+     "weight": 0.1
+    }
+   ]
+  },
+  {
    "category": "book",
    "icon": "/icons/items/106.png",
    "id": "worn-paper",
@@ -164073,10 +166466,12 @@
     "fitsItems": [
      "ancient-staff",
      "bachall",
+     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-knife",
      "brass-knuckles",
+     "coralwood-rod",
      "crystal-ring",
      "crystal-staff",
      "cutlass",
@@ -164093,13 +166488,16 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "magic-star-wand",
      "morning-star",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -164588,6 +166986,7 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -164596,6 +166995,7 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -164608,16 +167008,19 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
+     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -164797,12 +167200,14 @@
      "ancient-staff",
      "arbalest",
      "bachall",
+     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
+     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -164816,15 +167221,18 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
+     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
+     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
+     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",

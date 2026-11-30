@@ -1,0 +1,53 @@
+---
+key: fishing-gear
+hub: fishing
+icon: "item:worm-bait"
+title: "Cañas y cebos"
+description: "Las cañas de pescar, quién vende cada una, por qué algunas aguas piden una caña más fuerte y cómo el cebo de la mochila se usa solo."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 32
+related: ["guide:fishing", "guide:fishing-how"]
+---
+
+<Answer>
+Wolfram vende la Bamboo Rod y la Worm Bait, en el muelle al sur de la capital. Otis vende la Oak Rod a quien ya tiene experiencia de pesca. El cebo es opcional: si llevas en la mochila uno que sirva para el punto, se usa solo.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="Bamboo Rod">la primera caña, con Wolfram</Fact>
+  <Fact icon="item:oak-rod" title="Oak Rod">con Otis, cuando ya has pescado un tiempo</Fact>
+  <Fact icon="item:worm-bait" title="Worm Bait">con Wolfram</Fact>
+  <Fact icon="src-map" title="Aguas difíciles">piden una caña más fuerte</Fact>
+  <Fact icon="stack" title="El cebo">uno por tirón, de la mochila</Fact>
+  <Fact icon="quality-4" title="Con cebo">los peces más raros pican más</Fact>
+</Facts>
+
+## Las cañas
+
+Cada caña sirve para algunas aguas: la Bamboo Rod es "a light rod for calm waters" (una caña ligera para aguas tranquilas), y las más fuertes aguantan el mar abierto. En un agua demasiado fuerte, el juego avisa "Your rod is too weak for this water". Algunas cañas piden también un nivel de Pesca.
+
+<EntityList refs={["item:bamboo-rod", "item:coralwood-rod", "item:ironbound-rod", "item:leviathan-rod", "item:oak-rod"]} cols={3} />
+
+La Bamboo Rod y la Oak Rod se compran; las otras tres se encuentran por el mundo.
+
+## Quién las vende
+
+<EntityList refs={["npc:wolfram", "npc:otis"]} />
+
+<EntityLink to="npc:wolfram" /> está en el muelle al sur de la capital y vende la Bamboo Rod y la Worm Bait. <EntityLink to="npc:otis" /> vende la Oak Rod, pero solo a quien ya ha pescado bastante; antes de eso, se niega.
+
+## El cebo
+
+El cebo va en la mochila: no hace falta sostenerlo. Cuando pica un pez, el juego usa el mejor cebo que llevas y que sirve para ese punto, y gasta uno. La Worm Bait hace que los peces más raros piquen más ("Fish bite better on them"). Sin cebo pescas igual.
+
+<EntityList refs={["item:worm-bait"]} />
+
+## Preguntas frecuentes
+
+<Question id="otis-no-vende" q="Otis no me quiere vender la Oak Rod.">
+  Solo la vende a quien ya tiene experiencia de pesca. Pesca con la Bamboo Rod y vuelve después.
+</Question>
+<Question id="cebo-en-la-mano" q="¿Tengo que sostener el cebo?">
+  No: el cebo va en la mochila y se usa solo. En la mano va la caña.
+</Question>

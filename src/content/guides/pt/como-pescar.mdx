@@ -1,0 +1,65 @@
+---
+key: fishing-how
+hub: fishing
+icon: "src-fish"
+title: "Como pescar"
+description: "Lançar a linha num ponto de pesca, a barra que aparece na fisgada, a tecla de pesca, o que cada resultado traz e o que interrompe a pesca."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 31
+related: ["guide:fishing", "guide:fishing-gear"]
+---
+
+<Answer>
+Segure uma vara de pesca na mão, chegue perto da água e clique com o botão direito num ponto de pesca. Quando o peixe morder, aparece uma barra sobre a sua cabeça: aperte a tecla de pesca (F, de início) com o marcador na zona certa.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="A vara">na mão, não na mochila</Fact>
+  <Fact icon="src-map" title="A água">chegue perto do ponto de pesca</Fact>
+  <Fact icon="key" title="A tecla">F, ou a que você escolher nas Opções</Fact>
+  <Fact icon="quality-4" title="Perfeito! e Bom">o peixe vem na linha</Fact>
+  <Fact icon="minus" title="Errou e Escapou">só lixo, ou o peixe mais comum dali</Fact>
+  <Fact icon="time" title="O ponto se esgota">e volta depois de um tempo</Fact>
+</Facts>
+
+## Lançar a linha
+
+Os pontos de pesca aparecem na água perto de você. Com a vara na mão, clique com o botão direito num deles. Sem vara, o jogo avisa: "Você precisa de uma vara de pesca na mão". Longe demais, ele pede: "Chegue mais perto da água para pescar".
+
+<EntityList refs={["item:bamboo-rod", "item:worm-bait"]} />
+
+## A fisgada
+
+Depois de uma espera, o peixe morde e uma barra aparece sobre a sua cabeça. Aperte a tecla de pesca, **Fisgar**, quando o marcador estiver na zona: quanto mais no centro, melhor. A tecla começa como F e muda em Opções, no fim da lista de outras opções.
+
+| O jogo diz | O que vem |
+|---|---|
+| <GameIcon name="quality-4" /> Perfeito! | o peixe, com mais chance dos raros |
+| <GameIcon name="quality-2" /> Bom | o peixe |
+| <GameIcon name="minus" /> Errou | só lixo, ou o peixe mais comum do ponto |
+| <GameIcon name="time" /> Escapou | você não apertou a tempo: o mesmo que errar |
+
+## O ponto se esgota
+
+Cada ponto de pesca aguenta algumas fisgadas e se esgota ("Este ponto de pesca se esgotou"). Ele volta depois de um tempo; enquanto isso, procure outro na mesma água ou em outro lugar.
+
+<Figure src="/renders/places/east-nordha-port.webp" alt="O Porto de Nordha Oriental, com água dos dois lados" width={1200} height={500}>
+  <EntityLink to="place:east-nordha-port" />: um dos lugares com pesca. Se um ponto se esgota, ande pela margem até o próximo.
+</Figure>
+
+## O que interrompe a pesca
+
+A pesca para se você andar, levar dano, atacar, começar outra coisa, se a mochila encher, se o ponto se esgotar ou se a vara sair da sua mão. Para continuar, é só lançar de novo.
+
+## Perguntas comuns
+
+<Question id="vara-fraca" q="O jogo diz que a minha vara não aguenta esta água.">
+  Algumas águas pedem uma vara mais forte. Pesque em outro ponto ou troque de vara: veja <EntityLink to="guide:fishing-gear" />.
+</Question>
+<Question id="nivel-da-vara" q="O jogo pede um nível de Pesca para usar a vara.">
+  Cada peixe que você pega treina a sua Pesca, na janela de habilidades. Pesque com a vara que você já tem até chegar lá.
+</Question>
+<Question id="so-lixo" q="Só vem lixo na linha.">
+  O lixo vem quando você erra ou aperta tarde. Espere o marcador entrar na zona da barra para apertar a tecla.
+</Question>

@@ -1,0 +1,39 @@
+---
+/**
+ * The places with a fishing spot, by region: each region's town, then its places as links with their icons (from the
+ * places data: a place says only that it has a spot). No spot, count or position.
+ *   <FishingPlaces />
+ */
+import EntityLink from "../entity/EntityLink.astro";
+import EntityList from "./EntityList.astro";
+import { siteData } from "../../lib/site-registry.ts";
+import { displayName } from "../../lib/names.ts";
+import type { Lang } from "../../lib/i18n.ts";
+
+const lang = (Astro.params.lang ?? "pt") as Lang;
+const { registry, places } = await siteData();
+const name = (ref: string) => displayName(registry.require(ref).name, "place", lang).name;
+const fishing = places.filter((p) => p.fishing);
+const regions = new Map<string, string[]>();
+for (const p of fishing) {
+  const region = p.kind === "town" ? p.ref : p.town ?? p.ref;
+  if (!regions.has(region)) regions.set(region, []);
+  if (p.ref !== region) regions.get(region)!.push(p.ref);
+}
+const sorted = [...regions.entries()].sort((a, b) => name(a[0]).localeCompare(name(b[0]), lang));
+for (const [, refs] of sorted) refs.sort((a, b) => name(a).localeCompare(name(b), lang));
+/** Columns that leave no place alone on a last row: 2 for an even count, 3 when a third row fills two or three. */
+const cols = (n: number): 2 | 3 => (n % 2 === 0 ? 2 : n % 3 !== 1 ? 3 : 2);
+---
+<div class="fplaces" data-section="fishing-places">
+  {sorted.map(([region, refs]) => (
+    <section class="freg">
+      <p class="fhead"><EntityLink to={region} iconSize={28} /></p>
+      {refs.length > 0 && <EntityList refs={refs} cols={cols(refs.length)} />}
+    </section>
+  ))}
+</div>
+<style>
+  .fplaces { display: grid; gap: var(--s-4); margin: var(--s-4) 0; }
+  .fhead { margin: 0 0 8px; font-weight: 700; }
+</style>

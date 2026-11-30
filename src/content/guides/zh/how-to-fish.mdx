@@ -1,0 +1,65 @@
+---
+key: fishing-how
+hub: fishing
+icon: "src-fish"
+title: "怎么钓鱼"
+description: "在钓鱼点抛竿、鱼咬钩时头顶出现的进度条、钓鱼按键怎么设置、每种结果会得到什么，以及哪些事情会打断钓鱼。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 31
+related: ["guide:fishing", "guide:fishing-gear"]
+---
+
+<Answer>
+手里拿着鱼竿，走到水边，右键点击一个钓鱼点。鱼咬钩时，头顶会出现一条进度条：在标记进入区域时按下钓鱼键（默认是 F）。
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="鱼竿">拿在手里，不是放在背包里</Fact>
+  <Fact icon="src-map" title="水边">靠近钓鱼点</Fact>
+  <Fact icon="key" title="按键">F，或在选项里改成别的键</Fact>
+  <Fact icon="quality-4" title="Perfect! 和 Good">鱼会被钓上来</Fact>
+  <Fact icon="minus" title="Missed 和 Too late">只有垃圾，或那里最常见的鱼</Fact>
+  <Fact icon="time" title="钓鱼点会枯竭">过一段时间会恢复</Fact>
+</Facts>
+
+## 抛竿
+
+钓鱼点会出现在你附近的水面上。手里拿着鱼竿，右键点击其中一个。没有鱼竿时，游戏会提示 "You need a fishing rod in your hand"（你需要手里拿着鱼竿）。离得太远时，会提示 "Move closer to the water to fish"（靠近水边才能钓鱼）。
+
+<EntityList refs={["item:bamboo-rod", "item:worm-bait"]} />
+
+## 咬钩
+
+等一会儿，鱼会咬钩，头顶出现一条进度条。在标记进入区域时按下钓鱼键 **Hook fish**：越靠近中间越好。按键默认是 F，可以在选项里其他选项的最后修改。
+
+| 游戏显示 | 得到什么 |
+|---|---|
+| <GameIcon name="quality-4" /> Perfect! | 鱼，更容易钓到稀有的 |
+| <GameIcon name="quality-2" /> Good | 鱼 |
+| <GameIcon name="minus" /> Missed | 只有垃圾，或这个钓鱼点最常见的鱼 |
+| <GameIcon name="time" /> Too late | 没有及时按键：和失手一样 |
+
+## 钓鱼点会枯竭
+
+每个钓鱼点被钓几次后就会枯竭（"This fishing spot has run dry"）。过一段时间会恢复；在那之前，可以在同一片水域或别的地方找另一个。
+
+<Figure src="/renders/places/east-nordha-port.webp" alt="东诺尔达港，两边都是水" width={1200} height={500}>
+  <EntityLink to="place:east-nordha-port" />：可以钓鱼的地方之一。一个钓鱼点枯竭后，沿着岸边走到下一个。
+</Figure>
+
+## 什么会打断钓鱼
+
+移动、受到伤害、攻击、开始做别的事、背包满了、钓鱼点枯竭，或鱼竿离开了你的手，钓鱼都会停止。想继续的话，再抛一次竿就行。
+
+## 常见问题
+
+<Question id="rod-too-weak" q="游戏说我的鱼竿撑不住这片水域。">
+  有些水域需要更结实的鱼竿（"Your rod is too weak for this water"）。换个钓鱼点，或换一根鱼竿：见 <EntityLink to="guide:fishing-gear" />。
+</Question>
+<Question id="rod-level" q="游戏要求一定的钓鱼等级才能用这根鱼竿。">
+  每钓上一条鱼都会提升你的钓鱼技能，可以在技能窗口查看。先用现有的鱼竿钓，直到达到要求。
+</Question>
+<Question id="only-junk" q="钓上来的只有垃圾。">
+  失手或按晚了就会钓上垃圾。等标记进入进度条的区域再按键。
+</Question>

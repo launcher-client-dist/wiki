@@ -14,7 +14,8 @@ export type Stock = { kind: "limited"; n: number } | { kind: "unlimited" } | { k
 
 export interface NpcSell {
   item: string;
-  price: number;
+  /** null: sold without a price shown (a fishing item). */
+  price: number | null;
   stock: Stock;
 }
 

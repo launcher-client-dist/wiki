@@ -62,6 +62,8 @@ const description = fill(town ? tp.metaTown : tp.metaPlace, { name: dn.name });
 const regionPlaces = (p.places ?? []).filter((r) => registry.get(r));
 const near = p.near.filter((r) => registry.get(r));
 const placeById = new Map(places.map((x) => [x.ref, x]));
+// fishing: the place has a spot (a town: one of its own places has one); nothing more is published
+const fishing = !!p.fishing || (town && (p.core ?? []).some((r) => placeById.get(r)?.fishing));
 const outs = p.entrances.filter((e) => e.dir === "out");
 const ins = p.entrances.filter((e) => e.dir === "in");
 const inner = Object.entries(p.inner ?? {}) as [keyof typeof tp.entranceKind, number][];
@@ -109,7 +111,7 @@ const cardKicker = (o: PlaceData) => (o.level ? fill(tp.levelTag, o.level) : o.k
       </div>
 
       <div class="main">
-        {(openNpcs.length > 0 || gatedNpcs.length > 0 || services.length > 0 || p.items.length > 0) && (
+        {(openNpcs.length > 0 || gatedNpcs.length > 0 || services.length > 0 || p.items.length > 0 || fishing) && (
           <section class="block" aria-labelledby="h-here" data-section="here">
             <h2 id="h-here">{tp.hereTitle}</h2>
             {town && <p class="muted">{tp.hereTownIntro}</p>}
@@ -121,6 +123,12 @@ const cardKicker = (o: PlaceData) => (o.level ? fill(tp.levelTag, o.level) : o.k
                     <li class="chip"><span class="cicon"><GameIcon name={PLACE_ICON[s.kind]} fit={26} /></span><span>{tm.place[s.kind]}</span>{s.n > 1 && <b class="num">×{num(s.n)}</b>}</li>
                   ))}
                 </ul>
+              </div>
+            )}
+            {fishing && (
+              <div class="sub" data-section="fishing">
+                <h3>{tp.fishingTitle}</h3>
+                <p class="fishline" data-flow><span class="cicon"><GameIcon name="src-fish" fit={26} /></span><span>{tp.fishingLine} <EntityLink to="guide:fishing" /></span></p>
               </div>
             )}
             {(openNpcs.length > 0 || gatedNpcs.length > 0) && (
@@ -348,6 +356,8 @@ const cardKicker = (o: PlaceData) => (o.level ? fill(tp.levelTag, o.level) : o.k
   .chip { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border: var(--bw) solid var(--border); border-radius: 999px; background: var(--card-bg); }
   .chip b { color: var(--text-muted); font-weight: 600; }
   .cicon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--well); }
+  .fishline { display: flex; align-items: center; gap: 12px; margin: 0; }
+  .fishline .cicon { flex: none; }
 
   .grid { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 26px; }
   .grid li { display: flex; align-items: center; gap: 8px; min-width: 0; }

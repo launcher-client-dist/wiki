@@ -1,0 +1,53 @@
+---
+key: fishing-gear
+hub: fishing
+icon: "item:worm-bait"
+title: "Varas e iscas"
+description: "As varas de pesca, quem vende cada uma, por que algumas águas pedem uma vara mais forte, e como a isca da mochila é usada sozinha."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 32
+related: ["guide:fishing", "guide:fishing-how"]
+---
+
+<Answer>
+O Wolfram vende a Bamboo Rod e a Worm Bait, no cais ao sul da capital. O Otis vende a Oak Rod a quem já tem experiência de pesca. A isca é opcional: se houver uma na mochila que sirva para o ponto, ela é usada sozinha.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="Bamboo Rod">a primeira vara, com o Wolfram</Fact>
+  <Fact icon="item:oak-rod" title="Oak Rod">com o Otis, para quem já pesca</Fact>
+  <Fact icon="item:worm-bait" title="Worm Bait">com o Wolfram</Fact>
+  <Fact icon="src-map" title="Águas difíceis">pedem uma vara mais forte</Fact>
+  <Fact icon="stack" title="A isca">uma por fisgada, da mochila</Fact>
+  <Fact icon="quality-4" title="Com isca">os peixes mais raros mordem mais</Fact>
+</Facts>
+
+## As varas
+
+Cada vara serve para algumas águas: a Bamboo Rod é "uma vara leve para águas calmas", e as mais fortes aguentam o mar aberto. Numa água forte demais, o jogo avisa: "Sua vara não aguenta esta água". Algumas varas pedem também um nível de Pesca.
+
+<EntityList refs={["item:bamboo-rod", "item:coralwood-rod", "item:ironbound-rod", "item:leviathan-rod", "item:oak-rod"]} cols={3} />
+
+A Bamboo Rod e a Oak Rod se compram; as outras três se encontram pelo mundo.
+
+## Quem vende
+
+<EntityList refs={["npc:wolfram", "npc:otis"]} />
+
+O <EntityLink to="npc:wolfram" /> fica no cais ao sul da capital e vende a Bamboo Rod e a Worm Bait. O <EntityLink to="npc:otis" /> vende a Oak Rod, mas só a quem já pescou o bastante; antes disso ele recusa a venda.
+
+## A isca
+
+A isca fica na mochila: não precisa segurar. Quando o peixe morde, o jogo usa a melhor isca que você carrega e que serve para aquele ponto, e gasta uma. A Worm Bait faz os peixes mais raros morderem mais ("Os peixes mordem melhor nelas"). Sem isca você pesca do mesmo jeito.
+
+<EntityList refs={["item:worm-bait"]} />
+
+## Perguntas comuns
+
+<Question id="otis-nao-vende" q="O Otis não quer me vender a Oak Rod.">
+  Ele vende só a quem já tem experiência de pesca. Pesque com a Bamboo Rod e volte depois.
+</Question>
+<Question id="isca-na-mao" q="Preciso segurar a isca?">
+  Não: a isca fica na mochila e é usada sozinha. Na mão vai a vara.
+</Question>

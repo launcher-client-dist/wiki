@@ -55,7 +55,7 @@ const names = (list: string[], max = 3) => {
   const shown = uniq.slice(0, max).join(t.punct.list);
   return uniq.length > max ? `${shown} ${fill(tr.andMore, { n: uniq.length - max })}` : shown;
 };
-const SOURCE_ICON: Record<SourceKind, string> = { drop: "src-drop", shop: "src-shop", quest: "src-quest", craft: "src-craft", map: "src-map", conjure: "src-conjure", leftover: "src-leftover" };
+const SOURCE_ICON: Record<SourceKind, string> = { drop: "src-drop", shop: "src-shop", quest: "src-quest", craft: "src-craft", map: "src-map", conjure: "src-conjure", leftover: "src-leftover", fish: "src-fish" };
 const UI = uiSizes as Record<string, number[]>;
 /** Where an ingredient comes from: one icon per kind of source, its hover/tap naming who (never a quest, never a shop
  * that opens after a quest: as on the item pages). */
@@ -74,6 +74,7 @@ function sources(it: ItemData): { kind: SourceKind; tip: string }[] {
     if (k === "craft" && s.recipes.length) out.push({ kind: k, tip: tr.sourceTip.craft });
     if (k === "map" && s.map.length) out.push({ kind: k, tip: tr.sourceTip.map });
     if (k === "conjure" && s.conjured.length) out.push({ kind: k, tip: tr.sourceTip.conjure });
+    if (k === "fish" && s.fished) out.push({ kind: k, tip: ui(lang).item.fishedLine });
     if (k === "leftover" && s.leftover.length) out.push({ kind: k, tip: fill(tr.sourceTip.leftover, { names: names(s.leftover.map((l) => nameOf(item(l.item)).name)) }) });
   }
   return out;
@@ -190,7 +191,7 @@ const waterIcon = wooden ? iconOf(wooden) : null;
                                 {src.map((x) => (
                                   <span class="srcw" role="listitem" data-srctip>
                                     <button type="button" class="src" aria-expanded="false" aria-describedby={`tip-${r.id}-${n}-${x.kind}`}>
-                                      <img src={`/ui/${SOURCE_ICON[x.kind]}.png`} width={UI[SOURCE_ICON[x.kind]]![0]! * 2} height={UI[SOURCE_ICON[x.kind]]![1]! * 2} alt={ti.source[x.kind]} class="px" />
+                                      <img src={`/ui/${SOURCE_ICON[x.kind]}.png`} width={UI[SOURCE_ICON[x.kind]]![0]! * (UI[SOURCE_ICON[x.kind]]![0]! > 12 ? 1 : 2)} height={UI[SOURCE_ICON[x.kind]]![1]! * (UI[SOURCE_ICON[x.kind]]![0]! > 12 ? 1 : 2)} alt={ti.source[x.kind]} class="px" />
                                     </button>
                                     <span role="tooltip" class="stip" id={`tip-${r.id}-${n}-${x.kind}`}>{x.tip}</span>
                                   </span>

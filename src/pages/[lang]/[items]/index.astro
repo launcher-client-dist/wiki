@@ -27,7 +27,9 @@ const NAMES = new Map(items.map((i) => [i.id, displayName(i.name, "item", lang)]
 const rows = [...items].sort((a, b) => NAMES.get(a.id)!.name.localeCompare(NAMES.get(b.id)!.name, lang));
 const SLOT_ORDER = ["head", "neck", "body", "legs", "feet", "hands", "ring", "back", "ammo"];
 const UI = uiSizes as Record<string, number[]>;
-const SOURCE_ICON: Record<string, string> = { drop: "src-drop", shop: "src-shop", quest: "src-quest", craft: "src-craft", map: "src-map", conjure: "src-conjure", leftover: "src-leftover" };
+const SOURCE_ICON: Record<string, string> = { drop: "src-drop", shop: "src-shop", quest: "src-quest", craft: "src-craft", map: "src-map", conjure: "src-conjure", leftover: "src-leftover", fish: "src-fish" };
+/** A source icon's drawn scale: the 9 px map notations at 2x, a 16 px item sprite (the fishing rod) at 1x, so they line up. */
+const srcScale = (k: string) => (UI[SOURCE_ICON[k]!]![0]! > 12 ? 1 : 2);
 const count = <T extends string>(key: T, fn: (i: (typeof items)[number]) => T[]) => items.filter((i) => fn(i).includes(key)).length;
 /** The spellbook colours (the Evil books' game type is "book", not "spellbook": the group says it). */
 const BOOK_GROUPS = new Set(ITEMS.groups.filter((g) => g.kind === "spellbook").map((g) => g.id));
@@ -73,7 +75,7 @@ const CLASSED: StatKey[] = ["armor", "defense", "attackSpeed", "health", "mana",
         const v = primaryVersion(item);
         const st = v.stats;
         const sort: Record<string, string | number> = {
-          sortname: NAMES.get(item.id)!.name, type: item.subtype[lang], weight: v.weight,
+          sortname: NAMES.get(item.id)!.name, type: item.subtype[lang], weight: v.weight ?? 0,
           value: item.value.npcPays ?? 0, goldoz: goldPerOz(item) ?? 0,
         };
         // only what an item has: a missing sort value reads as 0 (keeps 436 rows light)
@@ -106,10 +108,10 @@ const CLASSED: StatKey[] = ["armor", "defense", "attackSpeed", "health", "mana",
             <DataCell label={statLabel("armor")[lang]} align="end">{st.armor ? <StatValue value={st.armor} variants={cls("armor")} /> : <span class="nil">—</span>}</DataCell>
             <DataCell label={statLabel("defense")[lang]} align="end">{st.defense ? <StatValue value={st.defense} variants={cls("defense")} /> : <span class="nil">—</span>}</DataCell>
             <DataCell label={statLabel("magic")[lang]} align="end" hideOnPhone>{st.magic ? <StatValue value={st.magic} /> : <span class="nil">—</span>}</DataCell>
-            <DataCell label={ti.colWeight} align="end" hideOnPhone><span class="num v v-oz">{oz(v.weight, lang)}</span></DataCell>
+            <DataCell label={ti.colWeight} align="end" hideOnPhone>{v.weight === null ? <span class="nil">—</span> : <span class="num v v-oz">{oz(v.weight, lang)}</span>}</DataCell>
             <DataCell label={ti.colValue} align="end">{item.value.npcPays ? <span class="num v v-gold">{num(item.value.npcPays, lang)}</span> : <span class="nil">—</span>}</DataCell>
             <DataCell label={ti.colGoldOz} align="end" hideOnPhone>{goldPerOz(item) ? <span class="num v v-gold">{num(goldPerOz(item)!, lang)}</span> : <span class="nil">—</span>}</DataCell>
-            <DataCell label={ti.colWhere}><span class:list={["where", { many: sourceKinds(item).length > 4 }]}>{sourceKinds(item).map((k) => <span class="srcb" title={ti.source[k]}><img src={`/ui/${SOURCE_ICON[k]}.png`} width={UI[SOURCE_ICON[k]!]![0]! * 2} height={UI[SOURCE_ICON[k]!]![1]! * 2} alt={ti.source[k]} class="px" /></span>)}{sourceKinds(item).length > 4 && <span class="more" aria-hidden="true" title={sourceKinds(item).slice(3).map((k) => ti.source[k]).join(", ")}>+{sourceKinds(item).length - 3}</span>}{item.sources.world && <span class="srcb" title={ti.worldLine}><img src="/ui/src-map.png" width={UI["src-map"]![0]! * 2} height={UI["src-map"]![1]! * 2} alt={ti.worldLine} class="px" /></span>}</span></DataCell>
+            <DataCell label={ti.colWhere}><span class:list={["where", { many: sourceKinds(item).length > 4 }]}>{sourceKinds(item).map((k) => <span class="srcb" title={ti.source[k]}><img src={`/ui/${SOURCE_ICON[k]}.png`} width={UI[SOURCE_ICON[k]!]![0]! * srcScale(k)} height={UI[SOURCE_ICON[k]!]![1]! * srcScale(k)} alt={ti.source[k]} class="px" /></span>)}{sourceKinds(item).length > 4 && <span class="more" aria-hidden="true" title={sourceKinds(item).slice(3).map((k) => ti.source[k]).join(", ")}>+{sourceKinds(item).length - 3}</span>}{item.sources.world && <span class="srcb" title={ti.worldLine}><img src="/ui/src-map.png" width={UI["src-map"]![0]! * 2} height={UI["src-map"]![1]! * 2} alt={ti.worldLine} class="px" /></span>}</span></DataCell>
           </DataRow>
         );
       })}

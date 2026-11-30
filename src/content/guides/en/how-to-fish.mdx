@@ -1,0 +1,65 @@
+---
+key: fishing-how
+hub: fishing
+icon: "src-fish"
+title: "How to fish"
+description: "Casting at a fishing spot, the bar that shows when a fish bites, the fishing key, what each result brings and what stops your fishing."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 31
+related: ["guide:fishing", "guide:fishing-gear"]
+---
+
+<Answer>
+Hold a fishing rod in your hand, get close to the water and right-click a fishing spot. When a fish bites, a bar shows over your head: press the fishing key (F at first) while the marker is in the zone.
+</Answer>
+
+<Facts>
+  <Fact icon="item:bamboo-rod" title="The rod">in your hand, not in the bag</Fact>
+  <Fact icon="src-map" title="The water">get close to the fishing spot</Fact>
+  <Fact icon="key" title="The key">F, or the one you pick in Options</Fact>
+  <Fact icon="quality-4" title="Perfect! and Good">the fish comes up the line</Fact>
+  <Fact icon="minus" title="Missed and Too late">only junk, or the spot's most common fish</Fact>
+  <Fact icon="time" title="The spot runs dry">and comes back after a while</Fact>
+</Facts>
+
+## Casting
+
+Fishing spots show on the water near you. With the rod in your hand, right-click one. Without a rod, the game says "You need a fishing rod in your hand". Too far away, it asks you to "Move closer to the water to fish".
+
+<EntityList refs={["item:bamboo-rod", "item:worm-bait"]} />
+
+## The bite
+
+After a wait, a fish bites and a bar shows over your head. Press the fishing key, **Hook fish**, while the marker is in the zone: the closer to the centre, the better. The key starts as F and can be changed in Options, at the end of the other options.
+
+| The game says | What you get |
+|---|---|
+| <GameIcon name="quality-4" /> Perfect! | the fish, with a better chance of the rare ones |
+| <GameIcon name="quality-2" /> Good | the fish |
+| <GameIcon name="minus" /> Missed | only junk, or the spot's most common fish |
+| <GameIcon name="time" /> Too late | you didn't press in time: the same as a miss |
+
+## The spot runs dry
+
+Each fishing spot takes a few bites and then runs dry ("This fishing spot has run dry"). It comes back after a while; meanwhile, look for another one on the same water or somewhere else.
+
+<Figure src="/renders/places/east-nordha-port.webp" alt="East Nordha Port, with water on both sides" width={1200} height={500}>
+  <EntityLink to="place:east-nordha-port" />: one of the places with fishing. When a spot runs dry, walk along the shore to the next one.
+</Figure>
+
+## What stops your fishing
+
+Fishing stops if you move, take damage, attack, start something else, your bag gets full, the spot runs dry or the rod leaves your hand. To go on, just cast again.
+
+## Common questions
+
+<Question id="rod-too-weak" q="The game says my rod is too weak for this water.">
+  Some waters need a stronger rod. Fish at another spot or change rods: see <EntityLink to="guide:fishing-gear" />.
+</Question>
+<Question id="rod-level" q="The game asks for a Fishing level to use the rod.">
+  Every fish you catch trains your Fishing, in the skills window. Fish with the rod you have until you get there.
+</Question>
+<Question id="only-junk" q="Only junk comes up the line.">
+  Junk comes when you miss or press too late. Wait for the marker to be in the bar's zone before you press the key.
+</Question>

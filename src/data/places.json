@@ -797,6 +797,7 @@
      "n": 4
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "6",
@@ -1063,6 +1064,7 @@
      "other": "place:king-s-chamber"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -1447,6 +1449,7 @@
      "other": "place:basile-west-tower"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -2289,6 +2292,7 @@
      "other": "place:runic-school"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -2468,6 +2472,7 @@
     }
    ],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "2",
@@ -2703,6 +2708,7 @@
      "other": "place:ghost-town"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -3051,6 +3057,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -3207,6 +3214,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s"
    ],
@@ -3299,6 +3307,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -3523,6 +3532,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-9",
@@ -3719,6 +3729,7 @@
      "other": "place:trident-passage"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -3797,6 +3808,7 @@
      "other": "place:violet-s-witch-house"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -4044,6 +4056,7 @@
     "place:nordha-depot"
    ],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s"
    ],
@@ -4268,6 +4281,7 @@
      "other": "place:the-lintcaves"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -4437,6 +4451,7 @@
      "other": "place:east-tower"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "6",
@@ -4504,6 +4519,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-3"
@@ -4682,6 +4698,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "1",
@@ -4892,6 +4909,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -5501,6 +5519,7 @@
      "other": "place:myrtle-s-house"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "2",
@@ -5712,6 +5731,7 @@
      "other": "place:floating-castle"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -5843,6 +5863,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-2",
@@ -6336,6 +6357,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -6623,6 +6645,7 @@
      "other": "place:myrtle-s-house"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-4",
@@ -6882,6 +6905,7 @@
      "other": "place:nordha-residency-village"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "5",
@@ -6974,6 +6998,7 @@
   {
    "bosses": [],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "-5",
@@ -7563,6 +7588,7 @@
      "other": "place:royal-road"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-4",
@@ -7713,6 +7739,7 @@
      "other": "place:morrigan-s-boutique"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -8867,6 +8894,7 @@
      "other": "place:loke-s-home"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -9188,6 +9216,7 @@
      "other": "place:amphitere-peak"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -9515,6 +9544,7 @@
      "other": "place:mushroom-fields"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -10212,6 +10242,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -10309,6 +10340,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "1",
@@ -10627,6 +10659,7 @@
      "other": "place:nordha"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -11052,6 +11085,7 @@
      "other": "place:mosquito-marches"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -11186,6 +11220,7 @@
      "other": "place:floating-castle"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -11330,6 +11365,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "2",
@@ -12022,6 +12058,7 @@
      "other": "place:basile-inn"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-2",
@@ -12117,6 +12154,7 @@
     }
    ],
    "entrances": [],
+   "fishing": true,
    "floors": [
     "s",
     "5",
@@ -12565,6 +12603,7 @@
      "other": "place:botanist-s-guild"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-5",
@@ -12670,6 +12709,7 @@
      "other": "place:the-sewers"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "0",
@@ -13514,6 +13554,7 @@
      "other": "place:basile-s-temple"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-3",
@@ -14256,6 +14297,7 @@
      "other": "place:dorosam-s-temple"
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",
@@ -14843,6 +14885,7 @@
      "n": 1
     }
    ],
+   "fishing": true,
    "floors": [
     "s",
     "-1",

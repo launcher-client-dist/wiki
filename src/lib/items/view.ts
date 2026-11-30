@@ -51,6 +51,7 @@ export function metaDescription(item: ItemData, lang: Lang): string {
   if (s.shops.length) where.push(s.shops.length > 1 ? fill(m.soldN, { n: s.shops.length }) : m.sold1);
   if (s.recipes.length) where.push(m.recipe);
   if (s.map.length) where.push(m.map);
+  if (s.fished) where.push(m.fished);
   if (s.quests.length && !where.length) where.push(m.quest);
   let text = fill(m.lead, { name, type });
   if (stats) text += `${p.comma}${stats}`;

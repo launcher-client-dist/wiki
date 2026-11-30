@@ -30,7 +30,7 @@ export const CLASS_KEYS = ["knight", "mage", "rogue", "squire"] as const;
 export type ClassKey = (typeof CLASS_KEYS)[number];
 export const CATEGORIES = ["weapon", "shield", "armour", "jewellery", "ammo", "container", "light", "food", "drink", "potion", "spellbook", "book", "rune", "gem", "material", "tool", "quest", "house", "other"] as const;
 export type Category = (typeof CATEGORIES)[number];
-export const SOURCE_KINDS = ["drop", "shop", "quest", "craft", "map", "conjure", "leftover"] as const;
+export const SOURCE_KINDS = ["drop", "shop", "quest", "craft", "map", "conjure", "leftover", "fish"] as const;
 export type SourceKind = (typeof SOURCE_KINDS)[number];
 
 export interface OneIn {
@@ -41,7 +41,8 @@ export interface OneIn {
 export interface Quality {
   rarity: number;
   stats: Stats;
-  weight: number;
+  /** null: not shown (a fish: its weight is its catch size). */
+  weight: number | null;
   lifetime?: number;
   classes?: Partial<Record<ClassKey, Stats>>;
 }
@@ -50,7 +51,8 @@ export interface Version {
   type: number;
   text: Localized & Fallback;
   stats: Stats;
-  weight: number;
+  /** null: not shown (a fish: its weight is its catch size). */
+  weight: number | null;
   stack: number;
   icon?: string;
   iconSize?: [number, number];
@@ -106,11 +108,14 @@ export interface ItemData {
   ingotFor?: number[];
   rune?: { fits: ({ key: string } & Localized & Fallback)[]; subtypes: number[]; fitsItems: string[] };
   value: { npcPays: number | null; npcSells: number | null };
+  /** A fishing item (fish, rod, bait): the page shows no number of fishing (no value, price, buyer or weight). */
+  fishing?: "fish" | "rod" | "bait";
   versions: Version[];
   sources: {
     drops: { monster: EntityRef; tier: TierKey; amount: [number, number]; quality: boolean }[];
     /** `spoiler`: the NPC appears (or trades) only after a quest; `afterQuests` names it where it is known. */
-    shops: { npc: EntityRef; price: number; stock: { kind: "unlimited" | "limited" | "blackMarket"; n?: number }; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null }[];
+    /** `price` null: the seller is listed without its price (a fishing item). */
+    shops: { npc: EntityRef; price: number | null; stock: { kind: "unlimited" | "limited" | "blackMarket"; n?: number }; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null }[];
     buyers: { npc: EntityRef; price: number; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null }[];
     quests: { quest: EntityRef; amount: number }[];
     map: { x: number; y: number; z: number; place: Place; link: string }[];
@@ -120,6 +125,8 @@ export interface ItemData {
     leftover: { item: string }[];
     /** A way to get it that stays off the wiki (a new drop the developers keep quiet): one generic line, no source. */
     world?: boolean;
+    /** Caught by fishing: one line that links the fishing guide (no place, spot or tier). */
+    fished?: boolean;
   };
   /** `leavesEmpty`: what drinking it leaves in the bag (item ids). */
   /** spells: a rune's page links the spells of the school its game text names. */
@@ -204,13 +211,14 @@ export function sourceKinds(item: ItemData): SourceKind[] {
   if (s.map.length) out.push("map");
   if (s.conjured.length) out.push("conjure");
   if (s.leftover.length) out.push("leftover");
+  if (s.fished) out.push("fish");
   return out;
 }
 
 /** Gold an NPC pays per ounce (for hunters who sell what they carry), or null. */
 export function goldPerOz(item: ItemData): number | null {
   const w = primaryVersion(item).weight;
-  return item.value.npcPays && w > 0 ? Math.round((item.value.npcPays / w) * 10) / 10 : null;
+  return item.value.npcPays && w !== null && w > 0 ? Math.round((item.value.npcPays / w) * 10) / 10 : null;
 }
 
 const STAT_LABEL: Record<StatKey, Localized> = {
@@ -245,7 +253,7 @@ export function entitiesFromData(file: ItemsFile, stubs: readonly StubEntity[]):
   for (const item of file.items) {
     const me = itemRef(item.id);
     for (const d of item.sources.drops) add(d.monster, { type: "drops", to: me, tier: d.tier, amount: d.amount });
-    for (const s of item.sources.shops) add(s.npc, { type: "sells", to: me, price: s.price });
+    for (const s of item.sources.shops) add(s.npc, s.price === null ? { type: "sells", to: me } : { type: "sells", to: me, price: s.price });
     for (const b of item.sources.buyers) add(b.npc, { type: "buys", to: me, price: b.price });
     for (const q of item.sources.quests) add(q.quest, { type: "rewards", to: me, amount: [q.amount, q.amount] });
     for (const q of item.uses.questsRequire) add(q.quest, { type: "requires", to: me });

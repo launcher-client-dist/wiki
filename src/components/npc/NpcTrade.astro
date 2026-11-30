@@ -46,7 +46,7 @@ const H = nested ? "h3" : "h2";
               {r.stock.kind === "limited" && <Value kind="stock" n={r.stock.n} lang={lang} />}
               {r.stock.kind === "unlimited" && <Value kind="stockUnlimited" lang={lang} />}
               {r.stock.kind === "blackMarket" && <Value kind="blackMarket" n={r.stock.n} lang={lang} />}
-              <Value kind="gold" n={r.price} lang={lang} />
+              {r.price !== null && <Value kind="gold" n={r.price} lang={lang} />}
             </Fragment>
           </ListRow>
         );
