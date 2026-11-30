@@ -6876,6 +6876,51 @@
   },
   {
    "name": {
+    "en": "Basile's Inn Master Room",
+    "es": "Habitación Principal de la Posada de Basile",
+    "pt": "Quarto Principal da Estalagem de Basile",
+    "zh": "巴西尔旅店主卧"
+   },
+   "ref": "place:basile-s-inn-master-room",
+   "slug": {
+    "en": "basile-s-inn-master-room",
+    "es": "habitacion-principal-de-la-posada-de-basile",
+    "pt": "quarto-principal-da-estalagem-de-basile",
+    "zh": "basile-s-inn-master-room"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Inn Room 1",
+    "es": "Posada de Basile Habitación 1",
+    "pt": "Estalagem de Basile Quarto 1",
+    "zh": "巴西尔旅店客房1"
+   },
+   "ref": "place:basile-s-inn-room-1",
+   "slug": {
+    "en": "basile-s-inn-room-1",
+    "es": "posada-de-basile-habitacion-1",
+    "pt": "estalagem-de-basile-quarto-1",
+    "zh": "basile-s-inn-room-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Basile's Inn Room 2",
+    "es": "Posada de Basile Habitación 2",
+    "pt": "Estalagem de Basile Quarto 2",
+    "zh": "巴西尔旅店客房2"
+   },
+   "ref": "place:basile-s-inn-room-2",
+   "slug": {
+    "en": "basile-s-inn-room-2",
+    "es": "posada-de-basile-habitacion-2",
+    "pt": "estalagem-de-basile-quarto-2",
+    "zh": "basile-s-inn-room-2"
+   }
+  },
+  {
+   "name": {
     "en": "Basile's Market",
     "es": "Mercado de Basile",
     "pt": "Mercado de Basile",
@@ -7026,6 +7071,36 @@
   },
   {
    "name": {
+    "en": "Canyon House",
+    "es": "Casa del Cañón",
+    "pt": "Casa do Desfiladeiro",
+    "zh": "峡谷屋"
+   },
+   "ref": "place:canyon-house",
+   "slug": {
+    "en": "canyon-house",
+    "es": "casa-del-canon",
+    "pt": "casa-do-desfiladeiro",
+    "zh": "canyon-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Castle River House",
+    "es": "Casa del Río del Castillo",
+    "pt": "Casa do Rio do Castelo",
+    "zh": "城堡河畔屋"
+   },
+   "ref": "place:castle-river-house",
+   "slug": {
+    "en": "castle-river-house",
+    "es": "casa-del-rio-del-castillo",
+    "pt": "casa-do-rio-do-castelo",
+    "zh": "castle-river-house"
+   }
+  },
+  {
+   "name": {
     "en": "Clothier Square",
     "es": "Plaza de los Sastres",
     "pt": "Praça dos Alfaiates",
@@ -7067,6 +7142,21 @@
     "es": "cocina-de-colman",
     "pt": "cozinha-de-colman",
     "zh": "colman-s-kitchen"
+   }
+  },
+  {
+   "name": {
+    "en": "Comfy Stone Log",
+    "es": "Tronco de Piedra Acogedor",
+    "pt": "Tronco de Pedra Confortável",
+    "zh": "舒适石洞"
+   },
+   "ref": "place:comfy-stone-log",
+   "slug": {
+    "en": "comfy-stone-log",
+    "es": "tronco-de-piedra-acogedor",
+    "pt": "tronco-de-pedra-confortavel",
+    "zh": "comfy-stone-log"
    }
   },
   {
@@ -7176,6 +7266,41 @@
   },
   {
    "name": {
+    "en": "Dock's Palace",
+    "es": "Palacio del Muelle",
+    "pt": "Palácio das Docas",
+    "zh": "码头宫邸"
+   },
+   "ref": "place:dock-s-palace",
+   "slug": {
+    "en": "dock-s-palace",
+    "es": "palacio-del-muelle",
+    "pt": "palacio-das-docas",
+    "zh": "dock-s-palace"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Dock's Palace Room",
+    "es": "Dock's Palace Room",
+    "pt": "Dock's Palace Room",
+    "zh": "Dock's Palace Room"
+   },
+   "ref": "place:dock-s-palace-room",
+   "slug": {
+    "en": "dock-s-palace-room",
+    "es": "dock-s-palace-room",
+    "pt": "dock-s-palace-room",
+    "zh": "dock-s-palace-room"
+   }
+  },
+  {
+   "name": {
     "en": "Dorosam",
     "es": "Dorosam",
     "pt": "Dorosam",
@@ -7262,6 +7387,36 @@
     "es": "draughtwood",
     "pt": "draughtwood",
     "zh": "draughtwood"
+   }
+  },
+  {
+   "name": {
+    "en": "Dream House 1",
+    "es": "Casa de Ensueño 1",
+    "pt": "Casa dos Sonhos 1",
+    "zh": "梦想屋1"
+   },
+   "ref": "place:dream-house-1",
+   "slug": {
+    "en": "dream-house-1",
+    "es": "casa-de-ensueno-1",
+    "pt": "casa-dos-sonhos-1",
+    "zh": "dream-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Dream House 2",
+    "es": "Casa de Ensueño 2",
+    "pt": "Casa dos Sonhos 2",
+    "zh": "梦想屋2"
+   },
+   "ref": "place:dream-house-2",
+   "slug": {
+    "en": "dream-house-2",
+    "es": "casa-de-ensueno-2",
+    "pt": "casa-dos-sonhos-2",
+    "zh": "dream-house-2"
    }
   },
   {
@@ -7386,6 +7541,126 @@
   },
   {
    "name": {
+    "en": "El Chad Village 1",
+    "es": "Aldea El Chad 1",
+    "pt": "Vila El Chad 1",
+    "zh": "埃尔查德村1"
+   },
+   "ref": "place:el-chad-village-1",
+   "slug": {
+    "en": "el-chad-village-1",
+    "es": "aldea-el-chad-1",
+    "pt": "vila-el-chad-1",
+    "zh": "el-chad-village-1"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 2",
+    "es": "Aldea El Chad 2",
+    "pt": "Vila El Chad 2",
+    "zh": "埃尔查德村2"
+   },
+   "ref": "place:el-chad-village-2",
+   "slug": {
+    "en": "el-chad-village-2",
+    "es": "aldea-el-chad-2",
+    "pt": "vila-el-chad-2",
+    "zh": "el-chad-village-2"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 3",
+    "es": "Aldea El Chad 3",
+    "pt": "Vila El Chad 3",
+    "zh": "埃尔查德村3"
+   },
+   "ref": "place:el-chad-village-3",
+   "slug": {
+    "en": "el-chad-village-3",
+    "es": "aldea-el-chad-3",
+    "pt": "vila-el-chad-3",
+    "zh": "el-chad-village-3"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 4",
+    "es": "Aldea El Chad 4",
+    "pt": "Vila El Chad 4",
+    "zh": "埃尔查德村4"
+   },
+   "ref": "place:el-chad-village-4",
+   "slug": {
+    "en": "el-chad-village-4",
+    "es": "aldea-el-chad-4",
+    "pt": "vila-el-chad-4",
+    "zh": "el-chad-village-4"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 5",
+    "es": "Aldea El Chad 5",
+    "pt": "Vila El Chad 5",
+    "zh": "埃尔查德村5"
+   },
+   "ref": "place:el-chad-village-5",
+   "slug": {
+    "en": "el-chad-village-5",
+    "es": "aldea-el-chad-5",
+    "pt": "vila-el-chad-5",
+    "zh": "el-chad-village-5"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 6",
+    "es": "Aldea El Chad 6",
+    "pt": "Vila El Chad 6",
+    "zh": "埃尔查德村6"
+   },
+   "ref": "place:el-chad-village-6",
+   "slug": {
+    "en": "el-chad-village-6",
+    "es": "aldea-el-chad-6",
+    "pt": "vila-el-chad-6",
+    "zh": "el-chad-village-6"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 7",
+    "es": "Aldea El Chad 7",
+    "pt": "Vila El Chad 7",
+    "zh": "埃尔查德村7"
+   },
+   "ref": "place:el-chad-village-7",
+   "slug": {
+    "en": "el-chad-village-7",
+    "es": "aldea-el-chad-7",
+    "pt": "vila-el-chad-7",
+    "zh": "el-chad-village-7"
+   }
+  },
+  {
+   "name": {
+    "en": "El Chad Village 8",
+    "es": "Aldea El Chad 8",
+    "pt": "Vila El Chad 8",
+    "zh": "埃尔查德村8"
+   },
+   "ref": "place:el-chad-village-8",
+   "slug": {
+    "en": "el-chad-village-8",
+    "es": "aldea-el-chad-8",
+    "pt": "vila-el-chad-8",
+    "zh": "el-chad-village-8"
+   }
+  },
+  {
+   "name": {
     "en": "Elvenhall",
     "es": "Salón Élfico",
     "pt": "Salão Élfico",
@@ -7472,6 +7747,41 @@
     "es": "aguja-de-flores",
     "pt": "torre-das-flores",
     "zh": "flower-spire"
+   }
+  },
+  {
+   "name": {
+    "en": "Forbidden Treehouse",
+    "es": "Casa del Árbol Prohibida",
+    "pt": "Casa na Árvore Proibida",
+    "zh": "禁忌树屋"
+   },
+   "ref": "place:forbidden-treehouse",
+   "slug": {
+    "en": "forbidden-treehouse",
+    "es": "casa-del-arbol-prohibida",
+    "pt": "casa-na-arvore-proibida",
+    "zh": "forbidden-treehouse"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Forbidden Treehouse Room",
+    "es": "Forbidden Treehouse Room",
+    "pt": "Forbidden Treehouse Room",
+    "zh": "Forbidden Treehouse Room"
+   },
+   "ref": "place:forbidden-treehouse-room",
+   "slug": {
+    "en": "forbidden-treehouse-room",
+    "es": "forbidden-treehouse-room",
+    "pt": "forbidden-treehouse-room",
+    "zh": "forbidden-treehouse-room"
    }
   },
   {
@@ -7577,6 +7887,66 @@
     "es": "arena-de-garadum",
     "pt": "arena-de-garadum",
     "zh": "garadum-s-arena"
+   }
+  },
+  {
+   "name": {
+    "en": "Garden Shore House 1",
+    "es": "Casa de la Costa del Jardín 1",
+    "pt": "Casa da Costa do Jardim 1",
+    "zh": "花园海岸屋1"
+   },
+   "ref": "place:garden-shore-house-1",
+   "slug": {
+    "en": "garden-shore-house-1",
+    "es": "casa-de-la-costa-del-jardin-1",
+    "pt": "casa-da-costa-do-jardim-1",
+    "zh": "garden-shore-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Garden Shore House 2",
+    "es": "Casa de la Costa del Jardín 2",
+    "pt": "Casa da Costa do Jardim 2",
+    "zh": "花园海岸屋2"
+   },
+   "ref": "place:garden-shore-house-2",
+   "slug": {
+    "en": "garden-shore-house-2",
+    "es": "casa-de-la-costa-del-jardin-2",
+    "pt": "casa-da-costa-do-jardim-2",
+    "zh": "garden-shore-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Gate River House 1",
+    "es": "Casa del Río Puerta 1",
+    "pt": "Casa do Rio do Portão 1",
+    "zh": "城门河畔屋1"
+   },
+   "ref": "place:gate-river-house-1",
+   "slug": {
+    "en": "gate-river-house-1",
+    "es": "casa-del-rio-puerta-1",
+    "pt": "casa-do-rio-do-portao-1",
+    "zh": "gate-river-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Gate River House 2",
+    "es": "Casa del Río Puerta 2",
+    "pt": "Casa do Rio do Portão 2",
+    "zh": "城门河畔屋2"
+   },
+   "ref": "place:gate-river-house-2",
+   "slug": {
+    "en": "gate-river-house-2",
+    "es": "casa-del-rio-puerta-2",
+    "pt": "casa-do-rio-do-portao-2",
+    "zh": "gate-river-house-2"
    }
   },
   {
@@ -7779,6 +8149,21 @@
   },
   {
    "name": {
+    "en": "Main Street Back House",
+    "es": "Casa Trasera Calle Principal",
+    "pt": "Casa dos Fundos da Rua Principal",
+    "zh": "主街后屋"
+   },
+   "ref": "place:main-street-back-house",
+   "slug": {
+    "en": "main-street-back-house",
+    "es": "casa-trasera-calle-principal",
+    "pt": "casa-dos-fundos-da-rua-principal",
+    "zh": "main-street-back-house"
+   }
+  },
+  {
+   "name": {
     "en": "Mary And Sal's",
     "es": "Mary y Sal",
     "pt": "Mary e Sal",
@@ -7805,6 +8190,21 @@
     "es": "plaza-de-los-mercaderes",
     "pt": "praca-dos-mercadores",
     "zh": "merchant-square"
+   }
+  },
+  {
+   "name": {
+    "en": "Monastery Mansion",
+    "es": "Mansión del Monasterio",
+    "pt": "Mansão do Monastério",
+    "zh": "修道院大宅"
+   },
+   "ref": "place:monastery-mansion",
+   "slug": {
+    "en": "monastery-mansion",
+    "es": "mansion-del-monasterio",
+    "pt": "mansao-do-monasterio",
+    "zh": "monastery-mansion"
    }
   },
   {
@@ -7899,6 +8299,21 @@
   },
   {
    "name": {
+    "en": "Nobility Lane 1",
+    "es": "Callejón de la Nobleza 1",
+    "pt": "Alameda da Nobreza 1",
+    "zh": "贵族巷1"
+   },
+   "ref": "place:nobility-lane-1",
+   "slug": {
+    "en": "nobility-lane-1",
+    "es": "callejon-de-la-nobleza-1",
+    "pt": "alameda-da-nobreza-1",
+    "zh": "nobility-lane-1"
+   }
+  },
+  {
+   "name": {
     "en": "Nordha",
     "es": "Nordha",
     "pt": "Nordha",
@@ -7910,6 +8325,96 @@
     "es": "nordha",
     "pt": "nordha",
     "zh": "nordha"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 1",
+    "es": "Apartamento Oeste de Nordha 1",
+    "pt": "Apartamento Oeste de Nordha 1",
+    "zh": "诺尔达西区公寓1"
+   },
+   "ref": "place:nordha-apartment-west-1",
+   "slug": {
+    "en": "nordha-apartment-west-1",
+    "es": "apartamento-oeste-de-nordha-1",
+    "pt": "apartamento-oeste-de-nordha-1",
+    "zh": "nordha-apartment-west-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 2",
+    "es": "Apartamento Oeste de Nordha 2",
+    "pt": "Apartamento Oeste de Nordha 2",
+    "zh": "诺尔达西区公寓2"
+   },
+   "ref": "place:nordha-apartment-west-2",
+   "slug": {
+    "en": "nordha-apartment-west-2",
+    "es": "apartamento-oeste-de-nordha-2",
+    "pt": "apartamento-oeste-de-nordha-2",
+    "zh": "nordha-apartment-west-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 3",
+    "es": "Apartamento Oeste de Nordha 3",
+    "pt": "Apartamento Oeste de Nordha 3",
+    "zh": "诺尔达西区公寓3"
+   },
+   "ref": "place:nordha-apartment-west-3",
+   "slug": {
+    "en": "nordha-apartment-west-3",
+    "es": "apartamento-oeste-de-nordha-3",
+    "pt": "apartamento-oeste-de-nordha-3",
+    "zh": "nordha-apartment-west-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 4",
+    "es": "Apartamento Oeste de Nordha 4",
+    "pt": "Apartamento Oeste de Nordha 4",
+    "zh": "诺尔达西区公寓4"
+   },
+   "ref": "place:nordha-apartment-west-4",
+   "slug": {
+    "en": "nordha-apartment-west-4",
+    "es": "apartamento-oeste-de-nordha-4",
+    "pt": "apartamento-oeste-de-nordha-4",
+    "zh": "nordha-apartment-west-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 5",
+    "es": "Apartamento Oeste de Nordha 5",
+    "pt": "Apartamento Oeste de Nordha 5",
+    "zh": "诺尔达西区公寓5"
+   },
+   "ref": "place:nordha-apartment-west-5",
+   "slug": {
+    "en": "nordha-apartment-west-5",
+    "es": "apartamento-oeste-de-nordha-5",
+    "pt": "apartamento-oeste-de-nordha-5",
+    "zh": "nordha-apartment-west-5"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Apartment West 6",
+    "es": "Apartamento Oeste de Nordha 6",
+    "pt": "Apartamento Oeste de Nordha 6",
+    "zh": "诺尔达西区公寓6"
+   },
+   "ref": "place:nordha-apartment-west-6",
+   "slug": {
+    "en": "nordha-apartment-west-6",
+    "es": "apartamento-oeste-de-nordha-6",
+    "pt": "apartamento-oeste-de-nordha-6",
+    "zh": "nordha-apartment-west-6"
    }
   },
   {
@@ -7929,6 +8434,141 @@
   },
   {
    "name": {
+    "en": "Nordha East Cavehouse",
+    "es": "Casa de Cueva Este de Nordha",
+    "pt": "Casa da Caverna Leste de Nordha",
+    "zh": "诺尔达东部洞屋"
+   },
+   "ref": "place:nordha-east-cavehouse",
+   "slug": {
+    "en": "nordha-east-cavehouse",
+    "es": "casa-de-cueva-este-de-nordha",
+    "pt": "casa-da-caverna-leste-de-nordha",
+    "zh": "nordha-east-cavehouse"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha East Millhouse",
+    "es": "Casa del Molino Este de Nordha",
+    "pt": "Casa do Moinho Leste de Nordha",
+    "zh": "诺尔达东部磨坊屋"
+   },
+   "ref": "place:nordha-east-millhouse",
+   "slug": {
+    "en": "nordha-east-millhouse",
+    "es": "casa-del-molino-este-de-nordha",
+    "pt": "casa-do-moinho-leste-de-nordha",
+    "zh": "nordha-east-millhouse"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha East Porthouse",
+    "es": "Casa del Puerto Este de Nordha",
+    "pt": "Casa do Porto Leste de Nordha",
+    "zh": "诺尔达东部港屋"
+   },
+   "ref": "place:nordha-east-porthouse",
+   "slug": {
+    "en": "nordha-east-porthouse",
+    "es": "casa-del-puerto-este-de-nordha",
+    "pt": "casa-do-porto-leste-de-nordha",
+    "zh": "nordha-east-porthouse"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost Basement",
+    "es": "Sótano Extremo Este de Nordha",
+    "pt": "Porão Extremo Leste de Nordha",
+    "zh": "诺尔达最东地下室"
+   },
+   "ref": "place:nordha-eastmost-basement",
+   "slug": {
+    "en": "nordha-eastmost-basement",
+    "es": "sotano-extremo-este-de-nordha",
+    "pt": "porao-extremo-leste-de-nordha",
+    "zh": "nordha-eastmost-basement"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost House 1",
+    "es": "Casa Extremo Este de Nordha 1",
+    "pt": "Casa Extremo Leste de Nordha 1",
+    "zh": "诺尔达最东屋1"
+   },
+   "ref": "place:nordha-eastmost-house-1",
+   "slug": {
+    "en": "nordha-eastmost-house-1",
+    "es": "casa-extremo-este-de-nordha-1",
+    "pt": "casa-extremo-leste-de-nordha-1",
+    "zh": "nordha-eastmost-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost House 2",
+    "es": "Casa Extremo Este de Nordha 2",
+    "pt": "Casa Extremo Leste de Nordha 2",
+    "zh": "诺尔达最东屋2"
+   },
+   "ref": "place:nordha-eastmost-house-2",
+   "slug": {
+    "en": "nordha-eastmost-house-2",
+    "es": "casa-extremo-este-de-nordha-2",
+    "pt": "casa-extremo-leste-de-nordha-2",
+    "zh": "nordha-eastmost-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost House 3",
+    "es": "Casa Extremo Este de Nordha 3",
+    "pt": "Casa Extremo Leste de Nordha 3",
+    "zh": "诺尔达最东屋3"
+   },
+   "ref": "place:nordha-eastmost-house-3",
+   "slug": {
+    "en": "nordha-eastmost-house-3",
+    "es": "casa-extremo-este-de-nordha-3",
+    "pt": "casa-extremo-leste-de-nordha-3",
+    "zh": "nordha-eastmost-house-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost House 4",
+    "es": "Casa Extremo Este de Nordha 4",
+    "pt": "Casa Extremo Leste de Nordha 4",
+    "zh": "诺尔达最东屋4"
+   },
+   "ref": "place:nordha-eastmost-house-4",
+   "slug": {
+    "en": "nordha-eastmost-house-4",
+    "es": "casa-extremo-este-de-nordha-4",
+    "pt": "casa-extremo-leste-de-nordha-4",
+    "zh": "nordha-eastmost-house-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Eastmost Porthouse",
+    "es": "Casa del Puerto Extremo Este de Nordha",
+    "pt": "Casa do Porto Extremo Leste de Nordha",
+    "zh": "诺尔达最东港屋"
+   },
+   "ref": "place:nordha-eastmost-porthouse",
+   "slug": {
+    "en": "nordha-eastmost-porthouse",
+    "es": "casa-del-puerto-extremo-este-de-nordha",
+    "pt": "casa-do-porto-extremo-leste-de-nordha",
+    "zh": "nordha-eastmost-porthouse"
+   }
+  },
+  {
+   "name": {
     "en": "Nordha Labirynth",
     "es": "Laberinto de Nordha",
     "pt": "Labirinto de Nordha",
@@ -7944,6 +8584,36 @@
   },
   {
    "name": {
+    "en": "Nordha Longhouse 1",
+    "es": "Casa Larga de Nordha 1",
+    "pt": "Casa Longa de Nordha 1",
+    "zh": "诺尔达长屋1"
+   },
+   "ref": "place:nordha-longhouse-1",
+   "slug": {
+    "en": "nordha-longhouse-1",
+    "es": "casa-larga-de-nordha-1",
+    "pt": "casa-longa-de-nordha-1",
+    "zh": "nordha-longhouse-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Longhouse 2",
+    "es": "Casa Larga de Nordha 2",
+    "pt": "Casa Longa de Nordha 2",
+    "zh": "诺尔达长屋2"
+   },
+   "ref": "place:nordha-longhouse-2",
+   "slug": {
+    "en": "nordha-longhouse-2",
+    "es": "casa-larga-de-nordha-2",
+    "pt": "casa-longa-de-nordha-2",
+    "zh": "nordha-longhouse-2"
+   }
+  },
+  {
+   "name": {
     "en": "Nordha Mountain Path",
     "es": "Sendero de la Montaña de Nordha",
     "pt": "Caminho da Montanha de Nordha",
@@ -7955,6 +8625,36 @@
     "es": "sendero-de-la-montana-de-nordha",
     "pt": "caminho-da-montanha-de-nordha",
     "zh": "nordha-mountain-path"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Ocean House 1",
+    "es": "Casa Vista al Océano de Nordha 1",
+    "pt": "Casa Vista Oceano de Nordha 1",
+    "zh": "诺尔达海景屋1"
+   },
+   "ref": "place:nordha-ocean-house-1",
+   "slug": {
+    "en": "nordha-ocean-house-1",
+    "es": "casa-vista-al-oceano-de-nordha-1",
+    "pt": "casa-vista-oceano-de-nordha-1",
+    "zh": "nordha-ocean-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Ocean House 2",
+    "es": "Casa Vista al Océano de Nordha 2",
+    "pt": "Casa Vista Oceano de Nordha 2",
+    "zh": "诺尔达海景屋2"
+   },
+   "ref": "place:nordha-ocean-house-2",
+   "slug": {
+    "en": "nordha-ocean-house-2",
+    "es": "casa-vista-al-oceano-de-nordha-2",
+    "pt": "casa-vista-oceano-de-nordha-2",
+    "zh": "nordha-ocean-house-2"
    }
   },
   {
@@ -7985,6 +8685,36 @@
     "es": "villa-residencial-de-nordha",
     "pt": "vila-residencial-de-nordha",
     "zh": "nordha-residency-village"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Shop House 1",
+    "es": "Casa de la Tienda de Nordha 1",
+    "pt": "Casa da Loja de Nordha 1",
+    "zh": "诺尔达商铺屋1"
+   },
+   "ref": "place:nordha-shop-house-1",
+   "slug": {
+    "en": "nordha-shop-house-1",
+    "es": "casa-de-la-tienda-de-nordha-1",
+    "pt": "casa-da-loja-de-nordha-1",
+    "zh": "nordha-shop-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Nordha Shop House 2",
+    "es": "Casa de la Tienda de Nordha 2",
+    "pt": "Casa da Loja de Nordha 2",
+    "zh": "诺尔达商铺屋2"
+   },
+   "ref": "place:nordha-shop-house-2",
+   "slug": {
+    "en": "nordha-shop-house-2",
+    "es": "casa-de-la-tienda-de-nordha-2",
+    "pt": "casa-da-loja-de-nordha-2",
+    "zh": "nordha-shop-house-2"
    }
   },
   {
@@ -8094,6 +8824,156 @@
   },
   {
    "name": {
+    "en": "Outpost River House",
+    "es": "Casa del Río Puesto",
+    "pt": "Casa do Rio do Posto Avançado",
+    "zh": "哨站河畔屋"
+   },
+   "ref": "place:outpost-river-house",
+   "slug": {
+    "en": "outpost-river-house",
+    "es": "casa-del-rio-puesto",
+    "pt": "casa-do-rio-do-posto-avancado",
+    "zh": "outpost-river-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Outpost Tree House",
+    "es": "Casa del Árbol Puesto",
+    "pt": "Casa na Árvore do Posto Avançado",
+    "zh": "哨站树屋"
+   },
+   "ref": "place:outpost-tree-house",
+   "slug": {
+    "en": "outpost-tree-house",
+    "es": "casa-del-arbol-puesto",
+    "pt": "casa-na-arvore-do-posto-avancado",
+    "zh": "outpost-tree-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Hall Floor",
+    "es": "Outskirt Hall Planta Baja",
+    "pt": "Outskirt Hall Térreo",
+    "zh": "外围大厅底层"
+   },
+   "ref": "place:outskirt-hall-floor",
+   "slug": {
+    "en": "outskirt-hall-floor",
+    "es": "outskirt-hall-planta-baja",
+    "pt": "outskirt-hall-terreo",
+    "zh": "outskirt-hall-floor"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Hall Tip",
+    "es": "Outskirt Hall Punta",
+    "pt": "Outskirt Hall Topo",
+    "zh": "外围大厅顶层"
+   },
+   "ref": "place:outskirt-hall-tip",
+   "slug": {
+    "en": "outskirt-hall-tip",
+    "es": "outskirt-hall-punta",
+    "pt": "outskirt-hall-topo",
+    "zh": "outskirt-hall-tip"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Manor",
+    "es": "Outskirt Mansión",
+    "pt": "Outskirt Solar",
+    "zh": "外围庄园"
+   },
+   "ref": "place:outskirt-manor",
+   "slug": {
+    "en": "outskirt-manor",
+    "es": "outskirt-mansion",
+    "pt": "outskirt-solar",
+    "zh": "outskirt-manor"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Tiny House",
+    "es": "Outskirt Casa Diminuta",
+    "pt": "Outskirt Casa Minúscula",
+    "zh": "外围小屋"
+   },
+   "ref": "place:outskirt-tiny-house",
+   "slug": {
+    "en": "outskirt-tiny-house",
+    "es": "outskirt-casa-diminuta",
+    "pt": "outskirt-casa-minuscula",
+    "zh": "outskirt-tiny-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Village House 1",
+    "es": "Outskirt Village Casa 1",
+    "pt": "Outskirt Village Casa 1",
+    "zh": "外围村屋1"
+   },
+   "ref": "place:outskirt-village-house-1",
+   "slug": {
+    "en": "outskirt-village-house-1",
+    "es": "outskirt-village-casa-1",
+    "pt": "outskirt-village-casa-1",
+    "zh": "outskirt-village-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Village House 2",
+    "es": "Outskirt Village Casa 2",
+    "pt": "Outskirt Village Casa 2",
+    "zh": "外围村屋2"
+   },
+   "ref": "place:outskirt-village-house-2",
+   "slug": {
+    "en": "outskirt-village-house-2",
+    "es": "outskirt-village-casa-2",
+    "pt": "outskirt-village-casa-2",
+    "zh": "outskirt-village-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Village House 3",
+    "es": "Outskirt Village Casa 3",
+    "pt": "Outskirt Village Casa 3",
+    "zh": "外围村屋3"
+   },
+   "ref": "place:outskirt-village-house-3",
+   "slug": {
+    "en": "outskirt-village-house-3",
+    "es": "outskirt-village-casa-3",
+    "pt": "outskirt-village-casa-3",
+    "zh": "outskirt-village-house-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Outskirt Village House 4",
+    "es": "Outskirt Village Casa 4",
+    "pt": "Outskirt Village Casa 4",
+    "zh": "外围村屋4"
+   },
+   "ref": "place:outskirt-village-house-4",
+   "slug": {
+    "en": "outskirt-village-house-4",
+    "es": "outskirt-village-casa-4",
+    "pt": "outskirt-village-casa-4",
+    "zh": "outskirt-village-house-4"
+   }
+  },
+  {
+   "name": {
     "en": "Passage to the East",
     "es": "Pasaje al Este",
     "pt": "Passagem para o Leste",
@@ -8135,6 +9015,51 @@
     "es": "catedral-de-la-llanura",
     "pt": "catedral-da-planicie",
     "zh": "plains-cathedral"
+   }
+  },
+  {
+   "name": {
+    "en": "Plains Hill House 1",
+    "es": "Casa de la Colina Llana 1",
+    "pt": "Casa da Colina da Planície 1",
+    "zh": "平原山丘屋1"
+   },
+   "ref": "place:plains-hill-house-1",
+   "slug": {
+    "en": "plains-hill-house-1",
+    "es": "casa-de-la-colina-llana-1",
+    "pt": "casa-da-colina-da-planicie-1",
+    "zh": "plains-hill-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Plains Hill House 2",
+    "es": "Casa de la Colina Llana 2",
+    "pt": "Casa da Colina da Planície 2",
+    "zh": "平原山丘屋2"
+   },
+   "ref": "place:plains-hill-house-2",
+   "slug": {
+    "en": "plains-hill-house-2",
+    "es": "casa-de-la-colina-llana-2",
+    "pt": "casa-da-colina-da-planicie-2",
+    "zh": "plains-hill-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Plains Hill House 3",
+    "es": "Casa de la Colina Llana 3",
+    "pt": "Casa da Colina da Planície 3",
+    "zh": "平原山丘屋3"
+   },
+   "ref": "place:plains-hill-house-3",
+   "slug": {
+    "en": "plains-hill-house-3",
+    "es": "casa-de-la-colina-llana-3",
+    "pt": "casa-da-colina-da-planicie-3",
+    "zh": "plains-hill-house-3"
    }
   },
   {
@@ -8184,6 +9109,161 @@
   },
   {
    "name": {
+    "en": "Refuge Manor",
+    "es": "Mansión del Refugio",
+    "pt": "Solar do Refúgio",
+    "zh": "避难庄园"
+   },
+   "ref": "place:refuge-manor",
+   "slug": {
+    "en": "refuge-manor",
+    "es": "mansion-del-refugio",
+    "pt": "solar-do-refugio",
+    "zh": "refuge-manor"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 1",
+    "es": "Residency Inn Apartamento 1",
+    "pt": "Residency Inn Apartamento 1",
+    "zh": "住宅旅馆公寓1"
+   },
+   "ref": "place:residency-inn-apartment-1",
+   "slug": {
+    "en": "residency-inn-apartment-1",
+    "es": "residency-inn-apartamento-1",
+    "pt": "residency-inn-apartamento-1",
+    "zh": "residency-inn-apartment-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 2",
+    "es": "Residency Inn Apartamento 2",
+    "pt": "Residency Inn Apartamento 2",
+    "zh": "住宅旅馆公寓2"
+   },
+   "ref": "place:residency-inn-apartment-2",
+   "slug": {
+    "en": "residency-inn-apartment-2",
+    "es": "residency-inn-apartamento-2",
+    "pt": "residency-inn-apartamento-2",
+    "zh": "residency-inn-apartment-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 3",
+    "es": "Residency Inn Apartamento 3",
+    "pt": "Residency Inn Apartamento 3",
+    "zh": "住宅旅馆公寓3"
+   },
+   "ref": "place:residency-inn-apartment-3",
+   "slug": {
+    "en": "residency-inn-apartment-3",
+    "es": "residency-inn-apartamento-3",
+    "pt": "residency-inn-apartamento-3",
+    "zh": "residency-inn-apartment-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 4",
+    "es": "Residency Inn Apartamento 4",
+    "pt": "Residency Inn Apartamento 4",
+    "zh": "住宅旅馆公寓4"
+   },
+   "ref": "place:residency-inn-apartment-4",
+   "slug": {
+    "en": "residency-inn-apartment-4",
+    "es": "residency-inn-apartamento-4",
+    "pt": "residency-inn-apartamento-4",
+    "zh": "residency-inn-apartment-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 5",
+    "es": "Residency Inn Apartamento 5",
+    "pt": "Residency Inn Apartamento 5",
+    "zh": "住宅旅馆公寓5"
+   },
+   "ref": "place:residency-inn-apartment-5",
+   "slug": {
+    "en": "residency-inn-apartment-5",
+    "es": "residency-inn-apartamento-5",
+    "pt": "residency-inn-apartamento-5",
+    "zh": "residency-inn-apartment-5"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Apartment 6",
+    "es": "Residency Inn Apartamento 6",
+    "pt": "Residency Inn Apartamento 6",
+    "zh": "住宅旅馆公寓6"
+   },
+   "ref": "place:residency-inn-apartment-6",
+   "slug": {
+    "en": "residency-inn-apartment-6",
+    "es": "residency-inn-apartamento-6",
+    "pt": "residency-inn-apartamento-6",
+    "zh": "residency-inn-apartment-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Inn Master",
+    "es": "Residency Inn Maestra",
+    "pt": "Residency Inn Mestre",
+    "zh": "住宅旅馆主屋"
+   },
+   "ref": "place:residency-inn-master",
+   "slug": {
+    "en": "residency-inn-master",
+    "es": "residency-inn-maestra",
+    "pt": "residency-inn-mestre",
+    "zh": "residency-inn-master"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Residency Mansion Room",
+    "es": "Residency Mansion Room",
+    "pt": "Residency Mansion Room",
+    "zh": "Residency Mansion Room"
+   },
+   "ref": "place:residency-mansion-room",
+   "slug": {
+    "en": "residency-mansion-room",
+    "es": "residency-mansion-room",
+    "pt": "residency-mansion-room",
+    "zh": "residency-mansion-room"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Sky House",
+    "es": "Residency Casa del Cielo",
+    "pt": "Residency Casa do Céu",
+    "zh": "住宅街高空屋"
+   },
+   "ref": "place:residency-sky-house",
+   "slug": {
+    "en": "residency-sky-house",
+    "es": "residency-casa-del-cielo",
+    "pt": "residency-casa-do-ceu",
+    "zh": "residency-sky-house"
+   }
+  },
+  {
+   "name": {
     "en": "Residency Square",
     "es": "Plaza de la Residencia",
     "pt": "Praça da Residência",
@@ -8195,6 +9275,126 @@
     "es": "plaza-de-la-residencia",
     "pt": "praca-da-residencia",
     "zh": "residency-square"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Apartment 1",
+    "es": "Residency Street Apartamento 1",
+    "pt": "Residency Street Apartamento 1",
+    "zh": "住宅街公寓1"
+   },
+   "ref": "place:residency-street-apartment-1",
+   "slug": {
+    "en": "residency-street-apartment-1",
+    "es": "residency-street-apartamento-1",
+    "pt": "residency-street-apartamento-1",
+    "zh": "residency-street-apartment-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Apartment 2",
+    "es": "Residency Street Apartamento 2",
+    "pt": "Residency Street Apartamento 2",
+    "zh": "住宅街公寓2"
+   },
+   "ref": "place:residency-street-apartment-2",
+   "slug": {
+    "en": "residency-street-apartment-2",
+    "es": "residency-street-apartamento-2",
+    "pt": "residency-street-apartamento-2",
+    "zh": "residency-street-apartment-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Cabin",
+    "es": "Residency Street Cabaña",
+    "pt": "Residency Street Cabana",
+    "zh": "住宅街木屋"
+   },
+   "ref": "place:residency-street-cabin",
+   "slug": {
+    "en": "residency-street-cabin",
+    "es": "residency-street-cabana",
+    "pt": "residency-street-cabana",
+    "zh": "residency-street-cabin"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Connect House",
+    "es": "Residency Street Casa Conectada",
+    "pt": "Residency Street Casa Conectada",
+    "zh": "住宅街连桥屋"
+   },
+   "ref": "place:residency-street-connect-house",
+   "slug": {
+    "en": "residency-street-connect-house",
+    "es": "residency-street-casa-conectada",
+    "pt": "residency-street-casa-conectada",
+    "zh": "residency-street-connect-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Fancy House",
+    "es": "Residency Street Casa Elegante",
+    "pt": "Residency Street Casa Luxuosa",
+    "zh": "住宅街华丽屋"
+   },
+   "ref": "place:residency-street-fancy-house",
+   "slug": {
+    "en": "residency-street-fancy-house",
+    "es": "residency-street-casa-elegante",
+    "pt": "residency-street-casa-luxuosa",
+    "zh": "residency-street-fancy-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Floor House",
+    "es": "Residency Street Casa del Piso",
+    "pt": "Residency Street Casa Térrea",
+    "zh": "住宅街底层屋"
+   },
+   "ref": "place:residency-street-floor-house",
+   "slug": {
+    "en": "residency-street-floor-house",
+    "es": "residency-street-casa-del-piso",
+    "pt": "residency-street-casa-terrea",
+    "zh": "residency-street-floor-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Residency Street Mansion",
+    "es": "Residency Street Mansión",
+    "pt": "Residency Street Mansão",
+    "zh": "住宅街大宅"
+   },
+   "ref": "place:residency-street-mansion",
+   "slug": {
+    "en": "residency-street-mansion",
+    "es": "residency-street-mansion",
+    "pt": "residency-street-mansao",
+    "zh": "residency-street-mansion"
+   }
+  },
+  {
+   "name": {
+    "en": "River Hut",
+    "es": "Cabaña del Río",
+    "pt": "Cabana do Rio",
+    "zh": "河边小屋"
+   },
+   "ref": "place:river-hut",
+   "slug": {
+    "en": "river-hut",
+    "es": "cabana-del-rio",
+    "pt": "cabana-do-rio",
+    "zh": "river-hut"
    }
   },
   {
@@ -8319,6 +9519,81 @@
   },
   {
    "name": {
+    "en": "Sam's Abode",
+    "es": "Morada de Sam",
+    "pt": "Morada de Sam",
+    "zh": "山姆之居"
+   },
+   "ref": "place:sam-s-abode",
+   "slug": {
+    "en": "sam-s-abode",
+    "es": "morada-de-sam",
+    "pt": "morada-de-sam",
+    "zh": "sam-s-abode"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Sam's Abode Room 1",
+    "es": "Sam's Abode Room 1",
+    "pt": "Sam's Abode Room 1",
+    "zh": "Sam's Abode Room 1"
+   },
+   "ref": "place:sam-s-abode-room-1",
+   "slug": {
+    "en": "sam-s-abode-room-1",
+    "es": "sam-s-abode-room-1",
+    "pt": "sam-s-abode-room-1",
+    "zh": "sam-s-abode-room-1"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Sam's Abode Room 2",
+    "es": "Sam's Abode Room 2",
+    "pt": "Sam's Abode Room 2",
+    "zh": "Sam's Abode Room 2"
+   },
+   "ref": "place:sam-s-abode-room-2",
+   "slug": {
+    "en": "sam-s-abode-room-2",
+    "es": "sam-s-abode-room-2",
+    "pt": "sam-s-abode-room-2",
+    "zh": "sam-s-abode-room-2"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Sam's Abode Room 3",
+    "es": "Sam's Abode Room 3",
+    "pt": "Sam's Abode Room 3",
+    "zh": "Sam's Abode Room 3"
+   },
+   "ref": "place:sam-s-abode-room-3",
+   "slug": {
+    "en": "sam-s-abode-room-3",
+    "es": "sam-s-abode-room-3",
+    "pt": "sam-s-abode-room-3",
+    "zh": "sam-s-abode-room-3"
+   }
+  },
+  {
+   "name": {
     "en": "Sentinel's Guild",
     "es": "Gremio de los Centinelas",
     "pt": "Guilda dos Sentinelas",
@@ -8439,6 +9714,126 @@
   },
   {
    "name": {
+    "en": "Stone House 1",
+    "es": "Casa de Piedra 1",
+    "pt": "Casa de Pedra 1",
+    "zh": "石屋1"
+   },
+   "ref": "place:stone-house-1",
+   "slug": {
+    "en": "stone-house-1",
+    "es": "casa-de-piedra-1",
+    "pt": "casa-de-pedra-1",
+    "zh": "stone-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 10",
+    "es": "Casa de Piedra 10",
+    "pt": "Casa de Pedra 10",
+    "zh": "石屋10"
+   },
+   "ref": "place:stone-house-10",
+   "slug": {
+    "en": "stone-house-10",
+    "es": "casa-de-piedra-10",
+    "pt": "casa-de-pedra-10",
+    "zh": "stone-house-10"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 2",
+    "es": "Casa de Piedra 2",
+    "pt": "Casa de Pedra 2",
+    "zh": "石屋2"
+   },
+   "ref": "place:stone-house-2",
+   "slug": {
+    "en": "stone-house-2",
+    "es": "casa-de-piedra-2",
+    "pt": "casa-de-pedra-2",
+    "zh": "stone-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 3",
+    "es": "Casa de Piedra 3",
+    "pt": "Casa de Pedra 3",
+    "zh": "石屋3"
+   },
+   "ref": "place:stone-house-3",
+   "slug": {
+    "en": "stone-house-3",
+    "es": "casa-de-piedra-3",
+    "pt": "casa-de-pedra-3",
+    "zh": "stone-house-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 4",
+    "es": "Casa de Piedra 4",
+    "pt": "Casa de Pedra 4",
+    "zh": "石屋4"
+   },
+   "ref": "place:stone-house-4",
+   "slug": {
+    "en": "stone-house-4",
+    "es": "casa-de-piedra-4",
+    "pt": "casa-de-pedra-4",
+    "zh": "stone-house-4"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 5",
+    "es": "Casa de Piedra 5",
+    "pt": "Casa de Pedra 5",
+    "zh": "石屋5"
+   },
+   "ref": "place:stone-house-5",
+   "slug": {
+    "en": "stone-house-5",
+    "es": "casa-de-piedra-5",
+    "pt": "casa-de-pedra-5",
+    "zh": "stone-house-5"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 6",
+    "es": "Casa de Piedra 6",
+    "pt": "Casa de Pedra 6",
+    "zh": "石屋6"
+   },
+   "ref": "place:stone-house-6",
+   "slug": {
+    "en": "stone-house-6",
+    "es": "casa-de-piedra-6",
+    "pt": "casa-de-pedra-6",
+    "zh": "stone-house-6"
+   }
+  },
+  {
+   "name": {
+    "en": "Stone House 9",
+    "es": "Casa de Piedra 9",
+    "pt": "Casa de Pedra 9",
+    "zh": "石屋9"
+   },
+   "ref": "place:stone-house-9",
+   "slug": {
+    "en": "stone-house-9",
+    "es": "casa-de-piedra-9",
+    "pt": "casa-de-pedra-9",
+    "zh": "stone-house-9"
+   }
+  },
+  {
+   "name": {
     "en": "Storage Square",
     "es": "Plaza del Almacén",
     "pt": "Praça do Depósito",
@@ -8469,6 +9864,36 @@
   },
   {
    "name": {
+    "en": "Swamp Tree House 1",
+    "es": "Casa del Árbol Pantano 1",
+    "pt": "Casa na Árvore do Pântano 1",
+    "zh": "沼泽树屋1"
+   },
+   "ref": "place:swamp-tree-house-1",
+   "slug": {
+    "en": "swamp-tree-house-1",
+    "es": "casa-del-arbol-pantano-1",
+    "pt": "casa-na-arvore-do-pantano-1",
+    "zh": "swamp-tree-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Swamp Tree House 2",
+    "es": "Casa del Árbol Pantano 2",
+    "pt": "Casa na Árvore do Pântano 2",
+    "zh": "沼泽树屋2"
+   },
+   "ref": "place:swamp-tree-house-2",
+   "slug": {
+    "en": "swamp-tree-house-2",
+    "es": "casa-del-arbol-pantano-2",
+    "pt": "casa-na-arvore-do-pantano-2",
+    "zh": "swamp-tree-house-2"
+   }
+  },
+  {
+   "name": {
     "en": "Tansy's House",
     "es": "Casa de Tansy",
     "pt": "Casa de Tansy",
@@ -8480,6 +9905,21 @@
     "es": "casa-de-tansy",
     "pt": "casa-de-tansy",
     "zh": "tansy-s-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Temple Shore House",
+    "es": "Casa de la Costa del Templo",
+    "pt": "Casa da Costa do Templo",
+    "zh": "神殿海岸屋"
+   },
+   "ref": "place:temple-shore-house",
+   "slug": {
+    "en": "temple-shore-house",
+    "es": "casa-de-la-costa-del-templo",
+    "pt": "casa-da-costa-do-templo",
+    "zh": "temple-shore-house"
    }
   },
   {
@@ -8694,6 +10134,21 @@
   },
   {
    "name": {
+    "en": "Twisted Tree House",
+    "es": "Casa del Árbol Retorcido",
+    "pt": "Casa da Árvore Retorcida",
+    "zh": "扭曲树屋"
+   },
+   "ref": "place:twisted-tree-house",
+   "slug": {
+    "en": "twisted-tree-house",
+    "es": "casa-del-arbol-retorcido",
+    "pt": "casa-da-arvore-retorcida",
+    "zh": "twisted-tree-house"
+   }
+  },
+  {
+   "name": {
     "en": "Vecan",
     "es": "Vecan",
     "pt": "Vecan",
@@ -8705,6 +10160,61 @@
     "es": "vecan",
     "pt": "vecan",
     "zh": "vecan"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Guild House",
+    "es": "Casa de Gremio de Vecan",
+    "pt": "Casa de Guilda de Vecan",
+    "zh": "维坎公会屋"
+   },
+   "ref": "place:vecan-guild-house",
+   "slug": {
+    "en": "vecan-guild-house",
+    "es": "casa-de-gremio-de-vecan",
+    "pt": "casa-de-guilda-de-vecan",
+    "zh": "vecan-guild-house"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Vecan Guild House Room 1",
+    "es": "Vecan Guild House Room 1",
+    "pt": "Vecan Guild House Room 1",
+    "zh": "Vecan Guild House Room 1"
+   },
+   "ref": "place:vecan-guild-house-room-1",
+   "slug": {
+    "en": "vecan-guild-house-room-1",
+    "es": "vecan-guild-house-room-1",
+    "pt": "vecan-guild-house-room-1",
+    "zh": "vecan-guild-house-room-1"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Vecan Guild House Room 2",
+    "es": "Vecan Guild House Room 2",
+    "pt": "Vecan Guild House Room 2",
+    "zh": "Vecan Guild House Room 2"
+   },
+   "ref": "place:vecan-guild-house-room-2",
+   "slug": {
+    "en": "vecan-guild-house-room-2",
+    "es": "vecan-guild-house-room-2",
+    "pt": "vecan-guild-house-room-2",
+    "zh": "vecan-guild-house-room-2"
    }
   },
   {
@@ -8724,6 +10234,141 @@
   },
   {
    "name": {
+    "en": "Vecan Hospital Apartment",
+    "es": "Apartamento Hospital Vecan",
+    "pt": "Apartamento do Hospital de Vecan",
+    "zh": "维坎医院公寓"
+   },
+   "ref": "place:vecan-hospital-apartment",
+   "slug": {
+    "en": "vecan-hospital-apartment",
+    "es": "apartamento-hospital-vecan",
+    "pt": "apartamento-do-hospital-de-vecan",
+    "zh": "vecan-hospital-apartment"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Hospital Room",
+    "es": "Habitación del Hospital de Vecan",
+    "pt": "Quarto do Hospital de Vecan",
+    "zh": "维坎医院病房"
+   },
+   "ref": "place:vecan-hospital-room",
+   "slug": {
+    "en": "vecan-hospital-room",
+    "es": "habitacion-del-hospital-de-vecan",
+    "pt": "quarto-do-hospital-de-vecan",
+    "zh": "vecan-hospital-room"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan North Building",
+    "es": "Edificio Norte Vecan",
+    "pt": "Edifício Norte de Vecan",
+    "zh": "维坎北楼"
+   },
+   "ref": "place:vecan-north-building",
+   "slug": {
+    "en": "vecan-north-building",
+    "es": "edificio-norte-vecan",
+    "pt": "edificio-norte-de-vecan",
+    "zh": "vecan-north-building"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Saloon",
+    "es": "Salón Vecan",
+    "pt": "Salão de Vecan",
+    "zh": "维坎酒馆"
+   },
+   "ref": "place:vecan-saloon",
+   "slug": {
+    "en": "vecan-saloon",
+    "es": "salon-vecan",
+    "pt": "salao-de-vecan",
+    "zh": "vecan-saloon"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Sand House",
+    "es": "Casa de Arena de Vecan",
+    "pt": "Casa de Areia de Vecan",
+    "zh": "维坎沙屋"
+   },
+   "ref": "place:vecan-sand-house",
+   "slug": {
+    "en": "vecan-sand-house",
+    "es": "casa-de-arena-de-vecan",
+    "pt": "casa-de-areia-de-vecan",
+    "zh": "vecan-sand-house"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Shore House 1",
+    "es": "Casa de la Costa de Vecan 1",
+    "pt": "Casa da Costa de Vecan 1",
+    "zh": "维坎海岸屋1"
+   },
+   "ref": "place:vecan-shore-house-1",
+   "slug": {
+    "en": "vecan-shore-house-1",
+    "es": "casa-de-la-costa-de-vecan-1",
+    "pt": "casa-da-costa-de-vecan-1",
+    "zh": "vecan-shore-house-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Shore House 2",
+    "es": "Casa de la Costa de Vecan 2",
+    "pt": "Casa da Costa de Vecan 2",
+    "zh": "维坎海岸屋2"
+   },
+   "ref": "place:vecan-shore-house-2",
+   "slug": {
+    "en": "vecan-shore-house-2",
+    "es": "casa-de-la-costa-de-vecan-2",
+    "pt": "casa-da-costa-de-vecan-2",
+    "zh": "vecan-shore-house-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Shore House 3",
+    "es": "Casa de la Costa de Vecan 3",
+    "pt": "Casa da Costa de Vecan 3",
+    "zh": "维坎海岸屋3"
+   },
+   "ref": "place:vecan-shore-house-3",
+   "slug": {
+    "en": "vecan-shore-house-3",
+    "es": "casa-de-la-costa-de-vecan-3",
+    "pt": "casa-da-costa-de-vecan-3",
+    "zh": "vecan-shore-house-3"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Shore House 4",
+    "es": "Casa de la Costa de Vecan 4",
+    "pt": "Casa da Costa de Vecan 4",
+    "zh": "维坎海岸屋4"
+   },
+   "ref": "place:vecan-shore-house-4",
+   "slug": {
+    "en": "vecan-shore-house-4",
+    "es": "casa-de-la-costa-de-vecan-4",
+    "pt": "casa-da-costa-de-vecan-4",
+    "zh": "vecan-shore-house-4"
+   }
+  },
+  {
+   "name": {
     "en": "Vecan, the Desert.",
     "es": "Vecan, el Desierto.",
     "pt": "Vecan, o Deserto.",
@@ -8735,6 +10380,81 @@
     "es": "vecan-el-desierto",
     "pt": "vecan-o-deserto",
     "zh": "vecan-the-desert"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Tower",
+    "es": "Torre Vecan",
+    "pt": "Torre de Vecan",
+    "zh": "维坎塔楼"
+   },
+   "ref": "place:vecan-tower",
+   "slug": {
+    "en": "vecan-tower",
+    "es": "torre-vecan",
+    "pt": "torre-de-vecan",
+    "zh": "vecan-tower"
+   }
+  },
+  {
+   "name": {
+    "en": "Vecan Wall Apartment",
+    "es": "Apartamento Muro Vecan",
+    "pt": "Apartamento da Muralha de Vecan",
+    "zh": "维坎城墙公寓"
+   },
+   "ref": "place:vecan-wall-apartment",
+   "slug": {
+    "en": "vecan-wall-apartment",
+    "es": "apartamento-muro-vecan",
+    "pt": "apartamento-da-muralha-de-vecan",
+    "zh": "vecan-wall-apartment"
+   }
+  },
+  {
+   "name": {
+    "en": "Violet Rent Apartment 1",
+    "es": "Apartamento Alquiler Violet 1",
+    "pt": "Apartamento Alugado Violet 1",
+    "zh": "薇尔莉特出租公寓1"
+   },
+   "ref": "place:violet-rent-apartment-1",
+   "slug": {
+    "en": "violet-rent-apartment-1",
+    "es": "apartamento-alquiler-violet-1",
+    "pt": "apartamento-alugado-violet-1",
+    "zh": "violet-rent-apartment-1"
+   }
+  },
+  {
+   "name": {
+    "en": "Violet Rent Apartment 2",
+    "es": "Apartamento Alquiler Violet 2",
+    "pt": "Apartamento Alugado Violet 2",
+    "zh": "薇尔莉特出租公寓2"
+   },
+   "ref": "place:violet-rent-apartment-2",
+   "slug": {
+    "en": "violet-rent-apartment-2",
+    "es": "apartamento-alquiler-violet-2",
+    "pt": "apartamento-alugado-violet-2",
+    "zh": "violet-rent-apartment-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Violet's Manor",
+    "es": "Mansión de Violet",
+    "pt": "Solar de Violet",
+    "zh": "薇尔莉特庄园"
+   },
+   "ref": "place:violet-s-manor",
+   "slug": {
+    "en": "violet-s-manor",
+    "es": "mansion-de-violet",
+    "pt": "solar-de-violet",
+    "zh": "violet-s-manor"
    }
   },
   {

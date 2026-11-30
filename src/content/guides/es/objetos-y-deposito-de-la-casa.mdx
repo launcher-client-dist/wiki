@@ -1,0 +1,40 @@
+---
+key: house-items
+hub: houses
+icon: "item:house-depot"
+title: "Objetos y depósito de la casa"
+description: "Quién puede usar los objetos del suelo de una casa, los muebles y quién los vende, y el House Depot, el depósito de tu cuenta dentro de casa."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 25
+related: ["guide:houses", "guide:depot"]
+---
+
+<Answer>
+Los objetos del suelo de tu casa, muebles y House Depot incluidos, solo los pueden tomar, mover o usar tú y tus invitados. Un House Depot puesto en la casa abre el depósito de tu cuenta, con el Mercado.
+</Answer>
+
+<Facts>
+  <Fact icon="key" title="Objetos del suelo">solo el dueño y los invitados</Fact>
+  <Fact icon="item:house-depot" title="House Depot">el depósito de la cuenta, en casa</Fact>
+  <Fact icon="gold" title="Mercado">funciona a su lado</Fact>
+  <Fact icon="class-squire" title="Invitados">no abren tu depósito</Fact>
+  <Fact icon="house" title="Casa libre">nadie usa sus objetos</Fact>
+  <Fact icon="item:house-chest" title="Muebles">los venden varios NPCs</Fact>
+</Facts>
+
+## Los objetos del suelo
+
+Tomar, arrastrar, girar, usar, abrir un cofre o una bolsa en el suelo de la casa: solo el dueño, mientras el alquiler está pagado, y los invitados. Para cualquier otro jugador es como un objeto fuera de alcance: no pasa nada. Una casa libre no es de nadie.
+
+## El House Depot
+
+Un <EntityLink to="item:house-depot" /> puesto en tu casa abre el depósito de tu cuenta, con el buzón del Mercado, para ti, en las casillas junto a él en el suelo de la casa. Para los invitados no abre tu depósito.
+
+## Los muebles
+
+Estos son los muebles de la casa, y quién los vende:
+
+<EntityList refs={["item:house-depot", "item:house-chest", "item:house-box", "item:house-barrel", "item:house-counter", "item:house-chair", "item:house-seat", "item:house-torch", "item:house-anvil", "item:house-rune-table"]} />
+
+<EntityList refs={["npc:reginald", "npc:hobart", "npc:el-chad", "npc:egemen", "npc:brean", "npc:nick"]} />

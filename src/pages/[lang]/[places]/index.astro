@@ -6,6 +6,7 @@
  */
 import PageShell from "../../../components/layout/PageShell.astro";
 import PixelArt from "../../../components/ui/PixelArt.astro";
+import Card from "../../../components/ui/Card.astro";
 import DataTable from "../../../components/data/DataTable.astro";
 import DataRow from "../../../components/data/DataRow.astro";
 import DataCell from "../../../components/data/DataCell.astro";
@@ -13,6 +14,8 @@ import { ui, fill } from "../../../i18n/index.ts";
 import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
 import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
 import { siteData } from "../../../lib/site-registry.ts";
+import { HOUSE_ART } from "../../../lib/kind-art.ts";
+import { HOUSES, housesPath } from "../../../lib/houses/data.ts";
 import { PLACE_ICON } from "../../../lib/map/layers.ts";
 import { gathered, hasHunting, SERVICE_ORDER, type PlaceData } from "../../../lib/places/data.ts";
 import { displayName } from "../../../lib/names.ts";
@@ -53,6 +56,12 @@ const icon = (name: string, scale = 1) => { const sz = UI[name] ?? [9, 9]; retur
         <p>{tp.listIntro}</p>
       </div>
     </header>
+    <div class="houses-card" data-section="houses">
+      <Card href={housesPath(lang)} title={t.house.placesCardTitle} kicker={`${num(HOUSES.length)} ${t.housesNav.toLowerCase()}`} layout="row">
+        <PixelArt slot="emblem" art={HOUSE_ART} size={44} />
+        {t.house.placesCardText}
+      </Card>
+    </div>
     <DataTable id="places" lang={lang} caption={tp.listTitle} total={places.length} sort={{ key: "order", dir: "asc" }} defaultView="grid"
       columns={[
         { key: "order", label: tp.colName },
@@ -115,6 +124,7 @@ const icon = (name: string, scale = 1) => { const sz = UI[name] ?? [9, 9]; retur
 <style is:global>
   .places-page.container { max-width: 1400px; }
   .places-page .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .places-page .houses-card { max-width: 46rem; margin: calc(-1 * var(--s-3)) 0 var(--s-6); }
   .places-page .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 46rem; font-size: var(--fs-lg); }
   .places-page .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
   .places-page .ntext { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; }

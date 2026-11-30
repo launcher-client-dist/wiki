@@ -1,0 +1,51 @@
+---
+key: house-rent
+hub: houses
+icon: "item:house-voucher"
+title: "Alugar na placa"
+description: "Onde se aluga uma casa, quanto custa, o ouro que conta, o House Voucher e onde comprá-lo, e quem não pode alugar."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:houses"]
+---
+
+<Answer>
+Clique com o botão direito na placa em frente à porta. Se a casa estiver vaga, a placa mostra o preço e o botão de alugar: você paga com o ouro que carrega e um House Voucher.
+</Answer>
+
+<Facts>
+  <Fact icon="gold" title="Preço">o número da placa; cada casa tem o seu</Fact>
+  <Fact icon="item:house-voucher" title="House Voucher">um a cada período de aluguel</Fact>
+  <Fact icon="item:brown-backpack" title="Ouro">só conta o que você carrega</Fact>
+  <Fact icon="key" title="A porta">abre para você e seus convidados</Fact>
+  <Fact icon="time" title="Período">a placa mostra quanto dura</Fact>
+  <Fact icon="class-squire" title="Testers e GMs">não alugam casa</Fact>
+</Facts>
+
+## A placa
+
+A placa fica em frente à porta. Com o botão direito, ela abre as informações da casa: se está vaga, o preço total e o período de aluguel, e se você tem ouro e voucher para pagar. Com os dois, o botão **Alugar Casa!** aluga na hora.
+
+<Figure src="/renders/houses/outskirt-village-house-1.webp" alt="A porta da Outskirt Village House 1, perto dos muros de Basile" width={1200} height={500}>
+  <EntityLink to="place:outskirt-village-house-1" />, perto dos muros de Basile.
+</Figure>
+
+Cada casa tem o seu preço, e a página de cada uma mostra o número da placa nesta atualização. Para comparar, a [lista de todas as casas](/pt/casas/) ordena por aluguel.
+
+## O House Voucher
+
+Os magos da loja vendem o <EntityLink to="item:house-voucher" />: <EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> e <EntityLink to="npc:yacht" />. Ao comprar, ele vai direto para a sua conta, e o aluguel gasta um.
+
+## Quem não aluga
+
+Personagens de tester e de GM não alugam nem renovam casas.
+
+## Perguntas comuns
+
+<Question id="ouro-no-deposito" q="Tenho ouro no depósito. Posso pagar com ele?">
+  Não: só conta o ouro que você carrega. Pegue o ouro no depósito antes de ir à placa.
+</Question>
+<Question id="falta-voucher" q="A placa diz que falta voucher.">
+  Compre um House Voucher com um dos magos da loja; ele vai direto para a sua conta.
+</Question>

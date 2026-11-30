@@ -12,7 +12,8 @@ import Icon from "../ui/Icon.astro";
 import PixelArt from "../ui/PixelArt.astro";
 import Badge from "../ui/Badge.astro";
 import { recipesPath } from "../../lib/recipes/data.ts";
-import { RECIPE_ART } from "../../lib/kind-art.ts";
+import { HOUSE_ART, RECIPE_ART } from "../../lib/kind-art.ts";
+import { housesPath } from "../../lib/houses/data.ts";
 interface Props {
   lang: Lang;
 }
@@ -39,10 +40,15 @@ const strings = {
       <div class="shortcuts" data-shortcuts>
         <p class="group">{t.searchSections}</p>
         <ul class="list" role="listbox" aria-label={t.searchSections}>
-          {NAV_KINDS.flatMap((k) => (k === "place" ? [k, "recipes" as const] : [k])).map((kind) => {
+          {NAV_KINDS.flatMap((k) => (k === "place" ? [k, "houses" as const, "recipes" as const] : [k])).map((kind) => {
             if (kind === "recipes") return (
               <li role="option" aria-selected="false">
                 <a href={recipesPath(lang)}><PixelArt art={RECIPE_ART} size={26} /><span class="title">{t.recipesNav}</span><span class="meta">{t.recipe.blurb}</span></a>
+              </li>
+            );
+            if (kind === "houses") return (
+              <li role="option" aria-selected="false">
+                <a href={housesPath(lang)}><PixelArt art={HOUSE_ART} size={26} /><span class="title">{t.housesNav}</span><span class="meta">{t.house.blurb}</span></a>
               </li>
             );
             const shipped = SHIPPED_KINDS.includes(kind);

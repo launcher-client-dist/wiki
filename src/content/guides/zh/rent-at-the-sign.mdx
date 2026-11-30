@@ -1,0 +1,51 @@
+---
+key: house-rent
+hub: houses
+icon: "item:house-voucher"
+title: "在门牌处租用"
+description: "在大门前的门牌处如何租下一座房屋、价格要看哪里、哪些金币才算数、House Voucher 在哪里买，以及哪些角色不能租房。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:houses"]
+---
+
+<Answer>
+右键点击大门前的门牌。房屋空置时，门牌会显示价格和租用按钮：用你身上携带的金币和一张 House Voucher 付款。
+</Answer>
+
+<Facts>
+  <Fact icon="gold" title="价格">门牌上的数字，每座房屋都不同</Fact>
+  <Fact icon="item:house-voucher" title="House Voucher">每个租期一张</Fact>
+  <Fact icon="item:brown-backpack" title="金币">只算你身上带的</Fact>
+  <Fact icon="key" title="大门">只为你和你的访客打开</Fact>
+  <Fact icon="time" title="租期">门牌上写着有多长</Fact>
+  <Fact icon="class-squire" title="测试员和 GM">不能租房</Fact>
+</Facts>
+
+## 门牌
+
+门牌立在大门前。右键点击会打开房屋信息：是否空置、总价和租期，以及你是否有足够的金币和租券。两样都有时，点 **租下房屋！** 立即租下。
+
+<Figure src="/renders/houses/outskirt-village-house-1.webp" alt="Basile 城墙附近 Outskirt Village House 1 的大门" width={1200} height={500}>
+  <EntityLink to="place:outskirt-village-house-1" />，在 Basile 城墙附近。
+</Figure>
+
+每座房屋价格不同，每座房屋的页面都写着本次更新中门牌上的数字。想比较的话，[所有房屋列表](/zh/houses/)可以按租金排序。
+
+## House Voucher
+
+商店法师出售 <EntityLink to="item:house-voucher" />：<EntityLink to="npc:newell" />、<EntityLink to="npc:gabe" />、<EntityLink to="npc:logan" /> 和 <EntityLink to="npc:yacht" />。买下后它直接进入你的账号，每次租房用掉一张。
+
+## 谁不能租
+
+测试员和 GM 角色不能租房，也不能续租。
+
+## 常见问题
+
+<Question id="cang-ku-jin-bi" q="我的金币在仓库里，可以用它付吗？">
+  不行：只算你身上带的金币。去门牌前先从仓库取出来。
+</Question>
+<Question id="que-zu-quan" q="门牌说我缺少租券。">
+  向任一商店法师买一张 House Voucher，它会直接进入你的账号。
+</Question>

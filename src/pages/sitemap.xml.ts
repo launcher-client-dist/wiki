@@ -7,14 +7,16 @@ import { DEFAULT_LANG, HREFLANG, LANGS, type Lang } from "../lib/i18n.ts";
 import { absoluteUrl, alternatesBy, homeAlternates, sectionAlternates, SHIPPED_KINDS, type Alternates } from "../lib/routes.ts";
 import { mapPath } from "../lib/map/links.ts";
 import { recipesPath } from "../lib/recipes/data.ts";
+import { housesPath } from "../lib/houses/data.ts";
 import { ITEMS, siteData } from "../lib/site-registry.ts";
 
 export const GET: APIRoute = async () => {
-  const { registry, guides, items, monsters, npcs, places, quests, spells } = await siteData();
+  const { registry, guides, items, monsters, npcs, places, houses, quests, spells } = await siteData();
   const pages: { alternates: Alternates; lastmod?: string }[] = [{ alternates: homeAlternates() }];
   for (const kind of SHIPPED_KINDS) pages.push({ alternates: sectionAlternates(kind) });
   pages.push({ alternates: alternatesBy(mapPath) });
   pages.push({ alternates: alternatesBy(recipesPath) });
+  pages.push({ alternates: alternatesBy(housesPath) });
   const seen = new Set<string>();
   for (const g of guides) {
     if (seen.has(g.ref)) continue;
@@ -35,7 +37,7 @@ export const GET: APIRoute = async () => {
   for (const n of npcs) {
     pages.push({ alternates: Object.fromEntries(LANGS.map((l) => [l, registry.url(n.ref, l)!])) as Record<Lang, string> });
   }
-  for (const p of places) {
+  for (const p of [...places, ...houses]) {
     pages.push({ alternates: Object.fromEntries(LANGS.map((l) => [l, registry.url(p.ref, l)!])) as Record<Lang, string> });
   }
   for (const q of quests) {

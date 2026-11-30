@@ -1,0 +1,45 @@
+---
+key: house-renew
+hub: houses
+icon: "time"
+title: "Renewing the rent"
+description: "When a house's rent can be renewed, who renews it, what it costs and what happens to the house and its items when it runs out."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 22
+related: ["guide:houses"]
+---
+
+<Answer>
+The owner or a guest renews at the same sign, near the end of the paid period. It costs the price on the sign and one more House Voucher, and adds a whole period to the date already paid.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="When">between the dates the sign shows</Fact>
+  <Fact icon="gold" title="How much">the sign's price and one voucher</Fact>
+  <Fact icon="class-squire" title="Who">the owner or a guest</Fact>
+  <Fact icon="plus" title="Nothing lost">the new period adds to the paid date</Fact>
+  <Fact icon="key" title="Warning">the game tells you when it runs out</Fact>
+  <Fact icon="stack" title="If it ends">the items go to the depot</Fact>
+</Facts>
+
+## The dates on the sign
+
+For the owner and the guests, the sign shows when the house was rented, until when it is paid, and the two dates between which it can be paid again. Outside them, the sign answers with those dates and today's. When the rent is running out, the game warns the owner and asks them to check the sign.
+
+## What it costs
+
+Renewing costs the same as renting: the price on the sign, with the gold you carry, and one <EntityLink to="item:house-voucher" />. The new period starts where the paid one ends, so renewing on the first day you can loses nothing.
+
+## If the rent runs out
+
+At the end of the paid period with no renewal, the house becomes vacant. Everything on its floor goes to the owner's account depot, with the message "All your house items have been sent to your depot". If the owner's character no longer exists, the items go to that account's depot, delivered at the next login of any character of the account.
+
+## Common questions
+
+<Question id="renew-early" q="Do I lose days if I renew early?">
+  No: the new period adds to the date already paid.
+</Question>
+<Question id="guest-pays" q="Can a guest pay for me?">
+  Yes: a guest renews at the sign like the owner, with their own gold and voucher.
+</Question>

@@ -5,6 +5,7 @@
  *   /pt/mapa/?f=-4&x=-196&z=154&e=monster:swamp-troll
  *   f  the floor ("s" the surface, else the slice: 10 ... -16)   x, z  the game's cell (as /pos prints it)
  *   e  an entity ref (monster:..., npc:..., item:...): its spots light up, on every floor
+ *   h  a house's id (the House pages): its tiles are drawn on each floor it has (src/data/map/houses.json)
  * Every part is optional; a bad one is ignored (the map still opens). The page's canonical URL is the bare address, so
  * search engines see one map page per language. Later Place pages link to it the same way.
  *
@@ -36,8 +37,8 @@ export function spotOf(link: string): Spot {
   return { x: v[0], z: v[1], f: v[2] };
 }
 
-/** The map's deep link: a spot, an entity, both, or neither (the map's home). */
-export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null): string {
+/** The map's deep link: a spot, an entity, both, or neither (the map's home); a house's tiles drawn (`house`). */
+export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null, house?: string | null): string {
   const q = new URLSearchParams();
   if (spot) {
     q.set("f", spot.f);
@@ -45,12 +46,13 @@ export function mapHref(lang: Lang, spot?: Spot | null, entity?: string | null):
     q.set("z", String(spot.z));
   }
   if (entity) q.set("e", entity);
+  if (house) q.set("h", house);
   const s = q.toString().replace(/%3A/gi, ":");
   return `${mapPath(lang)}${s ? `?${s}` : ""}`;
 }
 
 /** A deep link's parts, read leniently: anything malformed is dropped. */
-export function readDeepLink(search: string, floors: readonly string[]): { spot: Spot | null; floor: string | null; entity: string | null } {
+export function readDeepLink(search: string, floors: readonly string[]): { spot: Spot | null; floor: string | null; entity: string | null; house: string | null } {
   const q = new URLSearchParams(search);
   const f = q.get("f");
   const floor = f && floors.includes(f) ? f : null;
@@ -58,5 +60,7 @@ export function readDeepLink(search: string, floors: readonly string[]): { spot:
   const ok = q.has("x") && q.has("z") && Number.isFinite(x) && Number.isFinite(z) && Math.abs(x) < 5000 && Math.abs(z) < 5000;
   const e = q.get("e");
   const entity = e && /^(monster|npc|item|place|quest|spell):[a-z0-9-]+$/.test(e) ? e : null;
-  return { spot: ok ? { x: Math.round(x), z: Math.round(z), f: floor ?? "s" } : null, floor, entity };
+  const h = q.get("h");
+  const house = h && /^[a-z0-9-]+$/.test(h) ? h : null;
+  return { spot: ok ? { x: Math.round(x), z: Math.round(z), f: floor ?? "s" } : null, floor, entity, house };
 }

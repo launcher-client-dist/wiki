@@ -1,0 +1,45 @@
+---
+key: house-renew
+hub: houses
+icon: "time"
+title: "Renovar o aluguel"
+description: "Quando o aluguel de uma casa pode ser renovado, quem renova, quanto custa e o que acontece com a casa e os itens se ele acabar."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 22
+related: ["guide:houses"]
+---
+
+<Answer>
+O dono ou um convidado renova na mesma placa, perto do fim do período pago. Custa o preço da placa e mais um House Voucher, e soma um período inteiro à data já paga.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="Quando">nas datas que a placa mostra</Fact>
+  <Fact icon="gold" title="Quanto">o preço da placa e um voucher</Fact>
+  <Fact icon="class-squire" title="Quem">o dono ou um convidado</Fact>
+  <Fact icon="plus" title="Nada se perde">o novo período soma à data paga</Fact>
+  <Fact icon="key" title="Aviso">o jogo avisa quando está acabando</Fact>
+  <Fact icon="stack" title="Se acabar">os itens vão para o depósito</Fact>
+</Facts>
+
+## As datas na placa
+
+Para o dono e os convidados, a placa mostra quando a casa foi alugada, até quando está paga e as duas datas entre as quais se pode pagar de novo. Fora delas, a placa responde com essas datas e o dia de hoje. Quando o aluguel está acabando, o jogo avisa o dono e pede para ver a placa.
+
+## Quanto custa
+
+Renovar custa o mesmo que alugar: o preço da placa, com o ouro que você carrega, e um <EntityLink to="item:house-voucher" />. O novo período começa onde o pago termina, então renovar no primeiro dia possível não perde nada.
+
+## Se o aluguel acabar
+
+No fim do período pago sem renovação, a casa fica vaga. Tudo o que estava no chão dela vai para o depósito da conta do dono, com a mensagem "Todos os itens da sua casa foram enviados ao seu depósito". Se o personagem do dono não existir mais, os itens vão para o depósito da conta dele, entregues no próximo login de qualquer personagem dessa conta.
+
+## Perguntas comuns
+
+<Question id="renovar-cedo" q="Perco dias se renovar cedo?">
+  Não: o novo período soma à data que já estava paga.
+</Question>
+<Question id="convidado-renova" q="Um convidado pode pagar por mim?">
+  Sim: um convidado renova na placa como o dono, com o ouro e o voucher dele.
+</Question>

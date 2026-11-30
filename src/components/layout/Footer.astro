@@ -5,6 +5,7 @@ import { homePath, NAV_KINDS, sectionPath, SHIPPED_KINDS, type Alternates } from
 import PixelArt from "../ui/PixelArt.astro";
 import { mapPath } from "../../lib/map/links.ts";
 import { recipesPath } from "../../lib/recipes/data.ts";
+import { housesPath } from "../../lib/houses/data.ts";
 interface Props {
   lang: Lang;
   alternates: Alternates;
@@ -24,8 +25,9 @@ const year = 2026;
     <nav aria-label={t.footerExplore}>
       <h2>{t.footerExplore}</h2>
       <ul>
-        {NAV_KINDS.filter((k) => SHIPPED_KINDS.includes(k)).flatMap((k) => k === "place" ? [k, "recipes" as const] : [k]).map((k) => k === "recipes"
+        {NAV_KINDS.filter((k) => SHIPPED_KINDS.includes(k)).flatMap((k) => k === "place" ? [k, "houses" as const, "recipes" as const] : [k]).map((k) => k === "recipes"
           ? <li><a href={recipesPath(lang)}>{t.recipesNav}</a></li>
+          : k === "houses" ? <li><a href={housesPath(lang)}>{t.housesNav}</a></li>
           : <li><a href={sectionPath(k, lang)}>{t.kindPlural[k]}</a></li>)}
         <li><a href={homePath(lang)}>{t.home}</a></li>
       </ul>

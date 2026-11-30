@@ -13,6 +13,7 @@ import entitiesJson from "../data/entities.json";
 import monstersJson from "../data/monsters.json";
 import npcsJson from "../data/npcs.json";
 import placesJson from "../data/places.json";
+import { HOUSES, type HouseData } from "./houses/data.ts";
 import questsJson from "../data/quests.json";
 import spellsJson from "../data/spells.json";
 import { FIXTURE_ENTITIES } from "../kit/entities.ts";
@@ -96,7 +97,7 @@ async function contentOf(name: string, kind: EntityKind) {
   return { entities, pages };
 }
 
-let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; quests: QuestLine[]; spells: SpellData[] }> | undefined;
+let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; houses: HouseData[]; quests: QuestLine[]; spells: SpellData[] }> | undefined;
 
 async function build() {
   const entities: Entity[] = entitiesFromData(ITEMS, STUBS);
@@ -107,8 +108,8 @@ async function build() {
   // an NPC stub with no NPC page (none today: every NPC the data names is a character the game places) keeps its icon
   const npcPage = new Set(NPCS.map((n) => n.ref));
   for (const e of entities) if (e.ref.startsWith("npc:") && !npcPage.has(e.ref)) e.noPage = true;
-  // a place stub with no place page (none today: every place stub is a page) keeps its name
-  const placePage = new Set(PLACES.map((p) => p.ref));
+  // a place stub with no place page (none today: every place stub is a page, a house's too) keeps its name
+  const placePage = new Set([...PLACES.map((p) => p.ref), ...HOUSES.map((h) => h.ref)]);
   for (const e of entities) if (e.ref.startsWith("place:") && !placePage.has(e.ref)) e.noPage = true;
   // a quest stub is a questline's page (its first step), a step on one (`at`), or no page (a chest find an item names)
   const questPage = new Set(QUESTLINES.map((q) => q.ref));
@@ -128,7 +129,7 @@ async function build() {
   if (KIT_ENABLED) entities.push(...FIXTURE_ENTITIES.map((e) => ({ ...e, noPage: true })));
   const registry = createRegistry(entities, { shippedKinds: SHIPPED_KINDS });
   guides.sort((a, b) => a.entry.data.order - b.entry.data.order || a.slug.localeCompare(b.slug));
-  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, quests: QUESTLINES, spells: SPELL_PAGES };
+  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, houses: HOUSES, quests: QUESTLINES, spells: SPELL_PAGES };
 }
 
 /** The registry, the guide pages, the items and the monsters (cached: built once per build). */

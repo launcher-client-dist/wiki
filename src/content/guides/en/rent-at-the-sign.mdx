@@ -1,0 +1,51 @@
+---
+key: house-rent
+hub: houses
+icon: "item:house-voucher"
+title: "Renting at the sign"
+description: "Where you rent a house, what it costs, which gold counts, the House Voucher and where to buy it, and who can't rent."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:houses"]
+---
+
+<Answer>
+Right-click the sign in front of the door. When the house is vacant, the sign shows the price and the button to rent it: you pay with the gold you carry and one House Voucher.
+</Answer>
+
+<Facts>
+  <Fact icon="gold" title="Price">the number on the sign; each house has its own</Fact>
+  <Fact icon="item:house-voucher" title="House Voucher">one per rent period</Fact>
+  <Fact icon="item:brown-backpack" title="Gold">only what you carry counts</Fact>
+  <Fact icon="key" title="The door">opens for you and your guests</Fact>
+  <Fact icon="time" title="Period">the sign shows how long it lasts</Fact>
+  <Fact icon="class-squire" title="Testers and GMs">don't rent houses</Fact>
+</Facts>
+
+## The sign
+
+The sign stands in front of the door. A right-click opens the house's information: whether it is vacant, the total price and the rent period, and whether you have the gold and a voucher to pay. With both, the **Rent House!** button rents it at once.
+
+<Figure src="/renders/houses/outskirt-village-house-1.webp" alt="The door of Outskirt Village House 1, near Basile's walls" width={1200} height={500}>
+  <EntityLink to="place:outskirt-village-house-1" />, near Basile's walls.
+</Figure>
+
+Each house has its own price, and each house's page shows the number on its sign in this update. To compare them, the [list of all houses](/en/houses/) sorts by rent.
+
+## The House Voucher
+
+The store mages sell the <EntityLink to="item:house-voucher" />: <EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> and <EntityLink to="npc:yacht" />. When you buy one it goes straight to your account, and renting spends one.
+
+## Who can't rent
+
+Tester and GM characters don't rent or renew houses.
+
+## Common questions
+
+<Question id="gold-in-depot" q="My gold is in the depot. Can I pay with it?">
+  No: only the gold you carry counts. Take it out of the depot before you go to the sign.
+</Question>
+<Question id="no-voucher" q="The sign says I lack a voucher.">
+  Buy a House Voucher from one of the store mages; it goes straight to your account.
+</Question>

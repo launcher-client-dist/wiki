@@ -1,0 +1,333 @@
+---
+/**
+ * A house's page: the hero (a picture at its door, its name
+ * and description as in game, its town, the map link with its tiles drawn, tags: size, storeys, guild hall), the rent
+ * the sign shows in this update (never a rent period in days: "por período de aluguel" and the House Voucher, as the
+ * game words it), "Perto daqui" (the nearest service of each kind in steps walked from the door, with a small map of
+ * the door and the services), the floor plan (each storey from above, the door marked), its rooms or its parent house,
+ * the furniture and who sells it, and the renting guide. Never who rents it.
+ */
+import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import PageShell from "../layout/PageShell.astro";
+import Banner from "../ui/Banner.astro";
+import InfoBox from "../ui/InfoBox.astro";
+import MapLink from "../ui/MapLink.astro";
+import Card from "../ui/Card.astro";
+import EntityLink from "../entity/EntityLink.astro";
+import GameIcon from "../ui/GameIcon.astro";
+import TipTag from "../ui/TipTag.astro";
+import Value from "../ui/Value.astro";
+import PlaceHero from "../place/PlaceHero.astro";
+import InGameName from "../entity/InGameName.astro";
+import GuidesFor from "../entity/GuidesFor.astro";
+import { ui, fill } from "../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../lib/i18n.ts";
+import { absoluteUrl, homePath, sectionPath } from "../../lib/routes.ts";
+import { siteData } from "../../lib/site-registry.ts";
+import { PLACE_ICON } from "../../lib/map/layers.ts";
+import { housesLink, housesPath, type HouseData, type HouseStorey } from "../../lib/houses/data.ts";
+import { allNames, displayName } from "../../lib/names.ts";
+import { primaryVersion } from "../../lib/items/data.ts";
+
+interface Props {
+  id: string;
+  lang: Lang;
+}
+const { id, lang } = Astro.props;
+const t = ui(lang);
+const th = t.house;
+const tm = t.map;
+const { registry, houses, items } = await siteData();
+const h = houses.find((x) => x.id === id)! as HouseData;
+const ent = registry.require(h.ref);
+const dn = displayName(ent.name, "place", lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(h.ref, l)!])) as Record<Lang, string>;
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const text = (l: Record<string, unknown> & { en: string; _fb?: string[] }) => ({ text: (l[lang] as string | undefined) ?? l.en, english: !!l._fb?.includes(lang) });
+const desc = text(h.description as never);
+const townName = displayName(registry.require(h.town).name, "place", lang).name;
+const kicker = h.guildHall ? th.kickerGuild : h.parent ? th.kickerRoom : th.kickerHouse;
+const storeys = h.plan.length;
+const storeysText = storeys === 1 ? th.storeys1 : fill(th.storeysN, { n: num(storeys) });
+const sizeText = fill(th.tilesN, { n: num(h.size) });
+const storeyLabel = (s: HouseStorey) => (s.n === 0 ? th.storey.door : fill(s.n > 0 ? th.storey.up : th.storey.down, { n: num(Math.abs(s.n)) }));
+const description = fill(th.metaHouse, { name: dn.name, town: townName, size: sizeText, floors: storeysText });
+const guideRef = "guide:houses";
+const guide = registry.get(guideRef) ? registry.url(guideRef, lang) : null;
+const voucher = "item:house-voucher";
+const steps = (n: number) => (n === 1 ? th.step1 : fill(th.steps, { n: num(n) }));
+const upText = (n: number) => (n > 0 ? (n === 1 ? th.up1 : fill(th.upN, { n: num(n) })) : n === -1 ? th.down1 : fill(th.downN, { n: num(-n) }));
+const nearby = h.nearby ?? [];
+
+// the small map of the door and the services: the wiki map's own tiles (zoom 0: one pixel a cell) under them
+const meta = JSON.parse(readFileSync(new URL("public/map/tiles/meta.json", pathToFileURL(`${process.cwd()}/`)), "utf8")) as { version: string; tiles: Record<string, Record<string, string[]>> };
+const origin = h.origin ?? { x: h.door.x, z: h.door.z, f: h.door.f };
+const inset = (() => {
+  if (!nearby.length) return null;
+  const xs = [origin.x, ...nearby.map((n) => n.x)], zs = [origin.z, ...nearby.map((n) => n.z)];
+  let x0 = Math.min(...xs), x1 = Math.max(...xs), z0 = Math.min(...zs), z1 = Math.max(...zs);
+  // a margin, at least 48 cells across, and the box no flatter than 2:1 (a phone's column stays readable)
+  const pad = 10;
+  x0 -= pad; x1 += pad; z0 -= pad; z1 += pad;
+  const grow = (lo: number, hi: number, min: number): [number, number] => (hi - lo >= min ? [lo, hi] : [Math.floor((lo + hi - min) / 2), Math.floor((lo + hi - min) / 2) + min]);
+  // as wide as tall at least (the column's width is the picture's), never flatter than 2:1
+  [x0, x1] = grow(x0, x1, Math.max(48, z1 - z0));
+  [z0, z1] = grow(z0, z1, Math.max(32, Math.ceil((x1 - x0) / 2)));
+  const w = x1 - x0 + 1, hh = z1 - z0 + 1;
+  // the page's pixels: px = x, py = -z (src/lib/map/app.ts CRS); the box's top-left pixel is (x0, -z1)
+  const px0 = x0, py0 = -z1;
+  // the map slice under the door; a door up a building or a tree (a slice over the ground) shows the surface's
+  const floor = origin.f !== "s" && Number(origin.f) <= 0 && meta.tiles[origin.f] ? origin.f : "s";
+  const have = meta.tiles[floor]?.["0"] ?? [];
+  const tiles: { src: string; left: number; top: number; size: number }[] = [];
+  for (let tx = Math.floor(px0 / 256); tx <= Math.floor((px0 + w - 1) / 256); tx++) {
+    for (let ty = Math.floor(py0 / 256); ty <= Math.floor((py0 + hh - 1) / 256); ty++) {
+      if (!have.includes(`${tx}_${ty}`)) continue;
+      tiles.push({ src: `/map/tiles/${meta.version}/${floor}/0/${tx}_${ty}.webp`, left: ((tx * 256 - px0) / w) * 100, top: ((ty * 256 - py0) / hh) * 100, size: 0 });
+    }
+  }
+  const at = (x: number, z: number) => ({ left: ((x - px0 + 0.5) / w) * 100, top: ((-z - py0 + 0.5) / hh) * 100 });
+  return { w, h: hh, tiles, tw: (256 / w) * 100, thh: (256 / hh) * 100, at };
+})();
+
+// the furniture: the game's house items, and the NPCs who sell any of them (the item pages' own shop rows)
+const furniture = items.filter((i) => i.category === "house");
+const sellers = [...new Set(furniture.flatMap((i) => i.sources.shops.filter((s) => !s.spoiler).map((s) => s.npc)))].filter((r) => registry.get(r));
+const rooms = (h.rooms ?? []).filter((r) => registry.get(r));
+const houseOf = new Map(houses.map((x) => [x.ref, x]));
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  name: dn.name,
+  alternateName: allNames(ent.name).filter((x) => x !== dn.name),
+  description,
+  url: absoluteUrl(alternates[lang]),
+  inLanguage: HREFLANG[lang],
+  ...(h.render ? { image: absoluteUrl(h.render.src) } : {}),
+}];
+void primaryVersion;
+---
+<PageShell lang={lang} title={dn.name} description={description} alternates={alternates} current="houses"
+  searchable={{ kind: "place" }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: t.place.listTitle, href: sectionPath("place", lang) }, { label: th.listTitle, href: housesPath(lang) }, { label: dn.name }]}>
+  <div class="container" id="house-page">
+    <div class="layout">
+      <div class="hero-area">
+        <PlaceHero render={h.render} alt={dn.name} />
+        <Banner compact>
+          <p class="kicker" data-pagefind-ignore>{kicker}</p>
+          <h1 lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</h1>
+          <InGameName dn={dn} lang={lang} />
+          {desc.text && <p class="desc" lang={desc.english ? "en" : undefined}>{desc.text}</p>}
+          <p class="where" data-section="where" data-flow>
+            <span class="wicon"><GameIcon name="house" fit={22} /></span>
+            <span>{th.town}: <EntityLink to={h.town} icon={false} /></span>
+            {h.at && h.at !== h.town && <span>{th.at}: <EntityLink to={h.at} icon={false} /></span>}
+            <MapLink variant="inline" href={h.door.link} house={h.id} label={t.item.mapLink} />
+          </p>
+          <div class="tags" slot="foot" data-pagefind-ignore>
+            <TipTag icon="stack" tip={th.sizeTip}>{sizeText}</TipTag>
+            <TipTag icon="jump-floors" tip={th.planIntro}>{storeysText}</TipTag>
+            <TipTag icon="gold" tip={th.priceTip}>{`${num(h.price)} ${t.gold}`}</TipTag>
+            {h.guildHall && <TipTag icon="class-squire" tip={th.guildHall}>{th.guildHall}</TipTag>}
+          </div>
+        </Banner>
+      </div>
+
+      <div class="main">
+        <section class="block" aria-labelledby="h-rent" data-section="rent">
+          <h2 id="h-rent">{th.rentTitle}</h2>
+          <div class="rent">
+            <span class="rbig"><Value kind="gold" n={h.price} lang={lang} size="big" /></span>
+            <span class="rnote">{th.priceNote}</span>
+          </div>
+          <p class="rper">{th.pricePer} <EntityLink to={voucher} />{lang === "zh" ? "。" : "."}</p>
+          <p class="muted">{th.rentText}</p>
+          {guide && <p class="links"><a class="glink" href={guide}><GameIcon name="key" fit={20} />{th.guideLink}</a><a class="glink" href={housesLink(lang, { t: [h.town.split(":")[1]!] })}><GameIcon name="house" fit={20} />{th.finderLink}</a></p>}
+        </section>
+
+        {nearby.length > 0 && (
+          <section class="block" aria-labelledby="h-near" data-section="nearby">
+            <h2 id="h-near">{th.nearTitle}</h2>
+            <p class="muted">{h.parent ? th.nearIntroRoom : th.nearIntro}{h.nearRope && <> {th.nearRope}</>}</p>
+            <ul class="near" data-flow>
+              {nearby.map((n) => (
+                <li class="ntile">
+                  <span class="nicon"><GameIcon name={PLACE_ICON[n.kind]} fit={28} /></span>
+                  <span class="nbody">
+                    <b class="nkind">{tm.place[n.kind]}</b>
+                    <EntityLink to={n.ref} icon={false} />
+                    <span class="nsteps"><b class="num">{steps(n.steps)}</b>{n.up ? <span class="nup">{upText(n.up)}</span> : null}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {inset && (
+              <figure class="inset" aria-label={th.nearMap} style={`aspect-ratio: ${inset.w} / ${inset.h}`}>
+                {inset.tiles.map((tl) => <img class="itile" src={tl.src} alt="" loading="lazy" decoding="async" style={`left:${tl.left}%;top:${tl.top}%;width:${inset.tw}%;height:${inset.thh}%`} />)}
+                {nearby.map((n) => { const p = inset.at(n.x, n.z); return <span class="imark" style={`left:${p.left}%;top:${p.top}%`} title={tm.place[n.kind]}><GameIcon name={PLACE_ICON[n.kind]} fit={18} /></span>; })}
+                {(() => { const p = inset.at(origin.x, origin.z); return <span class="idoor" style={`left:${p.left}%;top:${p.top}%`} title={th.doorMark}><GameIcon name="house" fit={18} /></span>; })()}
+                <figcaption>{th.nearMap}</figcaption>
+              </figure>
+            )}
+          </section>
+        )}
+
+        <section class="block" aria-labelledby="h-plan" data-section="plan">
+          <h2 id="h-plan">{th.planTitle}</h2>
+          <p class="muted">{th.planIntro}</p>
+          <div class:list={["plans", { one: storeys === 1, stack: storeys > 2 }]}>
+            {h.plan.map((s) => {
+              const cell = Math.max(10, Math.min(26, Math.floor(360 / Math.max(s.w, s.h))));
+              const W = s.w * cell, H = s.h * cell;
+              // north up: the storey's top row is its largest z
+              const cx = (dx: number) => dx * cell, cz = (dz: number) => (s.h - 1 - dz) * cell;
+              return (
+                <figure class="plan">
+                  <svg viewBox={`-2 -2 ${W + 4} ${H + 4}`} width={W + 4} height={H + 4} role="img" aria-label={`${storeyLabel(s)}: ${fill(th.planCells, { n: num(s.cells.length) })}`}>
+                    {s.cells.map(([dx, dz]) => <rect class="pc" x={cx(dx) + 1} y={cz(dz) + 1} width={cell - 2} height={cell - 2} rx="2" />)}
+                    {s.door && <rect class="pd" x={cx(s.door[0]) + 1} y={cz(s.door[1]) + 1} width={cell - 2} height={cell - 2} rx="3" />}
+                    {s.door && <circle class="pdot" cx={cx(s.door[0]) + cell / 2} cy={cz(s.door[1]) + cell / 2} r={Math.max(2.5, cell / 6)} />}
+                  </svg>
+                  <figcaption><b>{storeyLabel(s)}</b> <span class="muted">{fill(th.planCells, { n: num(s.cells.length) })}</span>{s.door && <span class="dkey"><span class="dsw" aria-hidden="true"></span>{th.door}</span>}</figcaption>
+                </figure>
+              );
+            })}
+          </div>
+        </section>
+
+        {(rooms.length > 0 || h.parent) && (
+          <section class="block" aria-labelledby="h-rooms" data-section="rooms">
+            <h2 id="h-rooms">{h.parent ? th.parentTitle : th.roomsTitle}</h2>
+            <p class="muted">{h.parent ? th.parentIntro : th.roomsIntro}</p>
+            <div class="similar">
+              {(h.parent ? [h.parent] : rooms).map((r) => {
+                const o = houseOf.get(r)!;
+                const e = registry.require(r);
+                return (
+                  <Card href={registry.url(r, lang)!} title={displayName(e.name, "place", lang).name} kicker={`${fill(th.tilesN, { n: num(o.size) })} · ${num(o.price)} ${t.gold}`} layout="row">
+                    <span slot="emblem" class="pemblem">{o.render ? <img src={o.render.src} alt="" loading="lazy" width="56" height="56" /> : <GameIcon name="house" fit={36} />}</span>
+                  </Card>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
+        <section class="block" aria-labelledby="h-furniture" data-section="furniture">
+          <h2 id="h-furniture">{th.furnitureTitle}</h2>
+          <p class="muted">{th.furnitureIntro}</p>
+          <ul class="cols">{furniture.map((i) => <li><EntityLink to={`item:${i.id}`} iconSize={40} /></li>)}</ul>
+          {sellers.length > 0 && (
+            <div class="sub">
+              <h3>{th.sellersTitle}</h3>
+              <ul class="cols">{sellers.map((r) => <li><EntityLink to={r} iconSize={40} /></li>)}</ul>
+            </div>
+          )}
+        </section>
+
+        <GuidesFor of={h.ref} lang={lang} />
+      </div>
+
+      <aside class="side">
+        <InfoBox title={kicker}>
+          <ul class="facts">
+            <li><span class="sicon"><GameIcon name="house" fit={28} /></span><span>{th.town}</span><b>{townName}</b></li>
+            <li><span class="sicon"><GameIcon name="stack" fit={28} /></span><span>{th.sizeTitle}</span><b class="num">{sizeText}</b></li>
+            <li class="top"><span class="sicon"><GameIcon name="jump-floors" fit={28} /></span><span>{t.place.floors}</span><b class="hrs">{h.plan.map((s) => <span>{storeyLabel(s)}</span>)}</b></li>
+            <li class="top"><span class="sicon"><GameIcon name="gold" fit={28} /></span><span>{th.priceTitle}<small>{th.priceNote}</small></span><b class="num">{num(h.price)}</b></li>
+            <li><span class="sicon"><GameIcon name="src-map" fit={28} /></span><span>{th.door}</span><b class="num">{fill(th.doorAt, { x: h.door.x, z: h.door.z })}</b></li>
+          </ul>
+        </InfoBox>
+      </aside>
+    </div>
+  </div>
+</PageShell>
+<style>
+  .hero-area { grid-area: hero; min-width: 0; display: grid; gap: var(--s-4); }
+  .kicker { margin: 0; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
+  .desc { margin: 4px 0 0; color: var(--banner-text); font-size: var(--fs-md); max-width: 60ch; }
+  .where { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 6px 0 0; color: var(--banner-text); }
+  .wicon { display: inline-grid; place-items: center; width: 32px; height: 32px; flex: none; border-radius: 8px; background: var(--well); }
+  .tags { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+  @container foot (max-width: 679px) {
+    .tags { display: inline-grid; grid-template-columns: minmax(0, max-content); }
+    .tags :global(.tiptag) { display: block; }
+    .tags :global(.tt) { width: 100%; }
+  }
+  .tags :global(.tag) { background: var(--banner-chip-bg); color: var(--banner-text); white-space: normal; }
+
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); grid-template-areas: "hero" "side" "main"; }
+  .main { grid-area: main; min-width: 0; container: main / inline-size; }
+  .side { grid-area: side; min-width: 0; }
+  @media (min-width: 1000px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 330px; grid-template-areas: "hero side" "main side"; align-items: start; column-gap: var(--s-6); row-gap: var(--s-7); }
+  }
+  @media (min-width: 1000px) and (max-width: 1199px) { .layout { grid-template-areas: "hero hero" "main side"; } }
+  .block + .block, .block + :global(*) { margin-top: var(--s-7); }
+  .block > h2 { margin-bottom: var(--s-4); }
+  .block > .muted { margin: calc(-1 * var(--s-2)) 0 var(--s-4); }
+  .block > * + .sub { margin-top: 2rem; }
+  .sub > h3 { margin: 0 0 var(--s-3); font-size: var(--fs-md); }
+  .muted { color: var(--text-muted); }
+  .num { font-family: var(--font-num); }
+
+  .rent { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 14px 18px; border-radius: var(--r-l); background: var(--card-bg); border: var(--bw) solid var(--border); }
+  .rnote { color: var(--text-muted); font-size: var(--fs-sm); }
+  .rper { margin: var(--s-3) 0 var(--s-3); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px 16px; margin: var(--s-4) 0 0; }
+  .glink { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px 0 8px; border-radius: 999px; border: var(--bw) solid var(--border); background: var(--card-bg); color: var(--link); font-weight: 700; text-decoration: none; }
+  .glink:hover { color: var(--link-hover); border-color: var(--border-strong); }
+
+  .near { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+  @container main (min-width: 520px) { .near { grid-template-columns: repeat(2, minmax(0, 1fr)); } .near > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+  @container main (min-width: 760px) { .near { grid-template-columns: repeat(3, minmax(0, 1fr)); } .near > :last-child:nth-child(odd) { grid-column: auto; } .near > :last-child:nth-child(3n+1) { grid-column: 1 / -1; } }
+  .ntile { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: center; padding: 10px 14px; border-radius: var(--r-l); background: var(--card-bg); border: var(--bw) solid var(--border); }
+  .nicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); }
+  .nbody { display: grid; gap: 2px; min-width: 0; }
+  .nkind { font-size: var(--fs-xs); letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+  .nsteps { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; color: var(--heading); }
+  .nup { font-size: var(--fs-xs); font-weight: 700; color: var(--accent-text); }
+
+  .inset { position: relative; margin: var(--s-4) 0 0; max-width: 720px; overflow: hidden; border-radius: var(--r-l); border: var(--bw) solid var(--border); background: var(--well); }
+  .itile { position: absolute; image-rendering: pixelated; max-width: none; }
+  .imark, .idoor { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--card-bg); border: 2px solid var(--border-strong); box-shadow: var(--shadow-1); }
+  .idoor { width: 34px; height: 34px; background: var(--accent); border-color: var(--hard); z-index: 1; }
+  .inset figcaption { position: absolute; left: 8px; bottom: 8px; padding: 4px 10px; border-radius: 999px; font-size: var(--fs-xs); background: color-mix(in srgb, var(--card-bg) 88%, transparent); color: var(--text-muted); }
+
+  .plans { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: flex-start; }
+  /* three storeys or more: one under the other, top storey first (never two and one alone) */
+  .plans.stack { flex-direction: column; flex-wrap: nowrap; }
+  .plan { margin: 0; display: grid; gap: 8px; padding: 14px; border-radius: var(--r-l); background: var(--card-bg); border: var(--bw) solid var(--border); max-width: 100%; }
+  .plan svg { display: block; max-width: 100%; height: auto; }
+  .pc { fill: color-mix(in srgb, var(--accent) 22%, var(--surface-2)); stroke: color-mix(in srgb, var(--accent) 45%, var(--border)); stroke-width: 1; }
+  .pd { fill: var(--accent); stroke: var(--hard); stroke-width: 1.5; }
+  .pdot { fill: var(--on-accent); }
+  .plan figcaption { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: var(--fs-sm); }
+  .dkey { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); }
+  .dsw { width: 14px; height: 14px; border-radius: 3px; background: var(--accent); border: 1px solid var(--hard); }
+
+  /* the furniture (10) and its sellers (6): two even columns, one on a phone (no lone last link) */
+  .cols { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px 26px; grid-template-columns: minmax(0, 1fr); }
+  @container main (min-width: 520px) { .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .cols li { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .similar { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+  @container main (min-width: 520px) {
+    .similar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .similar > :global(:last-child:nth-child(odd)) { grid-column: 1 / -1; }
+  }
+  .pemblem { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 8px; overflow: hidden; background: var(--well); }
+  .pemblem img { width: 100%; height: 100%; object-fit: cover; image-rendering: auto; }
+
+  .facts { list-style: none; margin: 0; padding: 4px 0; display: grid; }
+  .facts li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; column-gap: 14px; align-items: center; padding: 10px 18px; }
+  .facts li + li { border-top: 1px solid var(--row-border); }
+  .sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .facts span:not(.sicon) { color: var(--text-muted); font-size: var(--fs-sm); }
+  .facts span small { display: block; font-size: var(--fs-xs); color: var(--text-faint); }
+  .facts b { color: var(--heading); font-size: 1.0625rem; text-align: right; }
+  .facts .hrs { display: grid; justify-items: end; gap: 2px; white-space: nowrap; }
+  .facts li.top { align-items: start; }
+  .facts li.top > span:not(.sicon), .facts li.top > b { padding-top: 12px; }
+</style>

@@ -1,0 +1,45 @@
+---
+key: house-renew
+hub: houses
+icon: "time"
+title: "Renovar el alquiler"
+description: "Cuándo se puede renovar el alquiler de una casa, quién lo renueva, cuánto cuesta y qué pasa con la casa y sus objetos si se acaba."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 22
+related: ["guide:houses"]
+---
+
+<Answer>
+El dueño o un invitado renueva en el mismo letrero, cerca del final del periodo pagado. Cuesta el precio del letrero y un House Voucher más, y suma un periodo entero a la fecha ya pagada.
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="Cuándo">entre las fechas que muestra el letrero</Fact>
+  <Fact icon="gold" title="Cuánto">el precio del letrero y un vale</Fact>
+  <Fact icon="class-squire" title="Quién">el dueño o un invitado</Fact>
+  <Fact icon="plus" title="Nada se pierde">el nuevo periodo se suma a la fecha pagada</Fact>
+  <Fact icon="key" title="Aviso">el juego avisa cuando se acaba</Fact>
+  <Fact icon="stack" title="Si se acaba">los objetos van al depósito</Fact>
+</Facts>
+
+## Las fechas del letrero
+
+Para el dueño y los invitados, el letrero muestra cuándo se alquiló la casa, hasta cuándo está pagada y las dos fechas entre las que se puede volver a pagar. Fuera de ellas, el letrero responde con esas fechas y la de hoy. Cuando el alquiler se está acabando, el juego avisa al dueño y le pide mirar el letrero.
+
+## Cuánto cuesta
+
+Renovar cuesta lo mismo que alquilar: el precio del letrero, con el oro que llevas, y un <EntityLink to="item:house-voucher" />. El nuevo periodo empieza donde termina el pagado, así que renovar el primer día posible no pierde nada.
+
+## Si el alquiler se acaba
+
+Al final del periodo pagado sin renovar, la casa queda libre. Todo lo que había en su suelo va al depósito de la cuenta del dueño, con el mensaje "Todos los objetos de tu casa han sido enviados a tu depósito". Si el personaje del dueño ya no existe, los objetos van al depósito de esa cuenta y se entregan en el siguiente inicio de sesión de cualquier personaje de la cuenta.
+
+## Preguntas comunes
+
+<Question id="renovar-pronto" q="¿Pierdo días si renuevo pronto?">
+  No: el nuevo periodo se suma a la fecha que ya estaba pagada.
+</Question>
+<Question id="invitado-paga" q="¿Un invitado puede pagar por mí?">
+  Sí: un invitado renueva en el letrero como el dueño, con su propio oro y su vale.
+</Question>

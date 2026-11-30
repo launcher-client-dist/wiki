@@ -1,0 +1,40 @@
+---
+key: house-items
+hub: houses
+icon: "item:house-depot"
+title: "Itens e depósito da casa"
+description: "Quem pode mexer nos itens do chão de uma casa, a mobília e quem a vende, e o House Depot, que abre o depósito da conta dentro de casa."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 25
+related: ["guide:houses", "guide:depot"]
+---
+
+<Answer>
+Os itens no chão da sua casa, móveis e House Depot inclusive, só podem ser pegos, movidos ou usados por você e seus convidados. Um House Depot colocado na casa abre o depósito da sua conta, com o Mercado.
+</Answer>
+
+<Facts>
+  <Fact icon="key" title="Itens no chão">só o dono e os convidados</Fact>
+  <Fact icon="item:house-depot" title="House Depot">o depósito da conta, em casa</Fact>
+  <Fact icon="gold" title="Mercado">funciona ao lado dele</Fact>
+  <Fact icon="class-squire" title="Convidados">não abrem o seu depósito</Fact>
+  <Fact icon="house" title="Casa vaga">ninguém mexe nos itens</Fact>
+  <Fact icon="item:house-chest" title="Mobília">vendida por vários NPCs</Fact>
+</Facts>
+
+## Os itens do chão
+
+Pegar, arrastar, virar, usar, abrir um baú ou uma bolsa no chão da casa: só o dono, enquanto o aluguel está pago, e os convidados. Para qualquer outro jogador é como um item fora do alcance: nada acontece. Uma casa vaga é de ninguém.
+
+## O House Depot
+
+Um <EntityLink to="item:house-depot" /> colocado na sua casa abre o depósito da sua conta, com a caixa do Mercado, para você, nos quadrados ao lado dele no chão da casa. Para os convidados ele não abre o seu depósito.
+
+## A mobília
+
+Estes são os móveis da casa, e quem vende:
+
+<EntityList refs={["item:house-depot", "item:house-chest", "item:house-box", "item:house-barrel", "item:house-counter", "item:house-chair", "item:house-seat", "item:house-torch", "item:house-anvil", "item:house-rune-table"]} />
+
+<EntityList refs={["npc:reginald", "npc:hobart", "npc:el-chad", "npc:egemen", "npc:brean", "npc:nick"]} />

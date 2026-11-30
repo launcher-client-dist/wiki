@@ -1,0 +1,51 @@
+---
+key: house-rent
+hub: houses
+icon: "item:house-voucher"
+title: "Alquilar en el letrero"
+description: "Dónde se alquila una casa, cuánto cuesta, qué oro cuenta, el House Voucher y dónde comprarlo, y quién no puede alquilar."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 21
+related: ["guide:houses"]
+---
+
+<Answer>
+Haz clic derecho en el letrero frente a la puerta. Si la casa está libre, el letrero muestra el precio y el botón para alquilarla: pagas con el oro que llevas y un House Voucher.
+</Answer>
+
+<Facts>
+  <Fact icon="gold" title="Precio">el número del letrero; cada casa tiene el suyo</Fact>
+  <Fact icon="item:house-voucher" title="House Voucher">uno por periodo de alquiler</Fact>
+  <Fact icon="item:brown-backpack" title="Oro">solo cuenta el que llevas</Fact>
+  <Fact icon="key" title="La puerta">se abre para ti y tus invitados</Fact>
+  <Fact icon="time" title="Periodo">el letrero muestra cuánto dura</Fact>
+  <Fact icon="class-squire" title="Testers y GMs">no alquilan casas</Fact>
+</Facts>
+
+## El letrero
+
+El letrero está frente a la puerta. Con clic derecho abre la información de la casa: si está libre, el precio total y el periodo de alquiler, y si tienes oro y vale para pagar. Con los dos, el botón **¡Alquilar Casa!** la alquila al momento.
+
+<Figure src="/renders/houses/outskirt-village-house-1.webp" alt="La puerta de la Outskirt Village House 1, cerca de las murallas de Basile" width={1200} height={500}>
+  <EntityLink to="place:outskirt-village-house-1" />, cerca de las murallas de Basile.
+</Figure>
+
+Cada casa tiene su precio, y la página de cada una muestra el número del letrero en esta actualización. Para compararlas, la [lista de todas las casas](/es/casas/) ordena por alquiler.
+
+## El House Voucher
+
+Los magos de la tienda venden el <EntityLink to="item:house-voucher" />: <EntityLink to="npc:newell" />, <EntityLink to="npc:gabe" />, <EntityLink to="npc:logan" /> y <EntityLink to="npc:yacht" />. Al comprarlo va directo a tu cuenta, y el alquiler gasta uno.
+
+## Quién no alquila
+
+Los personajes de tester y de GM no alquilan ni renuevan casas.
+
+## Preguntas comunes
+
+<Question id="oro-en-el-deposito" q="Tengo oro en el depósito. ¿Puedo pagar con él?">
+  No: solo cuenta el oro que llevas. Sácalo del depósito antes de ir al letrero.
+</Question>
+<Question id="falta-vale" q="El letrero dice que me falta un vale.">
+  Compra un House Voucher a uno de los magos de la tienda; va directo a tu cuenta.
+</Question>

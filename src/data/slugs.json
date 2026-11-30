@@ -4703,6 +4703,24 @@
   "pt": "estalagem-de-basile",
   "zh": "basile-inn"
  },
+ "place:basile-s-inn-master-room": {
+  "en": "basile-s-inn-master-room",
+  "es": "habitacion-principal-de-la-posada-de-basile",
+  "pt": "quarto-principal-da-estalagem-de-basile",
+  "zh": "basile-s-inn-master-room"
+ },
+ "place:basile-s-inn-room-1": {
+  "en": "basile-s-inn-room-1",
+  "es": "posada-de-basile-habitacion-1",
+  "pt": "estalagem-de-basile-quarto-1",
+  "zh": "basile-s-inn-room-1"
+ },
+ "place:basile-s-inn-room-2": {
+  "en": "basile-s-inn-room-2",
+  "es": "posada-de-basile-habitacion-2",
+  "pt": "estalagem-de-basile-quarto-2",
+  "zh": "basile-s-inn-room-2"
+ },
  "place:basile-s-market": {
   "en": "basile-s-market",
   "es": "mercado-de-basile",
@@ -4763,6 +4781,18 @@
   "pt": "fazenda-de-branor",
   "zh": "branor-s-farm"
  },
+ "place:canyon-house": {
+  "en": "canyon-house",
+  "es": "casa-del-canon",
+  "pt": "casa-do-desfiladeiro",
+  "zh": "canyon-house"
+ },
+ "place:castle-river-house": {
+  "en": "castle-river-house",
+  "es": "casa-del-rio-del-castillo",
+  "pt": "casa-do-rio-do-castelo",
+  "zh": "castle-river-house"
+ },
  "place:clothier-square": {
   "en": "clothier-square",
   "es": "plaza-de-los-sastres",
@@ -4780,6 +4810,12 @@
   "es": "cocina-de-colman",
   "pt": "cozinha-de-colman",
   "zh": "colman-s-kitchen"
+ },
+ "place:comfy-stone-log": {
+  "en": "comfy-stone-log",
+  "es": "tronco-de-piedra-acogedor",
+  "pt": "tronco-de-pedra-confortavel",
+  "zh": "comfy-stone-log"
  },
  "place:crater-waypath": {
   "en": "crater-waypath",
@@ -4823,6 +4859,18 @@
   "pt": "taverna-dionel",
   "zh": "dionel-pub"
  },
+ "place:dock-s-palace": {
+  "en": "dock-s-palace",
+  "es": "palacio-del-muelle",
+  "pt": "palacio-das-docas",
+  "zh": "dock-s-palace"
+ },
+ "place:dock-s-palace-room": {
+  "en": "dock-s-palace-room",
+  "es": "dock-s-palace-room",
+  "pt": "dock-s-palace-room",
+  "zh": "dock-s-palace-room"
+ },
  "place:dorosam": {
   "en": "dorosam",
   "es": "dorosam",
@@ -4858,6 +4906,18 @@
   "es": "draughtwood",
   "pt": "draughtwood",
   "zh": "draughtwood"
+ },
+ "place:dream-house-1": {
+  "en": "dream-house-1",
+  "es": "casa-de-ensueno-1",
+  "pt": "casa-dos-sonhos-1",
+  "zh": "dream-house-1"
+ },
+ "place:dream-house-2": {
+  "en": "dream-house-2",
+  "es": "casa-de-ensueno-2",
+  "pt": "casa-dos-sonhos-2",
+  "zh": "dream-house-2"
  },
  "place:east-nordha": {
   "en": "east-nordha",
@@ -4907,6 +4967,54 @@
   "pt": "vila-el-chad",
   "zh": "el-chad-village"
  },
+ "place:el-chad-village-1": {
+  "en": "el-chad-village-1",
+  "es": "aldea-el-chad-1",
+  "pt": "vila-el-chad-1",
+  "zh": "el-chad-village-1"
+ },
+ "place:el-chad-village-2": {
+  "en": "el-chad-village-2",
+  "es": "aldea-el-chad-2",
+  "pt": "vila-el-chad-2",
+  "zh": "el-chad-village-2"
+ },
+ "place:el-chad-village-3": {
+  "en": "el-chad-village-3",
+  "es": "aldea-el-chad-3",
+  "pt": "vila-el-chad-3",
+  "zh": "el-chad-village-3"
+ },
+ "place:el-chad-village-4": {
+  "en": "el-chad-village-4",
+  "es": "aldea-el-chad-4",
+  "pt": "vila-el-chad-4",
+  "zh": "el-chad-village-4"
+ },
+ "place:el-chad-village-5": {
+  "en": "el-chad-village-5",
+  "es": "aldea-el-chad-5",
+  "pt": "vila-el-chad-5",
+  "zh": "el-chad-village-5"
+ },
+ "place:el-chad-village-6": {
+  "en": "el-chad-village-6",
+  "es": "aldea-el-chad-6",
+  "pt": "vila-el-chad-6",
+  "zh": "el-chad-village-6"
+ },
+ "place:el-chad-village-7": {
+  "en": "el-chad-village-7",
+  "es": "aldea-el-chad-7",
+  "pt": "vila-el-chad-7",
+  "zh": "el-chad-village-7"
+ },
+ "place:el-chad-village-8": {
+  "en": "el-chad-village-8",
+  "es": "aldea-el-chad-8",
+  "pt": "vila-el-chad-8",
+  "zh": "el-chad-village-8"
+ },
  "place:elvenhall": {
   "en": "elvenhall",
   "es": "salon-elfico",
@@ -4942,6 +5050,18 @@
   "es": "aguja-de-flores",
   "pt": "torre-das-flores",
   "zh": "flower-spire"
+ },
+ "place:forbidden-treehouse": {
+  "en": "forbidden-treehouse",
+  "es": "casa-del-arbol-prohibida",
+  "pt": "casa-na-arvore-proibida",
+  "zh": "forbidden-treehouse"
+ },
+ "place:forbidden-treehouse-room": {
+  "en": "forbidden-treehouse-room",
+  "es": "forbidden-treehouse-room",
+  "pt": "forbidden-treehouse-room",
+  "zh": "forbidden-treehouse-room"
  },
  "place:forest-temple": {
   "en": "forest-temple",
@@ -4984,6 +5104,30 @@
   "es": "arena-de-garadum",
   "pt": "arena-de-garadum",
   "zh": "garadum-s-arena"
+ },
+ "place:garden-shore-house-1": {
+  "en": "garden-shore-house-1",
+  "es": "casa-de-la-costa-del-jardin-1",
+  "pt": "casa-da-costa-do-jardim-1",
+  "zh": "garden-shore-house-1"
+ },
+ "place:garden-shore-house-2": {
+  "en": "garden-shore-house-2",
+  "es": "casa-de-la-costa-del-jardin-2",
+  "pt": "casa-da-costa-do-jardim-2",
+  "zh": "garden-shore-house-2"
+ },
+ "place:gate-river-house-1": {
+  "en": "gate-river-house-1",
+  "es": "casa-del-rio-puerta-1",
+  "pt": "casa-do-rio-do-portao-1",
+  "zh": "gate-river-house-1"
+ },
+ "place:gate-river-house-2": {
+  "en": "gate-river-house-2",
+  "es": "casa-del-rio-puerta-2",
+  "pt": "casa-do-rio-do-portao-2",
+  "zh": "gate-river-house-2"
  },
  "place:ghost-town": {
   "en": "ghost-town",
@@ -5057,6 +5201,12 @@
   "pt": "praca-principal",
   "zh": "main-square"
  },
+ "place:main-street-back-house": {
+  "en": "main-street-back-house",
+  "es": "casa-trasera-calle-principal",
+  "pt": "casa-dos-fundos-da-rua-principal",
+  "zh": "main-street-back-house"
+ },
  "place:mary-and-sal-s": {
   "en": "mary-and-sal-s",
   "es": "mary-y-sal",
@@ -5068,6 +5218,12 @@
   "es": "plaza-de-los-mercaderes",
   "pt": "praca-dos-mercadores",
   "zh": "merchant-square"
+ },
+ "place:monastery-mansion": {
+  "en": "monastery-mansion",
+  "es": "mansion-del-monasterio",
+  "pt": "mansao-do-monasterio",
+  "zh": "monastery-mansion"
  },
  "place:morrigan-s-boutique": {
   "en": "morrigan-s-boutique",
@@ -5105,11 +5261,53 @@
   "pt": "gemas-e-brilhantes-de-nebil",
   "zh": "nebil-s-gems-shinies"
  },
+ "place:nobility-lane-1": {
+  "en": "nobility-lane-1",
+  "es": "callejon-de-la-nobleza-1",
+  "pt": "alameda-da-nobreza-1",
+  "zh": "nobility-lane-1"
+ },
  "place:nordha": {
   "en": "nordha",
   "es": "nordha",
   "pt": "nordha",
   "zh": "nordha"
+ },
+ "place:nordha-apartment-west-1": {
+  "en": "nordha-apartment-west-1",
+  "es": "apartamento-oeste-de-nordha-1",
+  "pt": "apartamento-oeste-de-nordha-1",
+  "zh": "nordha-apartment-west-1"
+ },
+ "place:nordha-apartment-west-2": {
+  "en": "nordha-apartment-west-2",
+  "es": "apartamento-oeste-de-nordha-2",
+  "pt": "apartamento-oeste-de-nordha-2",
+  "zh": "nordha-apartment-west-2"
+ },
+ "place:nordha-apartment-west-3": {
+  "en": "nordha-apartment-west-3",
+  "es": "apartamento-oeste-de-nordha-3",
+  "pt": "apartamento-oeste-de-nordha-3",
+  "zh": "nordha-apartment-west-3"
+ },
+ "place:nordha-apartment-west-4": {
+  "en": "nordha-apartment-west-4",
+  "es": "apartamento-oeste-de-nordha-4",
+  "pt": "apartamento-oeste-de-nordha-4",
+  "zh": "nordha-apartment-west-4"
+ },
+ "place:nordha-apartment-west-5": {
+  "en": "nordha-apartment-west-5",
+  "es": "apartamento-oeste-de-nordha-5",
+  "pt": "apartamento-oeste-de-nordha-5",
+  "zh": "nordha-apartment-west-5"
+ },
+ "place:nordha-apartment-west-6": {
+  "en": "nordha-apartment-west-6",
+  "es": "apartamento-oeste-de-nordha-6",
+  "pt": "apartamento-oeste-de-nordha-6",
+  "zh": "nordha-apartment-west-6"
  },
  "place:nordha-depot": {
   "en": "nordha-depot",
@@ -5117,17 +5315,95 @@
   "pt": "deposito-de-nordha",
   "zh": "nordha-depot"
  },
+ "place:nordha-east-cavehouse": {
+  "en": "nordha-east-cavehouse",
+  "es": "casa-de-cueva-este-de-nordha",
+  "pt": "casa-da-caverna-leste-de-nordha",
+  "zh": "nordha-east-cavehouse"
+ },
+ "place:nordha-east-millhouse": {
+  "en": "nordha-east-millhouse",
+  "es": "casa-del-molino-este-de-nordha",
+  "pt": "casa-do-moinho-leste-de-nordha",
+  "zh": "nordha-east-millhouse"
+ },
+ "place:nordha-east-porthouse": {
+  "en": "nordha-east-porthouse",
+  "es": "casa-del-puerto-este-de-nordha",
+  "pt": "casa-do-porto-leste-de-nordha",
+  "zh": "nordha-east-porthouse"
+ },
+ "place:nordha-eastmost-basement": {
+  "en": "nordha-eastmost-basement",
+  "es": "sotano-extremo-este-de-nordha",
+  "pt": "porao-extremo-leste-de-nordha",
+  "zh": "nordha-eastmost-basement"
+ },
+ "place:nordha-eastmost-house-1": {
+  "en": "nordha-eastmost-house-1",
+  "es": "casa-extremo-este-de-nordha-1",
+  "pt": "casa-extremo-leste-de-nordha-1",
+  "zh": "nordha-eastmost-house-1"
+ },
+ "place:nordha-eastmost-house-2": {
+  "en": "nordha-eastmost-house-2",
+  "es": "casa-extremo-este-de-nordha-2",
+  "pt": "casa-extremo-leste-de-nordha-2",
+  "zh": "nordha-eastmost-house-2"
+ },
+ "place:nordha-eastmost-house-3": {
+  "en": "nordha-eastmost-house-3",
+  "es": "casa-extremo-este-de-nordha-3",
+  "pt": "casa-extremo-leste-de-nordha-3",
+  "zh": "nordha-eastmost-house-3"
+ },
+ "place:nordha-eastmost-house-4": {
+  "en": "nordha-eastmost-house-4",
+  "es": "casa-extremo-este-de-nordha-4",
+  "pt": "casa-extremo-leste-de-nordha-4",
+  "zh": "nordha-eastmost-house-4"
+ },
+ "place:nordha-eastmost-porthouse": {
+  "en": "nordha-eastmost-porthouse",
+  "es": "casa-del-puerto-extremo-este-de-nordha",
+  "pt": "casa-do-porto-extremo-leste-de-nordha",
+  "zh": "nordha-eastmost-porthouse"
+ },
  "place:nordha-labirynth": {
   "en": "nordha-labirynth",
   "es": "laberinto-de-nordha",
   "pt": "labirinto-de-nordha",
   "zh": "nordha-labirynth"
  },
+ "place:nordha-longhouse-1": {
+  "en": "nordha-longhouse-1",
+  "es": "casa-larga-de-nordha-1",
+  "pt": "casa-longa-de-nordha-1",
+  "zh": "nordha-longhouse-1"
+ },
+ "place:nordha-longhouse-2": {
+  "en": "nordha-longhouse-2",
+  "es": "casa-larga-de-nordha-2",
+  "pt": "casa-longa-de-nordha-2",
+  "zh": "nordha-longhouse-2"
+ },
  "place:nordha-mountain-path": {
   "en": "nordha-mountain-path",
   "es": "sendero-de-la-montana-de-nordha",
   "pt": "caminho-da-montanha-de-nordha",
   "zh": "nordha-mountain-path"
+ },
+ "place:nordha-ocean-house-1": {
+  "en": "nordha-ocean-house-1",
+  "es": "casa-vista-al-oceano-de-nordha-1",
+  "pt": "casa-vista-oceano-de-nordha-1",
+  "zh": "nordha-ocean-house-1"
+ },
+ "place:nordha-ocean-house-2": {
+  "en": "nordha-ocean-house-2",
+  "es": "casa-vista-al-oceano-de-nordha-2",
+  "pt": "casa-vista-oceano-de-nordha-2",
+  "zh": "nordha-ocean-house-2"
  },
  "place:nordha-outlaws": {
   "en": "nordha-outlaws",
@@ -5140,6 +5416,18 @@
   "es": "villa-residencial-de-nordha",
   "pt": "vila-residencial-de-nordha",
   "zh": "nordha-residency-village"
+ },
+ "place:nordha-shop-house-1": {
+  "en": "nordha-shop-house-1",
+  "es": "casa-de-la-tienda-de-nordha-1",
+  "pt": "casa-da-loja-de-nordha-1",
+  "zh": "nordha-shop-house-1"
+ },
+ "place:nordha-shop-house-2": {
+  "en": "nordha-shop-house-2",
+  "es": "casa-de-la-tienda-de-nordha-2",
+  "pt": "casa-da-loja-de-nordha-2",
+  "zh": "nordha-shop-house-2"
  },
  "place:north-temple": {
   "en": "north-temple",
@@ -5183,6 +5471,66 @@
   "pt": "acampamento-orc",
   "zh": "orc-camp"
  },
+ "place:outpost-river-house": {
+  "en": "outpost-river-house",
+  "es": "casa-del-rio-puesto",
+  "pt": "casa-do-rio-do-posto-avancado",
+  "zh": "outpost-river-house"
+ },
+ "place:outpost-tree-house": {
+  "en": "outpost-tree-house",
+  "es": "casa-del-arbol-puesto",
+  "pt": "casa-na-arvore-do-posto-avancado",
+  "zh": "outpost-tree-house"
+ },
+ "place:outskirt-hall-floor": {
+  "en": "outskirt-hall-floor",
+  "es": "outskirt-hall-planta-baja",
+  "pt": "outskirt-hall-terreo",
+  "zh": "outskirt-hall-floor"
+ },
+ "place:outskirt-hall-tip": {
+  "en": "outskirt-hall-tip",
+  "es": "outskirt-hall-punta",
+  "pt": "outskirt-hall-topo",
+  "zh": "outskirt-hall-tip"
+ },
+ "place:outskirt-manor": {
+  "en": "outskirt-manor",
+  "es": "outskirt-mansion",
+  "pt": "outskirt-solar",
+  "zh": "outskirt-manor"
+ },
+ "place:outskirt-tiny-house": {
+  "en": "outskirt-tiny-house",
+  "es": "outskirt-casa-diminuta",
+  "pt": "outskirt-casa-minuscula",
+  "zh": "outskirt-tiny-house"
+ },
+ "place:outskirt-village-house-1": {
+  "en": "outskirt-village-house-1",
+  "es": "outskirt-village-casa-1",
+  "pt": "outskirt-village-casa-1",
+  "zh": "outskirt-village-house-1"
+ },
+ "place:outskirt-village-house-2": {
+  "en": "outskirt-village-house-2",
+  "es": "outskirt-village-casa-2",
+  "pt": "outskirt-village-casa-2",
+  "zh": "outskirt-village-house-2"
+ },
+ "place:outskirt-village-house-3": {
+  "en": "outskirt-village-house-3",
+  "es": "outskirt-village-casa-3",
+  "pt": "outskirt-village-casa-3",
+  "zh": "outskirt-village-house-3"
+ },
+ "place:outskirt-village-house-4": {
+  "en": "outskirt-village-house-4",
+  "es": "outskirt-village-casa-4",
+  "pt": "outskirt-village-casa-4",
+  "zh": "outskirt-village-house-4"
+ },
  "place:passage-to-the-east": {
   "en": "passage-to-the-east",
   "es": "pasaje-al-este",
@@ -5200,6 +5548,24 @@
   "es": "catedral-de-la-llanura",
   "pt": "catedral-da-planicie",
   "zh": "plains-cathedral"
+ },
+ "place:plains-hill-house-1": {
+  "en": "plains-hill-house-1",
+  "es": "casa-de-la-colina-llana-1",
+  "pt": "casa-da-colina-da-planicie-1",
+  "zh": "plains-hill-house-1"
+ },
+ "place:plains-hill-house-2": {
+  "en": "plains-hill-house-2",
+  "es": "casa-de-la-colina-llana-2",
+  "pt": "casa-da-colina-da-planicie-2",
+  "zh": "plains-hill-house-2"
+ },
+ "place:plains-hill-house-3": {
+  "en": "plains-hill-house-3",
+  "es": "casa-de-la-colina-llana-3",
+  "pt": "casa-da-colina-da-planicie-3",
+  "zh": "plains-hill-house-3"
  },
  "place:plains-road": {
   "en": "plains-road",
@@ -5219,11 +5585,119 @@
   "pt": "navio-de-rasobar",
   "zh": "rasobar-s-ship"
  },
+ "place:refuge-manor": {
+  "en": "refuge-manor",
+  "es": "mansion-del-refugio",
+  "pt": "solar-do-refugio",
+  "zh": "refuge-manor"
+ },
+ "place:residency-inn-apartment-1": {
+  "en": "residency-inn-apartment-1",
+  "es": "residency-inn-apartamento-1",
+  "pt": "residency-inn-apartamento-1",
+  "zh": "residency-inn-apartment-1"
+ },
+ "place:residency-inn-apartment-2": {
+  "en": "residency-inn-apartment-2",
+  "es": "residency-inn-apartamento-2",
+  "pt": "residency-inn-apartamento-2",
+  "zh": "residency-inn-apartment-2"
+ },
+ "place:residency-inn-apartment-3": {
+  "en": "residency-inn-apartment-3",
+  "es": "residency-inn-apartamento-3",
+  "pt": "residency-inn-apartamento-3",
+  "zh": "residency-inn-apartment-3"
+ },
+ "place:residency-inn-apartment-4": {
+  "en": "residency-inn-apartment-4",
+  "es": "residency-inn-apartamento-4",
+  "pt": "residency-inn-apartamento-4",
+  "zh": "residency-inn-apartment-4"
+ },
+ "place:residency-inn-apartment-5": {
+  "en": "residency-inn-apartment-5",
+  "es": "residency-inn-apartamento-5",
+  "pt": "residency-inn-apartamento-5",
+  "zh": "residency-inn-apartment-5"
+ },
+ "place:residency-inn-apartment-6": {
+  "en": "residency-inn-apartment-6",
+  "es": "residency-inn-apartamento-6",
+  "pt": "residency-inn-apartamento-6",
+  "zh": "residency-inn-apartment-6"
+ },
+ "place:residency-inn-master": {
+  "en": "residency-inn-master",
+  "es": "residency-inn-maestra",
+  "pt": "residency-inn-mestre",
+  "zh": "residency-inn-master"
+ },
+ "place:residency-mansion-room": {
+  "en": "residency-mansion-room",
+  "es": "residency-mansion-room",
+  "pt": "residency-mansion-room",
+  "zh": "residency-mansion-room"
+ },
+ "place:residency-sky-house": {
+  "en": "residency-sky-house",
+  "es": "residency-casa-del-cielo",
+  "pt": "residency-casa-do-ceu",
+  "zh": "residency-sky-house"
+ },
  "place:residency-square": {
   "en": "residency-square",
   "es": "plaza-de-la-residencia",
   "pt": "praca-da-residencia",
   "zh": "residency-square"
+ },
+ "place:residency-street-apartment-1": {
+  "en": "residency-street-apartment-1",
+  "es": "residency-street-apartamento-1",
+  "pt": "residency-street-apartamento-1",
+  "zh": "residency-street-apartment-1"
+ },
+ "place:residency-street-apartment-2": {
+  "en": "residency-street-apartment-2",
+  "es": "residency-street-apartamento-2",
+  "pt": "residency-street-apartamento-2",
+  "zh": "residency-street-apartment-2"
+ },
+ "place:residency-street-cabin": {
+  "en": "residency-street-cabin",
+  "es": "residency-street-cabana",
+  "pt": "residency-street-cabana",
+  "zh": "residency-street-cabin"
+ },
+ "place:residency-street-connect-house": {
+  "en": "residency-street-connect-house",
+  "es": "residency-street-casa-conectada",
+  "pt": "residency-street-casa-conectada",
+  "zh": "residency-street-connect-house"
+ },
+ "place:residency-street-fancy-house": {
+  "en": "residency-street-fancy-house",
+  "es": "residency-street-casa-elegante",
+  "pt": "residency-street-casa-luxuosa",
+  "zh": "residency-street-fancy-house"
+ },
+ "place:residency-street-floor-house": {
+  "en": "residency-street-floor-house",
+  "es": "residency-street-casa-del-piso",
+  "pt": "residency-street-casa-terrea",
+  "zh": "residency-street-floor-house"
+ },
+ "place:residency-street-mansion": {
+  "en": "residency-street-mansion",
+  "es": "residency-street-mansion",
+  "pt": "residency-street-mansao",
+  "zh": "residency-street-mansion"
+ },
+ "place:river-hut": {
+  "en": "river-hut",
+  "es": "cabana-del-rio",
+  "pt": "cabana-do-rio",
+  "zh": "river-hut"
  },
  "place:road-to-basile": {
   "en": "road-to-basile",
@@ -5273,6 +5747,30 @@
   "pt": "loja-salazar",
   "zh": "salazar-shop"
  },
+ "place:sam-s-abode": {
+  "en": "sam-s-abode",
+  "es": "morada-de-sam",
+  "pt": "morada-de-sam",
+  "zh": "sam-s-abode"
+ },
+ "place:sam-s-abode-room-1": {
+  "en": "sam-s-abode-room-1",
+  "es": "sam-s-abode-room-1",
+  "pt": "sam-s-abode-room-1",
+  "zh": "sam-s-abode-room-1"
+ },
+ "place:sam-s-abode-room-2": {
+  "en": "sam-s-abode-room-2",
+  "es": "sam-s-abode-room-2",
+  "pt": "sam-s-abode-room-2",
+  "zh": "sam-s-abode-room-2"
+ },
+ "place:sam-s-abode-room-3": {
+  "en": "sam-s-abode-room-3",
+  "es": "sam-s-abode-room-3",
+  "pt": "sam-s-abode-room-3",
+  "zh": "sam-s-abode-room-3"
+ },
  "place:sentinel-s-guild": {
   "en": "sentinel-s-guild",
   "es": "gremio-de-los-centinelas",
@@ -5321,6 +5819,54 @@
   "pt": "casas-de-pedra",
   "zh": "stone-homes"
  },
+ "place:stone-house-1": {
+  "en": "stone-house-1",
+  "es": "casa-de-piedra-1",
+  "pt": "casa-de-pedra-1",
+  "zh": "stone-house-1"
+ },
+ "place:stone-house-10": {
+  "en": "stone-house-10",
+  "es": "casa-de-piedra-10",
+  "pt": "casa-de-pedra-10",
+  "zh": "stone-house-10"
+ },
+ "place:stone-house-2": {
+  "en": "stone-house-2",
+  "es": "casa-de-piedra-2",
+  "pt": "casa-de-pedra-2",
+  "zh": "stone-house-2"
+ },
+ "place:stone-house-3": {
+  "en": "stone-house-3",
+  "es": "casa-de-piedra-3",
+  "pt": "casa-de-pedra-3",
+  "zh": "stone-house-3"
+ },
+ "place:stone-house-4": {
+  "en": "stone-house-4",
+  "es": "casa-de-piedra-4",
+  "pt": "casa-de-pedra-4",
+  "zh": "stone-house-4"
+ },
+ "place:stone-house-5": {
+  "en": "stone-house-5",
+  "es": "casa-de-piedra-5",
+  "pt": "casa-de-pedra-5",
+  "zh": "stone-house-5"
+ },
+ "place:stone-house-6": {
+  "en": "stone-house-6",
+  "es": "casa-de-piedra-6",
+  "pt": "casa-de-pedra-6",
+  "zh": "stone-house-6"
+ },
+ "place:stone-house-9": {
+  "en": "stone-house-9",
+  "es": "casa-de-piedra-9",
+  "pt": "casa-de-pedra-9",
+  "zh": "stone-house-9"
+ },
  "place:storage-square": {
   "en": "storage-square",
   "es": "plaza-del-almacen",
@@ -5333,11 +5879,29 @@
   "pt": "montanha-sunskin",
   "zh": "sunskin-mountain"
  },
+ "place:swamp-tree-house-1": {
+  "en": "swamp-tree-house-1",
+  "es": "casa-del-arbol-pantano-1",
+  "pt": "casa-na-arvore-do-pantano-1",
+  "zh": "swamp-tree-house-1"
+ },
+ "place:swamp-tree-house-2": {
+  "en": "swamp-tree-house-2",
+  "es": "casa-del-arbol-pantano-2",
+  "pt": "casa-na-arvore-do-pantano-2",
+  "zh": "swamp-tree-house-2"
+ },
  "place:tansy-s-house": {
   "en": "tansy-s-house",
   "es": "casa-de-tansy",
   "pt": "casa-de-tansy",
   "zh": "tansy-s-house"
+ },
+ "place:temple-shore-house": {
+  "en": "temple-shore-house",
+  "es": "casa-de-la-costa-del-templo",
+  "pt": "casa-da-costa-do-templo",
+  "zh": "temple-shore-house"
  },
  "place:the-blacksmith": {
   "en": "the-blacksmith",
@@ -5423,11 +5987,35 @@
   "pt": "passagem-trident",
   "zh": "trident-passage"
  },
+ "place:twisted-tree-house": {
+  "en": "twisted-tree-house",
+  "es": "casa-del-arbol-retorcido",
+  "pt": "casa-da-arvore-retorcida",
+  "zh": "twisted-tree-house"
+ },
  "place:vecan": {
   "en": "vecan",
   "es": "vecan",
   "pt": "vecan",
   "zh": "vecan"
+ },
+ "place:vecan-guild-house": {
+  "en": "vecan-guild-house",
+  "es": "casa-de-gremio-de-vecan",
+  "pt": "casa-de-guilda-de-vecan",
+  "zh": "vecan-guild-house"
+ },
+ "place:vecan-guild-house-room-1": {
+  "en": "vecan-guild-house-room-1",
+  "es": "vecan-guild-house-room-1",
+  "pt": "vecan-guild-house-room-1",
+  "zh": "vecan-guild-house-room-1"
+ },
+ "place:vecan-guild-house-room-2": {
+  "en": "vecan-guild-house-room-2",
+  "es": "vecan-guild-house-room-2",
+  "pt": "vecan-guild-house-room-2",
+  "zh": "vecan-guild-house-room-2"
  },
  "place:vecan-hospital": {
   "en": "vecan-hospital",
@@ -5435,11 +6023,95 @@
   "pt": "hospital-de-vecan",
   "zh": "vecan-hospital"
  },
+ "place:vecan-hospital-apartment": {
+  "en": "vecan-hospital-apartment",
+  "es": "apartamento-hospital-vecan",
+  "pt": "apartamento-do-hospital-de-vecan",
+  "zh": "vecan-hospital-apartment"
+ },
+ "place:vecan-hospital-room": {
+  "en": "vecan-hospital-room",
+  "es": "habitacion-del-hospital-de-vecan",
+  "pt": "quarto-do-hospital-de-vecan",
+  "zh": "vecan-hospital-room"
+ },
+ "place:vecan-north-building": {
+  "en": "vecan-north-building",
+  "es": "edificio-norte-vecan",
+  "pt": "edificio-norte-de-vecan",
+  "zh": "vecan-north-building"
+ },
+ "place:vecan-saloon": {
+  "en": "vecan-saloon",
+  "es": "salon-vecan",
+  "pt": "salao-de-vecan",
+  "zh": "vecan-saloon"
+ },
+ "place:vecan-sand-house": {
+  "en": "vecan-sand-house",
+  "es": "casa-de-arena-de-vecan",
+  "pt": "casa-de-areia-de-vecan",
+  "zh": "vecan-sand-house"
+ },
+ "place:vecan-shore-house-1": {
+  "en": "vecan-shore-house-1",
+  "es": "casa-de-la-costa-de-vecan-1",
+  "pt": "casa-da-costa-de-vecan-1",
+  "zh": "vecan-shore-house-1"
+ },
+ "place:vecan-shore-house-2": {
+  "en": "vecan-shore-house-2",
+  "es": "casa-de-la-costa-de-vecan-2",
+  "pt": "casa-da-costa-de-vecan-2",
+  "zh": "vecan-shore-house-2"
+ },
+ "place:vecan-shore-house-3": {
+  "en": "vecan-shore-house-3",
+  "es": "casa-de-la-costa-de-vecan-3",
+  "pt": "casa-da-costa-de-vecan-3",
+  "zh": "vecan-shore-house-3"
+ },
+ "place:vecan-shore-house-4": {
+  "en": "vecan-shore-house-4",
+  "es": "casa-de-la-costa-de-vecan-4",
+  "pt": "casa-da-costa-de-vecan-4",
+  "zh": "vecan-shore-house-4"
+ },
  "place:vecan-the-desert": {
   "en": "vecan-the-desert",
   "es": "vecan-el-desierto",
   "pt": "vecan-o-deserto",
   "zh": "vecan-the-desert"
+ },
+ "place:vecan-tower": {
+  "en": "vecan-tower",
+  "es": "torre-vecan",
+  "pt": "torre-de-vecan",
+  "zh": "vecan-tower"
+ },
+ "place:vecan-wall-apartment": {
+  "en": "vecan-wall-apartment",
+  "es": "apartamento-muro-vecan",
+  "pt": "apartamento-da-muralha-de-vecan",
+  "zh": "vecan-wall-apartment"
+ },
+ "place:violet-rent-apartment-1": {
+  "en": "violet-rent-apartment-1",
+  "es": "apartamento-alquiler-violet-1",
+  "pt": "apartamento-alugado-violet-1",
+  "zh": "violet-rent-apartment-1"
+ },
+ "place:violet-rent-apartment-2": {
+  "en": "violet-rent-apartment-2",
+  "es": "apartamento-alquiler-violet-2",
+  "pt": "apartamento-alugado-violet-2",
+  "zh": "violet-rent-apartment-2"
+ },
+ "place:violet-s-manor": {
+  "en": "violet-s-manor",
+  "es": "mansion-de-violet",
+  "pt": "solar-de-violet",
+  "zh": "violet-s-manor"
  },
  "place:violet-s-witch-house": {
   "en": "violet-s-witch-house",

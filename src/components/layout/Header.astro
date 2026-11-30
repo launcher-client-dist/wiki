@@ -9,18 +9,19 @@ import PixelArt from "../ui/PixelArt.astro";
 import Badge from "../ui/Badge.astro";
 import { mapPath } from "../../lib/map/links.ts";
 import { recipesPath } from "../../lib/recipes/data.ts";
-import { RECIPE_ART } from "../../lib/kind-art.ts";
+import { HOUSE_ART, RECIPE_ART } from "../../lib/kind-art.ts";
+import { housesPath } from "../../lib/houses/data.ts";
 interface Props {
   lang: Lang;
   alternates: Alternates;
-  /** The section the page belongs to; "map" for the map, "recipes" for the Recipes page. */
-  current?: EntityKind | "map" | "recipes";
+  /** The section the page belongs to; "map" for the map, "recipes" for the Recipes page, "houses" for the finder. */
+  current?: EntityKind | "map" | "recipes" | "houses";
 }
 const { lang, alternates, current } = Astro.props;
 const t = ui(lang);
 const shipped = (k: EntityKind) => SHIPPED_KINDS.includes(k);
-/** The Recipes page (a list page, not an entity kind) sits with the page types, after Places. */
-const ENTRIES: (EntityKind | "recipes")[] = NAV_KINDS.flatMap((k) => (k === "place" ? [k, "recipes" as const] : [k]));
+/** The Recipes page and the houses finder (list pages, not entity kinds) sit with the page types, after Places. */
+const ENTRIES: (EntityKind | "recipes" | "houses")[] = NAV_KINDS.flatMap((k) => (k === "place" ? [k, "houses" as const, "recipes" as const] : [k]));
 ---
 <header class="site-header">
   <div class="container bar">
@@ -31,6 +32,8 @@ const ENTRIES: (EntityKind | "recipes")[] = NAV_KINDS.flatMap((k) => (k === "pla
     <nav class="main-nav" aria-label={t.navLabel}>
       {ENTRIES.map((k) => k === "recipes" ? (
         <a href={recipesPath(lang)} aria-current={current === "recipes" ? "page" : undefined}>{t.recipesNav}</a>
+      ) : k === "houses" ? (
+        <a href={housesPath(lang)} aria-current={current === "houses" ? "page" : undefined}>{t.housesNav}</a>
       ) : shipped(k) ? (
         <a href={sectionPath(k, lang)} aria-current={current === k ? "page" : undefined}>{t.kindPlural[k]}</a>
       ) : (
@@ -70,6 +73,8 @@ const ENTRIES: (EntityKind | "recipes")[] = NAV_KINDS.flatMap((k) => (k === "pla
         <li>
           {k === "recipes" ? (
             <a href={recipesPath(lang)} aria-current={current === "recipes" ? "page" : undefined}><PixelArt art={RECIPE_ART} size={28} />{t.recipesNav}</a>
+          ) : k === "houses" ? (
+            <a href={housesPath(lang)} aria-current={current === "houses" ? "page" : undefined}><PixelArt art={HOUSE_ART} size={28} />{t.housesNav}</a>
           ) : shipped(k) ? (
             <a href={sectionPath(k, lang)} aria-current={current === k ? "page" : undefined}><PixelArt kind={k} size={28} />{t.kindPlural[k]}</a>
           ) : (

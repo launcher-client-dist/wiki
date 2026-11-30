@@ -410,8 +410,23 @@ export function startMap(root: HTMLElement): void {
     base = tiles(f).addTo(map);
     pinLayer.clearLayers();
     if (pin && pin.f === f) addPin(pin);
+    paintHouse();
     paint();
     canvas.setAttribute("aria-label", `${canvas.dataset.label}, ${floorName(f)}`);
+  }
+  // ---- a house (?h=<id>, the House pages' map link): its tiles drawn on the floor shown, under the markers
+  const houseLayer = L.layerGroup().addTo(map);
+  let houseCells: Record<string, [number, number][]> | null = null;
+  function paintHouse() {
+    houseLayer.clearLayers();
+    const cells = houseCells?.[floor];
+    if (!cells) return;
+    const css = getComputedStyle(root);
+    const fill = css.getPropertyValue("--accent").trim() || "#e8b04a";
+    for (const [x, z] of cells) {
+      houseLayer.addLayer(L.rectangle(L.latLngBounds(ll(x - 0.5, z - 0.5), ll(x + 0.5, z + 0.5)),
+        { stroke: true, color: fill, weight: 1, opacity: 0.9, fillColor: fill, fillOpacity: 0.42, interactive: false }));
+    }
   }
   const addPin = (p: Spot) => {
     pinLayer.addLayer(L.marker(ll(p.x, p.z), { icon: L.divIcon({ html: '<span class="pin"></span>', className: "pinwrap", iconSize: [28, 38], iconAnchor: [14, 36] }), title: s.pin, zIndexOffset: 2000 }));
@@ -582,5 +597,15 @@ export function startMap(root: HTMLElement): void {
   // the panel covers the map's left on a desktop: the opening view's middle sits right of it
   if (getComputedStyle(panel).position === "absolute" && panel.getBoundingClientRect().width > 0 && innerWidth >= 760) map.panBy([-150, 0], { animate: false });
   if (link.entity) select(link.entity, { floor: link.spot?.f ?? link.floor ?? undefined, fit: !link.spot });
+  if (link.house) {
+    fetch("/map-data/houses.json").then((r) => r.json() as Promise<Record<string, Record<string, [number, number][]>>>).then((all) => {
+      houseCells = all[link.house!] ?? null;
+      if (!houseCells) return;
+      if (!houseCells[floor]) { const f = Object.keys(houseCells)[0]; if (f) setFloor(f); }
+      paintHouse();
+      const cells = houseCells[floor] ?? [];
+      if (cells.length) map.fitBounds(L.latLngBounds(cells.map(([x, z]) => ll(x, z))).pad(0.6), { maxZoom: 3, animate: false });
+    }).catch(() => {});
+  }
   root.classList.add("ready");
 }

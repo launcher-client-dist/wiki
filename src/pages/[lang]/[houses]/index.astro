@@ -1,0 +1,159 @@
+---
+/**
+ * The houses finder: /pt/casas/, /en/houses/, /es/casas/, /zh/houses/. Every house a player rents (src/data/houses.json,
+ * a Place of kind "house" each): its picture, town, size, storeys and the rent its sign shows in this update. Filters
+ * (town, size, storeys, rent, guild hall) and the sort live in the query (src/lib/houses/data.ts), so a link opens the
+ * list filtered; without JavaScript the page shows every house. Never who rents one.
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import PixelArt from "../../../components/ui/PixelArt.astro";
+import DataTable from "../../../components/data/DataTable.astro";
+import DataRow from "../../../components/data/DataRow.astro";
+import DataCell from "../../../components/data/DataCell.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { alternatesBy, homePath, sectionPath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { HOUSE_ART } from "../../../lib/kind-art.ts";
+import { HOUSES_SLUG, PRICES, SIZES, housesPath, priceBounds, priceOf, sizeOf, storeysKey } from "../../../lib/houses/data.ts";
+import { displayName } from "../../../lib/names.ts";
+import uiSizes from "../../../data/ui-icons.json";
+const UI = uiSizes as Record<string, number[]>;
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, houses: HOUSES_SLUG[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const th = t.house;
+const { registry, houses } = await siteData();
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const NAME = (ref: string) => displayName(registry.require(ref).name, "place", lang);
+const townIds = [...new Set(houses.map((h) => h.town))];
+const towns = townIds.map((r) => ({ ref: r, id: r.split(":")[1]!, name: NAME(r).name, n: houses.filter((h) => h.town === r).length }))
+  .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, lang));
+const townName = new Map(towns.map((tw) => [tw.ref, tw.name]));
+/** The town (by its houses' count), then the name: the default order. */
+const townOrder = new Map(towns.map((tw, i) => [tw.ref, i]));
+const orderKey = (h: (typeof houses)[number]) => `${String(townOrder.get(h.town)).padStart(2, "0")}|${NAME(h.ref).name}`;
+const rows = [...houses].sort((a, b) => orderKey(a).localeCompare(orderKey(b), lang));
+const priceLabel = (k: (typeof PRICES)[number]["key"]) => {
+  const [from, to] = priceBounds(k);
+  return to == null ? fill(th.priceFrom, { from: num(from) }) : from === 0 ? fill(th.priceUpTo, { to: num(to) }) : fill(th.priceRange, { from: num(from), to: num(to) });
+};
+const icon = (name: string, scale = 1) => { const sz = UI[name] ?? [9, 9]; return { src: `/ui/${name}.png`, w: sz[0]! * scale, h: sz[1]! * scale }; };
+const kindOf = (h: (typeof houses)[number]) => (h.guildHall ? "guild" : h.parent ? "room" : "house");
+---
+<PageShell lang={lang} title={th.listTitle} description={th.listDescription} alternates={alternatesBy(housesPath)} current="houses"
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: t.place.listTitle, href: sectionPath("place", lang) }, { label: th.listTitle, href: housesPath(lang) }]}>
+  <div class="container houses-page">
+    <header class="page-head">
+      <PixelArt art={HOUSE_ART} size={64} />
+      <div>
+        <h1>{th.listTitle}</h1>
+        <p>{th.listIntro}</p>
+      </div>
+    </header>
+    <DataTable id="houses" lang={lang} caption={th.listTitle} total={houses.length} sort={{ key: "order", dir: "asc" }} defaultView="grid" sortParam="sort"
+      columns={[
+        { key: "order", label: th.colName },
+        { key: "town", label: th.colTown, hideOnPhone: true },
+        { key: "size", label: th.colSize, align: "end", icon: "stack" },
+        { key: "floors", label: th.colFloors, align: "end", icon: "jump-floors" },
+        { key: "price", label: th.colPrice, align: "end", icon: "gold" },
+      ]}
+      filters={[
+        { key: "town", label: th.filterTown, param: "t", options: towns.map((tw) => ({ value: tw.id, label: tw.name, count: tw.n, icon: "house" })) },
+        { key: "size", label: th.filterSize, param: "s", options: SIZES.map((s) => ({ value: s.key, label: `${th.size[s.key]} · ${th.sizeRange[s.key]}`, count: houses.filter((h) => sizeOf(h.size) === s.key).length, icon: "stack" })) },
+        { key: "floors", label: th.filterFloors, param: "fl", options: (["1", "2", "3"] as const).map((k) => ({ value: k, label: th.floorsKey[k], count: houses.filter((h) => storeysKey(h.plan.length) === k).length, icon: "jump-floors" })) },
+        { key: "price", label: th.filterPrice, param: "p", options: PRICES.map((p) => ({ value: p.key, label: priceLabel(p.key), count: houses.filter((h) => priceOf(h.price) === p.key).length, icon: "gold" })) },
+        { key: "kind", label: th.filterKind, param: "k", options: [
+          { value: "house", label: th.kickerHouse, count: houses.filter((h) => kindOf(h) === "house").length, icon: "house" },
+          { value: "room", label: th.room, count: houses.filter((h) => kindOf(h) === "room").length, icon: "key" },
+          { value: "guild", label: th.guildHall, count: houses.filter((h) => kindOf(h) === "guild").length, icon: "class-squire" },
+        ].filter((o) => o.count > 0) },
+      ]}>
+      {rows.map((h) => {
+        const e = registry.require(h.ref);
+        const dn = NAME(h.ref);
+        const href = registry.url(h.ref, lang)!;
+        const town = townName.get(h.town)!;
+        const storeys = h.plan.length;
+        return (
+          <DataRow search={[...LANGS.map((l) => e.name[l]), town].join(" ")} sort={{ order: orderKey(h), town, size: h.size, floors: storeys, price: h.price }}
+            filters={{ town: [h.town.split(":")[1]!], size: [sizeOf(h.size)], floors: [storeysKey(storeys)], price: [priceOf(h.price)], kind: [kindOf(h)] }}>
+            <DataCell label={th.colName} primary>
+              <span class="name">
+                <span class="pic">{h.render ? <img src={h.render.src} width="480" height="200" alt="" loading="lazy" decoding="async" /> : <span class="ph"><img src={icon("house", 4).src} width={icon("house", 4).w} height={icon("house", 4).h} alt="" class="px" /></span>}</span>
+                <span class="ntext">
+                  <a href={href} title={dn.name} lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</a>
+                  <span class="mk">
+                    <span class="kb">{(() => { const ic = icon("house"); return <img src={ic.src} width={ic.w} height={ic.h} alt="" class="px" />; })()}{town}</span>
+                    {h.guildHall && <span class="kb">{(() => { const ic = icon("class-squire"); return <img src={ic.src} width={ic.w} height={ic.h} alt="" class="px" />; })()}{th.guildHall}</span>}
+                    {h.parent && <span class="kb">{(() => { const ic = icon("key"); return <img src={ic.src} width={ic.w} height={ic.h} alt="" class="px" />; })()}{th.room}</span>}
+                  </span>
+                </span>
+              </span>
+            </DataCell>
+            <DataCell label={th.colTown} hideOnPhone><span class="where"><span class="v v-house"></span><span>{town}</span></span></DataCell>
+            <DataCell label={th.colSize} align="end"><span class="num v v-stack">{fill(th.tilesN, { n: num(h.size) })}</span></DataCell>
+            <DataCell label={th.colFloors} align="end"><span class="num v v-floors">{storeys === 1 ? th.storeys1 : fill(th.storeysN, { n: num(storeys) })}</span></DataCell>
+            <DataCell label={th.colPrice} align="end"><span class="num v v-gold" title={th.priceNote}>{num(h.price)}</span></DataCell>
+          </DataRow>
+        );
+      })}
+    </DataTable>
+    <p class="count-note">{num(houses.length)} · {th.listTitle} · {th.colPrice}: {th.priceNote}</p>
+  </div>
+</PageShell>
+<style is:global>
+  .houses-page.container { max-width: 1400px; }
+  .houses-page .page-head { display: flex; gap: var(--s-5); align-items: center; margin-bottom: var(--s-6); }
+  .houses-page .page-head p { margin: 8px 0 0; color: var(--text-muted); max-width: 46rem; font-size: var(--fs-lg); }
+  .houses-page .name { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .houses-page .ntext { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; }
+  .houses-page .name a { display: block; font-weight: 700; line-height: 1.25; color: var(--heading); text-decoration: none; }
+  .houses-page .name a::after { content: ""; position: absolute; inset: 0; }
+  .houses-page tr { position: relative; }
+  .houses-page .name a:hover { color: var(--link); text-decoration: underline; }
+  .houses-page .mk { display: flex; flex-wrap: wrap; gap: 4px; }
+  .houses-page .kb { display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 7px 0 3px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 700;
+    color: var(--text-muted); background: var(--surface-2); border: 1px solid var(--row-border); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .houses-page .px { image-rendering: pixelated; }
+  .houses-page .where { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; font-size: var(--fs-sm); color: var(--text-muted); }
+  .houses-page .v { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .houses-page .v::before { content: ""; flex: none; width: 18px; height: 18px; image-rendering: pixelated; background: center / contain no-repeat; }
+  .houses-page .v-house::before { background-image: url(/ui/house.png); }
+  .houses-page .v-stack::before { background-image: url(/ui/stack.png); }
+  .houses-page .v-floors::before { background-image: url(/ui/jump-floors.png); }
+  .houses-page .v-gold::before { background-image: url(/ui/gold.png); }
+  .houses-page .count-note { margin-top: var(--s-4); font-size: var(--fs-sm); color: var(--text-faint); }
+  .houses-page .pic { display: none; }
+  .houses-page .dt[data-view="table"] .name { gap: 0; }
+  .houses-page .dt[data-view="table"] .mk { display: none; }
+  .houses-page .dt[data-view="table"] .name a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .houses-page .dt[data-view="grid"] .name { flex-direction: column; align-items: stretch; gap: 10px; width: 100%; }
+  .houses-page .dt[data-view="grid"] .pic { display: block; aspect-ratio: 12 / 5; overflow: hidden; border-radius: var(--r-m); background: var(--well); }
+  .houses-page .dt[data-view="grid"] .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .houses-page .dt[data-view="grid"] .pic .ph { display: grid; place-items: center; width: 100%; height: 100%; background:
+      repeating-linear-gradient(45deg, transparent 0 12px, color-mix(in srgb, var(--border) 40%, transparent) 12px 13px), var(--well); }
+  .houses-page .dt[data-view="grid"] .pic .ph img { width: auto; height: auto; opacity: 0.85; }
+  .houses-page .dt[data-view="grid"] .ntext { min-height: 52px; justify-content: flex-start; }
+  .houses-page .dt[data-view="grid"] .name a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  @media (min-width: 1024px) {
+    .houses-page.container .dt[data-view="grid"] table tbody { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .houses-page .dt[data-view="table"] td.primary { width: 100%; max-width: 0; }
+    .houses-page .dt[data-view="table"] td:not(.primary) { white-space: nowrap; }
+  }
+  /* a phone's table view is cards: a long name wraps inside its card, never past it */
+  @media (max-width: 1023px) {
+    .houses-page .dt[data-view="table"] td.primary { min-width: 0; }
+    .houses-page .dt[data-view="table"] .name { width: 100%; }
+    .houses-page .dt[data-view="table"] .name a { white-space: normal; overflow-wrap: anywhere; }
+    /* the card's two columns share the width (a long label and value pair never widens the card past the list) */
+    .houses-page .dt tbody tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .houses-page .dt tbody td { min-width: 0; }
+    .houses-page .dt tbody td .v { white-space: normal; text-align: right; }
+  }
+  @media (max-width: 520px) { .houses-page .page-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); } }
+</style>

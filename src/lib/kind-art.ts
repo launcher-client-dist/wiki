@@ -190,6 +190,24 @@ export const RECIPE_ART: PixelArt = {
   palette: { k: K, w: "#d9e3f0", s: "#e0893a", S: "#f2c79b", b: "#8a5a2b", B: "#6b4423" },
 };
 
+/** The houses finder's emblem (a list page, not an entity kind): a small house with a red roof. */
+export const HOUSE_ART: PixelArt = {
+  rows: [
+    ".....kk.....",
+    "....krrk....",
+    "...krrrrk...",
+    "..krrrrrrk..",
+    ".krrrrrrrrk.",
+    "kkkkkkkkkkkk",
+    ".kwwwwwwwwk.",
+    ".kwbbwwyywk.",
+    ".kwbbwwyywk.",
+    ".kwbbwwwwwk.",
+    ".kkkkkkkkkk.",
+  ],
+  palette: { k: K, r: "#d4553a", w: "#e9d8b4", b: "#8a5a2b", y: "#f2c94c" },
+};
+
 /** The logo: a grass block. */
 export const LOGO_ART: PixelArt = {
   rows: [

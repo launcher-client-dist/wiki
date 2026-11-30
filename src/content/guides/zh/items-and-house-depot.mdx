@@ -1,0 +1,40 @@
+---
+key: house-items
+hub: houses
+icon: "item:house-depot"
+title: "物品和房屋仓库"
+description: "谁能拿起或使用房屋地上的物品，房屋家具有哪些、由谁出售，以及 House Depot：在你自己的房屋里打开账号仓库和市场收件箱。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 25
+related: ["guide:houses", "guide:depot"]
+---
+
+<Answer>
+你房屋地上的物品，包括家具和 House Depot，只有你和你的访客可以拿起、移动或使用。放在屋里的 House Depot 会打开你账号的仓库，并能使用市场。
+</Answer>
+
+<Facts>
+  <Fact icon="key" title="地上的物品">只有房主和访客</Fact>
+  <Fact icon="item:house-depot" title="House Depot">家里的账号仓库</Fact>
+  <Fact icon="gold" title="市场">在它旁边可用</Fact>
+  <Fact icon="class-squire" title="访客">打不开你的仓库</Fact>
+  <Fact icon="house" title="空置的房屋">谁也动不了里面的物品</Fact>
+  <Fact icon="item:house-chest" title="家具">多个 NPC 出售</Fact>
+</Facts>
+
+## 地上的物品
+
+在房屋地上拿起、拖动、转动、使用物品，或打开地上的箱子或背包：只有房主（租金已付期间）和访客可以。其他玩家就像够不着那件物品一样：什么也不会发生。空置的房屋不属于任何人。
+
+## House Depot
+
+放在你房屋里的 <EntityLink to="item:house-depot" /> 会为你打开账号的仓库和市场收件箱，在房屋地面上它旁边的格子里使用。对访客来说，它不会打开你的仓库。
+
+## 家具
+
+这些是房屋家具，以及出售者：
+
+<EntityList refs={["item:house-depot", "item:house-chest", "item:house-box", "item:house-barrel", "item:house-counter", "item:house-chair", "item:house-seat", "item:house-torch", "item:house-anvil", "item:house-rune-table"]} />
+
+<EntityList refs={["npc:reginald", "npc:hobart", "npc:el-chad", "npc:egemen", "npc:brean", "npc:nick"]} />

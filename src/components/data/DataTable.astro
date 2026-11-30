@@ -16,6 +16,8 @@
  * - a filter group's `param`: the group lives in the URL query (?r=basile,nordha), read on load and kept as the chips
  *   change, so a link can carry a filtered list; `pickOnly`: its chips are not offered, only shown while one is on
  *   (set by such a link: the quest list's "with this NPC"), each removable.
+ * - `sortParam`: the sort lives in the URL query too (?sort=price-asc: a column key and asc / desc), read on load and
+ *   kept as the headers are clicked.
  */
 import { ui, fill } from "../../i18n/index.ts";
 import type { Lang } from "../../lib/i18n.ts";
@@ -63,12 +65,14 @@ interface Props {
   variantLabel?: string;
   /** One short line under the switch (what it leaves out). */
   variantNote?: string;
+  /** The URL query parameter that holds the sort ("price-asc"). */
+  sortParam?: string;
 }
-const { id, lang, caption, columns, filters = [], defaultView = "table", sort, total, ranges = [], rangeLabel = "", variants = [], variantLabel = "", variantNote = "" } = Astro.props;
+const { id, lang, caption, columns, filters = [], defaultView = "table", sort, total, ranges = [], rangeLabel = "", variants = [], variantLabel = "", variantNote = "", sortParam } = Astro.props;
 const t = ui(lang);
 const strings = { count: t.tableCount, countAll: t.tableCountAll };
 ---
-<div class="dt" id={id} data-datatable data-view={defaultView} data-sort-key={sort?.key} data-sort-dir={sort?.dir} data-strings={JSON.stringify(strings)}>
+<div class="dt" id={id} data-datatable data-view={defaultView} data-sort-key={sort?.key} data-sort-dir={sort?.dir} data-sort-param={sortParam} data-strings={JSON.stringify(strings)}>
   <div class="toolbar">
     <label class="field">
       <Icon name="search" />
@@ -175,6 +179,12 @@ const strings = { count: t.tableCount, countAll: t.tableCountAll };
 
     /** The groups kept in the URL (their `param`): read once here, written back by apply(). */
     const params = [...root.querySelectorAll<HTMLElement>(".fgroup[data-param]")].map((g) => ({ g, param: g.dataset.param! }));
+    const sortParam = root.dataset.sortParam;
+    if (sortParam) {
+      const m = (new URLSearchParams(location.search).get(sortParam) ?? "").match(/^([a-z][\w]*)-(asc|desc)$/i);
+      if (m && root.querySelector(`[data-sort="${m[1]}"]`)) { sortKey = m[1]!; dir = m[2] === "asc" ? 1 : -1; }
+    }
+    const sortDefault = `${root.dataset.sortKey ?? ""}-${root.dataset.sortDir ?? "desc"}`;
     if (params.length) {
       const url = new URLSearchParams(location.search);
       for (const { g, param } of params) {
@@ -183,11 +193,15 @@ const strings = { count: t.tableCount, countAll: t.tableCountAll };
       }
     }
     function writeUrl() {
-      if (!params.length) return;
+      if (!params.length && !sortParam) return;
       const url = new URL(location.href);
       for (const { g, param } of params) {
         const on = [...g.querySelectorAll<HTMLButtonElement>(".chip[data-filter][aria-pressed='true']")].map((c) => c.dataset.value!);
         if (on.length) url.searchParams.set(param, on.join(",")); else url.searchParams.delete(param);
+      }
+      if (sortParam) {
+        const now = `${sortKey}-${dir > 0 ? "asc" : "desc"}`;
+        if (sortKey && now !== sortDefault) url.searchParams.set(sortParam, now); else url.searchParams.delete(sortParam);
       }
       const next = url.pathname + (url.searchParams.toString() ? `?${url.searchParams.toString().replace(/%2C/gi, ",")}` : "") + url.hash;
       if (next !== location.pathname + location.search + location.hash) history.replaceState(history.state, "", next);

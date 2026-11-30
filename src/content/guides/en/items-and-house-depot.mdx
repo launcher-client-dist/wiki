@@ -1,0 +1,40 @@
+---
+key: house-items
+hub: houses
+icon: "item:house-depot"
+title: "Items and the house depot"
+description: "Who can handle the items on a house's floor, the furniture and who sells it, and the House Depot, your account's depot inside the house."
+updated: 2026-11-30
+checked: "0.2.10"
+order: 25
+related: ["guide:houses", "guide:depot"]
+---
+
+<Answer>
+The items on your house's floor, furniture and House Depot included, can be picked up, moved or used only by you and your guests. A House Depot placed in the house opens your account's depot, with the Market.
+</Answer>
+
+<Facts>
+  <Fact icon="key" title="Floor items">the owner and the guests only</Fact>
+  <Fact icon="item:house-depot" title="House Depot">your account's depot, at home</Fact>
+  <Fact icon="gold" title="Market">works beside it</Fact>
+  <Fact icon="class-squire" title="Guests">don't open your depot</Fact>
+  <Fact icon="house" title="A vacant house">nobody handles its items</Fact>
+  <Fact icon="item:house-chest" title="Furniture">sold by several NPCs</Fact>
+</Facts>
+
+## The items on the floor
+
+Picking up, dragging, turning, using, opening a chest or a bag on the house's floor: only the owner, while the rent is paid, and the guests. For any other player it is like an item out of reach: nothing happens. A vacant house is nobody's.
+
+## The House Depot
+
+A <EntityLink to="item:house-depot" /> placed in your house opens your account's depot, with the Market inbox, for you, on the squares beside it on the house's floor. For guests it doesn't open your depot.
+
+## The furniture
+
+These are the house's furniture, and who sells it:
+
+<EntityList refs={["item:house-depot", "item:house-chest", "item:house-box", "item:house-barrel", "item:house-counter", "item:house-chair", "item:house-seat", "item:house-torch", "item:house-anvil", "item:house-rune-table"]} />
+
+<EntityList refs={["npc:reginald", "npc:hobart", "npc:el-chad", "npc:egemen", "npc:brean", "npc:nick"]} />

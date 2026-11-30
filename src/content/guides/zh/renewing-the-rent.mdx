@@ -1,0 +1,45 @@
+---
+key: house-renew
+hub: houses
+icon: "time"
+title: "续租"
+description: "房屋的租金在什么时候可以续，房主和访客谁能续，续一次要花多少，以及租期结束而没有续租时房屋和屋里的物品会怎样。"
+updated: 2026-11-30
+checked: "0.2.10"
+order: 22
+related: ["guide:houses"]
+---
+
+<Answer>
+房主或访客在同一个门牌处续租，时间在已付租期快结束时。费用是门牌上的价格再加一张 House Voucher，并在已付到的日期上再加一个完整租期。
+</Answer>
+
+<Facts>
+  <Fact icon="time" title="何时">门牌上显示的两个日期之间</Fact>
+  <Fact icon="gold" title="多少">门牌价格加一张租券</Fact>
+  <Fact icon="class-squire" title="谁">房主或访客</Fact>
+  <Fact icon="plus" title="不吃亏">新租期接在已付日期之后</Fact>
+  <Fact icon="key" title="提醒">快到期时游戏会提醒</Fact>
+  <Fact icon="stack" title="到期后">物品送进仓库</Fact>
+</Facts>
+
+## 门牌上的日期
+
+对房主和访客，门牌会显示房屋何时租下、付到哪一天，以及可以再次付款的两个日期。在这两个日期之外，门牌会回复这两个日期和今天的日期。租期快到时，游戏会提醒房主去查看门牌。
+
+## 费用
+
+续租和租房一样：门牌上的价格，用你身上的金币付，再加一张 <EntityLink to="item:house-voucher" />。新租期从已付租期的结束日开始，所以尽早续租不会损失任何天数。
+
+## 如果租期结束
+
+已付租期结束而没有续租，房屋就会空出来。屋里地上的所有东西都会送到房主账号的仓库，并显示消息「你房屋里的所有物品都已送入你的仓库。」如果房主的角色已经不存在，物品会进入那个账号的仓库，在该账号任一角色下次登录时送达。
+
+## 常见问题
+
+<Question id="ti-qian-xu-zu" q="提前续租会损失天数吗？">
+  不会：新租期加在已经付到的日期之后。
+</Question>
+<Question id="fang-ke-fu-kuan" q="访客可以替我付吗？">
+  可以：访客和房主一样在门牌处续租，用自己的金币和租券。
+</Question>
