@@ -10,7 +10,8 @@ import { HREFLANG, LANGS, type Lang } from "../../lib/i18n.ts";
 import { absoluteUrl, homeAlternates, NAV_KINDS, sectionPath, SHIPPED_KINDS } from "../../lib/routes.ts";
 import { siteData } from "../../lib/site-registry.ts";
 import { RECIPES, recipesPath } from "../../lib/recipes/data.ts";
-import { RECIPE_ART } from "../../lib/kind-art.ts";
+import { HOUSE_ART, RECIPE_ART } from "../../lib/kind-art.ts";
+import { HOUSES, housesPath } from "../../lib/houses/data.ts";
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang } }));
@@ -54,7 +55,14 @@ const jsonLd = [{
 
   <div class="container">
     <nav class="sections" aria-label={t.homeSectionsLabel}>
-      {NAV_KINDS.flatMap((k) => (k === "place" ? [k, "recipes" as const] : [k])).map((kind) => {
+      {NAV_KINDS.flatMap((k) => (k === "place" ? [k, "houses" as const, "recipes" as const] : [k])).map((kind) => {
+        if (kind === "houses") return (
+          <Card href={housesPath(lang)} title={t.housesNav} headingLevel={2}>
+            <PixelArt slot="emblem" art={HOUSE_ART} size={52} />
+            {t.house.blurb}
+            <Tag slot="footer" tone="sun" icon="layers">{`${HOUSES.length} ${t.housesNav.toLowerCase()}`}</Tag>
+          </Card>
+        );
         if (kind === "recipes") return (
           <Card href={recipesPath(lang)} title={t.recipesNav} headingLevel={2}>
             <PixelArt slot="emblem" art={RECIPE_ART} size={52} />
@@ -125,9 +133,9 @@ const jsonLd = [{
   .ph { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
   .sections { display: grid; gap: 18px; grid-template-columns: 1fr; margin-top: calc(-1 * var(--s-6)); position: relative; }
-  /* seven cards: two across with the last one across the line, four across from 1000 px (4 + 3): never one alone */
+  /* nine cards: two across with the last one across the line, three across from 1000 px (3 + 3 + 3): never one alone */
   @media (min-width: 620px) { .sections { grid-template-columns: 1fr 1fr; } .sections > :global(:last-child:nth-child(odd)) { grid-column: 1 / -1; } }
-  @media (min-width: 1000px) { .sections { grid-template-columns: repeat(4, 1fr); } .sections > :global(:last-child:nth-child(odd)) { grid-column: auto; } }
+  @media (min-width: 1000px) { .sections { grid-template-columns: repeat(3, 1fr); } .sections > :global(:last-child:nth-child(odd)) { grid-column: auto; } }
 
   .row { display: grid; gap: var(--s-6); margin-top: var(--s-7); }
   @media (min-width: 1000px) { .row { grid-template-columns: 1.4fr 1fr; } }
