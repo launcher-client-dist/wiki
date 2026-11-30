@@ -436,6 +436,7 @@ export const en: UiStrings = {
     forgingPoints: "Points in the Forging profession can double the chance to raise it.",
     ingotFor: "Ingot for forging items of quality",
     whereTitle: "Where to get it",
+    worldLine: "Can be found in the world.",
     dropsTitle: "Dropped by",
     shopsTitle: "Sold by",
     buyersTitle: "Bought by",

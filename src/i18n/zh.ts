@@ -436,6 +436,7 @@ export const zh: UiStrings = {
     forgingPoints: "锻造专业的点数可以让提升品质的几率翻倍。",
     ingotFor: "用于锻造该品质物品的锭",
     whereTitle: "获取方式",
+    worldLine: "可以在世界中找到。",
     dropsTitle: "掉落自",
     shopsTitle: "出售者",
     buyersTitle: "收购者",

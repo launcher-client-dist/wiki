@@ -2903,6 +2903,12 @@
   "pt": "runa-amarela-laguz",
   "zh": "yellow-rune-laguz"
  },
+ "item:yellow-rune-othila": {
+  "en": "yellow-rune-othila",
+  "es": "runa-amarilla-othila",
+  "pt": "runa-amarela-othila",
+  "zh": "yellow-rune-othila"
+ },
  "item:yellow-rune-raido": {
   "en": "yellow-rune-raido",
   "es": "runa-amarilla-raido",

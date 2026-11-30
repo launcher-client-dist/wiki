@@ -434,6 +434,7 @@ export const pt = {
     forgingPoints: "Pontos na profissão de Forja podem dobrar a chance de melhorar.",
     ingotFor: "Lingote da forja de itens",
     whereTitle: "Onde conseguir",
+    worldLine: "Pode ser encontrada pelo mundo.",
     dropsTitle: "Dropado por",
     shopsTitle: "Vendido por",
     buyersTitle: "Comprado por",

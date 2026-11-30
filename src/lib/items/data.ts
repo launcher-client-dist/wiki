@@ -118,6 +118,8 @@ export interface ItemData {
     conjured: { spell: EntityRef; seconds: number }[];
     /** Left in the bag after drinking these potions (item ids). */
     leftover: { item: string }[];
+    /** A way to get it that stays off the wiki (a new drop the developers keep quiet): one generic line, no source. */
+    world?: boolean;
   };
   /** `leavesEmpty`: what drinking it leaves in the bag (item ids). */
   /** spells: a rune's page links the spells of the school its game text names. */

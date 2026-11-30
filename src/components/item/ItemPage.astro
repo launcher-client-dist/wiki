@@ -227,9 +227,10 @@ const jsonLd = [{
           </section>
         )}
 
-        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0) && (
+        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0 || src.world) && (
           <section class="block" aria-labelledby="h-where">
             <h2 id="h-where">{ti.whereTitle}</h2>
+            {src.world && <p class="world" data-section="world"><GameIcon name="src-map" fit={22} /><span>{ti.worldLine}</span></p>}
             <div class="panels">
               {src.drops.length > 0 && (
                 <ListPanel title={ti.dropsTitle} count={src.drops.length} gicon="src-drop" id="drops" note={anyQualityDrop ? ti.qualityNote : undefined}>
@@ -797,4 +798,5 @@ const jsonLd = [{
   .facts span:not(.sicon) { color: var(--text-muted); font-size: var(--fs-sm); }
   .facts b { color: var(--heading); font-size: 1.0625rem; white-space: nowrap; }
   .facts .nil { color: var(--text-faint); }
+  .world { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--s-4); padding: 12px 16px; border-radius: var(--r-l); background: var(--card-bg); border: var(--bw) solid var(--border); color: var(--text); }
 </style>

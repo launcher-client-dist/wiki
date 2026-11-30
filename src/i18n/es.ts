@@ -440,6 +440,7 @@ export const es: UiStrings = {
     forgingPoints: "Los puntos en la profesión de Forja pueden duplicar la probabilidad de mejorar.",
     ingotFor: "Lingote para forjar objetos de calidad",
     whereTitle: "Dónde conseguirlo",
+    worldLine: "Se puede encontrar por el mundo.",
     dropsTitle: "Lo sueltan",
     shopsTitle: "Lo venden",
     buyersTitle: "Lo compran",

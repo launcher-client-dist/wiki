@@ -164401,6 +164401,128 @@
   },
   {
    "category": "rune",
+   "icon": "/icons/items/386.png",
+   "id": "yellow-rune-othila",
+   "name": {
+    "en": "Yellow Rune Othila",
+    "es": "Runa Amarilla Othila",
+    "pt": "Runa Amarela Othila",
+    "zh": "黄符文·奥西拉"
+   },
+   "primary": 386,
+   "rune": {
+    "fits": [
+     {
+      "en": "Light Legs",
+      "es": "Piernas Ligeras",
+      "key": "LightLegs",
+      "pt": "Pernas Leves",
+      "zh": "轻型护腿"
+     },
+     {
+      "en": "Magic Legs",
+      "es": "Piernas Mágicas",
+      "key": "MagicLegs",
+      "pt": "Pernas Mágicas",
+      "zh": "魔法护腿"
+     },
+     {
+      "en": "Light Boots",
+      "es": "Botas Ligeras",
+      "key": "LightBoots",
+      "pt": "Botas Leves",
+      "zh": "轻型靴"
+     },
+     {
+      "en": "Magic Boots",
+      "es": "Botas Mágicas",
+      "key": "MagicBoots",
+      "pt": "Botas Mágicas",
+      "zh": "魔法靴"
+     }
+    ],
+    "fitsItems": [
+     "brigandine-legs",
+     "burlap-skirt",
+     "cloth-pants",
+     "dark-legs",
+     "euler-pants",
+     "fur-boots",
+     "leather-boots",
+     "leather-cuisse",
+     "magician-shoes",
+     "nightshade-kilt",
+     "purity-chausses",
+     "quoki-shoes",
+     "sailor-boots",
+     "winged-boots"
+    ],
+    "subtypes": [
+     6,
+     18,
+     20,
+     53
+    ]
+   },
+   "slots": [],
+   "slug": {
+    "en": "yellow-rune-othila",
+    "es": "runa-amarilla-othila",
+    "pt": "runa-amarela-othila",
+    "zh": "yellow-rune-othila"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Runes",
+    "es": "Runas",
+    "key": "Runes",
+    "pt": "Runas",
+    "zh": "符文"
+   },
+   "types": [
+    386
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/386.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "Expands Holy grid range by 1.",
+      "es": "Amplía el alcance de la cuadrícula Sagrada en 1.",
+      "pt": "Expande o alcance da grade Sagrada em 1.",
+      "zh": "使神圣的范围格数+1。"
+     },
+     "type": 386,
+     "weight": 5.0
+    }
+   ]
+  },
+  {
+   "category": "rune",
    "icon": "/icons/items/379.png",
    "id": "yellow-rune-raido",
    "name": {
