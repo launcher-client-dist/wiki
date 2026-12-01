@@ -57,7 +57,7 @@ export function metaDescription(item: ItemData, lang: Lang): string {
   if (stats) text += `${p.comma}${stats}`;
   text += p.stop;
   if (where.length) text += `${p.space}${where.join(p.comma).replace(/^./, (c) => c.toUpperCase())}${p.stop}`;
-  if (text.length < 110) text += m.tail;
+  if (text.length < 110) text += item.fishing ? m.tailNoValue : m.tail;   // fishing items show no value
   if (text.length > 160) text = `${text.slice(0, 157).replace(/[ ,.]+\S*$/, "")}…`;
   if (text.length < 50) text += m.pad;
   return text;

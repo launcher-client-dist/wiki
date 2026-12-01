@@ -2518,16 +2518,6 @@
      "quality": true,
      "tier": "raro",
      "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "strawberries",
-     "quality": false,
-     "tier": "muito-raro",
-     "unique": false
     }
    ],
    "family": "Bear",
@@ -8111,16 +8101,6 @@
       1,
       1
      ],
-     "item": "elvish-amanita",
-     "quality": false,
-     "tier": "muito-raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
      "item": "nightshade-robe",
      "quality": true,
      "tier": "muito-raro",
@@ -13436,16 +13416,6 @@
      "quality": true,
      "tier": "muito-raro",
      "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "nordhic-salmon",
-     "quality": false,
-     "tier": "muito-raro",
-     "unique": true
     },
     {
      "amount": [

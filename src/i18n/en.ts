@@ -399,7 +399,7 @@ export const en: UiStrings = {
     meta: {
       dropped1: "dropped by 1 monster", droppedN: "dropped by {n} monsters", sold1: "sold by 1 NPC", soldN: "sold by {n} NPCs",
       recipe: "made by a recipe", map: "found on the map", fished: "caught with a fishing rod", quest: "a quest reward",
-      lead: "{name} in Opengea: {type}", tail: " Stats, where it comes from and its value.", pad: " On the Opengea wiki.",
+      lead: "{name} in Opengea: {type}", tail: " Stats, where it comes from and its value.", tailNoValue: " Stats and where it comes from.", pad: " On the Opengea wiki.",
     },
     stats: "Stats",
     weight: "Weight",

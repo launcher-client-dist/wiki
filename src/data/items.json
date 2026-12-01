@@ -873,13 +873,11 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -897,17 +895,14 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -5833,7 +5828,6 @@
   {
    "category": "weapon",
    "fishing": "rod",
-   "forgeable": true,
    "icon": "/icons/items/61101.png",
    "id": "bamboo-rod",
    "name": {
@@ -5928,63 +5922,6 @@
      "iconSize": [
       32,
       32
-     ],
-     "qualities": [
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 0,
-       "stats": {},
-       "weight": 25.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 1,
-       "stats": {},
-       "weight": 20.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 2,
-       "stats": {},
-       "weight": 17.5
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 3,
-       "stats": {},
-       "weight": 15.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 4,
-       "stats": {},
-       "weight": 12.5
-      }
      ],
      "stack": 1,
      "stats": {},
@@ -12646,12 +12583,10 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -12668,16 +12603,13 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -13166,12 +13098,10 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -13188,16 +13118,13 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -13605,7 +13532,6 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -13614,7 +13540,6 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -13627,19 +13552,16 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
-     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -13859,14 +13781,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -13880,18 +13800,15 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -40073,7 +39990,6 @@
   {
    "category": "weapon",
    "fishing": "rod",
-   "forgeable": true,
    "icon": "/icons/items/61104.png",
    "id": "coralwood-rod",
    "name": {
@@ -40139,63 +40055,6 @@
      "iconSize": [
       32,
       32
-     ],
-     "qualities": [
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 0,
-       "stats": {},
-       "weight": 25.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 1,
-       "stats": {},
-       "weight": 20.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 2,
-       "stats": {},
-       "weight": 17.5
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 3,
-       "stats": {},
-       "weight": 15.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 4,
-       "stats": {},
-       "weight": 12.5
-      }
      ],
      "stack": 1,
      "stats": {},
@@ -45058,12 +44917,10 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -45080,16 +44937,13 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -45629,7 +45483,6 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -45638,7 +45491,6 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -45651,19 +45503,16 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
-     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -45844,14 +45693,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -45865,18 +45712,15 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -49753,17 +49597,7 @@
      }
     ],
     "conjured": [],
-    "drops": [
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:deadly-webcap",
-      "quality": false,
-      "tier": "muito-raro"
-     }
-    ],
+    "drops": [],
     "leftover": [],
     "map": [],
     "quests": [
@@ -61277,12 +61111,10 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -61299,16 +61131,13 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -70377,7 +70206,6 @@
   {
    "category": "weapon",
    "fishing": "rod",
-   "forgeable": true,
    "icon": "/icons/items/61103.png",
    "id": "ironbound-rod",
    "name": {
@@ -70443,63 +70271,6 @@
      "iconSize": [
       32,
       32
-     ],
-     "qualities": [
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 0,
-       "stats": {},
-       "weight": 25.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 1,
-       "stats": {},
-       "weight": 20.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 2,
-       "stats": {},
-       "weight": 17.5
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 3,
-       "stats": {},
-       "weight": 15.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 4,
-       "stats": {},
-       "weight": 12.5
-      }
      ],
      "stack": 1,
      "stats": {},
@@ -77890,7 +77661,6 @@
   {
    "category": "weapon",
    "fishing": "rod",
-   "forgeable": true,
    "icon": "/icons/items/61105.png",
    "id": "leviathan-rod",
    "name": {
@@ -77956,63 +77726,6 @@
      "iconSize": [
       32,
       32
-     ],
-     "qualities": [
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 0,
-       "stats": {},
-       "weight": 25.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 1,
-       "stats": {},
-       "weight": 20.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 2,
-       "stats": {},
-       "weight": 17.5
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 3,
-       "stats": {},
-       "weight": 15.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 4,
-       "stats": {},
-       "weight": 12.5
-      }
      ],
      "stack": 1,
      "stats": {},
@@ -90588,17 +90301,7 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:grizzly-bear",
-      "quality": false,
-      "tier": "muito-raro"
-     }
-    ],
+    "drops": [],
     "fished": true,
     "leftover": [],
     "map": [],
@@ -90797,7 +90500,6 @@
   {
    "category": "weapon",
    "fishing": "rod",
-   "forgeable": true,
    "icon": "/icons/items/61102.png",
    "id": "oak-rod",
    "name": {
@@ -90892,63 +90594,6 @@
      "iconSize": [
       32,
       32
-     ],
-     "qualities": [
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 0,
-       "stats": {},
-       "weight": 25.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 1,
-       "stats": {},
-       "weight": 20.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 2,
-       "stats": {},
-       "weight": 17.5
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 3,
-       "stats": {},
-       "weight": 15.0
-      },
-      {
-       "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
-       },
-       "rarity": 4,
-       "stats": {},
-       "weight": 12.5
-      }
      ],
      "stack": 1,
      "stats": {},
@@ -105230,12 +104875,10 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -105252,16 +104895,13 @@
      "green-orb",
      "invisibility-ring",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "omen-shard",
      "onyx-dagger",
      "onyx-ring",
@@ -105737,13 +105377,11 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -105761,17 +105399,14 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -106200,7 +105835,6 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -106209,7 +105843,6 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -106222,19 +105855,16 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
-     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -106405,14 +106035,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -106426,18 +106054,15 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -111419,13 +111044,11 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-bow",
      "bone-knife",
      "brass-knuckles",
-     "coralwood-rod",
      "crossbow",
      "crystal-ring",
      "crystal-staff",
@@ -111443,17 +111066,14 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -112139,7 +111759,6 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -112148,7 +111767,6 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -112161,19 +111779,16 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
-     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -112371,14 +111986,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -112392,18 +112005,15 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
@@ -146972,15 +146582,6 @@
       "monster": "monster:faun",
       "quality": false,
       "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:bear",
-      "quality": false,
-      "tier": "muito-raro"
      }
     ],
     "leftover": [],
@@ -165862,12 +165463,10 @@
     "fitsItems": [
      "ancient-staff",
      "bachall",
-     "bamboo-rod",
      "bear-charm",
      "big-bone",
      "bone-knife",
      "brass-knuckles",
-     "coralwood-rod",
      "crystal-ring",
      "crystal-staff",
      "cutlass",
@@ -165884,16 +165483,13 @@
      "invisibility-ring",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "knife",
      "leaf-blade",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "magic-star-wand",
      "morning-star",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "onyx-dagger",
@@ -166382,7 +165978,6 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -166391,7 +165986,6 @@
      "burlap-skirt",
      "cloth-pants",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -166404,19 +165998,16 @@
      "euler-pants",
      "gambeson",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-cuisse",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-kilt",
      "nightshade-robe",
-     "oak-rod",
      "purity-chausses",
      "purity-mail",
      "rusty-sword",
@@ -166596,14 +166187,12 @@
      "ancient-staff",
      "arbalest",
      "bachall",
-     "bamboo-rod",
      "battle-cloak",
      "big-bone",
      "bone-bow",
      "brass-knuckles",
      "brigandine-vest",
      "cloth-vest",
-     "coralwood-rod",
      "crooked-vest",
      "crossbow",
      "crystal-staff",
@@ -166617,18 +166206,15 @@
      "green-orb",
      "iron-gloves",
      "iron-mace",
-     "ironbound-rod",
      "ironsword",
      "leaf-blade",
      "leather-cloak",
      "leather-gloves",
-     "leviathan-rod",
      "light-wand",
      "longbow",
      "magic-star-wand",
      "morning-star",
      "nightshade-robe",
-     "oak-rod",
      "old-gloves",
      "omen-shard",
      "orb",
