@@ -2794,13 +2794,7 @@
    "items": [],
    "kind": "place",
    "link": "https://map.opengea.tech/#2.AgD5BZECBgEAAQEBAACUIgLjc87PKyxNLS5RcCxKzUsEAA",
-   "monsters": [
-    {
-     "count": 2,
-     "link": "https://map.opengea.tech/#2.AgDpBY0CBgEAAQEBAACUIgLjDcnPTVJwL00sSslMzAMA",
-     "ref": "monster:tomb-guardian"
-    }
-   ],
+   "monsters": [],
    "name": {
     "en": "Conquest Arena",
     "es": "Arena de Conquista",

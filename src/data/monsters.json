@@ -394,7 +394,7 @@
      "item": "nightshade-kilt",
      "quality": true,
      "tier": "raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -404,7 +404,7 @@
      "item": "red-rune-laguz",
      "quality": false,
      "tier": "raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -434,7 +434,7 @@
      "item": "greatsword",
      "quality": true,
      "tier": "muito-raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -6936,7 +6936,7 @@
      "item": "yellow-rune-raido",
      "quality": false,
      "tier": "raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -9723,7 +9723,7 @@
      "item": "wizard-robe",
      "quality": true,
      "tier": "raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -32778,7 +32778,7 @@
      "item": "stone-shortbow",
      "quality": true,
      "tier": "muito-raro",
-     "unique": true
+     "unique": false
     }
    ],
    "family": "Troll",
@@ -35946,7 +35946,7 @@
    "loot": 36,
    "places": [
     {
-     "count": 8,
+     "count": 10,
      "link": "https://map.opengea.tech/#2.AgCXBb8DBgEPAQEBAAAUCCIC4w3Jz01ScC9NLErJTMwDAA",
      "place": {
       "near": null,
@@ -36009,27 +36009,6 @@
       },
       "townRef": "place:plains-cathedral",
       "underground": true
-     }
-    },
-    {
-     "count": 2,
-     "link": "https://map.opengea.tech/#2.AgDpBY0CBgEAAQEBAACUIgLjDcnPTVJwL00sSslMzAMA",
-     "place": {
-      "near": {
-       "en": "Conquest Arena",
-       "es": "Arena de Conquista",
-       "pt": "Arena Conquest",
-       "zh": "征服竞技场"
-      },
-      "ref": "place:conquest-arena",
-      "town": {
-       "en": "Vecan",
-       "es": "Vecan",
-       "pt": "Vecan",
-       "zh": "维坎"
-      },
-      "townRef": "place:vecan",
-      "underground": false
      }
     }
    ],
@@ -36387,7 +36366,7 @@
      "item": "blue-spellbook-ice-berserk",
      "quality": false,
      "tier": "muito-raro",
-     "unique": true
+     "unique": false
     }
    ],
    "family": null,
@@ -38762,7 +38741,7 @@
      "item": "white-rune-raido",
      "quality": false,
      "tier": "raro",
-     "unique": true
+     "unique": false
     }
    ],
    "family": "Amphitere",
