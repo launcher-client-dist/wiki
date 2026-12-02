@@ -900,6 +900,6 @@ export const zh: UiStrings = {
     summaryNumbersNoDrops: "建议等级 {min}–{max}。",
     and: "和",
     count: "{n} 种怪物",
-    meta: { lead: "{name}，Opengea 中的怪物", level: "建议等级 {min}–{max}", health: "{n} 点生命", exp: "{n} 点经验", drops: "{n} 种掉落", tail: "法术、掉落和栖息地。", pad: "尽在 Opengea 百科。" },
+    meta: { lead: "{name}，Opengea 中的怪物", level: "建议等级 {min}–{max}", health: "{n} 点生命", exp: "{n} 点经验", drops: "{n} 种掉落", tail: "法术、掉落和栖息地。", tailNoDrops: "法术和栖息地。", pad: "尽在 Opengea 百科。" },
   },
 };

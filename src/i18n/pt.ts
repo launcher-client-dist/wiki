@@ -898,7 +898,7 @@ export const pt = {
     summaryNumbersNoDrops: "Nível sugerido {min}–{max}.",
     and: "e",
     count: "{n} monstros",
-    meta: { lead: "{name} em Opengea", level: "nível sugerido {min}–{max}", health: "{n} de vida", exp: "{n} de experiência", drops: "{n} drops", tail: " Magias, drops e onde vive.", pad: " Na wiki de Opengea." },
+    meta: { lead: "{name} em Opengea", level: "nível sugerido {min}–{max}", health: "{n} de vida", exp: "{n} de experiência", drops: "{n} drops", tail: " Magias, drops e onde vive.", tailNoDrops: " Magias e onde vive.", pad: " Na wiki de Opengea." },
   },
 } as const;
 

@@ -900,6 +900,6 @@ export const en: UiStrings = {
     summaryNumbersNoDrops: "Suggested level {min}–{max}.",
     and: "and",
     count: "{n} monsters",
-    meta: { lead: "{name} in Opengea", level: "suggested level {min}–{max}", health: "{n} health", exp: "{n} experience", drops: "{n} drops", tail: " Spells, drops and where it lives.", pad: " On the Opengea wiki." },
+    meta: { lead: "{name} in Opengea", level: "suggested level {min}–{max}", health: "{n} health", exp: "{n} experience", drops: "{n} drops", tail: " Spells, drops and where it lives.", tailNoDrops: " Spells and where it lives.", pad: " On the Opengea wiki." },
   },
 };

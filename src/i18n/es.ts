@@ -904,6 +904,6 @@ export const es: UiStrings = {
     summaryNumbersNoDrops: "Nivel sugerido {min}–{max}.",
     and: "y",
     count: "{n} monstruos",
-    meta: { lead: "{name} en Opengea", level: "nivel sugerido {min}–{max}", health: "{n} de vida", exp: "{n} de experiencia", drops: "{n} objetos de botín", tail: " Hechizos, botín y dónde vive.", pad: " En la wiki de Opengea." },
+    meta: { lead: "{name} en Opengea", level: "nivel sugerido {min}–{max}", health: "{n} de vida", exp: "{n} de experiencia", drops: "{n} objetos de botín", tail: " Hechizos, botín y dónde vive.", tailNoDrops: " Hechizos y dónde vive.", pad: " En la wiki de Opengea." },
   },
 };
