@@ -7371,7 +7371,16 @@
      ]
     ]
    },
-   "entrances": [],
+   "entrances": [
+    {
+     "dir": "in",
+     "gated": true,
+     "kind": "manhole",
+     "link": "https://map.opengea.tech/#2.AgDfAtECBgEWAQEBAAAU6CICs3dJTSzJUAhLzMlJrVTQKM1LSS1KL8oH0ppWCi6pZZk5CsEFmUBBhcS8FAXn_LzC0tTiEoWAokwglVpcDAA",
+     "n": 1,
+     "other": "place:vecan-the-desert"
+    }
+   ],
    "floors": [
     "-11"
    ],
@@ -13810,7 +13819,11 @@
    "mix": 2,
    "monsters": [
     {
-     "count": 8,
+     "count": 5,
+     "ref": "monster:pestilence-spawn"
+    },
+    {
+     "count": 3,
      "ref": "monster:devil-spider"
     },
     {
@@ -13923,12 +13936,16 @@
      "ref": "monster:terror-spider"
     },
     {
-     "count": 2,
+     "count": 1,
+     "ref": "monster:deadly-webcap"
+    },
+    {
+     "count": 1,
      "ref": "monster:devil-spider"
     },
     {
      "count": 1,
-     "ref": "monster:deadly-webcap"
+     "ref": "monster:pestilence-spawn"
     },
     {
      "count": 1,

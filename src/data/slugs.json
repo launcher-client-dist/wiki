@@ -5117,6 +5117,12 @@
   "pt": "troll-da-caverna",
   "zh": "cave-troll"
  },
+ "monster:cold-baron": {
+  "en": "cold-baron",
+  "es": "baron-gelido",
+  "pt": "barao-gelido",
+  "zh": "cold-baron"
+ },
  "monster:conquest-champion": {
   "en": "conquest-champion",
   "es": "campeon-de-conquest",
@@ -5194,6 +5200,12 @@
   "es": "fauno",
   "pt": "fauno",
   "zh": "faun"
+ },
+ "monster:frost-dragon": {
+  "en": "frost-dragon",
+  "es": "frost-dragon",
+  "pt": "dragao-de-gelo",
+  "zh": "frost-dragon"
  },
  "monster:frozen-chest": {
   "en": "frozen-chest",
@@ -5632,6 +5644,12 @@
   "es": "amphitere-joven",
   "pt": "amphitere-jovem",
   "zh": "young-amphitere"
+ },
+ "monster:young-frost-dragon": {
+  "en": "young-frost-dragon",
+  "es": "young-frost-dragon",
+  "pt": "dragao-de-gelo-jovem",
+  "zh": "young-frost-dragon"
  },
  "npc:a-betrayed-man": {
   "en": "a-betrayed-man",
@@ -6874,6 +6892,12 @@
   "es": "tronco-de-piedra-acogedor",
   "pt": "tronco-de-pedra-confortavel",
   "zh": "comfy-stone-log"
+ },
+ "place:conquest-arena": {
+  "en": "conquest-arena",
+  "es": "arena-de-conquista",
+  "pt": "arena-conquest",
+  "zh": "conquest-arena"
  },
  "place:crater-waypath": {
   "en": "crater-waypath",
@@ -8206,6 +8230,12 @@
   "es": "campos-de-trigo",
   "pt": "campos-de-trigo",
   "zh": "wheat-fields"
+ },
+ "place:white-spires": {
+  "en": "white-spires",
+  "es": "agujas-blancas",
+  "pt": "espinhos-brancos",
+  "zh": "white-spires"
  },
  "place:work-square": {
   "en": "work-square",

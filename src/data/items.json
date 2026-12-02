@@ -7851,15 +7851,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": false,
       "tier": "raro"
@@ -9852,15 +9843,6 @@
       "monster": "monster:orc-shaman",
       "quality": true,
       "tier": "incomum"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
-      "quality": true,
-      "tier": "raro"
      },
      {
       "amount": [
@@ -35690,15 +35672,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": false,
       "tier": "raro"
@@ -37232,15 +37205,6 @@
     ],
     "conjured": [],
     "drops": [
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "incomum"
-     },
      {
       "amount": [
        1,
@@ -41365,15 +41329,6 @@
     "buyers": [],
     "conjured": [],
     "drops": [
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
-      "quality": true,
-      "tier": "raro"
-     },
      {
       "amount": [
        1,
@@ -51675,15 +51630,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": false,
       "tier": "raro"
@@ -52986,15 +52932,6 @@
       "monster": "monster:occultist-scholar",
       "quality": false,
       "tier": "comum"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "incomum"
      },
      {
       "amount": [
@@ -55848,15 +55785,6 @@
        6
       ],
       "monster": "monster:conquest-fowler",
-      "quality": false,
-      "tier": "sempre"
-     },
-     {
-      "amount": [
-       4,
-       13
-      ],
-      "monster": "monster:conquest-oracle",
       "quality": false,
       "tier": "sempre"
      },
@@ -85745,15 +85673,6 @@
        1,
        2
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "incomum"
-     },
-     {
-      "amount": [
-       1,
-       2
-      ],
       "monster": "monster:conquest-priestess",
       "quality": false,
       "tier": "incomum"
@@ -108015,15 +107934,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": true,
-      "tier": "muito-raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": true,
       "tier": "muito-raro"
@@ -123891,15 +123801,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": true,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": true,
       "tier": "raro"
@@ -125352,15 +125253,6 @@
        1,
        1
       ],
-      "monster": "monster:conquest-oracle",
-      "quality": true,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
       "monster": "monster:conquest-priestess",
       "quality": true,
       "tier": "raro"
@@ -125679,15 +125571,6 @@
        1
       ],
       "monster": "monster:cave-spider",
-      "quality": true,
-      "tier": "raro"
-     },
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
       "quality": true,
       "tier": "raro"
      },
@@ -166051,15 +165934,6 @@
     "buyers": [],
     "conjured": [],
     "drops": [
-     {
-      "amount": [
-       1,
-       1
-      ],
-      "monster": "monster:conquest-oracle",
-      "quality": false,
-      "tier": "raro"
-     },
      {
       "amount": [
        1,

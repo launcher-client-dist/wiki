@@ -111,6 +111,14 @@
 "w32": 38,
 "w64": 69
 },
+"monster:cold-baron": {
+"f": "monsters/cold-baron",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 50,
+"w64": 94
+},
 "monster:conquest-champion": {
 "f": "monsters/conquest-champion",
 "ms": 82,
@@ -134,6 +142,14 @@
 "p": 3,
 "w32": 32,
 "w64": 59
+},
+"monster:conquest-oracle": {
+"f": "monsters/conquest-oracle",
+"ms": 82,
+"n": 10,
+"p": 3,
+"w32": 36,
+"w64": 65
 },
 "monster:conquest-priestess": {
 "f": "monsters/conquest-priestess",
@@ -206,6 +222,14 @@
 "p": 3,
 "w32": 30,
 "w64": 54
+},
+"monster:frost-dragon": {
+"f": "monsters/frost-dragon",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 50,
+"w64": 94
 },
 "monster:frozen-chest": {
 "f": "monsters/frozen-chest",
@@ -769,6 +793,14 @@
 },
 "monster:young-amphitere": {
 "f": "monsters/young-amphitere",
+"ms": 85,
+"n": 14,
+"p": 3,
+"w32": 50,
+"w64": 94
+},
+"monster:young-frost-dragon": {
+"f": "monsters/young-frost-dragon",
 "ms": 85,
 "n": 14,
 "p": 3,

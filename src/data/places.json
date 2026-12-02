@@ -1277,7 +1277,8 @@
      "kind": "portal",
      "link": "https://map.opengea.tech/#2.AgDJA-gBBgEEAQEBAAAUKiLjd0oszsxJVS9W8E0syk4tAQA",
      "n": 1,
-     "oneWay": true
+     "oneWay": true,
+     "other": "place:white-spires"
     }
    ],
    "floors": [
@@ -2545,7 +2546,7 @@
     "place:storage-square",
     "place:merchant-square",
     "place:rotten-caves",
-    "place:west-exit"
+    "place:conquest-arena"
    ],
    "npcs": [
     {
@@ -2765,6 +2766,66 @@
     }
    ],
    "town": "place:east-nordha",
+   "underground": false
+  },
+  {
+   "bosses": [
+    {
+     "hours": [
+      1,
+      4
+     ],
+     "link": "https://map.opengea.tech/#2.AgD5BYUCBgEAAQEBAACUIgLjd87PKyxNLS5R8C9KTM5JBQA",
+     "ref": "monster:conquest-oracle"
+    }
+   ],
+   "entrances": [
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgCLBpECBgEAAQEBAACUIgLjc87PKyxNLS5RcCxKzUsEAA",
+     "n": 1
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "conquest-arena",
+   "items": [],
+   "kind": "place",
+   "link": "https://map.opengea.tech/#2.AgD5BZECBgEAAQEBAACUIgLjc87PKyxNLS5RcCxKzUsEAA",
+   "monsters": [
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgDpBY0CBgEAAQEBAACUIgLjDcnPTVJwL00sSslMzAMA",
+     "ref": "monster:tomb-guardian"
+    }
+   ],
+   "name": {
+    "en": "Conquest Arena",
+    "es": "Arena de Conquista",
+    "pt": "Arena Conquest",
+    "zh": "征服竞技场"
+   },
+   "near": [
+    "place:clothier-square",
+    "place:storage-square",
+    "place:work-square",
+    "place:vecan-hospital",
+    "place:west-exit",
+    "place:rotten-caves"
+   ],
+   "npcs": [],
+   "ref": "place:conquest-arena",
+   "render": {
+    "size": [
+     1200,
+     500
+    ],
+    "src": "/renders/places/conquest-arena.webp"
+   },
+   "services": [],
+   "town": "place:vecan",
    "underground": false
   },
   {
@@ -4104,6 +4165,7 @@
     "place:east-nordha-port",
     "place:ancient-tombs",
     "place:loke-s-home",
+    "place:white-spires",
     "place:east-nordha-mines",
     "place:ancient-tree"
    ],
@@ -6680,13 +6742,13 @@
     },
     {
      "count": 6,
-     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
-     "ref": "monster:devil-spider"
+     "link": "https://map.opengea.tech/#2.AgDWA-0BBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
+     "ref": "monster:pestilence-spawn"
     },
     {
      "count": 3,
-     "link": "https://map.opengea.tech/#2.AgDWA-0BBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
-     "ref": "monster:pestilence-spawn"
+     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
+     "ref": "monster:devil-spider"
     },
     {
      "count": 2,
@@ -8370,11 +8432,6 @@
      "count": 2,
      "link": "https://map.opengea.tech/#2.AgCWA5oEBgEAAQEBAACUIgJj9swtAAA",
      "ref": "monster:imp"
-    },
-    {
-     "count": 2,
-     "link": "https://map.opengea.tech/#2.AgCCBMgDBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
-     "ref": "monster:orc-infantry"
     }
    ],
    "name": {
@@ -9920,7 +9977,7 @@
     "place:nordha-depot",
     "place:nordha-residency-village",
     "place:ferag-courier-stable",
-    "place:colman-s-kitchen"
+    "place:white-spires"
    ],
    "npcs": [],
    "ref": "place:pirate-ship",
@@ -10330,7 +10387,8 @@
      "dir": "in",
      "kind": "portal",
      "link": "https://map.opengea.tech/#2.AgCNBcgDBgEDAQEBAAAUIiITCEotzkxJzUuuVAguLE0sSgUA",
-     "n": 1
+     "n": 1,
+     "other": "place:white-spires"
     },
     {
      "dir": "in",
@@ -11442,7 +11500,16 @@
   },
   {
    "bosses": [],
-   "entrances": [],
+   "entrances": [
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD6A5YDBgEAAQEBAACUIgLjCU7MSaxKLFIIzsgvAAA",
+     "n": 2,
+     "oneWay": true,
+     "other": "place:white-spires"
+    }
+   ],
    "floors": [
     "s"
    ],
@@ -11453,13 +11520,7 @@
    "items": [],
    "kind": "place",
    "link": "https://map.opengea.tech/#2.AgDeA5QDBgEAAQEBAACUIgLjCU7MSaxKLFIIzsgvAAA",
-   "monsters": [
-    {
-     "count": 1,
-     "link": "https://map.opengea.tech/#2.AgCMBL4DBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
-     "ref": "monster:orc-infantry"
-    }
-   ],
+   "monsters": [],
    "name": {
     "en": "Salazar Shop",
     "es": "Tienda Salazar",
@@ -14420,6 +14481,7 @@
     "place:merchant-square",
     "place:storage-square",
     "place:rotten-caves",
+    "place:conquest-arena",
     "place:west-exit",
     "place:vecan-the-desert",
     "place:bone-palace"
@@ -14580,6 +14642,13 @@
     }
    ],
    "entrances": [
+    {
+     "dir": "out",
+     "gated": true,
+     "kind": "manhole",
+     "link": "https://map.opengea.tech/#2.AgDfAsMCBgEGAQEBAAAUOiITCktNTszTUSjJSFVwSS1OLSrRAwA",
+     "n": 1
+    },
     {
      "dir": "in",
      "kind": "portal",
@@ -15180,6 +15249,120 @@
     }
    ],
    "town": "place:plains-cathedral",
+   "underground": false
+  },
+  {
+   "bosses": [
+    {
+     "hours": [
+      4,
+      7
+     ],
+     "link": "https://map.opengea.tech/#2.AgDOBdoFBgEAAQEBAACUIgLjcs7PSVFwSizKzwMA",
+     "ref": "monster:cold-baron"
+    }
+   ],
+   "entrances": [
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgCWBJ4FBgEAAQEBAACUIgLjCc_ILElVCC7ILEotBgA",
+     "n": 1,
+     "other": "place:residency-square"
+    },
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD6A6gDBgEAAQEBAACUIgLjCc_ILElVCC7ILEotBgA",
+     "n": 2,
+     "oneWay": true,
+     "other": "place:salazar-shop"
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgDABKAFBgEAAQEBAACUIgLjCc_ILElVCC7ILEotBgA",
+     "n": 1,
+     "oneWay": true,
+     "other": "place:basile-s-market"
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "white-spires",
+   "inner": {
+    "rope": 10
+   },
+   "items": [],
+   "kind": "place",
+   "level": {
+    "max": 74,
+    "min": 52
+   },
+   "link": "https://map.opengea.tech/#2.AgDgBMAEBgEAAQEBAACUIgLjCc_ILElVCC7ILEotBgA",
+   "monsters": [
+    {
+     "count": 17,
+     "link": "https://map.opengea.tech/#2.AgC8BJgEBgEAAQEBAACUIgITiswvzUtXcCvKLy5RcClKTM_PAwA",
+     "ref": "monster:young-frost-dragon"
+    },
+    {
+     "count": 11,
+     "link": "https://map.opengea.tech/#2.AgC0BbgFBgEAAQEBAACUIgLjcSvKLy5RcClKTM_PAwA",
+     "ref": "monster:frost-dragon"
+    },
+    {
+     "count": 5,
+     "link": "https://map.opengea.tech/#2.AgCCBMgDBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
+     "ref": "monster:orc-infantry"
+    },
+    {
+     "count": 5,
+     "link": "https://map.opengea.tech/#2.AgCaBKAFBgEAAQEBAACUIgLjCinNSylKVAhKLAEA",
+     "ref": "monster:tundra-rat"
+    },
+    {
+     "count": 3,
+     "link": "https://map.opengea.tech/#2.AgCqBMQDBgEAAQEBAACUIgLj9S9KVnBKLSpOLcpOLQIA",
+     "ref": "monster:orc-berserker"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDGBPIDBgEAAQEBAACUIgLj8i9KVgjOSMxNzAMA",
+     "ref": "monster:orc-shaman"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDWBOgDBgEAAQEBAACUIgLj9i9KVnBPzUstSswBAA",
+     "ref": "monster:orc-general"
+    }
+   ],
+   "name": {
+    "en": "White Spires",
+    "es": "Agujas Blancas",
+    "pt": "Espinhos Brancos",
+    "zh": "白色尖峰"
+   },
+   "near": [
+    "place:nordha-depot",
+    "place:salazar-shop",
+    "place:pirate-ship",
+    "place:ancient-tombs",
+    "place:ferag-courier-stable",
+    "place:nordha-residency-village"
+   ],
+   "npcs": [],
+   "ref": "place:white-spires",
+   "render": {
+    "size": [
+     1200,
+     500
+    ],
+    "src": "/renders/places/white-spires.webp"
+   },
+   "services": [],
+   "town": "place:east-nordha",
    "underground": false
   },
   {

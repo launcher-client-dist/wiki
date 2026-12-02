@@ -5509,6 +5509,177 @@
    "behaviour": {
     "flees": false,
     "jumpsFloors": false,
+    "leaps": {
+     "every": 2.5
+    },
+    "seesInvisible": true,
+    "spellsOnly": false,
+    "summons": [
+     {
+      "cap": 1,
+      "every": 20.0,
+      "kind": "waves",
+      "monster": "young-frost-dragon",
+      "perCast": 1
+     },
+     {
+      "cap": 1,
+      "every": 20.0,
+      "kind": "waves",
+      "monster": "frost-dragon",
+      "perCast": 1
+     }
+    ]
+   },
+   "boss": true,
+   "drops": [],
+   "family": null,
+   "grid": "/icons/monsters128/cold-baron.png",
+   "how": "timed",
+   "id": "cold-baron",
+   "level": {
+    "max": 105,
+    "min": 73
+   },
+   "loot": null,
+   "places": [],
+   "render": {
+    "size": [
+     512,
+     228
+    ],
+    "src": "/renders/monsters/cold-baron.webp"
+   },
+   "respawn": [
+    420
+   ],
+   "spells": [
+    {
+     "cooldown": 7.0,
+     "damage": 142,
+     "debuff": {
+      "seconds": 5,
+      "stat": "moveSpeed",
+      "value": -5
+     },
+     "element": 0,
+     "icon": "/icons/spells/29.png",
+     "key": 29,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 2
+     }
+    },
+    {
+     "cooldown": 6.0,
+     "damage": 113,
+     "element": 7,
+     "icon": "/icons/spells/186.png",
+     "key": 186,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 2
+     },
+     "ranged": true,
+     "spell": "spell:s105"
+    },
+    {
+     "cooldown": 10.0,
+     "damage": 142,
+     "element": 7,
+     "icon": "/icons/spells/75.png",
+     "key": 75,
+     "kind": "at",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     },
+     "spell": "spell:s5"
+    },
+    {
+     "cooldown": 16.0,
+     "damage": 172,
+     "element": 7,
+     "icon": "/icons/spells/118.png",
+     "key": 118,
+     "kind": "around",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
+    },
+    {
+     "cooldown": 12.0,
+     "damage": 108,
+     "element": 6,
+     "icon": "/icons/spells/124.png",
+     "key": 124,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 1
+     },
+     "push": 2,
+     "ranged": true
+    },
+    {
+     "cooldown": 20.0,
+     "damage": 237,
+     "element": 6,
+     "icon": "/icons/spells/123.png",
+     "key": 123,
+     "kind": "around",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
+    }
+   ],
+   "stats": {
+    "armor": 85,
+    "attackSpeed": 13,
+    "damage": 95,
+    "defense": 75,
+    "exp": 20000,
+    "health": 20000,
+    "magic": 130,
+    "moveSpeed": 34,
+    "range": 20
+   },
+   "variants": [],
+   "windows": [
+    {
+     "hours": [
+      4,
+      7
+     ],
+     "link": "https://map.opengea.tech/#2.AgDOBdoFBgEAAQEBAACUIgLjcs7PSVFwSizKzwMA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    }
+   ]
+  },
+  {
+   "behaviour": {
+    "flees": false,
+    "jumpsFloors": false,
     "seesInvisible": true,
     "spellsOnly": false
    },
@@ -6496,163 +6667,22 @@
       "cap": 2,
       "every": 20.0,
       "kind": "waves",
-      "monster": "conquest-fowler",
-      "perCast": 1
+      "monster": "conquest-priestess",
+      "perCast": 2
      }
     ]
    },
    "boss": true,
-   "drops": [
-    {
-     "amount": [
-      4,
-      13
-     ],
-     "item": "gold",
-     "quality": false,
-     "tier": "sempre",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "colocasia-seed",
-     "quality": false,
-     "tier": "incomum",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "forsaken-cross",
-     "quality": false,
-     "tier": "incomum",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      2
-     ],
-     "item": "mana-potion",
-     "quality": false,
-     "tier": "incomum",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "big-mana-potion",
-     "quality": false,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "black-bag",
-     "quality": true,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "clear-gem",
-     "quality": false,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "crystal-amulet",
-     "quality": true,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "evil-spellbook-summon-death",
-     "quality": false,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "scarf",
-     "quality": true,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "silver-amulet",
-     "quality": true,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "silver-dagger",
-     "quality": true,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "yellow-rune-raido",
-     "quality": false,
-     "tier": "raro",
-     "unique": false
-    },
-    {
-     "amount": [
-      1,
-      1
-     ],
-     "item": "quoki-shoes",
-     "quality": true,
-     "tier": "muito-raro",
-     "unique": false
-    }
-   ],
+   "drops": [],
    "family": "Conquest",
    "grid": "/icons/monsters128/conquest-oracle.png",
    "how": "timed",
    "id": "conquest-oracle",
    "level": {
-    "max": 83,
-    "min": 58
+    "max": 95,
+    "min": 67
    },
-   "loot": 16,
+   "loot": null,
    "places": [],
    "render": {
     "size": [
@@ -6714,6 +6744,20 @@
       "approx": true,
       "oneIn": 7
      }
+    },
+    {
+     "cooldown": 10.0,
+     "damage": 156,
+     "element": 4,
+     "icon": "/icons/spells/80.png",
+     "key": 80,
+     "kind": "at",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     },
+     "ranged": true,
+     "spell": "spell:s80"
     }
    ],
    "stats": {
@@ -6721,7 +6765,7 @@
     "attackSpeed": 12,
     "damage": 40,
     "defense": 50,
-    "exp": 10000,
+    "exp": 15000,
     "health": 10000,
     "magic": 100,
     "moveSpeed": 26,
@@ -6731,12 +6775,18 @@
    "windows": [
     {
      "hours": [
-      14,
-      17
+      1,
+      4
      ],
-     "link": "https://map.opengea.tech/#2.AgD5BZECBgEAAQEBAACUIgLjd87PKyxNLS5R8C9KTM5JBQA",
+     "link": "https://map.opengea.tech/#2.AgD5BYUCBgEAAQEBAACUIgLjd87PKyxNLS5R8C9KTM5JBQA",
      "place": {
-      "near": null,
+      "near": {
+       "en": "Conquest Arena",
+       "es": "Arena de Conquista",
+       "pt": "Arena Conquest",
+       "zh": "征服竞技场"
+      },
+      "ref": "place:conquest-arena",
       "town": {
        "en": "Vecan",
        "es": "Vecan",
@@ -6886,7 +6936,7 @@
      "item": "yellow-rune-raido",
      "quality": false,
      "tier": "raro",
-     "unique": false
+     "unique": true
     },
     {
      "amount": [
@@ -8830,21 +8880,6 @@
    "loot": 29,
    "places": [
     {
-     "count": 19,
-     "link": "https://map.opengea.tech/#2.AgDUBOMBBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
-     "place": {
-      "near": null,
-      "town": {
-       "en": "Dorosam",
-       "es": "Dorosam",
-       "pt": "Dorosam",
-       "zh": "多罗萨姆"
-      },
-      "townRef": "place:dorosam",
-      "underground": false
-     }
-    },
-    {
      "count": 16,
      "link": "https://map.opengea.tech/#2.AgChA1cGARoBAQEAABRoIwLjcUkty8xRCC7ITEktAgA",
      "place": {
@@ -8860,16 +8895,10 @@
      }
     },
     {
-     "count": 6,
-     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
+     "count": 12,
+     "link": "https://map.opengea.tech/#2.AgDUBOMBBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
      "place": {
-      "near": {
-       "en": "Jebidiah's Hut",
-       "es": "Cabaña de Jebidiah",
-       "pt": "Cabana de Jebidiah",
-       "zh": "杰比迪亚的小屋"
-      },
-      "ref": "place:jebidiah-s-hut",
+      "near": null,
       "town": {
        "en": "Dorosam",
        "es": "Dorosam",
@@ -8908,6 +8937,27 @@
       },
       "townRef": "place:dorosam",
       "underground": true
+     }
+    },
+    {
+     "count": 3,
+     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
+     "place": {
+      "near": {
+       "en": "Jebidiah's Hut",
+       "es": "Cabaña de Jebidiah",
+       "pt": "Cabana de Jebidiah",
+       "zh": "杰比迪亚的小屋"
+      },
+      "ref": "place:jebidiah-s-hut",
+      "town": {
+       "en": "Dorosam",
+       "es": "Dorosam",
+       "pt": "Dorosam",
+       "zh": "多罗萨姆"
+      },
+      "townRef": "place:dorosam",
+      "underground": false
      }
     },
     {
@@ -10142,6 +10192,132 @@
     "magic": 40,
     "moveSpeed": 30,
     "range": 13
+   },
+   "variants": [],
+   "windows": []
+  },
+  {
+   "behaviour": {
+    "flees": false,
+    "jumpsFloors": false,
+    "leaps": {
+     "every": 2.5
+    },
+    "seesInvisible": true,
+    "spellsOnly": false
+   },
+   "boss": false,
+   "drops": [],
+   "family": "Dragon",
+   "grid": "/icons/monsters128/frost-dragon.png",
+   "how": "spawn",
+   "id": "frost-dragon",
+   "level": {
+    "max": 88,
+    "min": 62
+   },
+   "loot": null,
+   "places": [
+    {
+     "count": 11,
+     "link": "https://map.opengea.tech/#2.AgC0BbgFBgEAAQEBAACUIgLjcSvKLy5RcClKTM_PAwA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    }
+   ],
+   "render": {
+    "size": [
+     512,
+     228
+    ],
+    "src": "/renders/monsters/frost-dragon.webp"
+   },
+   "respawn": [
+    540
+   ],
+   "spells": [
+    {
+     "cooldown": 8.0,
+     "damage": 109,
+     "debuff": {
+      "seconds": 5,
+      "stat": "moveSpeed",
+      "value": -5
+     },
+     "element": 0,
+     "icon": "/icons/spells/29.png",
+     "key": 29,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 2
+     }
+    },
+    {
+     "cooldown": 7.0,
+     "damage": 89,
+     "element": 7,
+     "icon": "/icons/spells/186.png",
+     "key": 186,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 2
+     },
+     "ranged": true,
+     "spell": "spell:s105"
+    },
+    {
+     "cooldown": 12.0,
+     "damage": 109,
+     "element": 7,
+     "icon": "/icons/spells/75.png",
+     "key": 75,
+     "kind": "at",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     },
+     "spell": "spell:s5"
+    },
+    {
+     "cooldown": 20.0,
+     "damage": 139,
+     "element": 7,
+     "icon": "/icons/spells/118.png",
+     "key": 118,
+     "kind": "around",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
+    }
+   ],
+   "stats": {
+    "armor": 75,
+    "attackSpeed": 11,
+    "damage": 80,
+    "defense": 70,
+    "exp": 12000,
+    "health": 5000,
+    "magic": 85,
+    "moveSpeed": 38,
+    "range": 20
    },
    "variants": [],
    "windows": []
@@ -21152,6 +21328,27 @@
      }
     },
     {
+     "count": 3,
+     "link": "https://map.opengea.tech/#2.AgCqBMQDBgEAAQEBAACUIgLj9S9KVnBKLSpOLcpOLQIA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    },
+    {
      "count": 2,
      "link": "https://map.opengea.tech/#2.AgDhAaQEBgEKAQEBAAAUtIjj9S9KVnBKLSpOLcpOLQIA",
      "place": {
@@ -21511,6 +21708,27 @@
     },
     {
      "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDWBOgDBgEAAQEBAACUIgLj9i9KVnBPzUstSswBAA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
      "link": "https://map.opengea.tech/#2.AgBlxAQGAQcBAQEAABSEiOP2L0pWcE_NSy1KzAEA",
      "place": {
       "near": null,
@@ -21752,6 +21970,27 @@
     },
     {
      "count": 5,
+     "link": "https://map.opengea.tech/#2.AgCCBMgDBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    },
+    {
+     "count": 5,
      "link": "https://map.opengea.tech/#2.AgDBAfYDBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
      "place": {
       "near": {
@@ -21824,27 +22063,6 @@
     },
     {
      "count": 2,
-     "link": "https://map.opengea.tech/#2.AgCCBMgDBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
-     "place": {
-      "near": {
-       "en": "Nordha Depot",
-       "es": "Depósito de Nordha",
-       "pt": "Depósito de Nordha",
-       "zh": "诺尔达仓库"
-      },
-      "ref": "place:nordha-depot",
-      "town": {
-       "en": "East Nordha",
-       "es": "Nordha Este",
-       "pt": "Nordha Oriental",
-       "zh": "东诺尔达"
-      },
-      "townRef": "place:east-nordha",
-      "underground": false
-     }
-    },
-    {
-     "count": 2,
      "link": "https://map.opengea.tech/#2.AgDZAYIEBgEDAQEBAAAUIiLj8S9KVvDMS0vMKymqBAA",
      "place": {
       "near": {
@@ -21903,27 +22121,6 @@
        "zh": "巴西尔"
       },
       "townRef": "place:basile",
-      "underground": false
-     }
-    },
-    {
-     "count": 1,
-     "link": "https://map.opengea.tech/#2.AgCMBL4DBgEAAQEBAACUIgLj8S9KVvDMS0vMKymqBAA",
-     "place": {
-      "near": {
-       "en": "Salazar Shop",
-       "es": "Tienda Salazar",
-       "pt": "Loja Salazar",
-       "zh": "萨拉查商店"
-      },
-      "ref": "place:salazar-shop",
-      "town": {
-       "en": "East Nordha",
-       "es": "Nordha Este",
-       "pt": "Nordha Oriental",
-       "zh": "东诺尔达"
-      },
-      "townRef": "place:east-nordha",
       "underground": false
      }
     },
@@ -22232,6 +22429,27 @@
        "zh": "巴西尔"
       },
       "townRef": "place:basile",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDGBPIDBgEAAQEBAACUIgLj8i9KVgjOSMxNzAMA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
       "underground": false
      }
     }
@@ -23234,6 +23452,21 @@
      }
     },
     {
+     "count": 14,
+     "link": "https://map.opengea.tech/#2.AgCSBIECBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
+     "place": {
+      "near": null,
+      "town": {
+       "en": "Dorosam",
+       "es": "Dorosam",
+       "pt": "Dorosam",
+       "zh": "多罗萨姆"
+      },
+      "townRef": "place:dorosam",
+      "underground": false
+     }
+    },
+    {
      "count": 9,
      "link": "https://map.opengea.tech/#2.AgD-AmAGAQABAQEAAJQiAhMISC0uycxJzUtOVQguSCzPAwA",
      "place": {
@@ -23255,10 +23488,16 @@
      }
     },
     {
-     "count": 7,
-     "link": "https://map.opengea.tech/#2.AgCSBIECBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
+     "count": 6,
+     "link": "https://map.opengea.tech/#2.AgDWA-0BBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
      "place": {
-      "near": null,
+      "near": {
+       "en": "Jebidiah's Hut",
+       "es": "Cabaña de Jebidiah",
+       "pt": "Cabana de Jebidiah",
+       "zh": "杰比迪亚的小屋"
+      },
+      "ref": "place:jebidiah-s-hut",
       "town": {
        "en": "Dorosam",
        "es": "Dorosam",
@@ -23303,27 +23542,6 @@
       },
       "townRef": "place:basile-west-tower",
       "underground": true
-     }
-    },
-    {
-     "count": 3,
-     "link": "https://map.opengea.tech/#2.AgDWA-0BBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
-     "place": {
-      "near": {
-       "en": "Jebidiah's Hut",
-       "es": "Cabaña de Jebidiah",
-       "pt": "Cabana de Jebidiah",
-       "zh": "杰比迪亚的小屋"
-      },
-      "ref": "place:jebidiah-s-hut",
-      "town": {
-       "en": "Dorosam",
-       "es": "Dorosam",
-       "pt": "Dorosam",
-       "zh": "多罗萨姆"
-      },
-      "townRef": "place:dorosam",
-      "underground": false
      }
     },
     {
@@ -35728,7 +35946,7 @@
    "loot": 36,
    "places": [
     {
-     "count": 10,
+     "count": 8,
      "link": "https://map.opengea.tech/#2.AgCXBb8DBgEPAQEBAAAUCCIC4w3Jz01ScC9NLErJTMwDAA",
      "place": {
       "near": null,
@@ -35791,6 +36009,27 @@
       },
       "townRef": "place:plains-cathedral",
       "underground": true
+     }
+    },
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgDpBY0CBgEAAQEBAACUIgLjDcnPTVJwL00sSslMzAMA",
+     "place": {
+      "near": {
+       "en": "Conquest Arena",
+       "es": "Arena de Conquista",
+       "pt": "Arena Conquest",
+       "zh": "征服竞技场"
+      },
+      "ref": "place:conquest-arena",
+      "town": {
+       "en": "Vecan",
+       "es": "Vecan",
+       "pt": "Vecan",
+       "zh": "维坎"
+      },
+      "townRef": "place:vecan",
+      "underground": false
      }
     }
    ],
@@ -36243,7 +36482,13 @@
      "count": 5,
      "link": "https://map.opengea.tech/#2.AgCaBKAFBgEAAQEBAACUIgLjCinNSylKVAhKLAEA",
      "place": {
-      "near": null,
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
       "town": {
        "en": "East Nordha",
        "es": "Nordha Este",
@@ -38694,6 +38939,121 @@
    "variants": [
     "amphitere"
    ],
+   "windows": []
+  },
+  {
+   "behaviour": {
+    "flees": false,
+    "jumpsFloors": false,
+    "leaps": {
+     "every": 2.5
+    },
+    "seesInvisible": true,
+    "spellsOnly": false
+   },
+   "boss": false,
+   "drops": [],
+   "family": "Dragon",
+   "grid": "/icons/monsters128/young-frost-dragon.png",
+   "how": "spawn",
+   "id": "young-frost-dragon",
+   "level": {
+    "max": 74,
+    "min": 52
+   },
+   "loot": null,
+   "places": [
+    {
+     "count": 17,
+     "link": "https://map.opengea.tech/#2.AgC8BJgEBgEAAQEBAACUIgITiswvzUtXcCvKLy5RcClKTM_PAwA",
+     "place": {
+      "near": {
+       "en": "White Spires",
+       "es": "Agujas Blancas",
+       "pt": "Espinhos Brancos",
+       "zh": "白色尖峰"
+      },
+      "ref": "place:white-spires",
+      "town": {
+       "en": "East Nordha",
+       "es": "Nordha Este",
+       "pt": "Nordha Oriental",
+       "zh": "东诺尔达"
+      },
+      "townRef": "place:east-nordha",
+      "underground": false
+     }
+    }
+   ],
+   "render": {
+    "size": [
+     512,
+     228
+    ],
+    "src": "/renders/monsters/young-frost-dragon.webp"
+   },
+   "respawn": [
+    450
+   ],
+   "spells": [
+    {
+     "cooldown": 8.0,
+     "damage": 109,
+     "debuff": {
+      "seconds": 5,
+      "stat": "moveSpeed",
+      "value": -5
+     },
+     "element": 0,
+     "icon": "/icons/spells/29.png",
+     "key": 29,
+     "kind": "at",
+     "oneIn": {
+      "approx": true,
+      "oneIn": 2
+     }
+    },
+    {
+     "cooldown": 7.0,
+     "damage": 89,
+     "element": 7,
+     "icon": "/icons/spells/186.png",
+     "key": 186,
+     "kind": "at",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 2
+     },
+     "ranged": true,
+     "spell": "spell:s105"
+    },
+    {
+     "cooldown": 9.0,
+     "damage": 92,
+     "element": 7,
+     "icon": "/icons/spells/87.png",
+     "key": 87,
+     "kind": "at",
+     "oneIn": {
+      "approx": false,
+      "oneIn": 2
+     },
+     "ranged": true,
+     "spell": "spell:s18"
+    }
+   ],
+   "stats": {
+    "armor": 65,
+    "attackSpeed": 12,
+    "damage": 75,
+    "defense": 60,
+    "exp": 7000,
+    "health": 3000,
+    "magic": 85,
+    "moveSpeed": 35,
+    "range": 20
+   },
+   "variants": [],
    "windows": []
   }
  ]

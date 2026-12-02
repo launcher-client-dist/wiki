@@ -286,7 +286,9 @@
     "red-spellbook-water-pillar"
    ],
    "casters": [
+    "monster:cold-baron",
     "monster:conquest-oracle",
+    "monster:frost-dragon",
     "monster:tomb-diviner"
    ],
    "cooldown": 20.0,
@@ -993,7 +995,8 @@
     "monster:imp",
     "monster:mateo-the-bandit",
     "monster:obelisk",
-    "monster:the-blackhat"
+    "monster:the-blackhat",
+    "monster:young-frost-dragon"
    ],
    "cooldown": 2.5,
    "formula": {
@@ -2816,7 +2819,9 @@
    "books": [
     "evil-spellbook-dark-beam"
    ],
-   "casters": [],
+   "casters": [
+    "monster:conquest-oracle"
+   ],
    "cooldown": 20.0,
    "formula": {
     "heal": false,
@@ -3316,7 +3321,11 @@
    "books": [
     "blue-spellbook-water-wave"
    ],
-   "casters": [],
+   "casters": [
+    "monster:cold-baron",
+    "monster:frost-dragon",
+    "monster:young-frost-dragon"
+   ],
    "cooldown": 10.0,
    "formula": {
     "heal": false,
@@ -3898,7 +3907,7 @@
    "name": {
     "en": "Prima Draw",
     "es": "Desenfunde Primero",
-    "pt": "Prima Draw",
+    "pt": "Saque Primeiro",
     "zh": "先手拔刀"
    },
    "ranks": 1,
@@ -3912,7 +3921,7 @@
    "text": {
     "en": "While holding one Regular Weapon with no Shield, reduces the cooldown of Blade and Physical spells by 50% and gain 10% Spellvamp",
     "es": "Mientras sostienes un Arma Regular sin Escudo, reduce la recarga de los hechizos de Filo y Físicos en un 50% y gana 10% de Vampirismo Mágico",
-    "pt": "While holding one Regular Weapon with no Shield, reduces the cooldown of Blade and Physical spells by 50% and gain 10% Spellvamp",
+    "pt": "Enquanto segura uma Arma Normal sem Escudo, reduz o tempo de recarga das magias de Lâmina e Físicas em 50% e te dá 10% de Vampirismo Mágico",
     "zh": "手持一件常规武器且不持盾牌时，刀刃和物理法术的冷却时间缩短50%，并获得10%法术吸血"
    }
   },
@@ -3941,8 +3950,8 @@
    "id": "shining-front",
    "name": {
     "en": "Shining Front",
-    "es": "Shining Front",
-    "pt": "Shining Front",
+    "es": "Frente Resplandeciente",
+    "pt": "Frente Reluzente",
     "zh": "闪耀前线"
    },
    "ranks": 1,
@@ -3954,8 +3963,8 @@
    ],
    "text": {
     "en": "Casting a Heal spell will also cast \"Healing Wind\". Also, Heal spells cost 25% less Mana",
-    "es": "Heal spells are amplified and cost 25% less Mana",
-    "pt": "Casting a Heal spell will also cast \"Healing Wind\". Also, Heal spells cost 25% less Mana",
+    "es": "Lanzar un hechizo de Curación también lanzará \"Healing Wind\". Además, los hechizos de Curación cuestan 25% menos Maná",
+    "pt": "Lançar uma magia de Cura também lança \"Healing Wind\". Além disso, magias de Cura custam 25% menos Mana",
     "zh": "施放治疗法术时，还会施放“治愈之风”。此外，治疗法术少消耗25%法力"
    }
   },
@@ -3964,7 +3973,7 @@
    "name": {
     "en": "Thorough Judgment",
     "es": "Juicio Exhaustivo",
-    "pt": "Thorough Judgment",
+    "pt": "Julgamento Minucioso",
     "zh": "彻底审判"
    },
    "ranks": 1,
@@ -3976,7 +3985,7 @@
    "text": {
     "en": "Holy spells have +10 Base Damage and +1 Area of Effect",
     "es": "Los hechizos Sagrados tienen +10 de Daño Base y +1 de Área de Efecto",
-    "pt": "Holy spells have +10 Base Damage and +1 Area of Effect",
+    "pt": "Magias Sagradas têm +10 de Dano Base e +1 de Área de Efeito",
     "zh": "神圣法术拥有+10基础伤害和+1作用范围"
    }
   },
@@ -4113,7 +4122,7 @@
    "name": {
     "en": "Geomancer",
     "es": "Geomante",
-    "pt": "Geomancer",
+    "pt": "Geomante",
     "zh": "土占师"
    },
    "ranks": 1,
@@ -4130,7 +4139,7 @@
    "text": {
     "en": "While in water, Water spells will also cast \"Geyser\". While not, Earth spells will also cast \"Rock Shield\"",
     "es": "En el agua, los hechizos de Agua también lanzarán \"Geyser\". Fuera de ella, los hechizos de Tierra también lanzarán \"Rock Shield\"",
-    "pt": "While in water, Water spells will also cast \"Geyser\". While not, Earth spells will also cast \"Rock Shield\"",
+    "pt": "Dentro da água, magias de Água também lançam \"Geyser\". Fora dela, magias de Terra também lançam \"Rock Shield\"",
     "zh": "身处水中时，水系法术还会施放“间歇泉”。不在水中时，大地法术还会施放“岩盾”"
    }
   },
@@ -4168,7 +4177,7 @@
    "name": {
     "en": "Meditation",
     "es": "Meditación",
-    "pt": "Meditation",
+    "pt": "Meditação",
     "zh": "冥想"
    },
    "ranks": 3,
@@ -4182,7 +4191,7 @@
    "text": {
     "en": "Time and Mystic spells cost 7/13/20% less Mana",
     "es": "Los hechizos de Tiempo y Místicos cuestan 7/13/20% menos Maná",
-    "pt": "Time and Mystic spells cost 7/13/20% less Mana",
+    "pt": "Magias de Tempo e Místicas custam 7/13/20% menos Mana",
     "zh": "时间和神秘法术少消耗7/13/20%法力"
    }
   },
@@ -4191,7 +4200,7 @@
    "name": {
     "en": "Hunt Prep",
     "es": "Preparación de Caza",
-    "pt": "Hunt Prep",
+    "pt": "Preparo de Caça",
     "zh": "狩猎准备"
    },
    "ranks": 1,
@@ -4205,7 +4214,7 @@
    "text": {
     "en": "Casting a Time or Mystic spell will cast \"Grand Trap\" before it",
     "es": "Lanzar un hechizo de Tiempo o Místico lanzará \"Grand Trap\" antes de él",
-    "pt": "Casting a Time or Mystic spell will cast \"Grand Trap\" before it",
+    "pt": "Lançar uma magia de Tempo ou Mística lança \"Grand Trap\" antes dela",
     "zh": "施放时间或神秘法术时，会先施放“巨型陷阱”"
    }
   },
@@ -4252,7 +4261,7 @@
    "name": {
     "en": "Divine Pull",
     "es": "Atracción Divina",
-    "pt": "Divine Pull",
+    "pt": "Atração Divina",
     "zh": "神圣牵引"
    },
    "ranks": 1,
@@ -4262,7 +4271,7 @@
    "text": {
     "en": "Taunt gains +1 Area of Effect and will also cast \"Divine Pull\"",
     "es": "Provocar gana +1 de Área de Efecto y también lanzará \"Divine Pull\"",
-    "pt": "Taunt gains +1 Area of Effect and will also cast \"Divine Pull\"",
+    "pt": "A magia \"Taunt\" ganha +1 de Área de Efeito e também lança \"Divine Pull\"",
     "zh": "嘲讽获得+1作用范围，并且还会施放“神圣牵引”"
    }
   },
@@ -4271,7 +4280,7 @@
    "name": {
     "en": "Shield Throw",
     "es": "Lanzamiento de Escudo",
-    "pt": "Shield Throw",
+    "pt": "Arremesso de Escudo",
     "zh": "盾牌投掷"
    },
    "ranks": 1,
@@ -4281,7 +4290,7 @@
    "text": {
     "en": "Casting a Defense spell will give your next attack +40 Range and cast \"Shield Throw\" towards your target",
     "es": "Lanzar un hechizo de Defensa dará a tu próximo ataque +40 de Alcance y lanzará \"Shield Throw\" hacia tu objetivo",
-    "pt": "Casting a Defense spell will give your next attack +40 Range and cast \"Shield Throw\" towards your target",
+    "pt": "Lançar uma magia de Defesa dá +40 de Alcance ao seu próximo ataque e lança \"Shield Throw\" em direção ao seu alvo",
     "zh": "施放防御法术会使你的下一次攻击获得+40射程，并朝目标施放“盾牌投掷”"
    }
   },
@@ -4290,7 +4299,7 @@
    "name": {
     "en": "Indecent Gesture",
     "es": "Gesto Indecente",
-    "pt": "Indecent Gesture",
+    "pt": "Gesto Indecente",
     "zh": "不雅手势"
    },
    "ranks": 1,
@@ -4300,7 +4309,7 @@
    "text": {
     "en": "Taunt gains +1 Area of Effect and will debuff target's Movespeed by 5 for 5 seconds",
     "es": "Provocar gana +1 de Área de Efecto y reducirá la Velocidad de Movimiento del objetivo en 5 por 5 segundos",
-    "pt": "Taunt gains +1 Area of Effect and will debuff target's Movespeed by 5 for 5 seconds",
+    "pt": "A magia \"Taunt\" ganha +1 de Área de Efeito e reduz a Velocidade de Movimento do alvo em 5 por 5 segundos",
     "zh": "嘲讽获得+1作用范围，并使目标的移动速度降低5，持续5秒"
    }
   },
@@ -4309,7 +4318,7 @@
    "name": {
     "en": "Cannon Ball",
     "es": "Bala de Cañón",
-    "pt": "Cannon Ball",
+    "pt": "Bala de Canhão",
     "zh": "炮弹"
    },
    "ranks": 1,
@@ -4319,7 +4328,7 @@
    "text": {
     "en": "Thrash gains +10 Base Damage, +1 Area of Effect and +1 Range",
     "es": "Embestida gana +10 de Daño Base, +1 de Área de Efecto y +1 de Alcance",
-    "pt": "Thrash gains +10 Base Damage, +1 Area of Effect and +1 Range",
+    "pt": "A magia \"Thrash\" ganha +10 de Dano Base, +1 de Área de Efeito e +1 de Alcance",
     "zh": "跃击获得+10基础伤害、+1作用范围和+1射程"
    }
   },
@@ -4328,7 +4337,7 @@
    "name": {
     "en": "Razor Sprint",
     "es": "Sprint Cortante",
-    "pt": "Razor Sprint",
+    "pt": "Corrida Afiada",
     "zh": "剃刀疾跑"
    },
    "ranks": 1,
@@ -4338,7 +4347,7 @@
    "text": {
     "en": "Dashing or Teleporting will Damage enemies it passes through. Also gives the spell \"Dash\" extended range",
     "es": "Avanzar o teletransportarte dañará a los enemigos que atraviese. También da al hechizo \"Dash\" un alcance extendido",
-    "pt": "Dashing or Teleporting will Damage enemies it passes through. Also gives the spell \"Dash\" extended range",
+    "pt": "Avançar ou se teletransportar causa dano aos inimigos pelos quais você passa. Também dá à magia \"Dash\" um alcance maior",
     "zh": "冲刺或传送会对途经的敌人造成伤害。同时让法术“冲刺”获得更远的射程"
    }
   },
@@ -4347,7 +4356,7 @@
    "name": {
     "en": "Charged Body",
     "es": "Cuerpo Cargado",
-    "pt": "Charged Body",
+    "pt": "Corpo Carregado",
     "zh": "带电之躯"
    },
    "ranks": 1,
@@ -4359,7 +4368,7 @@
    "text": {
     "en": "Casting an Energy spell will also cast \"Charged Ground\". Also, Frantic Conjury will now cast \"Conjure Energy\"",
     "es": "Lanzar un hechizo de Energía también lanzará \"Charged Ground\". Además, Conjuración Frenética ahora lanzará \"Conjure Energy\"",
-    "pt": "Casting an Energy spell will also cast \"Charged Ground\". Also, Frantic Conjury will now cast \"Conjure Energy\"",
+    "pt": "Lançar uma magia de Energia também lança \"Charged Ground\". Além disso, Conjuração Frenética agora lança \"Conjure Energy\"",
     "zh": "施放能量法术时，还会施放“带电大地”。此外，狂乱咒术现在会施放“凝聚能量”"
    }
   },
@@ -4367,8 +4376,8 @@
    "id": "shift-wardens",
    "name": {
     "en": "Shift Wardens",
-    "es": "Shift Wardens",
-    "pt": "Shift Wardens",
+    "es": "Guardianes del Cambio",
+    "pt": "Guardiões da Mudança",
     "zh": "变换守卫"
    },
    "ranks": 1,
@@ -4377,8 +4386,8 @@
    ],
    "text": {
     "en": "Gain +5 Attackspeed if you have 15 or more extra Magic. Additionally, Dash and Teleporting spells cost 25% less mana",
-    "es": "Gain 1 Attackspeed per 10 Magic points. Additionally, Dash and Teleporting spells cost 25% less mana",
-    "pt": "Gain +5 Attackspeed if you have 15 or more extra Magic. Additionally, Dash and Teleporting spells cost 25% less mana",
+    "es": "Gana +5 de Velocidad de Ataque si tienes 15 o más de Magia extra. Además, los hechizos de Dash y de teletransporte cuestan 25% menos maná",
+    "pt": "Ganhe +5 de Velocidade de Ataque se tiver 15 ou mais de Magia extra. Além disso, magias de Dash e de teletransporte custam 25% menos mana",
     "zh": "如果你拥有15点或以上额外法术强度，获得+5攻击速度。此外，冲刺和传送法术少消耗25%法力"
    }
   },
@@ -4387,7 +4396,7 @@
    "name": {
     "en": "Chrono Conversion",
     "es": "Conversión Crónica",
-    "pt": "Chrono Conversion",
+    "pt": "Conversão Crônica",
     "zh": "时序转换"
    },
    "ranks": 1,
@@ -4401,7 +4410,7 @@
    "text": {
     "en": "Gain +15 Magic if you have 5 or more extra Movespeed. Additionally, reduces the cooldown of Time and Mystic spells by 35%",
     "es": "Gana +15 de Magia si tienes 5 o más de Velocidad de Movimiento extra. Además, reduce la recarga de los hechizos de Tiempo y Místicos en 35%",
-    "pt": "Gain +15 Magic if you have 5 or more extra Movespeed. Additionally, reduces the cooldown of Time and Mystic spells by 35%",
+    "pt": "Ganhe +15 de Magia se tiver 5 ou mais de Velocidade de Movimento extra. Além disso, reduz o tempo de recarga das magias de Tempo e Místicas em 35%",
     "zh": "如果你拥有5点或以上额外移动速度，获得+15法术强度。此外，时间和神秘法术的冷却时间缩短35%"
    }
   },
@@ -4410,7 +4419,7 @@
    "name": {
     "en": "Deferred Reverence",
     "es": "Reverencia Diferida",
-    "pt": "Deferred Reverence",
+    "pt": "Reverência Adiada",
     "zh": "延迟的敬畏"
    },
    "ranks": 1,
@@ -4424,7 +4433,7 @@
    "text": {
     "en": "Hitting a target with an Arrow or Blade spell will heal you by (Magic / 3), doubled if you hit your current target",
     "es": "Acertar a un objetivo con un hechizo de Flecha o Filo te curará (Magia / 3), el doble si aciertas a tu objetivo actual",
-    "pt": "Hitting a target with an Arrow or Blade spell will heal you by (Magic / 3), doubled if you hit your current target",
+    "pt": "Acertar um alvo com uma magia de Flecha ou Lâmina te cura em (Magia / 3), em dobro se você acertar seu alvo atual",
     "zh": "用箭矢或刀刃法术命中目标时，会为你恢复（法术强度 / 3）点生命，命中当前目标时翻倍"
    }
   },
@@ -4433,7 +4442,7 @@
    "name": {
     "en": "Mother's Embrace",
     "es": "Abrazo de Madre",
-    "pt": "Mother's Embrace",
+    "pt": "Abraço da Mãe",
     "zh": "母亲的拥抱"
    },
    "ranks": 1,
@@ -4444,7 +4453,7 @@
    "text": {
     "en": "Arrow spells will be cast twice, but they both deal half the damage",
     "es": "Los hechizos de Flecha se lanzarán dos veces, pero ambos infligen la mitad del daño",
-    "pt": "Arrow spells will be cast twice, but they both deal half the damage",
+    "pt": "Magias de Flecha são lançadas duas vezes, mas cada uma causa metade do dano",
     "zh": "箭矢法术会施放两次，但两次都只造成一半伤害"
    }
   },
@@ -4453,7 +4462,7 @@
    "name": {
     "en": "Slash And Dash",
     "es": "Tajo y Carrera",
-    "pt": "Slash And Dash",
+    "pt": "Golpe e Avanço",
     "zh": "斩击冲刺"
    },
    "ranks": 1,
@@ -4463,7 +4472,7 @@
    "text": {
     "en": "When you Backstab a target, deal 1.5x Damage and cast \"Haste\"",
     "es": "Cuando apuñalas por la espalda a un objetivo, inflige 1.5x de Daño y lanza \"Haste\"",
-    "pt": "When you Backstab a target, deal 1.5x Damage and cast \"Haste\"",
+    "pt": "Ao atacar um alvo pelas costas, causa 1,5x de Dano e lança \"Haste\"",
     "zh": "背刺目标时，造成1.5倍伤害并施放“加速”"
    }
   },
@@ -4472,7 +4481,7 @@
    "name": {
     "en": "Seer Apparel",
     "es": "Vestimenta de Vidente",
-    "pt": "Seer Apparel",
+    "pt": "Vestes do Vidente",
     "zh": "先知服饰"
    },
    "ranks": 1,
@@ -4482,7 +4491,7 @@
    "text": {
     "en": "While wearing Gloves all Mana Shield damage is cut in half. Additionally, your attacks deal +5 True Damage",
     "es": "Mientras llevas Guantes, todo el daño al Escudo de Maná se reduce a la mitad. Además, tus ataques infligen +5 de Daño Verdadero",
-    "pt": "While wearing Gloves all Mana Shield damage is cut in half. Additionally, your attacks deal +5 True Damage",
+    "pt": "Enquanto usa Luvas, todo o dano no Escudo de Mana é reduzido pela metade. Além disso, seus ataques causam +5 de Dano Verdadeiro",
     "zh": "佩戴手套时，所有法力护盾受到的伤害减半。此外，你的攻击额外造成+5真实伤害"
    }
   },
@@ -4491,7 +4500,7 @@
    "name": {
     "en": "Call To Arms",
     "es": "Llamado a las Armas",
-    "pt": "Call To Arms",
+    "pt": "Convocação às Armas",
     "zh": "战争号召"
    },
    "ranks": 1,
@@ -4505,7 +4514,7 @@
    "text": {
     "en": "While holding one Regular Weapon with no Shield, hitting a target with a Blade or Physical spell will make your next spell also cast \"Call To Arms\"",
     "es": "Mientras sostienes un Arma Regular sin Escudo, acertar a un objetivo con un hechizo de Filo o Físico hará que tu próximo hechizo también lance \"Call To Arms\"",
-    "pt": "While holding one Regular Weapon with no Shield, hitting a target with a Blade or Physical spell will make your next spell also cast \"Call To Arms\"",
+    "pt": "Enquanto segura uma Arma Normal sem Escudo, acertar um alvo com uma magia de Lâmina ou Física faz sua próxima magia lançar também \"Call To Arms\"",
     "zh": "手持一件常规武器且不持盾牌时，用刀刃或物理法术命中目标会使你的下一个法术同时施放“战争号召”"
    }
   },
@@ -4514,7 +4523,7 @@
    "name": {
     "en": "Power Contact",
     "es": "Contacto de Poder",
-    "pt": "Power Contact",
+    "pt": "Contato de Poder",
     "zh": "力量接触"
    },
    "ranks": 1,
@@ -4524,7 +4533,7 @@
    "text": {
     "en": "After not attacking for 2 seconds your next attack will make you cast \"Heal\"",
     "es": "Tras no atacar durante 2 segundos, tu próximo ataque te hará lanzar \"Heal\"",
-    "pt": "After not attacking for 2 seconds your next attack will make you cast \"Heal\"",
+    "pt": "Após 2 segundos sem atacar, seu próximo ataque faz você lançar \"Heal\"",
     "zh": "2秒没有攻击后，你的下一次攻击会让你施放“治疗”"
    }
   }

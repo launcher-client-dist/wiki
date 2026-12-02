@@ -5228,6 +5228,40 @@
    }
   },
   {
+   "appears": {
+    "how": "timed"
+   },
+   "boss": true,
+   "facts": [
+    {
+     "key": "health",
+     "value": "20.000"
+    },
+    {
+     "key": "exp",
+     "value": "20.000"
+    }
+   ],
+   "icon": "/icons/monsters/cold-baron.png",
+   "iconSize": [
+    64,
+    64
+   ],
+   "name": {
+    "en": "Cold Baron",
+    "es": "Barón Gélido",
+    "pt": "Barão Gélido",
+    "zh": "寒冷男爵"
+   },
+   "ref": "monster:cold-baron",
+   "slug": {
+    "en": "cold-baron",
+    "es": "baron-gelido",
+    "pt": "barao-gelido",
+    "zh": "cold-baron"
+   }
+  },
+  {
    "boss": true,
    "facts": [
     {
@@ -5330,7 +5364,7 @@
     },
     {
      "key": "exp",
-     "value": "10.000"
+     "value": "15.000"
     }
    ],
    "icon": "/icons/monsters/conquest-oracle.png",
@@ -5624,6 +5658,40 @@
     "es": "fauno",
     "pt": "fauno",
     "zh": "faun"
+   }
+  },
+  {
+   "facts": [
+    {
+     "key": "health",
+     "value": "5.000"
+    },
+    {
+     "key": "exp",
+     "value": "12.000"
+    }
+   ],
+   "icon": "/icons/monsters/frost-dragon.png",
+   "iconSize": [
+    64,
+    64
+   ],
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Frost Dragon",
+    "es": "Frost Dragon",
+    "pt": "Dragão de Gelo",
+    "zh": "Frost Dragon"
+   },
+   "ref": "monster:frost-dragon",
+   "slug": {
+    "en": "frost-dragon",
+    "es": "frost-dragon",
+    "pt": "dragao-de-gelo",
+    "zh": "frost-dragon"
    }
   },
   {
@@ -7942,6 +8010,40 @@
     "es": "amphitere-joven",
     "pt": "amphitere-jovem",
     "zh": "young-amphitere"
+   }
+  },
+  {
+   "facts": [
+    {
+     "key": "health",
+     "value": "3.000"
+    },
+    {
+     "key": "exp",
+     "value": "7.000"
+    }
+   ],
+   "icon": "/icons/monsters/young-frost-dragon.png",
+   "iconSize": [
+    64,
+    64
+   ],
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Young Frost Dragon",
+    "es": "Young Frost Dragon",
+    "pt": "Dragão de Gelo Jovem",
+    "zh": "Young Frost Dragon"
+   },
+   "ref": "monster:young-frost-dragon",
+   "slug": {
+    "en": "young-frost-dragon",
+    "es": "young-frost-dragon",
+    "pt": "dragao-de-gelo-jovem",
+    "zh": "young-frost-dragon"
    }
   },
   {
@@ -11931,6 +12033,21 @@
   },
   {
    "name": {
+    "en": "Conquest Arena",
+    "es": "Arena de Conquista",
+    "pt": "Arena Conquest",
+    "zh": "征服竞技场"
+   },
+   "ref": "place:conquest-arena",
+   "slug": {
+    "en": "conquest-arena",
+    "es": "arena-de-conquista",
+    "pt": "arena-conquest",
+    "zh": "conquest-arena"
+   }
+  },
+  {
+   "name": {
     "en": "Crater Waypath",
     "es": "Sendero del Cráter",
     "pt": "Caminho da Cratera",
@@ -15315,6 +15432,21 @@
     "es": "campos-de-trigo",
     "pt": "campos-de-trigo",
     "zh": "wheat-fields"
+   }
+  },
+  {
+   "name": {
+    "en": "White Spires",
+    "es": "Agujas Blancas",
+    "pt": "Espinhos Brancos",
+    "zh": "白色尖峰"
+   },
+   "ref": "place:white-spires",
+   "slug": {
+    "en": "white-spires",
+    "es": "agujas-blancas",
+    "pt": "espinhos-brancos",
+    "zh": "white-spires"
    }
   },
   {
