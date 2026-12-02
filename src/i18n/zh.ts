@@ -399,7 +399,7 @@ export const zh: UiStrings = {
     meta: {
       dropped1: "由 1 种怪物掉落", droppedN: "由 {n} 种怪物掉落", sold1: "有 1 个 NPC 出售", soldN: "有 {n} 个 NPC 出售",
       recipe: "可用配方制作", map: "可在地图上找到", fished: "可以在钓鱼点用鱼竿钓到", quest: "任务奖励",
-      lead: "{name}，Opengea 中的{type}", tail: "属性、来源和价值。", tailNoValue: "属性和来源。", pad: "尽在 Opengea 百科。",
+      lead: "{name}，Opengea 中的{type}", tail: "属性、来源和价值。", tailNoValue: "属性、来源和获取方式。", pad: "尽在 Opengea 百科。",
     },
     stats: "属性",
     weight: "重量",
