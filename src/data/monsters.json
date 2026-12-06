@@ -14739,7 +14739,7 @@
    ],
    "spells": [
     {
-     "cooldown": 10.0,
+     "cooldown": 5.0,
      "damage": 57,
      "element": 7,
      "icon": "/icons/spells/87.png",

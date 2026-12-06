@@ -2483,7 +2483,7 @@
    ],
    "id": "clothier-square",
    "inner": {
-    "rope": 1
+    "rope": 2
    },
    "items": [
     {
@@ -11496,6 +11496,14 @@
    "bosses": [],
    "entrances": [
     {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD6A5gDBgEAAQEBAACUIgLjCU7MSaxKLFIIzsgvAAA",
+     "n": 1,
+     "oneWay": true,
+     "other": "place:white-spires"
+    },
+    {
      "dir": "in",
      "kind": "portal",
      "link": "https://map.opengea.tech/#2.AgD6A5YDBgEAAQEBAACUIgLjCU7MSaxKLFIIzsgvAAA",
@@ -14646,6 +14654,12 @@
     {
      "dir": "in",
      "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD_AsECBgEAAQEBAACUIgITCktNTszTUSjJSFVwSS1OLSrRAwA",
+     "n": 1
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
      "link": "https://map.opengea.tech/#2.AgDbA58DBgEAAQEBAACUIgITCktNTszTUSjJSFVwSS1OLSrRAwA",
      "n": 1,
      "other": "place:rotten-caves"
@@ -15279,6 +15293,14 @@
      "n": 1,
      "oneWay": true,
      "other": "place:basile-s-market"
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD6A6oDBgEAAQEBAACUIgLjCc_ILElVCC7ILEotBgA",
+     "n": 1,
+     "oneWay": true,
+     "other": "place:salazar-shop"
     }
    ],
    "floors": [

@@ -22276,12 +22276,12 @@
    "area": {
     "s": [
      [
-      -378,
-      -137
+      -367,
+      -140
      ],
      [
-      -373,
-      -135
+      -366,
+      -134
      ],
      [
       -364,
@@ -22321,7 +22321,14 @@
     "knight",
     "rogue"
    ],
-   "entrances": [],
+   "entrances": [
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgDdBZECBgEAAQEBAACUIgLTDy7JL0pMT1UILixNLEq1UgjJz01ScAeyUzIT8xQS81IUnPPzCktTi0sUnIvyywE",
+     "n": 1
+    }
+   ],
    "floors": [
     "s"
    ],
@@ -26023,6 +26030,13 @@
     "knight"
    ],
    "entrances": [
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgD_AsUCBgEWAQEBAAAU6CICcw9LTU7M01EoyUhVcEktTi0q0VPQKM1LSS1KL8oH0ppWCr6ZRak5mXnpCn75STmpCol5KQrO-XmFpanFJQoBRZlAKrW4GAA",
+     "n": 1,
+     "other": "place:vecan-the-desert"
+    },
     {
      "dir": "in",
      "gated": true,
