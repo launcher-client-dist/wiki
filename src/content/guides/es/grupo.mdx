@@ -11,12 +11,12 @@ related: ["guide:first-steps"]
 ---
 
 <Answer>
-En un grupo, la XP de un monstruo se reparte a partes iguales entre los miembros que lo golpearon y estaban cerca. En los jefes, el grupo cuenta como uno solo al repartir el botín.
+En un grupo, la XP de un monstruo se reparte a partes iguales entre los miembros que lo golpearon o curaron a un miembro que luchaba contra él, y estaban cerca. En los jefes, el grupo cuenta como uno solo al repartir el botín.
 </Answer>
 
 <Facts>
   <Fact icon="class-squire" title="Líder">invita, pasa el liderazgo y saca miembros</Fact>
-  <Fact icon="xp" title="XP">a partes iguales entre quienes golpearon y estaban cerca</Fact>
+  <Fact icon="xp" title="XP">a partes iguales entre quienes golpearon o curaron y estaban cerca</Fact>
   <Fact icon="boss" title="Jefes">el botín va a hasta 3 grupos</Fact>
   <Fact icon="gold" title="Loot All">tu grupo sabe lo que tomaste</Fact>
   <Fact icon="cat-weapon" title="Tus hechizos">no alcanzan a tu grupo</Fact>
@@ -29,15 +29,17 @@ Quien invita primero se vuelve el líder. El invitado acepta o rechaza; solo se 
 
 ## La XP en el grupo
 
-Cuando un monstruo muere, el reparto depende de quién lo golpeó:
+Cuando un monstruo muere, el reparto depende de quién participó en la pelea:
 
-| Quién golpeó al monstruo | Cómo se reparte la XP |
+| Quién participó | Cómo se reparte la XP |
 |---|---|
 | Solo miembros del mismo grupo | a partes iguales entre ellos |
-| También alguien de fuera del grupo | por el daño de cada uno, para todos |
-| Un miembro que no lo golpeó | queda fuera |
+| También alguien de fuera del grupo | por el daño de cada uno |
+| También alguien de fuera, y un miembro que curó | la parte del grupo por su daño total, luego a partes iguales entre quienes golpearon o curaron; los de fuera, por su propio daño |
+| Un miembro que curó a otro que luchaba contra el monstruo | entra como quien lo golpeó |
+| Un miembro que no golpeó ni curó | queda fuera |
 
-Quien se alejó, murió o salió antes de que muriera el monstruo también queda fuera. Después, cada parte pasa por el bono de nivel, la Fe y el PvP de cada uno (mira <EntityLink to="guide:xp" />).
+La curación cuenta cuando curas a otro miembro de tu grupo después de que golpeó al monstruo o recibió un golpe de él, y le devuelve vida: curarte a ti mismo o a alguien con la vida llena no cuenta, y curar a alguien de fuera del grupo tampoco. Quien se alejó, murió o salió antes de que muriera el monstruo también queda fuera. Después, cada parte pasa por el bono de nivel, la Fe y el PvP de cada uno (mira <EntityLink to="guide:xp" />).
 
 ## Jefes
 
@@ -50,7 +52,7 @@ Tus hechizos de daño no alcanzan a los miembros de tu grupo, salvo que tengan l
 ## Preguntas frecuentes
 
 <Question id="miembro-sin-xp" q="Un miembro del grupo no ganó XP.">
-  Tiene que haber golpeado al monstruo y estar vivo, conectado y cerca cuando muere.
+  Tiene que haber golpeado al monstruo o curado a un miembro del grupo que luchaba contra él, y estar vivo, conectado y cerca cuando muere.
 </Question>
 <Question id="grupo-tras-reinicio" q="El servidor se reinició. ¿Perdí el grupo?">
   No: el grupo vuelve, con el mismo líder y los mismos miembros, a medida que cada uno entra de nuevo.

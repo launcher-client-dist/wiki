@@ -11,12 +11,12 @@ related: ["guide:first-steps"]
 ---
 
 <Answer>
-Num grupo, a XP de um monstro é dividida por igual entre os membros que bateram nele e estavam perto. Nos chefes, o grupo conta como um só na hora de dividir o loot.
+Num grupo, a XP de um monstro é dividida por igual entre os membros que bateram nele ou curaram um membro que lutava com ele, e estavam perto. Nos chefes, o grupo conta como um só na hora de dividir o loot.
 </Answer>
 
 <Facts>
   <Fact icon="class-squire" title="Líder">convida, passa a liderança e tira membros</Fact>
-  <Fact icon="xp" title="XP">por igual entre quem bateu e estava perto</Fact>
+  <Fact icon="xp" title="XP">por igual entre quem bateu ou curou e estava perto</Fact>
   <Fact icon="boss" title="Chefes">o loot vai para até 3 grupos</Fact>
   <Fact icon="gold" title="Loot All">o grupo fica sabendo o que você pegou</Fact>
   <Fact icon="cat-weapon" title="Suas magias">não acertam o seu grupo</Fact>
@@ -29,15 +29,17 @@ Quem convida primeiro vira o líder. O convidado aceita ou recusa; só dá para 
 
 ## A XP no grupo
 
-Quando um monstro morre, a divisão depende de quem bateu nele:
+Quando um monstro morre, a divisão depende de quem participou da luta:
 
-| Quem bateu no monstro | Como a XP é dividida |
+| Quem participou | Como a XP é dividida |
 |---|---|
 | Só membros do mesmo grupo | por igual entre eles |
-| Também alguém de fora do grupo | pelo dano de cada um, para todos |
-| Um membro que não bateu | fica de fora |
+| Também alguém de fora do grupo | pelo dano de cada um |
+| Também alguém de fora, e um membro que curou | a parte do grupo pelo dano total dele, depois por igual entre quem bateu ou curou; quem é de fora, pelo próprio dano |
+| Um membro que curou outro que lutava com o monstro | entra como quem bateu |
+| Um membro que não bateu nem curou | fica de fora |
 
-Quem se afastou, morreu ou saiu antes da morte do monstro também fica de fora. Depois, cada parte passa pelo bônus de nível, pela Fé e pelo PvP de cada um (veja <EntityLink to="guide:xp" />).
+A cura conta quando você cura outro membro do grupo depois que ele bateu no monstro ou levou um golpe dele, e ela devolve vida: curar a si mesmo ou alguém com a vida cheia não conta, e curar alguém de fora do grupo também não. Quem se afastou, morreu ou saiu antes da morte do monstro também fica de fora. Depois, cada parte passa pelo bônus de nível, pela Fé e pelo PvP de cada um (veja <EntityLink to="guide:xp" />).
 
 ## Chefes
 
@@ -50,7 +52,7 @@ As suas magias de dano não acertam quem está no seu grupo, a não ser que ele 
 ## Perguntas comuns
 
 <Question id="membro-sem-xp" q="Um membro do grupo não ganhou XP.">
-  Ele precisa ter batido no monstro e estar vivo, online e perto quando o monstro morre.
+  Ele precisa ter batido no monstro ou curado um membro do grupo que lutava com ele, e estar vivo, online e perto quando o monstro morre.
 </Question>
 <Question id="grupo-depois-do-reinicio" q="O servidor reiniciou. Perdi o grupo?">
   Não: o grupo volta, com o mesmo líder e os mesmos membros, conforme cada um entra de novo.

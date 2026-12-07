@@ -11,12 +11,12 @@ related: ["guide:first-steps"]
 ---
 
 <Answer>
-In a party, a monster's XP is split evenly between the members who hit it and were nearby. On bosses, the party counts as one when the loot is shared.
+In a party, a monster's XP is split evenly between the members who hit it or healed a member fighting it, and were nearby. On bosses, the party counts as one when the loot is shared.
 </Answer>
 
 <Facts>
   <Fact icon="class-squire" title="Leader">invites, hands over leadership and removes members</Fact>
-  <Fact icon="xp" title="XP">evenly among those who hit and were nearby</Fact>
+  <Fact icon="xp" title="XP">evenly among those who hit or healed and were nearby</Fact>
   <Fact icon="boss" title="Bosses">the loot goes to up to 3 groups</Fact>
   <Fact icon="gold" title="Loot All">your party learns what you took</Fact>
   <Fact icon="cat-weapon" title="Your spells">don't hit your party</Fact>
@@ -29,15 +29,17 @@ Whoever invites first becomes the leader. The invited player accepts or refuses;
 
 ## XP in a party
 
-When a monster dies, the split depends on who hit it:
+When a monster dies, the split depends on who took part in the fight:
 
-| Who hit the monster | How the XP is split |
+| Who took part | How the XP is split |
 |---|---|
 | Only members of the same party | evenly between them |
-| Someone outside the party too | by each one's damage, for everyone |
-| A member who didn't hit it | left out |
+| Someone outside the party too | by each one's damage |
+| Someone outside the party too, and a member who healed | the party's part by its total damage, then evenly among those who hit or healed; outsiders by their own damage |
+| A member who healed another member fighting the monster | takes part like one who hit it |
+| A member who neither hit nor healed | left out |
 
-Anyone who walked away, died or left before the monster died is left out too. Then each share goes through that player's level bonus, Faith and PvP (see <EntityLink to="guide:xp" />).
+A heal counts when you heal another member of your party after they hit the monster or took a blow from it, and it gives back health: healing yourself or someone at full health doesn't count, and neither does healing someone outside your party. Anyone who walked away, died or left before the monster died is left out too. Then each share goes through that player's level bonus, Faith and PvP (see <EntityLink to="guide:xp" />).
 
 ## Bosses
 
@@ -50,7 +52,7 @@ Your damage spells don't hit members of your party, unless they have the yellow 
 ## Common questions
 
 <Question id="member-no-xp" q="A party member got no XP.">
-  They must have hit the monster and be alive, online and nearby when it dies.
+  They must have hit the monster or healed a party member who was fighting it, and be alive, online and nearby when it dies.
 </Question>
 <Question id="party-after-restart" q="The server restarted. Did I lose my party?">
   No: the party comes back, with the same leader and members, as each one logs in again.
