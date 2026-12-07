@@ -540,4 +540,6 @@ const spellRows = (spells: MonsterData["spells"]) => spells;
   .facts b { color: var(--heading); font-size: 1.0625rem; white-space: nowrap; }
   .facts .loot { display: inline-flex; align-items: baseline; gap: 6px; }
   .facts .loot small { font-size: var(--fs-xs); font-weight: 600; color: var(--text-muted); }
+  .facts li:has(> .loot) { column-gap: 6px; }
+  .facts li:has(> .loot) .loot { gap: 4px; }
 </style>
