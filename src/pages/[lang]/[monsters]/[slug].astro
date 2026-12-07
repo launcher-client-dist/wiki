@@ -192,7 +192,7 @@ const spellRows = (spells: MonsterData["spells"]) => spells;
           <ul class="behave">
             {!hasBehaviour && <li><span class="bicon"><GameIcon name="stat-moveSpeed" fit={28} /></span><span>{tm.behaviourNone}</span></li>}
             {b.jumpsFloors && <li><span class="bicon"><GameIcon name="jump-floors" fit={28} /></span><span>{tm.behaviourText.jumpsFloors}</span></li>}
-            {b.leaps && <li><span class="bicon"><GameIcon name="leap" fit={28} /></span><span>{b.leaps.oneIn ? fill(tm.behaviourText.leapsOdds, { s: sec(b.leaps.every), odds: oneInText(b.leaps.oneIn, ti, lang) }) : fill(tm.behaviourText.leaps, { s: sec(b.leaps.every) })}</span></li>}
+            {b.leaps && <li><span class="bicon"><GameIcon name="leap" fit={28} /></span><span>{b.leaps.oneIn && !(b.leaps.oneIn.oneIn === 1 && !b.leaps.oneIn.approx) ? fill(tm.behaviourText.leapsOdds, { s: sec(b.leaps.every), odds: oneInText(b.leaps.oneIn, ti, lang) }) : fill(tm.behaviourText.leaps, { s: sec(b.leaps.every) })}</span></li>}
             {b.summons?.map((s) => (
               <li>
                 <span class="bicon"><GameIcon name="summon" fit={28} /></span>
