@@ -5508,9 +5508,13 @@
   {
    "behaviour": {
     "flees": false,
-    "jumpsFloors": false,
+    "jumpsFloors": true,
     "leaps": {
-     "every": 2.5
+     "every": 2.5,
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
     },
     "seesInvisible": true,
     "spellsOnly": false,
@@ -10370,9 +10374,13 @@
   {
    "behaviour": {
     "flees": false,
-    "jumpsFloors": false,
+    "jumpsFloors": true,
     "leaps": {
-     "every": 2.5
+     "every": 2.5,
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
     },
     "seesInvisible": true,
     "spellsOnly": false
@@ -39275,9 +39283,13 @@
   {
    "behaviour": {
     "flees": false,
-    "jumpsFloors": false,
+    "jumpsFloors": true,
     "leaps": {
-     "every": 2.5
+     "every": 2.5,
+     "oneIn": {
+      "approx": false,
+      "oneIn": 1
+     }
     },
     "seesInvisible": true,
     "spellsOnly": false
