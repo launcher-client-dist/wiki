@@ -872,6 +872,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "bear-charm",
      "big-bone",
@@ -1408,6 +1409,7 @@
     "fitsItems": [
      "ancient-sword",
      "arbalest",
+     "aureous-gauntlet",
      "aureous-legs",
      "battle-axe",
      "big-bone",
@@ -2267,6 +2269,7 @@
      "ancient-sword",
      "arbalest",
      "aureous-armor",
+     "aureous-gauntlet",
      "battle-axe",
      "battle-cloak",
      "big-bone",
@@ -4841,6 +4844,258 @@
      },
      "type": 511,
      "weight": 60.0
+    }
+   ]
+  },
+  {
+   "armourClass": "heavy",
+   "category": "armour",
+   "forgeable": true,
+   "icon": "/icons/items/513.png",
+   "id": "aureous-gauntlet",
+   "name": {
+    "en": "Aureous Gauntlet",
+    "es": "Guantelete Áureo",
+    "pt": "Manopla Áurea",
+    "zh": "金辉护手"
+   },
+   "primary": 513,
+   "slots": [
+    "hands"
+   ],
+   "slug": {
+    "en": "aureous-gauntlet",
+    "es": "guantelete-aureo",
+    "pt": "manopla-aurea",
+    "zh": "aureous-gauntlet"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "muito-raro"
+     }
+    ],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Gloves",
+    "es": "Guantes",
+    "key": "Gloves",
+    "pt": "Luvas",
+    "zh": "手套"
+   },
+   "types": [
+    513
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "armor": 5,
+       "defense": 5
+      },
+      "mage": {
+       "armor": 3,
+       "defense": 3
+      },
+      "rogue": {
+       "armor": 3,
+       "defense": 3
+      },
+      "squire": {
+       "armor": 3,
+       "defense": 3
+      }
+     },
+     "icon": "/icons/items/513.png",
+     "iconSize": [
+      24,
+      29
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "armor": 5,
+         "defense": 5
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 3
+        },
+        "rogue": {
+         "armor": 3,
+         "defense": 3
+        },
+        "squire": {
+         "armor": 3,
+         "defense": 3
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "armor": 3,
+        "damage": 7,
+        "defense": 3,
+        "magic": 2,
+        "skill": 2
+       },
+       "weight": 39.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5,
+         "defense": 5
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 3
+        },
+        "rogue": {
+         "armor": 3,
+         "defense": 3
+        },
+        "squire": {
+         "armor": 3,
+         "defense": 3
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "armor": 3,
+        "damage": 7,
+        "defense": 3,
+        "magic": 2,
+        "skill": 2
+       },
+       "weight": 31.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 6,
+         "defense": 6
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 3
+        },
+        "rogue": {
+         "armor": 4,
+         "defense": 3
+        },
+        "squire": {
+         "armor": 4,
+         "defense": 4
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "armor": 4,
+        "damage": 8,
+        "defense": 4,
+        "magic": 3,
+        "skill": 3
+       },
+       "weight": 27.3
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 6,
+         "defense": 8
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 4
+        },
+        "rogue": {
+         "armor": 4,
+         "defense": 4
+        },
+        "squire": {
+         "armor": 4,
+         "defense": 5
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "armor": 4,
+        "damage": 9,
+        "defense": 5,
+        "magic": 4,
+        "skill": 4
+       },
+       "weight": 23.4
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 6,
+         "defense": 9
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 5
+        },
+        "rogue": {
+         "armor": 4,
+         "defense": 5
+        },
+        "squire": {
+         "armor": 4,
+         "defense": 6
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "armor": 4,
+        "damage": 10,
+        "defense": 6,
+        "magic": 5,
+        "skill": 5
+       },
+       "weight": 19.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "armor": 3,
+      "damage": 7,
+      "defense": 3,
+      "magic": 2,
+      "skill": 2
+     },
+     "text": {
+      "en": "Emanates power.",
+      "es": "Emana poder.",
+      "pt": "Emana poder.",
+      "zh": "散发着力量。"
+     },
+     "type": 513,
+     "weight": 39.0
     }
    ]
   },
@@ -7546,6 +7801,15 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:titan",
       "quality": false,
       "tier": "comum"
@@ -7828,6 +8092,15 @@
     "buyers": [],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "comum"
+     },
      {
       "amount": [
        1,
@@ -13762,6 +14035,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "battle-cloak",
      "big-bone",
@@ -14874,6 +15148,24 @@
     ],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "muito-raro"
+     },
      {
       "amount": [
        1,
@@ -16058,7 +16350,17 @@
      }
     ],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "muito-raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
@@ -35654,6 +35956,15 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:banshee",
       "quality": false,
       "tier": "incomum"
@@ -41951,6 +42262,33 @@
      {
       "amount": [
        1,
+       2
+      ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       1,
+       2
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       2
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
        1
       ],
       "monster": "monster:frozen-chest",
@@ -45647,6 +45985,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "battle-cloak",
      "big-bone",
@@ -47987,7 +48326,34 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:amphitere",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
       "quality": false,
       "tier": "comum"
      },
@@ -49414,6 +49780,15 @@
        1
       ],
       "monster": "monster:amphitere",
+      "quality": false,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": false,
       "tier": "incomum"
      }
@@ -55763,6 +56138,15 @@
      },
      {
       "amount": [
+       100,
+       150
+      ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
        75,
        150
       ],
@@ -55812,6 +56196,15 @@
        7
       ],
       "monster": "monster:faun",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       50,
+       100
+      ],
+      "monster": "monster:frost-dragon",
       "quality": false,
       "tier": "sempre"
      },
@@ -56208,6 +56601,15 @@
        15
       ],
       "monster": "monster:young-amphitere",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       10,
+       25
+      ],
+      "monster": "monster:young-frost-dragon",
       "quality": false,
       "tier": "sempre"
      },
@@ -58427,7 +58829,25 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:amphitere",
+      "quality": true,
+      "tier": "muito-raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "muito-raro"
      }
@@ -61710,6 +62130,7 @@
     "fitsItems": [
      "arbalest",
      "aureous-armor",
+     "aureous-gauntlet",
      "aureous-legs",
      "battle-cloak",
      "bone-bow",
@@ -61900,6 +62321,7 @@
     "fitsItems": [
      "arbalest",
      "aureous-armor",
+     "aureous-gauntlet",
      "battle-cloak",
      "big-bone",
      "bone-bow",
@@ -64951,6 +65373,15 @@
     "drops": [
      {
       "amount": [
+       2,
+       3
+      ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
        1,
        1
       ],
@@ -64964,6 +65395,24 @@
        1
       ],
       "monster": "monster:amphitere",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
       "quality": false,
       "tier": "comum"
      },
@@ -76185,6 +76634,15 @@
       "monster": "monster:young-amphitere",
       "quality": true,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": true,
+      "tier": "raro"
      }
     ],
     "leftover": [],
@@ -76498,6 +76956,15 @@
        1
       ],
       "monster": "monster:cave-troll",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "raro"
      },
@@ -88098,6 +88565,15 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:the-black-knight",
       "quality": true,
       "tier": "raro"
@@ -88108,6 +88584,15 @@
        1
       ],
       "monster": "monster:amphitere",
+      "quality": true,
+      "tier": "muito-raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "muito-raro"
      }
@@ -88999,6 +89484,15 @@
        1,
        1
       ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:omen",
       "quality": false,
       "tier": "raro"
@@ -89771,7 +90265,25 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:amphitere",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "raro"
      }
@@ -90220,7 +90732,26 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": false,
+      "tier": "incomum"
+     }
+    ],
     "fished": true,
     "leftover": [],
     "map": [],
@@ -99947,6 +100478,15 @@
       "monster": "monster:tomb-guardian",
       "quality": true,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": true,
+      "tier": "raro"
      }
     ],
     "leftover": [],
@@ -100274,6 +100814,15 @@
       "monster": "monster:young-amphitere",
       "quality": true,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": true,
+      "tier": "raro"
      }
     ],
     "leftover": [],
@@ -100589,6 +101138,15 @@
        1
       ],
       "monster": "monster:young-amphitere",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
       "quality": true,
       "tier": "raro"
      },
@@ -105295,6 +105853,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "bear-charm",
      "big-bone",
@@ -105953,6 +106512,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "battle-cloak",
      "big-bone",
@@ -110953,6 +111513,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "bear-charm",
      "big-bone",
@@ -111322,9 +111883,27 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:amphitere",
       "quality": false,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": false,
+      "tier": "muito-raro"
      }
     ],
     "leftover": [],
@@ -111895,6 +112474,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "battle-cloak",
      "big-bone",
@@ -116642,6 +117222,15 @@
       "monster": "monster:wisp",
       "quality": false,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": true,
+      "tier": "raro"
      }
     ],
     "leftover": [],
@@ -119612,6 +120201,24 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "muito-raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": true,
+      "tier": "muito-raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:terror-spider",
       "quality": true,
       "tier": "muito-raro"
@@ -120156,7 +120763,25 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:amphitere",
+      "quality": true,
+      "tier": "muito-raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "muito-raro"
      }
@@ -123121,6 +123746,15 @@
        1,
        1
       ],
+      "monster": "monster:young-frost-dragon",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:grizzly-bear",
       "quality": true,
       "tier": "muito-raro"
@@ -123409,7 +124043,25 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:conquest-crow",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
       "quality": true,
       "tier": "raro"
      }
@@ -144786,6 +145438,15 @@
        1,
        1
       ],
+      "monster": "monster:cold-baron",
+      "quality": true,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:pestilence-widow",
       "quality": true,
       "tier": "incomum"
@@ -144798,6 +145459,15 @@
       "monster": "monster:amphitere",
       "quality": true,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:frost-dragon",
+      "quality": true,
+      "tier": "muito-raro"
      },
      {
       "amount": [
@@ -154619,6 +155289,7 @@
      }
     ],
     "fitsItems": [
+     "aureous-gauntlet",
      "bone-knife",
      "brass-knuckles",
      "dark-dagger",
@@ -154865,6 +155536,7 @@
     "fitsItems": [
      "ancient-sword",
      "arbalest",
+     "aureous-gauntlet",
      "battle-axe",
      "bear-charm",
      "big-bone",
@@ -155532,6 +156204,15 @@
       "monster": "monster:young-amphitere",
       "quality": false,
       "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:young-frost-dragon",
+      "quality": false,
+      "tier": "raro"
      }
     ],
     "leftover": [],
@@ -155658,6 +156339,7 @@
      "ancient-sword",
      "arbalest",
      "aureous-armor",
+     "aureous-gauntlet",
      "battle-axe",
      "battle-cloak",
      "big-bone",
@@ -165086,6 +165768,7 @@
      }
     ],
     "fitsItems": [
+     "aureous-gauntlet",
      "bear-charm",
      "big-bone",
      "bone-knife",
@@ -165345,6 +166028,7 @@
     ],
     "fitsItems": [
      "ancient-staff",
+     "aureous-gauntlet",
      "bachall",
      "bear-charm",
      "big-bone",
@@ -166060,6 +166744,7 @@
     "fitsItems": [
      "ancient-staff",
      "arbalest",
+     "aureous-gauntlet",
      "bachall",
      "battle-cloak",
      "big-bone",

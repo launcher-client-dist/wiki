@@ -2021,6 +2021,12 @@
   "pt": "armadura-aurea",
   "zh": "aureous-armor"
  },
+ "item:aureous-gauntlet": {
+  "en": "aureous-gauntlet",
+  "es": "guantelete-aureo",
+  "pt": "manopla-aurea",
+  "zh": "aureous-gauntlet"
+ },
  "item:aureous-legs": {
   "en": "aureous-legs",
   "es": "piernas-aureas",

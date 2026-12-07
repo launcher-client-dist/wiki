@@ -5532,7 +5532,178 @@
     ]
    },
    "boss": true,
-   "drops": [],
+   "drops": [
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "big-health-potion",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      2
+     ],
+     "item": "crystal-shard",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "dragonfruit",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      100,
+      150
+     ],
+     "item": "gold",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      2,
+      3
+     ],
+     "item": "hook-claw",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "big-mana-potion",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "clear-gem",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "blue-spellbook-ice-berserk",
+     "quality": false,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "nightshade-kilt",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "red-rune-laguz",
+     "quality": false,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "scale-kilt",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "steel-bracelet",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "greatsword",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "mireling-helmet",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "royal-helmet",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "aureous-gauntlet",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "royal-armor",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    }
+   ],
    "family": null,
    "grid": "/icons/monsters128/cold-baron.png",
    "how": "timed",
@@ -5541,7 +5712,7 @@
     "max": 105,
     "min": 73
    },
-   "loot": null,
+   "loot": 300,
    "places": [],
    "render": {
     "size": [
@@ -10207,7 +10378,188 @@
     "spellsOnly": false
    },
    "boss": false,
-   "drops": [],
+   "drops": [
+    {
+     "amount": [
+      50,
+      100
+     ],
+     "item": "gold",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      2
+     ],
+     "item": "crystal-shard",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "dragonfruit",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "hook-claw",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "nordhic-salmon",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "elixir-potion",
+     "quality": false,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "leather-collar",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "moon-ingot",
+     "quality": false,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "nightshade-kilt",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "scale-kilt",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "blue-spellbook-ice-berserk",
+     "quality": false,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "blue-spellbook-water-wave",
+     "quality": false,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "greatsword",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "mireling-helmet",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "red-rune-laguz",
+     "quality": false,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "royal-armor",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "royal-helmet",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "steel-bracelet",
+     "quality": true,
+     "tier": "muito-raro",
+     "unique": false
+    }
+   ],
    "family": "Dragon",
    "grid": "/icons/monsters128/frost-dragon.png",
    "how": "spawn",
@@ -10216,7 +10568,7 @@
     "max": 88,
     "min": 62
    },
-   "loot": null,
+   "loot": 120,
    "places": [
     {
      "count": 11,
@@ -38931,7 +39283,128 @@
     "spellsOnly": false
    },
    "boss": false,
-   "drops": [],
+   "drops": [
+    {
+     "amount": [
+      10,
+      25
+     ],
+     "item": "gold",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      2
+     ],
+     "item": "crystal-shard",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "dragonfruit",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "hook-claw",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "nordhic-salmon",
+     "quality": false,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "leather-coif",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "plated-helmet",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "plated-legs",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "plated-shield",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "regeneration-ring",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "scale-armor",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "white-rune-raido",
+     "quality": false,
+     "tier": "raro",
+     "unique": false
+    }
+   ],
    "family": "Dragon",
    "grid": "/icons/monsters128/young-frost-dragon.png",
    "how": "spawn",
@@ -38940,7 +39413,7 @@
     "max": 74,
     "min": 52
    },
-   "loot": null,
+   "loot": 62,
    "places": [
     {
      "count": 17,
