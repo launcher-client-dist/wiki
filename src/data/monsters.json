@@ -6848,7 +6848,128 @@
     ]
    },
    "boss": true,
-   "drops": [],
+   "drops": [
+    {
+     "amount": [
+      1,
+      2
+     ],
+     "item": "crystal-shard",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      75,
+      100
+     ],
+     "item": "gold",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "mana-potion",
+     "quality": false,
+     "tier": "sempre",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "big-mana-potion",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "clear-gem",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "crystal-amulet",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "dark-hood",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "silver-amulet",
+     "quality": true,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "yellow-rune-raido",
+     "quality": false,
+     "tier": "incomum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "ancient-staff",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "magic-star-wand",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "nightshade-robe",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    }
+   ],
    "family": "Conquest",
    "grid": "/icons/monsters128/conquest-oracle.png",
    "how": "timed",

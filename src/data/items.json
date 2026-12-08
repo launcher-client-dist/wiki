@@ -2636,7 +2636,17 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [
@@ -8098,6 +8108,15 @@
        1
       ],
       "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
       "quality": false,
       "tier": "comum"
      },
@@ -35965,6 +35984,15 @@
        1,
        1
       ],
+      "monster": "monster:conquest-oracle",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:banshee",
       "quality": false,
       "tier": "incomum"
@@ -41645,6 +41673,15 @@
        1,
        1
       ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:conquest-priestess",
       "quality": true,
       "tier": "raro"
@@ -42265,6 +42302,15 @@
        2
       ],
       "monster": "monster:cold-baron",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       1,
+       2
+      ],
+      "monster": "monster:conquest-oracle",
       "quality": false,
       "tier": "sempre"
      },
@@ -43981,6 +44027,15 @@
     "buyers": [],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "incomum"
+     },
      {
       "amount": [
        1,
@@ -56169,6 +56224,15 @@
        6
       ],
       "monster": "monster:conquest-fowler",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       75,
+       100
+      ],
+      "monster": "monster:conquest-oracle",
       "quality": false,
       "tier": "sempre"
      },
@@ -79624,6 +79688,15 @@
        1,
        1
       ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:faun",
       "quality": true,
       "tier": "muito-raro"
@@ -86068,6 +86141,15 @@
        1,
        1
       ],
+      "monster": "monster:conquest-oracle",
+      "quality": false,
+      "tier": "sempre"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
       "monster": "monster:pestilence-widow",
       "quality": false,
       "tier": "sempre"
@@ -90517,6 +90599,15 @@
     ],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "raro"
+     },
      {
       "amount": [
        1,
@@ -125900,6 +125991,15 @@
     ],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
+      "quality": true,
+      "tier": "incomum"
+     },
      {
       "amount": [
        1,
@@ -166618,6 +166718,15 @@
     "buyers": [],
     "conjured": [],
     "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-oracle",
+      "quality": false,
+      "tier": "incomum"
+     },
      {
       "amount": [
        1,
