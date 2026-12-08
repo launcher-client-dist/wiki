@@ -20,7 +20,7 @@ En un grupo, la XP de un monstruo se reparte a partes iguales entre los miembros
   <Fact icon="boss" title="Jefes">el botín va a hasta 3 grupos</Fact>
   <Fact icon="gold" title="Loot All">tu grupo sabe lo que tomaste</Fact>
   <Fact icon="cat-weapon" title="Tus hechizos">no alcanzan a tu grupo</Fact>
-  <Fact icon="time" title="Reinicio">el grupo vuelve tras un reinicio del servidor</Fact>
+  <Fact icon="class" title="Bono de clase">+10% de XP con 2 clases distintas, +15% con 3</Fact>
 </Facts>
 
 ## Formar un grupo
@@ -39,7 +39,19 @@ Cuando un monstruo muere, el reparto depende de quién participó en la pelea:
 | Un miembro que curó a otro que luchaba contra el monstruo | entra como quien lo golpeó |
 | Un miembro que no golpeó ni curó | queda fuera |
 
-La curación cuenta cuando curas a otro miembro de tu grupo después de que golpeó al monstruo o recibió un golpe de él, y le devuelve vida: curarte a ti mismo o a alguien con la vida llena no cuenta, y curar a alguien de fuera del grupo tampoco. Quien se alejó, murió o salió antes de que muriera el monstruo también queda fuera. Después, cada parte pasa por el bono de nivel, la Fe y el PvP de cada uno (mira <EntityLink to="guide:xp" />).
+La curación cuenta cuando curas a otro miembro de tu grupo después de que golpeó al monstruo o recibió un golpe de él, y le devuelve vida: curarte a ti mismo o a alguien con la vida llena no cuenta, y curar a alguien de fuera del grupo tampoco. Quien curó comparte la XP, pero solo quienes golpearon al monstruo cuentan su muerte para las misiones. Quien se alejó, murió o salió antes de que muriera el monstruo también queda fuera. Después, cada parte pasa por el bono de nivel, la Fe y el PvP de cada uno (mira <EntityLink to="guide:xp" />).
+
+## Bono de clase
+
+Cuando el grupo mezcla clases, todos los que reparten la XP de un monstruo ganan más. Knight, Mage y Rogue cuentan como clases; un Squire nunca cuenta como una, pero también recibe el bono (mira <EntityLink to="guide:classes" />).
+
+| Clases distintas en el grupo | Bono |
+|---|---|
+| 1 | ninguno |
+| 2 | +10% |
+| 3 | +15% |
+
+Un grupo de 4 o más se queda sin bono, salvo que un Squire esté entre los 4; con 5 o más, no hay. Un miembro desconectado no cuenta. Todo miembro conectado debe participar en la muerte, golpeando al monstruo o curando a un miembro que luchaba contra él, poco antes de que muera: uno que está lejos, muerto o no participó bloquea el bono para todo el grupo.
 
 ## Jefes
 

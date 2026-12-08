@@ -20,7 +20,7 @@ Num grupo, a XP de um monstro é dividida por igual entre os membros que bateram
   <Fact icon="boss" title="Chefes">o loot vai para até 3 grupos</Fact>
   <Fact icon="gold" title="Loot All">o grupo fica sabendo o que você pegou</Fact>
   <Fact icon="cat-weapon" title="Suas magias">não acertam o seu grupo</Fact>
-  <Fact icon="time" title="Reinício">o grupo volta depois de um reinício do servidor</Fact>
+  <Fact icon="class" title="Bônus de classe">+10% de XP com 2 classes diferentes, +15% com 3</Fact>
 </Facts>
 
 ## Montar um grupo
@@ -39,7 +39,19 @@ Quando um monstro morre, a divisão depende de quem participou da luta:
 | Um membro que curou outro que lutava com o monstro | entra como quem bateu |
 | Um membro que não bateu nem curou | fica de fora |
 
-A cura conta quando você cura outro membro do grupo depois que ele bateu no monstro ou levou um golpe dele, e ela devolve vida: curar a si mesmo ou alguém com a vida cheia não conta, e curar alguém de fora do grupo também não. Quem se afastou, morreu ou saiu antes da morte do monstro também fica de fora. Depois, cada parte passa pelo bônus de nível, pela Fé e pelo PvP de cada um (veja <EntityLink to="guide:xp" />).
+A cura conta quando você cura outro membro do grupo depois que ele bateu no monstro ou levou um golpe dele, e ela devolve vida: curar a si mesmo ou alguém com a vida cheia não conta, e curar alguém de fora do grupo também não. Quem curou divide a XP, mas só quem bateu no monstro conta a morte dele para as missões. Quem se afastou, morreu ou saiu antes da morte do monstro também fica de fora. Depois, cada parte passa pelo bônus de nível, pela Fé e pelo PvP de cada um (veja <EntityLink to="guide:xp" />).
+
+## Bônus de classe
+
+Quando o grupo mistura classes, todos que dividem a XP de um monstro ganham mais. Knight, Mage e Rogue contam como classes; um Squire nunca conta como uma, mas também recebe o bônus (veja <EntityLink to="guide:classes" />).
+
+| Classes diferentes no grupo | Bônus |
+|---|---|
+| 1 | nenhum |
+| 2 | +10% |
+| 3 | +15% |
+
+Um grupo de 4 ou mais fica sem bônus, a não ser que um Squire esteja entre os 4; com 5 ou mais, não tem. Um membro offline não conta. Todo membro online precisa participar da morte, batendo no monstro ou curando um membro que lutava com ele, pouco antes de ele morrer: um que está longe, morto ou não participou bloqueia o bônus para o grupo todo.
 
 ## Chefes
 

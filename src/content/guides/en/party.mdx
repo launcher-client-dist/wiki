@@ -20,7 +20,7 @@ In a party, a monster's XP is split evenly between the members who hit it or hea
   <Fact icon="boss" title="Bosses">the loot goes to up to 3 groups</Fact>
   <Fact icon="gold" title="Loot All">your party learns what you took</Fact>
   <Fact icon="cat-weapon" title="Your spells">don't hit your party</Fact>
-  <Fact icon="time" title="Restart">the party comes back after a server restart</Fact>
+  <Fact icon="class" title="Class bonus">+10% XP with 2 different classes, +15% with 3</Fact>
 </Facts>
 
 ## Forming a party
@@ -39,7 +39,19 @@ When a monster dies, the split depends on who took part in the fight:
 | A member who healed another member fighting the monster | takes part like one who hit it |
 | A member who neither hit nor healed | left out |
 
-A heal counts when you heal another member of your party after they hit the monster or took a blow from it, and it gives back health: healing yourself or someone at full health doesn't count, and neither does healing someone outside your party. Anyone who walked away, died or left before the monster died is left out too. Then each share goes through that player's level bonus, Faith and PvP (see <EntityLink to="guide:xp" />).
+A heal counts when you heal another member of your party after they hit the monster or took a blow from it, and it gives back health: healing yourself or someone at full health doesn't count, and neither does healing someone outside your party. A healer shares the XP, but only those who hit the monster count the kill for quests. Anyone who walked away, died or left before the monster died is left out too. Then each share goes through that player's level bonus, Faith and PvP (see <EntityLink to="guide:xp" />).
+
+## Class bonus
+
+When a party mixes classes, everyone who shares a monster's XP gets more of it. Knight, Mage and Rogue count as classes; a Squire never counts as one, but gets the bonus too (see <EntityLink to="guide:classes" />).
+
+| Different classes in the party | Bonus |
+|---|---|
+| 1 | none |
+| 2 | +10% |
+| 3 | +15% |
+
+A party of 4 or more has no bonus, unless a Squire is among the 4; with 5 or more, there is none. A member who is offline doesn't count. Every member online must take part in the kill, hitting the monster or healing a member fighting it, shortly before it dies: one who is far away, dead or didn't take part blocks the bonus for the whole party.
 
 ## Bosses
 
