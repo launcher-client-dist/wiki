@@ -17,7 +17,7 @@ export const SECTIONS: Record<EntityKind, { slug: Record<Lang, string>; nav: boo
   quest: { slug: { pt: "missoes", en: "quests", es: "misiones", zh: "quests" }, nav: true },
   spell: { slug: { pt: "magias", en: "spells", es: "hechizos", zh: "spells" }, nav: true },
   guide: { slug: { pt: "guias", en: "guides", es: "guias", zh: "guides" }, nav: true },
-  trait: { slug: { pt: "talentos", en: "traits", es: "talentos", zh: "traits" }, nav: false },
+  trait: { slug: { pt: "talentos", en: "traits", es: "talentos", zh: "traits" }, nav: true },
   build: { slug: { pt: "builds", en: "builds", es: "builds", zh: "builds" }, nav: false },
   class: { slug: { pt: "classes", en: "classes", es: "clases", zh: "classes" }, nav: false },
 };
@@ -26,7 +26,7 @@ export const SECTIONS: Record<EntityKind, { slug: Record<Lang, string>; nav: boo
  * The kinds whose pages exist. A kind joins this list when its page type ships; from then on every link to an
  * entity of that kind becomes a real link (before that it renders as text with its icon and hover card).
  */
-export const SHIPPED_KINDS: readonly EntityKind[] = ["guide", "item", "monster", "npc", "place", "quest", "spell", "hunt"];
+export const SHIPPED_KINDS: readonly EntityKind[] = ["guide", "item", "monster", "npc", "place", "quest", "spell", "hunt", "trait"];
 
 /** The kinds in the main navigation, in order. */
 export const NAV_KINDS: readonly EntityKind[] = (Object.keys(SECTIONS) as EntityKind[]).filter((k) => SECTIONS[k].nav);

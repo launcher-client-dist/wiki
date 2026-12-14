@@ -1,0 +1,199 @@
+---
+/**
+ * The trait calculator: /pt/talentos/, /en/traits/, /es/talentos/, /zh/traits/. The page renders what a reader without
+ * JavaScript (or a search engine) needs: the title, the rule for points and every trait by tree, with its text. The
+ * calculator itself is src/lib/traits/app.ts; the build is shared in the query string (?lv=40&b=…), the canonical
+ * URL stays the bare page. Data: src/data/trait-tree.json (from the game client's traits bundle and text tables).
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { LANGS, type Lang } from "../../../lib/i18n.ts";
+import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
+import treeJson from "../../../data/trait-tree.json";
+
+type Text = Record<Lang, string>;
+interface TreeFile {
+  version: string;
+  pointsPerLevels: number;
+  roots: number[];
+  branches: Text[];
+  traits: { id: string; name: Text; text: Text; max: number; ranks: { v: number | null; req: [number, number][] }[]; excl: number[]; tree: number; depth: number }[];
+}
+const TREE = treeJson as unknown as TreeFile;
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang, traits: SECTIONS.trait.slug[lang] } }));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const tt = t.traits;
+
+/** Starting builds (trait id * points). A missing id fails the build, so they follow the data. */
+const PRESETS = [
+  { name: tt.preset.rogueSustain, level: 40, picks: ["stabbing-preference*5", "hand-finesse*3", "sweet-spot*3", "monster-meat", "gourmand", "cozy-and-useful*5", "lightfoot*2"] },
+  { name: tt.preset.rogueDanger, level: 40, picks: ["stabbing-preference*5", "hand-finesse*3", "gaff-hack*3", "tendon-cut", "double-danger", "sweet-spot*3", "cozy-and-useful*4"] },
+  { name: tt.preset.knightDual, level: 40, picks: ["one-hand-combat*5", "edge-life*3", "dual-wielding*3", "fancing-classes*3", "well-protected*5", "carry-might"] },
+];
+const ids = new Set(TREE.traits.map((x) => x.id));
+for (const p of PRESETS) for (const s of p.picks) if (!ids.has(s.split("*")[0])) throw new Error(`trait preset: unknown trait "${s}"`);
+
+const traits = TREE.traits.map((x) => ({ id: x.id, name: x.name[lang], text: x.text[lang], max: x.max, ranks: x.ranks, excl: x.excl, tree: x.tree, depth: x.depth }));
+const branches = TREE.branches.map((b) => b[lang]);
+const config = {
+  version: TREE.version, per: TREE.pointsPerLevels, roots: TREE.roots, branches, traits, presets: PRESETS,
+  s: {
+    pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
+    minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
+    noText: tt.noText, chooseOne: tt.chooseOne, add: tt.add, remove: tt.remove,
+  },
+};
+/** The no-JS view: each tree with its traits, the game's text with the rank values in place of {0}. */
+const fmt = (x: (typeof traits)[number]) => {
+  const vals = x.ranks.map((r) => r.v).filter((v): v is number => v != null);
+  return x.text ? x.text.replace("{0}", vals.join("/")) : tt.noText;
+};
+const byTree = branches.map((name, s) => ({ name, traits: traits.filter((x) => x.tree === s).sort((a, b) => a.depth - b.depth) }));
+const title = tt.builderTitle;
+const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", name: `${title} · ${t.siteName}`, description: tt.description, inLanguage: lang, applicationCategory: "GameApplication", url: sectionPath("trait", lang) }];
+---
+<PageShell lang={lang} title={title} description={tt.description} alternates={sectionAlternates("trait")} current="trait" mainClass="tb-main"
+  jsonLd={jsonLd} crumbs={[{ label: t.home, href: homePath(lang) }, { label: tt.title, href: sectionPath("trait", lang) }]}>
+  <div class="tbapp" data-traitapp data-config={JSON.stringify(config)}>
+    <div class="tbbar">
+      <h1 class="tbtitle"><span class="ti"><GameIcon name="class" fit={24} /></span>{title}</h1>
+      <div class="tbgrp">
+        <span class="tb-small" id="tb-level-label">{tt.level}</span>
+        <div class="tblvl">
+          <button type="button" data-level-down aria-label="−1">−</button>
+          <input type="number" min="1" max="200" value="30" inputmode="numeric" data-level aria-labelledby="tb-level-label" />
+          <button type="button" data-level-up aria-label="+1">+</button>
+        </div>
+      </div>
+      <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / 15</span><span class="tb-small">{tt.points}</span></div>
+      <div class="tbgrp tbtools">
+        <select class="tbbtn" data-preset aria-label={tt.presets}>
+          <option value="">{tt.presets}</option>
+          {PRESETS.map((p, k) => <option value={k}>{p.name}</option>)}
+        </select>
+        <button type="button" class="tbbtn" data-reset>{tt.reset}</button>
+        <button type="button" class="tbbtn primary" data-share>{tt.share}</button>
+      </div>
+    </div>
+    <div class="tbbody">
+      <div class="tbstage">
+        <svg data-svg viewBox="-950 -950 1900 1900" role="img" aria-label={tt.treeLabel}></svg>
+        <div class="tbchips">
+          {branches.map((b, s) => <button type="button" data-branch={s} class={`c${s}`}>{b}</button>)}
+        </div>
+        <div class="tbzoom">
+          <button type="button" data-zoom-in aria-label={tt.zoomIn} title={tt.zoomIn}>+</button>
+          <button type="button" data-zoom-out aria-label={tt.zoomOut} title={tt.zoomOut}>−</button>
+          <button type="button" data-zoom-fit aria-label={tt.fit} title={tt.fit}>⤢</button>
+        </div>
+      </div>
+      <aside class="tbside">
+        <section class="tbcard" data-card><p class="tb-empty">{tt.pick}</p></section>
+        <section><h3>{tt.build}</h3><div class="tbsum" data-sum><p class="tb-empty">{tt.none}</p></div></section>
+        <section><h3>{tt.plan}</h3><ol class="tbplan" data-plan></ol></section>
+        <p class="tb-small">{tt.intro} {fill(tt.source, { v: TREE.version })}</p>
+      </aside>
+    </div>
+    <div class="tbtoast" data-toast role="status"></div>
+  </div>
+  <section class="container tblist" aria-labelledby="tb-all">
+    <h2 id="tb-all">{tt.title}</h2>
+    <p class="tbnojs">{tt.noScript}</p>
+    <p>{tt.intro}</p>
+    {byTree.map((tree) => (
+      <details>
+        <summary>{tree.name} <span class="tb-small">({tree.traits.length})</span></summary>
+        <dl>
+          {tree.traits.map((x) => (<><dt id={`trait-${x.id}`}>{x.name}{x.max > 1 && <span class="tb-small"> · {x.max}</span>}</dt><dd>{fmt(x)}</dd></>))}
+        </dl>
+      </details>
+    ))}
+  </section>
+</PageShell>
+
+<script>
+  import { startTraits } from "../../../lib/traits/app.ts";
+  const el = document.querySelector<HTMLElement>("[data-traitapp]");
+  if (el) startTraits(el);
+</script>
+
+<style is:global>
+  .tb-main > .container:first-child { display: none; } /* the breadcrumbs: the bar names the page */
+  .tbapp { position: relative; display: grid; grid-template-rows: auto 1fr; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h));
+    min-height: 560px; border-bottom: var(--bw) solid var(--border); background: var(--bg-deep); }
+  .tbbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 16px; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
+  .tbtitle { display: flex; align-items: center; gap: 10px; margin: 0 auto 0 0; font: var(--display-weight) 1.5rem / 1 var(--font-display); color: var(--heading); white-space: nowrap; }
+  .tbtitle .ti { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: var(--well); color: var(--accent-text); }
+  .tbgrp { display: flex; align-items: center; gap: 8px; }
+  .tb-small { font-size: var(--fs-xs); color: var(--text-muted); }
+  .tblvl { display: flex; align-items: center; border: var(--bw) solid var(--border); border-radius: var(--r-m); overflow: hidden; background: var(--input-bg, var(--surface-2)); }
+  .tblvl button { width: 40px; height: 40px; border: 0; background: transparent; color: var(--text); cursor: pointer; font-size: 1.25rem; }
+  .tblvl button:hover { background: var(--hover); }
+  .tblvl input { width: 60px; height: 40px; border: 0; background: transparent; color: var(--text); text-align: center; font: 700 1.1rem var(--font-num, var(--font-body)); -moz-appearance: textfield; }
+  .tblvl input::-webkit-inner-spin-button, .tblvl input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  .tbpts { font: var(--display-weight) 1.4rem / 1 var(--font-display); color: var(--accent-text); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tbpts.over { color: var(--danger); }
+  .tbbtn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; white-space: nowrap; }
+  .tbbtn:hover { border-color: var(--border-strong); background: var(--hover); }
+  .tbbtn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .tbbtn.primary:hover { background: var(--accent-hover); }
+  .tbapp :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .tbbody { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 0; }
+  .tbstage { position: relative; overflow: hidden; touch-action: none; }
+  .tbstage svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; user-select: none; font-family: var(--font-body); }
+  .tbstage svg.drag { cursor: grabbing; }
+  .tbstage .tn { cursor: pointer; }
+  .tbchips { position: absolute; left: 10px; top: 10px; right: 70px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tbchips button { font-size: var(--fs-xs); min-height: 30px; padding: 0 10px; border-radius: var(--r-pill); border: 2px solid var(--border); background: color-mix(in srgb, var(--surface) 88%, transparent); color: var(--text); cursor: pointer; }
+  .tbchips .c0 { border-color: #ff8a5c; } .tbchips .c1 { border-color: #f4c542; } .tbchips .c2 { border-color: #7aa7ff; } .tbchips .c3 { border-color: #a9b4c8; } .tbchips .c4 { border-color: #e45fa8; }
+  .tbchips .c5 { border-color: #58c7b8; } .tbchips .c6 { border-color: #b28cff; } .tbchips .c7 { border-color: #8f9bb0; } .tbchips .c8 { border-color: #7ed46b; } .tbchips .c9 { border-color: #5ec8f0; }
+  .tbzoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .tbzoom button { width: 44px; height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font-size: 1.25rem; box-shadow: var(--shadow-1); }
+  .tbside { border-left: var(--bw) solid var(--border); background: var(--surface); padding: 16px; display: flex; flex-direction: column; gap: 18px; overflow: auto; }
+  .tbside h3 { margin: 0 0 6px; font: var(--display-weight) 1.1rem / 1.2 var(--font-display); color: var(--heading); }
+  .tbcard h2 { margin: 0; font: var(--display-weight) 1.35rem / 1.15 var(--font-display); }
+  .tb-desc { margin: 8px 0 10px; }
+  .tb-vals { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .tb-vals span { padding: 2px 8px; border-radius: var(--r-s); border: var(--bw) solid var(--border); font-variant-numeric: tabular-nums; }
+  .tb-vals span.cur { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
+  .tb-req { padding: 0; margin: 6px 0; list-style: none; }
+  .tb-req li { margin: 2px 0; }
+  .tbapp .ok { color: var(--callout-tip, #2f9e5a); } .tbapp .no { color: var(--danger); }
+  .tb-warn { border-left: 3px solid var(--danger); padding: 6px 10px; background: color-mix(in srgb, var(--danger) 12%, transparent); border-radius: var(--r-xs); font-size: var(--fs-sm); margin: 8px 0; }
+  .tb-act { display: flex; gap: 8px; margin-top: 8px; }
+  .tb-act button { flex: 1; min-height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 1.2rem; font-weight: 700; }
+  .tb-act button.plus { border-color: var(--accent); color: var(--accent-text); }
+  .tb-act button:disabled { opacity: .35; cursor: not-allowed; }
+  .tbsum { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tbsum button { font-size: var(--fs-xs); padding: 3px 9px; border-radius: var(--r-pill); border: 2px solid var(--border); background: transparent; color: var(--text); cursor: pointer; }
+  .tb-full { width: 100%; margin: 6px 0 0; }
+  .tbplan { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); }
+  .tbplan li { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px dashed var(--border); }
+  .tbplan li b { width: 64px; flex: none; color: var(--text-muted); font-weight: 500; }
+  .tb-empty { margin: 0; color: var(--text-muted); font-size: var(--fs-sm); }
+  .tbtoast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: calc(100vw - 32px); overflow-wrap: anywhere; background: var(--popover-bg, var(--surface)); border: var(--bw) solid var(--accent); padding: 10px 16px; border-radius: var(--r-m); box-shadow: var(--shadow-2); opacity: 0; transition: opacity var(--t-fast) var(--ease); pointer-events: none; z-index: 20; }
+  .tbtoast.on { opacity: 1; }
+  .tblist { padding-block: var(--s-6, 32px); }
+  .tblist h2 { font: var(--display-weight) var(--fs-h2) / 1.2 var(--font-display); color: var(--heading); }
+  .tblist details { border-bottom: var(--bw) solid var(--border); padding: 8px 0; }
+  .tblist summary { cursor: pointer; font-weight: 600; }
+  .tblist dt { font-weight: 600; margin-top: 8px; }
+  .tblist dd { margin: 0 0 4px; color: var(--text-muted); }
+  .tbapp.ready ~ .tblist .tbnojs { display: none; }
+  @media (max-width: 900px) {
+    .tbapp { height: auto; min-height: 0; }
+    .tbbody { grid-template-columns: minmax(0, 1fr); }
+    .tbstage { height: 68vh; height: 68dvh; }
+    .tbside { border-left: 0; border-top: var(--bw) solid var(--border); }
+    .tbtitle { flex: 1 1 100%; font-size: 1.25rem; }
+    .tbtools { flex: 1 1 100%; flex-wrap: wrap; }
+    .tbchips { right: 10px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    .tbchips button { flex: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .tbtoast { transition: none; } }
+</style>
