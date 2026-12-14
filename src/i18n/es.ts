@@ -954,6 +954,11 @@ export const es: UiStrings = {
     savedNote: "Las builds se guardan solo en este navegador. Para enseñarla a alguien, envía el enlace.",
     needName: "Ponle un nombre a la build",
     storageOff: "Este navegador no permite guardar builds.",
+    cls: "Clase",
+    anyClass: "Cualquier clase",
+    rankN: "Nivel {n}",
+    current: "actual",
+    next: "siguiente",
     preset: { rogueSustain: "Pícaro dagas · aguante", rogueDanger: "Pícaro dagas · Double Danger", knightDual: "Caballero dos espadas" },
   },
 };

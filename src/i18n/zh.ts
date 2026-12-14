@@ -950,6 +950,11 @@ export const zh: UiStrings = {
     savedNote: "配点只保存在此浏览器中。想给别人看，请发送链接。",
     needName: "请给配点起个名字",
     storageOff: "此浏览器不允许保存配点。",
+    cls: "职业",
+    anyClass: "任意职业",
+    rankN: "{n} 阶",
+    current: "当前",
+    next: "下一阶",
     preset: { rogueSustain: "盗贼双匕 · 续航", rogueDanger: "盗贼双匕 · Double Danger", knightDual: "骑士双剑" },
   },
 };

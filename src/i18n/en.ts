@@ -950,6 +950,11 @@ export const en: UiStrings = {
     savedNote: "Builds are saved in this browser only. To show one to someone, send the link.",
     needName: "Give the build a name",
     storageOff: "This browser doesn't allow saving builds.",
+    cls: "Class",
+    anyClass: "Any class",
+    rankN: "Rank {n}",
+    current: "current",
+    next: "next",
     preset: { rogueSustain: "Rogue daggers · sustain", rogueDanger: "Rogue daggers · Double Danger", knightDual: "Knight dual swords" },
   },
 };
