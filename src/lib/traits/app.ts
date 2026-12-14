@@ -236,6 +236,46 @@ export function startTraits(root: HTMLElement): void {
   };
   addEventListener("popstate", () => { load(); render(); });
 
+
+  // my builds: saved by name in this browser (localStorage); sharing one is its link
+  const KEY = "opengea-trait-builds";
+  interface Saved { name: string; lv: number; b: string; at: number }
+  const enc = () => order.map((i) => i.toString(36).padStart(2, "0")).join("");
+  const readSaved = (): Saved[] | null => { try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return null; } };
+  const writeSaved = (v: Saved[]) => { try { localStorage.setItem(KEY, JSON.stringify(v)); return true; } catch { return false; } };
+  const nameIn = $<HTMLInputElement>("[data-build-name]");
+  let armed = -1;
+  function renderSaved() {
+    const el = $<HTMLElement>("[data-saved]"); const list = readSaved();
+    if (list == null) { el.innerHTML = `<p class="tb-empty">${esc(S.storageOff)}</p>`; return; }
+    if (!list.length) { el.innerHTML = `<p class="tb-empty">${esc(S.noSaved)}</p>`; return; }
+    el.innerHTML = list.map((x, k) => `<li><button type="button" class="nm" data-open="${k}"><b>${esc(x.name)}</b><span class="tb-small">${esc(fill(S.lvShort, { n: x.lv }))} · ${x.b.length / 2} ${esc(S.points)}</span></button>`
+      + `<button type="button" data-link="${k}">${esc(S.link)}</button><button type="button" class="del${armed === k ? " armed" : ""}" data-del="${k}">${esc(armed === k ? S.confirmDel : S.deleteBuild)}</button></li>`).join("");
+    el.querySelectorAll<HTMLButtonElement>("[data-open]").forEach((b) => (b.onclick = () => {
+      const x = list[+b.dataset.open!]; history.replaceState(history.state, "", `${location.pathname}?lv=${x.lv}&b=${x.b}`); load(); sel = null; nameIn.value = x.name; armed = -1; render();
+    }));
+    el.querySelectorAll<HTMLButtonElement>("[data-link]").forEach((b) => (b.onclick = async () => {
+      const x = list[+b.dataset.link!]; const u = `${location.origin}${location.pathname}?lv=${x.lv}&b=${x.b}`;
+      try { await navigator.clipboard.writeText(u); toast(S.copied); } catch { toast(u); }
+    }));
+    el.querySelectorAll<HTMLButtonElement>("[data-del]").forEach((b) => (b.onclick = () => {
+      const k = +b.dataset.del!;
+      if (armed !== k) { armed = k; renderSaved(); return; }
+      list.splice(k, 1); writeSaved(list); armed = -1; renderSaved();
+    }));
+  }
+  $<HTMLFormElement>("[data-save]").onsubmit = (e) => {
+    e.preventDefault();
+    const name = nameIn.value.trim().slice(0, 60); if (!name) { toast(S.needName); nameIn.focus(); return; }
+    const list = readSaved(); if (list == null) { toast(S.storageOff); return; }
+    const k = list.findIndex((x) => x.name.toLowerCase() === name.toLowerCase());
+    const item = { name, lv: level, b: enc(), at: Date.now() };
+    if (k >= 0) list[k] = item; else list.unshift(item);
+    if (!writeSaved(list)) { toast(S.storageOff); return; }
+    armed = -1; toast(k >= 0 ? S.updated : S.saved); renderSaved();
+  };
+  addEventListener("storage", (e) => { if (e.key === KEY) renderSaved(); });
+
   let tt: ReturnType<typeof setTimeout> | undefined;
   function toast(s: string) {
     if (!s) return;
@@ -247,4 +287,5 @@ export function startTraits(root: HTMLElement): void {
   root.classList.add("ready");
   load();
   render();
+  renderSaved();
 }

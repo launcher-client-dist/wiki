@@ -50,6 +50,7 @@ const config = {
     pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
     minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
     noText: tt.noText, chooseOne: tt.chooseOne, add: tt.add, remove: tt.remove,
+    saved: tt.saved, updated: tt.updated, link: tt.link, deleteBuild: tt.deleteBuild, confirmDel: tt.confirmDel, noSaved: tt.noSaved, needName: tt.needName, storageOff: tt.storageOff,
   },
 };
 /** The no-JS view: each tree with its traits, the game's text with the rank values in place of {0}. */
@@ -98,6 +99,15 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
       </div>
       <aside class="tbside">
         <section class="tbcard" data-card><p class="tb-empty">{tt.pick}</p></section>
+        <section>
+          <h3>{tt.myBuilds}</h3>
+          <form class="tbsave" data-save>
+            <input type="text" maxlength="60" data-build-name placeholder={tt.buildName} aria-label={tt.buildName} autocomplete="off" />
+            <button type="submit" class="tbbtn">{tt.save}</button>
+          </form>
+          <ul class="tbsaved" data-saved><li class="tb-empty">{tt.noSaved}</li></ul>
+          <p class="tb-small">{tt.savedNote}</p>
+        </section>
         <section><h3>{tt.build}</h3><div class="tbsum" data-sum><p class="tb-empty">{tt.none}</p></div></section>
         <section><h3>{tt.plan}</h3><ol class="tbplan" data-plan></ol></section>
         <p class="tb-small">{tt.intro} {fill(tt.source, { v: TREE.version })}</p>
@@ -182,6 +192,15 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tbsum { display: flex; flex-wrap: wrap; gap: 6px; }
   .tbsum button { font-size: var(--fs-xs); padding: 3px 9px; border-radius: var(--r-pill); border: 2px solid var(--border); background: transparent; color: var(--text); cursor: pointer; }
   .tb-full { width: 100%; margin: 6px 0 0; }
+  .tbsave { display: flex; gap: 6px; margin-bottom: 8px; }
+  .tbsave input { flex: 1; min-width: 0; height: 40px; padding: 0 10px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; font-size: var(--fs-sm); }
+  .tbsaved { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+  .tbsaved li { display: flex; gap: 6px; align-items: stretch; }
+  .tbsaved button { border: var(--bw) solid var(--border); border-radius: var(--r-s); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-xs); padding: 4px 8px; cursor: pointer; }
+  .tbsaved button:hover { border-color: var(--border-strong); background: var(--hover); }
+  .tbsaved .nm { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; text-align: left; font-size: var(--fs-sm); }
+  .tbsaved .nm b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tbsaved .del.armed { border-color: var(--danger); color: var(--danger); }
   .tbplan { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); }
   .tbplan li { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px dashed var(--border); }
   .tbplan li b { width: 64px; flex: none; color: var(--text-muted); font-weight: 500; }
