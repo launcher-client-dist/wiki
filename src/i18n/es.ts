@@ -959,6 +959,10 @@ export const es: UiStrings = {
     rankN: "Nivel {n}",
     current: "actual",
     next: "siguiente",
+    copyDiscord: "Copiar para Discord",
+    textCopied: "Texto copiado",
+    untitled: "Build sin nombre",
+    levelN: "nivel {n}",
     preset: { rogueSustain: "Pícaro dagas · aguante", rogueDanger: "Pícaro dagas · Double Danger", knightDual: "Caballero dos espadas" },
   },
 };

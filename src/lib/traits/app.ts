@@ -1,7 +1,7 @@
 /**
  * The trait calculator (/pt/talentos/ …): the game's trait wheel as an SVG star chart, a level field that sets the
  * points (1 every `pointsPerLevels` levels), and a build that lives in the query string so it can be shared:
- *   ?lv=40&c=rogue&b=0a0a0b…   lv = the character's level; c = the class (a label: the tree is the same for every class); b = the points in the order they were spent, 2 base-36 chars each
+ *   ?lv=40&n=Name&c=rogue&b=0a0a0b…   lv = the character's level; n = the build's name; c = the class (a label: the tree is the same for every class); b = the points in the order they were spent, 2 base-36 chars each
  *                      (the trait's index in src/data/trait-tree.json). The order is the leveling plan.
  * Positions and icons are the game's own Traits window. The rules are the game's: a rank needs the listed ranks of its parents (for the single-point capstones and the
  * nodes below them, any one of the listed capstones); a trait with exclusions can't be taken once one is owned.
@@ -42,10 +42,14 @@ export function startTraits(root: HTMLElement): void {
   let level = 30;
   let sel: number | null = null;
   let cls = "";
+  const nameIn = $<HTMLInputElement>("[data-build-name]");
+  const titleEl = $<HTMLElement>("[data-build-title]");
+  const bname = () => nameIn.value.trim().slice(0, 60);
   let tipFor = -1;
   const clsIn = $<HTMLSelectElement>("[data-class]");
   const clsName = (k: string) => C.classes.find((c) => c.key === k)?.name ?? "";
 
+  const enc = () => order.map((i) => i.toString(36).padStart(2, "0")).join("");
   const pts = () => { const p = new Array<number>(N).fill(0); for (const i of order) p[i]++; return p; };
   const budget = () => Math.floor(level / C.per);
   /** Capstone-to-capstone links are "any of"; every other link is required. */
@@ -127,7 +131,7 @@ export function startTraits(root: HTMLElement): void {
       g += "</g>";
     }
     svg.innerHTML = `<g>${g}</g>`;
-    tipFor = -1; renderCard(p); renderSum(p); renderPlan(); save();
+    tipFor = -1; titleEl.textContent = bname(); titleEl.hidden = !bname(); renderCard(p); renderSum(p); renderPlan(); save();
   }
 
   function renderCard(p: number[]) {
@@ -252,14 +256,15 @@ export function startTraits(root: HTMLElement): void {
   $<HTMLButtonElement>("[data-reset]").onclick = () => { order = []; sel = null; render(); };
 
   // the build in the query string: ?lv=40&b=…
-  const code = () => { const q = new URLSearchParams(location.search); q.set("lv", String(level)); if (cls) q.set("c", cls); else q.delete("c"); if (order.length) q.set("b", order.map((i) => i.toString(36).padStart(2, "0")).join("")); else q.delete("b"); return q.toString(); };
+  const code = () => { const q = new URLSearchParams({ lv: String(level) }); if (bname()) q.set("n", bname()); if (cls) q.set("c", cls); if (order.length) q.set("b", enc()); return q.toString(); };
   const link = () => `${location.origin}${location.pathname}?${code()}`;
-  const savedQuery = (x: Saved) => `lv=${x.lv}${x.c ? `&c=${x.c}` : ""}&b=${x.b}`;
+  const savedQuery = (x: Saved) => { const q = new URLSearchParams({ lv: String(x.lv) }); q.set("n", x.name); if (x.c) q.set("c", x.c); q.set("b", x.b); return q.toString(); };
   function save() { try { const q = code(); if (q !== location.search.slice(1)) history.replaceState(history.state, "", `${location.pathname}?${q}${location.hash}`); } catch { /* sandboxed */ } }
   function load() {
     const q = new URLSearchParams(location.search);
     const l = Number(q.get("lv")); if (l) setLevel(l, false);
     const c = q.get("c") ?? ""; cls = C.classes.some((x) => x.key === c) ? c : ""; clsIn.value = cls;
+    nameIn.value = (q.get("n") ?? "").slice(0, 60);
     order = [];
     const b = (q.get("b") ?? "").toLowerCase().replace(/[^0-9a-z]/g, "");
     for (let k = 0; k + 1 < b.length; k += 2) {
@@ -271,16 +276,21 @@ export function startTraits(root: HTMLElement): void {
     const u = link();
     try { await navigator.clipboard.writeText(u); toast(S.copied); } catch { toast(u); }
   };
+  $<HTMLButtonElement>("[data-discord]").onclick = async () => {
+    const p = pts();
+    const head = [`**${bname() || S.untitled}**`, cls ? clsName(cls) : "", fill(S.levelN, { n: level })].filter(Boolean).join(" · ");
+    const list = [...Array(N).keys()].filter((i) => p[i]).map((i) => (T[i].max > 1 ? `${T[i].name} ${p[i]}/${T[i].max}` : T[i].name)).join(", ");
+    const txt = `${head}\n${list || S.none}\n${link()}`;
+    try { await navigator.clipboard.writeText(txt); toast(S.textCopied); } catch { toast(txt); }
+  };
   addEventListener("popstate", () => { load(); render(); });
 
 
   // my builds: saved by name in this browser (localStorage); sharing one is its link
   const KEY = "opengea-trait-builds";
   interface Saved { name: string; lv: number; b: string; c?: string; at: number }
-  const enc = () => order.map((i) => i.toString(36).padStart(2, "0")).join("");
   const readSaved = (): Saved[] | null => { try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return null; } };
   const writeSaved = (v: Saved[]) => { try { localStorage.setItem(KEY, JSON.stringify(v)); return true; } catch { return false; } };
-  const nameIn = $<HTMLInputElement>("[data-build-name]");
   let armed = -1;
   function renderSaved() {
     const el = $<HTMLElement>("[data-saved]"); const list = readSaved();
@@ -289,7 +299,7 @@ export function startTraits(root: HTMLElement): void {
     el.innerHTML = list.map((x, k) => `<li><button type="button" class="nm" data-open="${k}"><b>${esc(x.name)}</b><span class="tb-small">${x.c ? `${esc(clsName(x.c))} · ` : ""}${esc(fill(S.lvShort, { n: x.lv }))} · ${x.b.length / 2} ${esc(S.points)}</span></button>`
       + `<button type="button" data-link="${k}">${esc(S.link)}</button><button type="button" class="del${armed === k ? " armed" : ""}" data-del="${k}">${esc(armed === k ? S.confirmDel : S.deleteBuild)}</button></li>`).join("");
     el.querySelectorAll<HTMLButtonElement>("[data-open]").forEach((b) => (b.onclick = () => {
-      const x = list[+b.dataset.open!]; history.replaceState(history.state, "", `${location.pathname}?${savedQuery(x)}`); load(); sel = null; nameIn.value = x.name; armed = -1; render();
+      const x = list[+b.dataset.open!]; history.replaceState(history.state, "", `${location.pathname}?${savedQuery(x)}`); load(); sel = null; armed = -1; render();
     }));
     el.querySelectorAll<HTMLButtonElement>("[data-link]").forEach((b) => (b.onclick = async () => {
       const x = list[+b.dataset.link!]; const u = `${location.origin}${location.pathname}?${savedQuery(x)}`;
@@ -303,7 +313,7 @@ export function startTraits(root: HTMLElement): void {
   }
   $<HTMLFormElement>("[data-save]").onsubmit = (e) => {
     e.preventDefault();
-    const name = nameIn.value.trim().slice(0, 60); if (!name) { toast(S.needName); nameIn.focus(); return; }
+    const name = bname(); if (!name) { toast(S.needName); nameIn.focus(); return; }
     const list = readSaved(); if (list == null) { toast(S.storageOff); return; }
     const k = list.findIndex((x) => x.name.toLowerCase() === name.toLowerCase());
     const item: Saved = { name, lv: level, b: enc(), c: cls || undefined, at: Date.now() };
@@ -311,6 +321,7 @@ export function startTraits(root: HTMLElement): void {
     if (!writeSaved(list)) { toast(S.storageOff); return; }
     armed = -1; toast(k >= 0 ? S.updated : S.saved); renderSaved();
   };
+  nameIn.addEventListener("input", () => { titleEl.textContent = bname(); titleEl.hidden = !bname(); save(); });
   addEventListener("storage", (e) => { if (e.key === KEY) renderSaved(); });
 
   let tt: ReturnType<typeof setTimeout> | undefined;
