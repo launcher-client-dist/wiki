@@ -18,7 +18,7 @@ interface TreeFile {
   pointsPerLevels: number;
   roots: number[];
   branches: Text[];
-  traits: { id: string; name: Text; text: Text; max: number; ranks: { v: number | null; req: [number, number][] }[]; excl: number[]; tree: number; depth: number }[];
+  traits: { id: string; name: Text; text: Text; max: number; ranks: { v: number | null; req: [number, number][] }[]; excl: number[]; tree: number; depth: number; x: number; y: number }[];
 }
 const TREE = treeJson as unknown as TreeFile;
 
@@ -38,10 +38,14 @@ const PRESETS = [
 const ids = new Set(TREE.traits.map((x) => x.id));
 for (const p of PRESETS) for (const s of p.picks) if (!ids.has(s.split("*")[0])) throw new Error(`trait preset: unknown trait "${s}"`);
 
-const traits = TREE.traits.map((x) => ({ id: x.id, name: x.name[lang], text: x.text[lang], max: x.max, ranks: x.ranks, excl: x.excl, tree: x.tree, depth: x.depth }));
+const traits = TREE.traits.map((x, i) => ({ i, id: x.id, name: x.name[lang], text: x.text[lang], max: x.max, ranks: x.ranks, excl: x.excl, tree: x.tree, depth: x.depth, x: x.x, y: x.y }));
+const ICONS = "/icons/traits.png";
+const SHEET = (TREE as unknown as { iconSheet: { cols: number; w: number; h: number; width: number; height: number } }).iconSheet;
+/** The no-JS list shows each icon at half the sheet's size (2x the game). */
+const iconStyle = (i: number) => `background-position:-${(i % SHEET.cols) * SHEET.w / 2}px -${Math.floor(i / SHEET.cols) * SHEET.h / 2}px;background-size:${SHEET.width / 2}px ${SHEET.height / 2}px`;
 const branches = TREE.branches.map((b) => b[lang]);
 const config = {
-  version: TREE.version, per: TREE.pointsPerLevels, roots: TREE.roots, branches, traits, presets: PRESETS,
+  version: TREE.version, per: TREE.pointsPerLevels, roots: TREE.roots, branches, traits, icons: ICONS, sheet: SHEET, presets: PRESETS,
   s: {
     pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
     minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
@@ -82,7 +86,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
     </div>
     <div class="tbbody">
       <div class="tbstage">
-        <svg data-svg viewBox="-950 -950 1900 1900" role="img" aria-label={tt.treeLabel}></svg>
+        <svg data-svg viewBox="-860 -940 1720 1880" role="img" aria-label={tt.treeLabel}></svg>
         <div class="tbchips">
           {branches.map((b, s) => <button type="button" data-branch={s} class={`c${s}`}>{b}</button>)}
         </div>
@@ -109,7 +113,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
       <details>
         <summary>{tree.name} <span class="tb-small">({tree.traits.length})</span></summary>
         <dl>
-          {tree.traits.map((x) => (<><dt id={`trait-${x.id}`}>{x.name}{x.max > 1 && <span class="tb-small"> · {x.max}</span>}</dt><dd>{fmt(x)}</dd></>))}
+          {tree.traits.map((x) => (<><dt id={`trait-${x.id}`}><span class="tbico" style={iconStyle(x.i)} aria-hidden="true"></span>{x.name}{x.max > 1 && <span class="tb-small"> · {x.max}</span>}</dt><dd>{fmt(x)}</dd></>))}
         </dl>
       </details>
     ))}
@@ -144,14 +148,20 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tbbtn.primary:hover { background: var(--accent-hover); }
   .tbapp :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
   .tbbody { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 0; }
-  .tbstage { position: relative; overflow: hidden; touch-action: none; }
+  .tbstage { position: relative; overflow: hidden; touch-action: none; background: radial-gradient(circle at 50% 50%, #1b1c2b 0, #101119 75%); color: #e6e4f0; }
   .tbstage svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; user-select: none; font-family: var(--font-body); }
   .tbstage svg.drag { cursor: grabbing; }
   .tbstage .tn { cursor: pointer; }
+  .tbstage .tn image { image-rendering: pixelated; }
+  .tbstage .tn.off svg { filter: saturate(.7) brightness(.8); }
+  .tbstage .tn.bl { opacity: .5; }
+  .tbstage .tn.bl svg { filter: grayscale(1) brightness(.6); }
+  .tbstage .tn:hover rect:first-of-type { stroke: #ffffff; }
+  .tbstage .lbl { display: none; paint-order: stroke; stroke: #101119; stroke-width: 4px; }
+  .tbstage svg.labels .lbl { display: block; }
   .tbchips { position: absolute; left: 10px; top: 10px; right: 70px; display: flex; flex-wrap: wrap; gap: 6px; }
   .tbchips button { font-size: var(--fs-xs); min-height: 30px; padding: 0 10px; border-radius: var(--r-pill); border: 2px solid var(--border); background: color-mix(in srgb, var(--surface) 88%, transparent); color: var(--text); cursor: pointer; }
-  .tbchips .c0 { border-color: #ff8a5c; } .tbchips .c1 { border-color: #f4c542; } .tbchips .c2 { border-color: #7aa7ff; } .tbchips .c3 { border-color: #a9b4c8; } .tbchips .c4 { border-color: #e45fa8; }
-  .tbchips .c5 { border-color: #58c7b8; } .tbchips .c6 { border-color: #b28cff; } .tbchips .c7 { border-color: #8f9bb0; } .tbchips .c8 { border-color: #7ed46b; } .tbchips .c9 { border-color: #5ec8f0; }
+  .tbchips .c0 { border-color: #e8584f; } .tbchips .c1 { border-color: #9cc34f; } .tbchips .c2 { border-color: #a886e0; } .tbchips .c3 { border-color: #ef6f62; } .tbchips .c4 { border-color: #e0569a; } .tbchips .c5 { border-color: #e3c04a; } .tbchips .c6 { border-color: #4fc0c4; } .tbchips .c7 { border-color: #e7963c; } .tbchips .c8 { border-color: #5fbf68; } .tbchips .c9 { border-color: #6f9ee8; }
   .tbzoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
   .tbzoom button { width: 44px; height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font-size: 1.25rem; box-shadow: var(--shadow-1); }
   .tbside { border-left: var(--bw) solid var(--border); background: var(--surface); padding: 16px; display: flex; flex-direction: column; gap: 18px; overflow: auto; }
@@ -182,7 +192,8 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tblist h2 { font: var(--display-weight) var(--fs-h2) / 1.2 var(--font-display); color: var(--heading); }
   .tblist details { border-bottom: var(--bw) solid var(--border); padding: 8px 0; }
   .tblist summary { cursor: pointer; font-weight: 600; }
-  .tblist dt { font-weight: 600; margin-top: 8px; }
+  .tblist dt { display: flex; align-items: center; gap: 8px; font-weight: 600; margin-top: 8px; }
+  .tblist .tbico { flex: none; width: 44px; height: 46px; background-image: url(/icons/traits.png); background-repeat: no-repeat; image-rendering: pixelated; border-radius: 6px; }
   .tblist dd { margin: 0 0 4px; color: var(--text-muted); }
   .tbapp.ready ~ .tblist .tbnojs { display: none; }
   @media (max-width: 900px) {

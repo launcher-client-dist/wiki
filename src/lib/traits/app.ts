@@ -3,12 +3,12 @@
  * points (1 every `pointsPerLevels` levels), and a build that lives in the query string so it can be shared:
  *   ?lv=40&b=0a0a0b…   lv = the character's level; b = the points in the order they were spent, 2 base-36 chars each
  *                      (the trait's index in src/data/trait-tree.json). The order is the leveling plan.
- * The rules are the game's: a rank needs the listed ranks of its parents (for the single-point capstones and the
+ * Positions and icons are the game's own Traits window. The rules are the game's: a rank needs the listed ranks of its parents (for the single-point capstones and the
  * nodes below them, any one of the listed capstones); a trait with exclusions can't be taken once one is owned.
  */
 
 interface Rank { v: number | null; req: [number, number][] }
-interface Trait { id: string; name: string; text: string; max: number; ranks: Rank[]; excl: number[]; tree: number; depth: number }
+interface Trait { id: string; name: string; text: string; max: number; ranks: Rank[]; excl: number[]; tree: number; depth: number; x: number; y: number }
 interface Preset { name: string; level: number; picks: string[] }
 interface Config {
   version: string;
@@ -16,12 +16,15 @@ interface Config {
   roots: number[];
   branches: string[];
   traits: Trait[];
+  icons: string;
+  sheet: { cols: number; w: number; h: number; width: number; height: number };
   presets: Preset[];
   s: Record<string, string>;
 }
 
-const COL = ["#ff8a5c", "#f4c542", "#7aa7ff", "#a9b4c8", "#e45fa8", "#58c7b8", "#b28cff", "#8f9bb0", "#7ed46b", "#5ec8f0"];
-const R = [175, 310, 480, 690, 850];
+/** Each tree's colour, from its icons in the game. */
+const COL = ["#e8584f", "#9cc34f", "#a886e0", "#ef6f62", "#e0569a", "#e3c04a", "#4fc0c4", "#e7963c", "#5fbf68", "#6f9ee8"];
+const ICON = 64;
 const MAX_LEVEL = 200;
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in v ? String(v[k]) : m));
@@ -61,28 +64,9 @@ export function startTraits(root: HTMLElement): void {
   const add = (i: number) => { const w = canAdd(i); if (w) { toast(why(w, i)); return; } order.push(i); render(); };
   const rem = (i: number) => { if (!canRemove(i)) { if (pts()[i]) toast(S.dependent); return; } order.splice(order.lastIndexOf(i), 1); render(); };
 
-  // layout: ten sectors of 36°, the root at the centre ring, each depth on its own ring
-  const pos: [number, number, number][] = new Array(N);
-  C.roots.forEach((_, s) => {
-    const a0 = ((s * 36 - 90) * Math.PI) / 180;
-    const mem = T.map((_, i) => i).filter((i) => T[i].tree === s);
-    const at = (i: number, r: number, da: number) => { const a = a0 + (da * Math.PI) / 180; pos[i] = [Math.cos(a) * r, Math.sin(a) * r, a]; };
-    mem.filter((i) => T[i].depth <= 1).forEach((i) => at(i, R[T[i].depth], 0));
-    const d2 = mem.filter((i) => T[i].depth === 2);
-    d2.forEach((i, k) => at(i, R[2], (k - (d2.length - 1) / 2) * 11));
-    const par = (i: number) => T[i].ranks[0].req.map((r) => r[0]).filter((j) => T[j].tree === s && T[j].depth === 2)[0];
-    const d3 = mem.filter((i) => T[i].depth === 3).sort((a, b) => d2.indexOf(par(a)) - d2.indexOf(par(b)) || a - b);
-    d3.forEach((i, k) => at(i, R[3], (k - (d3.length - 1) / 2) * 5.6));
-    const d4 = mem.filter((i) => T[i].depth === 4);
-    const used = new Set<number>();
-    d4.forEach((i) => {
-      const ps = T[i].ranks[0].req.map((r) => r[0]).filter((j) => pos[j] && T[j].depth === 3);
-      let k = ps.length ? Math.round(ps.reduce((sum, j) => sum + ((pos[j][2] - a0) * 180) / Math.PI, 0) / ps.length) : 0;
-      while (used.has(k)) k += 6;
-      used.add(k);
-      at(i, R[4], k);
-    });
-  });
+  // layout: the game's own tree (each node where the Traits window puts it)
+  const pos: [number, number][] = T.map((t) => [t.x, t.y]);
+  const centre = C.roots.map((_, s) => { const m = T.filter((t) => t.tree === s); return [m.reduce((a, t) => a + t.x, 0) / m.length, m.reduce((a, t) => a + t.y, 0) / m.length]; });
 
   function short(s: string): string[] {
     if (s.length <= 14) return [s];
@@ -101,28 +85,32 @@ export function startTraits(root: HTMLElement): void {
     pe.textContent = fill(S.pointsOf, { used, total: B });
     pe.classList.toggle("over", used > B);
     let g = "";
-    C.roots.forEach((_, s) => {
-      const a = ((s * 36 - 90) * Math.PI) / 180;
-      g += `<text x="${Math.cos(a) * 118}" y="${Math.sin(a) * 118}" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="700" fill="${COL[s]}">${esc(C.branches[s])}</text>`;
-    });
     for (let i = 0; i < N; i++) {
-      for (const j of new Set(T[i].ranks[0].req.map((r) => r[0]))) {
+      for (const j of new Set(T[i].ranks.flatMap((r) => r.req.map((q) => q[0])))) {
         const on = p[i] > 0 && p[j] > 0;
-        g += `<line x1="${pos[j][0]}" y1="${pos[j][1]}" x2="${pos[i][0]}" y2="${pos[i][1]}" stroke="${on ? COL[T[i].tree] : "currentColor"}" stroke-opacity="${on ? 0.95 : 0.18}" stroke-width="${on ? 4 : 2}"/>`;
+        g += `<line x1="${pos[j][0]}" y1="${pos[j][1]}" x2="${pos[i][0]}" y2="${pos[i][1]}" stroke="${on ? COL[T[i].tree] : "currentColor"}" stroke-opacity="${on ? 0.95 : 0.22}" stroke-width="${on ? 5 : 2}"/>`;
       }
     }
+    const h = ICON / 2;
     for (let i = 0; i < N; i++) {
       const [x, y] = pos[i], t = T[i], c = COL[t.tree], own = p[i], w = canAdd(i, p);
-      const bl = w === "blocked" && !own, av = !w, r = t.max === 1 ? 20 : 24;
-      const fillC = own ? c : "var(--surface)";
-      const stroke = sel === i ? "var(--accent)" : bl ? "var(--danger)" : av ? "var(--accent)" : own ? c : "var(--border-strong)";
-      const op = own || av || sel === i ? 1 : bl ? 0.35 : 0.6;
-      g += `<g class="tn" data-i="${i}" opacity="${op}"><circle cx="${x}" cy="${y}" r="${r}" fill="${fillC}" stroke="${stroke}" stroke-width="${sel === i ? 5 : 3}"${t.max === 1 ? ' stroke-dasharray="5 3"' : ""}/>`;
-      g += `<text x="${x}" y="${y + 1}" text-anchor="middle" dominant-baseline="middle" font-size="${t.max === 1 ? 11 : 13}" font-weight="700" fill="${own ? "#14121f" : "currentColor"}">${t.max === 1 ? (own ? "✓" : bl ? "✕" : "★") : `${own}/${t.max}`}</text>`;
-      short(t.name).forEach((ln, k) => { g += `<text x="${x}" y="${y + r + 13 + k * 12}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".9">${esc(ln)}</text>`; });
+      const bl = w === "blocked" && !own, av = !w;
+      const state = own ? "own" : av ? "av" : bl ? "bl" : "off";
+      const stroke = sel === i ? "#ffffff" : own ? c : av ? "#f4c542" : bl ? "#e5484d" : "#3a3c52";
+      g += `<g class="tn ${state}${sel === i ? " sel" : ""}" data-i="${i}"><title>${esc(t.name)}</title>`;
+      g += `<rect x="${x - h - 5}" y="${y - h - 5}" width="${ICON + 10}" height="${ICON + 10}" rx="9" fill="#0d0e16" stroke="${stroke}" stroke-width="${sel === i ? 6 : own || av ? 4 : 2}"/>`;
+      const sx = (i % C.sheet.cols) * C.sheet.w, sy = Math.floor(i / C.sheet.cols) * C.sheet.h;
+      g += `<svg x="${x - h}" y="${y - h}" width="${ICON}" height="${ICON}" viewBox="${sx} ${sy} ${C.sheet.w} ${C.sheet.h}" preserveAspectRatio="xMidYMid meet"><image href="${C.icons}" width="${C.sheet.width}" height="${C.sheet.height}"/></svg>`;
+      if (bl) g += `<path d="M${x - h + 8} ${y - h + 8}L${x + h - 8} ${y + h - 8}M${x + h - 8} ${y - h + 8}L${x - h + 8} ${y + h - 8}" stroke="#e5484d" stroke-width="6" stroke-linecap="round"/>`;
+      if (t.max > 1 || own) {
+        const label = t.max > 1 ? `${own}/${t.max}` : "✓";
+        g += `<rect x="${x + h - 34}" y="${y + h - 14}" width="44" height="24" rx="12" fill="${own ? c : "#1c1d2b"}" stroke="${own ? c : "#3a3c52"}" stroke-width="2"/>`;
+        g += `<text x="${x + h - 12}" y="${y + h - 1}" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="700" fill="${own ? "#14121f" : "currentColor"}">${label}</text>`;
+      }
+      short(t.name).forEach((ln, k) => { g += `<text class="lbl" x="${x}" y="${y + h + 26 + k * 15}" text-anchor="middle" font-size="14" fill="currentColor">${esc(ln)}</text>`; });
       g += "</g>";
     }
-    svg.innerHTML = `<g style="color:var(--text)">${g}</g>`;
+    svg.innerHTML = `<g>${g}</g>`;
     renderCard(p); renderSum(p); renderPlan(); save();
   }
 
@@ -171,10 +159,10 @@ export function startTraits(root: HTMLElement): void {
   }
 
   // pan & zoom (mouse wheel, drag, pinch)
-  const FULL = [-950, -950, 1900, 1900];
+  const FULL = [-860, -940, 1720, 1880];
   let vb = [...FULL];
-  const setVB = () => svg.setAttribute("viewBox", vb.join(" "));
-  const zoomAt = (f: number, cx: number, cy: number) => { const nw = Math.min(2600, Math.max(260, vb[2] * f)); const k = nw / vb[2]; vb = [cx - (cx - vb[0]) * k, cy - (cy - vb[1]) * k, nw, nw]; setVB(); };
+  const setVB = () => { svg.setAttribute("viewBox", vb.join(" ")); svg.classList.toggle("labels", vb[2] < 1100); };
+  const zoomAt = (f: number, cx: number, cy: number) => { const nw = Math.min(2600, Math.max(300, vb[2] * f)); const k = nw / vb[2]; vb = [cx - (cx - vb[0]) * k, cy - (cy - vb[1]) * k, nw, vb[3] * k]; setVB(); };
   const toSvg = (ex: number, ey: number) => {
     const r = svg.getBoundingClientRect(); const s = Math.max(vb[2] / r.width, vb[3] / r.height);
     const ox = vb[0] + (vb[2] - r.width * s) / 2, oy = vb[1] + (vb[3] - r.height * s) / 2;
@@ -210,8 +198,8 @@ export function startTraits(root: HTMLElement): void {
   $<HTMLButtonElement>("[data-zoom-in]").onclick = () => zoomAt(0.75, vb[0] + vb[2] / 2, vb[1] + vb[3] / 2);
   $<HTMLButtonElement>("[data-zoom-out]").onclick = () => zoomAt(1.33, vb[0] + vb[2] / 2, vb[1] + vb[3] / 2);
   $<HTMLButtonElement>("[data-zoom-fit]").onclick = () => { vb = [...FULL]; setVB(); };
-  const focusNode = (i: number) => { const [x, y] = pos[i]; const w = Math.min(vb[2], 900); vb = [x - w / 2, y - w / 2, w, w]; setVB(); };
-  const focusBranch = (s: number) => { const a = ((s * 36 - 90) * Math.PI) / 180; const x = Math.cos(a) * 520, y = Math.sin(a) * 520; vb = [x - 520, y - 520, 1040, 1040]; setVB(); };
+  const focusNode = (i: number) => { const [x, y] = pos[i]; const w = Math.min(vb[2], 800); vb = [x - w / 2, y - w / 2, w, w]; setVB(); };
+  const focusBranch = (s: number) => { const [x, y] = centre[s]; vb = [x - 380, y - 380, 760, 760]; setVB(); };
   root.querySelectorAll<HTMLButtonElement>("[data-branch]").forEach((b) => (b.onclick = () => focusBranch(+b.dataset.branch!)));
 
   // presets, level, clear
@@ -255,6 +243,7 @@ export function startTraits(root: HTMLElement): void {
     clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 2000);
   }
 
+  setVB();
   root.classList.add("ready");
   load();
   render();
