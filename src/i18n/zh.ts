@@ -972,6 +972,10 @@ export const zh: UiStrings = {
     rankN: "{n} 阶",
     current: "当前",
     next: "下一阶",
+    copyDiscord: "复制到 Discord",
+    textCopied: "文本已复制",
+    untitled: "未命名配点",
+    levelN: "{n} 级",
     preset: { rogueSustain: "盗贼双匕 · 续航", rogueDanger: "盗贼双匕 · Double Danger", knightDual: "骑士双剑" },
   },
 };

@@ -970,6 +970,10 @@ export const pt = {
     rankN: "Nível {n}",
     current: "atual",
     next: "próximo",
+    copyDiscord: "Copiar para o Discord",
+    textCopied: "Texto copiado",
+    untitled: "Build sem nome",
+    levelN: "nível {n}",
     preset: { rogueSustain: "Ladino adagas · sustain", rogueDanger: "Ladino adagas · Double Danger", knightDual: "Cavaleiro duas espadas" },
   },
 } as const;
