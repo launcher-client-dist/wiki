@@ -31,10 +31,12 @@ const tt = t.traits;
 
 /** Starting builds (trait id * points). A missing id fails the build, so they follow the data. */
 const PRESETS = [
-  { name: tt.preset.rogueSustain, level: 40, picks: ["stabbing-preference*5", "hand-finesse*3", "sweet-spot*3", "monster-meat", "gourmand", "cozy-and-useful*5", "lightfoot*2"] },
-  { name: tt.preset.rogueDanger, level: 40, picks: ["stabbing-preference*5", "hand-finesse*3", "gaff-hack*3", "tendon-cut", "double-danger", "sweet-spot*3", "cozy-and-useful*4"] },
-  { name: tt.preset.knightDual, level: 40, picks: ["one-hand-combat*5", "edge-life*3", "dual-wielding*3", "fancing-classes*3", "well-protected*5", "carry-might"] },
+  { name: tt.preset.rogueSustain, level: 40, cls: "rogue", picks: ["stabbing-preference*5", "hand-finesse*3", "sweet-spot*3", "monster-meat", "gourmand", "cozy-and-useful*5", "lightfoot*2"] },
+  { name: tt.preset.rogueDanger, level: 40, cls: "rogue", picks: ["stabbing-preference*5", "hand-finesse*3", "gaff-hack*3", "tendon-cut", "double-danger", "sweet-spot*3", "cozy-and-useful*4"] },
+  { name: tt.preset.knightDual, level: 40, cls: "knight", picks: ["one-hand-combat*5", "edge-life*3", "dual-wielding*3", "fancing-classes*3", "well-protected*5", "carry-might"] },
 ];
+/** The game's four classes, in the order the player meets them. */
+const CLASSES = (["squire", "mage", "rogue", "knight"] as const).map((key) => ({ key, name: t.item.classes[key] }));
 const ids = new Set(TREE.traits.map((x) => x.id));
 for (const p of PRESETS) for (const s of p.picks) if (!ids.has(s.split("*")[0])) throw new Error(`trait preset: unknown trait "${s}"`);
 
@@ -45,11 +47,12 @@ const SHEET = (TREE as unknown as { iconSheet: { cols: number; w: number; h: num
 const iconStyle = (i: number) => `background-position:-${(i % SHEET.cols) * SHEET.w / 2}px -${Math.floor(i / SHEET.cols) * SHEET.h / 2}px;background-size:${SHEET.width / 2}px ${SHEET.height / 2}px`;
 const branches = TREE.branches.map((b) => b[lang]);
 const config = {
-  version: TREE.version, per: TREE.pointsPerLevels, roots: TREE.roots, branches, traits, icons: ICONS, sheet: SHEET, presets: PRESETS,
+  version: TREE.version, per: TREE.pointsPerLevels, roots: TREE.roots, branches, traits, icons: ICONS, sheet: SHEET, presets: PRESETS, classes: CLASSES,
   s: {
     pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
     minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
     noText: tt.noText, chooseOne: tt.chooseOne, add: tt.add, remove: tt.remove,
+    rankN: tt.rankN, current: tt.current, next: tt.next,
     saved: tt.saved, updated: tt.updated, link: tt.link, deleteBuild: tt.deleteBuild, confirmDel: tt.confirmDel, noSaved: tt.noSaved, needName: tt.needName, storageOff: tt.storageOff,
   },
 };
@@ -75,6 +78,12 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
           <button type="button" data-level-up aria-label="+1">+</button>
         </div>
       </div>
+      <div class="tbgrp">
+        <select class="tbbtn" data-class aria-label={tt.cls}>
+          <option value="">{tt.anyClass}</option>
+          {CLASSES.map((c) => <option value={c.key}>{c.name}</option>)}
+        </select>
+      </div>
       <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / 15</span><span class="tb-small">{tt.points}</span></div>
       <div class="tbgrp tbtools">
         <select class="tbbtn" data-preset aria-label={tt.presets}>
@@ -91,6 +100,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
         <div class="tbchips">
           {branches.map((b, s) => <button type="button" data-branch={s} class={`c${s}`}>{b}</button>)}
         </div>
+        <div class="tbtip" data-tip hidden></div>
         <div class="tbzoom">
           <button type="button" data-zoom-in aria-label={tt.zoomIn} title={tt.zoomIn}>+</button>
           <button type="button" data-zoom-out aria-label={tt.zoomOut} title={tt.zoomOut}>−</button>
@@ -178,6 +188,18 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tbside h3 { margin: 0 0 6px; font: var(--display-weight) 1.1rem / 1.2 var(--font-display); color: var(--heading); }
   .tbcard h2 { margin: 0; font: var(--display-weight) 1.35rem / 1.15 var(--font-display); }
   .tb-desc { margin: 8px 0 10px; }
+  .tbtip { position: absolute; left: 0; top: 0; z-index: 5; width: max-content; max-width: min(380px, calc(100% - 16px)); padding: 10px 12px; border-radius: var(--r-m); background: #1a1b28; color: #e6e4f0; border: 1px solid #3a3c52; box-shadow: var(--shadow-2); pointer-events: none; font-size: var(--fs-sm); }
+  .tbtip > b { display: block; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); }
+  .tbtip .tb-small { color: #a3a1b8; }
+  .tbtip .tb-desc { margin: 6px 0 0; }
+  .tb-ranks { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: var(--fs-sm); }
+  .tb-ranks th { text-align: left; white-space: nowrap; font-weight: 600; padding: 4px 10px 4px 6px; vertical-align: top; }
+  .tb-ranks td { padding: 4px 6px; }
+  .tb-ranks tr + tr { border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+  .tb-ranks em { display: block; font-style: normal; font-size: 11px; font-weight: 500; opacity: .8; }
+  .tb-ranks tr.cur { background: color-mix(in srgb, #f4c542 28%, transparent); }
+  .tb-ranks tr.cur th { color: inherit; }
+  .tb-ranks tr.nx { outline: 1px dashed color-mix(in srgb, #f4c542 70%, transparent); outline-offset: -1px; }
   .tb-vals { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
   .tb-vals span { padding: 2px 8px; border-radius: var(--r-s); border: var(--bw) solid var(--border); font-variant-numeric: tabular-nums; }
   .tb-vals span.cur { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }

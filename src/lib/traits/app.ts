@@ -1,7 +1,7 @@
 /**
  * The trait calculator (/pt/talentos/ …): the game's trait wheel as an SVG star chart, a level field that sets the
  * points (1 every `pointsPerLevels` levels), and a build that lives in the query string so it can be shared:
- *   ?lv=40&b=0a0a0b…   lv = the character's level; b = the points in the order they were spent, 2 base-36 chars each
+ *   ?lv=40&c=rogue&b=0a0a0b…   lv = the character's level; c = the class (a label: the tree is the same for every class); b = the points in the order they were spent, 2 base-36 chars each
  *                      (the trait's index in src/data/trait-tree.json). The order is the leveling plan.
  * Positions and icons are the game's own Traits window. The rules are the game's: a rank needs the listed ranks of its parents (for the single-point capstones and the
  * nodes below them, any one of the listed capstones); a trait with exclusions can't be taken once one is owned.
@@ -9,7 +9,7 @@
 
 interface Rank { v: number | null; req: [number, number][] }
 interface Trait { id: string; name: string; text: string; max: number; ranks: Rank[]; excl: number[]; tree: number; depth: number; x: number; y: number }
-interface Preset { name: string; level: number; picks: string[] }
+interface Preset { name: string; level: number; cls: string; picks: string[] }
 interface Config {
   version: string;
   per: number;
@@ -19,6 +19,7 @@ interface Config {
   icons: string;
   sheet: { cols: number; w: number; h: number; width: number; height: number };
   presets: Preset[];
+  classes: { key: string; name: string }[];
   s: Record<string, string>;
 }
 
@@ -40,6 +41,10 @@ export function startTraits(root: HTMLElement): void {
   let order: number[] = [];
   let level = 30;
   let sel: number | null = null;
+  let cls = "";
+  let tipFor = -1;
+  const clsIn = $<HTMLSelectElement>("[data-class]");
+  const clsName = (k: string) => C.classes.find((c) => c.key === k)?.name ?? "";
 
   const pts = () => { const p = new Array<number>(N).fill(0); for (const i of order) p[i]++; return p; };
   const budget = () => Math.floor(level / C.per);
@@ -79,6 +84,17 @@ export function startTraits(root: HTMLElement): void {
   const num = (v: number) => (+v).toLocaleString(document.documentElement.lang || undefined);
   const desc = (i: number, v: number | null) => esc(T[i].text || S.noText).replace("{0}", `<b>${v == null ? "X" : num(v)}</b>`);
 
+  /** Every rank of a trait with the game's text at that rank; the owned one marked, the next one tagged. */
+  function rankTable(i: number, own: number) {
+    const t = T[i];
+    if (t.max === 1) return `<p class="tb-desc">${desc(i, t.ranks[0].v)}</p>`;
+    return `<table class="tb-ranks"><tbody>${t.ranks.map((r, k) => {
+      const c = k === own - 1 ? "cur" : k === own ? "nx" : "";
+      const tag = c === "cur" ? `<em>${esc(S.current)}</em>` : c === "nx" ? `<em>${esc(S.next)}</em>` : "";
+      return `<tr class="${c}"><th>${esc(fill(S.rankN, { n: k + 1 }))}${tag}</th><td>${desc(i, r.v)}</td></tr>`;
+    }).join("")}</tbody></table>`;
+  }
+
   function render() {
     const p = pts(), B = budget(), used = order.length;
     const pe = $<HTMLElement>("[data-points]");
@@ -111,16 +127,15 @@ export function startTraits(root: HTMLElement): void {
       g += "</g>";
     }
     svg.innerHTML = `<g>${g}</g>`;
-    renderCard(p); renderSum(p); renderPlan(); save();
+    tipFor = -1; renderCard(p); renderSum(p); renderPlan(); save();
   }
 
   function renderCard(p: number[]) {
     const el = $<HTMLElement>("[data-card]");
     if (sel == null) { el.innerHTML = `<p class="tb-empty">${esc(S.pick)}</p>`; return; }
-    const i = sel, t = T[i], own = p[i], cur = own ? t.ranks[own - 1].v : t.ranks[0].v;
+    const i = sel, t = T[i], own = p[i];
     let h = `<h2 style="color:${COL[t.tree]}">${esc(t.name)}</h2><div class="tb-small">${esc(C.branches[t.tree])} · ${own}/${t.max}</div>`;
-    h += `<p class="tb-desc">${desc(i, cur)}</p>`;
-    if (t.max > 1 && t.ranks[0].v != null) h += `<div class="tb-vals">${t.ranks.map((r, k) => `<span class="${k === own - 1 ? "cur" : ""}">${num(r.v ?? 0)}</span>`).join("")}</div>`;
+    h += rankTable(i, own);
     const rs = t.ranks[Math.min(own, t.max - 1)].req;
     const isOr = t.max === 1 && rs.length > 1 && rs.every((r) => T[r[0]].max === 1);
     if (rs.length) {
@@ -193,6 +208,25 @@ export function startTraits(root: HTMLElement): void {
     }
   };
   svg.addEventListener("pointerup", up);
+  const tip = $<HTMLElement>("[data-tip]");
+  const stage = svg.parentElement!;
+  svg.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse" || ptr.size) { tip.hidden = true; tipFor = -1; return; }
+    const g = (e.target as Element).closest<SVGGElement>(".tn");
+    if (!g) { tip.hidden = true; tipFor = -1; return; }
+    const i = +g.dataset.i!;
+    if (i !== tipFor) {
+      tipFor = i; const own = pts()[i], t = T[i];
+      tip.innerHTML = `<b style="color:${COL[t.tree]}">${esc(t.name)}</b><span class="tb-small">${esc(C.branches[t.tree])} · ${own}/${t.max}</span>${rankTable(i, own)}`;
+      tip.hidden = false;
+    }
+    const r = stage.getBoundingClientRect(), w = tip.offsetWidth, hh = tip.offsetHeight;
+    let x = e.clientX - r.left + 18, y = e.clientY - r.top + 18;
+    if (x + w > r.width - 8) x = e.clientX - r.left - w - 18;
+    if (y + hh > r.height - 8) y = Math.max(8, r.height - hh - 8);
+    tip.style.transform = `translate(${Math.max(8, x)}px, ${y}px)`;
+  });
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; tipFor = -1; });
   svg.addEventListener("pointercancel", up);
   svg.addEventListener("contextmenu", (e) => { const g = (e.target as Element).closest<SVGGElement>(".tn"); if (g) { e.preventDefault(); sel = +g.dataset.i!; rem(sel); } });
   $<HTMLButtonElement>("[data-zoom-in]").onclick = () => zoomAt(0.75, vb[0] + vb[2] / 2, vb[1] + vb[3] / 2);
@@ -206,7 +240,7 @@ export function startTraits(root: HTMLElement): void {
   const pre = $<HTMLSelectElement>("[data-preset]");
   pre.onchange = () => {
     const p = C.presets[+pre.value]; if (!p) return;
-    order = []; setLevel(Math.max(level, p.level), false);
+    order = []; setLevel(Math.max(level, p.level), false); cls = p.cls; clsIn.value = cls;
     for (const s of p.picks) { const [id, n] = s.split("*"); const i = byId.get(id); if (i == null) continue; for (let k = 0; k < (+n || 1); k++) if (!canAdd(i)) order.push(i); }
     pre.value = ""; sel = null; render();
   };
@@ -214,15 +248,18 @@ export function startTraits(root: HTMLElement): void {
   lv.onchange = () => setLevel(+lv.value);
   $<HTMLButtonElement>("[data-level-down]").onclick = () => setLevel(level - 1);
   $<HTMLButtonElement>("[data-level-up]").onclick = () => setLevel(level + 1);
+  clsIn.onchange = () => { cls = clsIn.value; render(); };
   $<HTMLButtonElement>("[data-reset]").onclick = () => { order = []; sel = null; render(); };
 
   // the build in the query string: ?lv=40&b=…
-  const code = () => { const q = new URLSearchParams(location.search); q.set("lv", String(level)); if (order.length) q.set("b", order.map((i) => i.toString(36).padStart(2, "0")).join("")); else q.delete("b"); return q.toString(); };
+  const code = () => { const q = new URLSearchParams(location.search); q.set("lv", String(level)); if (cls) q.set("c", cls); else q.delete("c"); if (order.length) q.set("b", order.map((i) => i.toString(36).padStart(2, "0")).join("")); else q.delete("b"); return q.toString(); };
   const link = () => `${location.origin}${location.pathname}?${code()}`;
+  const savedQuery = (x: Saved) => `lv=${x.lv}${x.c ? `&c=${x.c}` : ""}&b=${x.b}`;
   function save() { try { const q = code(); if (q !== location.search.slice(1)) history.replaceState(history.state, "", `${location.pathname}?${q}${location.hash}`); } catch { /* sandboxed */ } }
   function load() {
     const q = new URLSearchParams(location.search);
     const l = Number(q.get("lv")); if (l) setLevel(l, false);
+    const c = q.get("c") ?? ""; cls = C.classes.some((x) => x.key === c) ? c : ""; clsIn.value = cls;
     order = [];
     const b = (q.get("b") ?? "").toLowerCase().replace(/[^0-9a-z]/g, "");
     for (let k = 0; k + 1 < b.length; k += 2) {
@@ -239,7 +276,7 @@ export function startTraits(root: HTMLElement): void {
 
   // my builds: saved by name in this browser (localStorage); sharing one is its link
   const KEY = "opengea-trait-builds";
-  interface Saved { name: string; lv: number; b: string; at: number }
+  interface Saved { name: string; lv: number; b: string; c?: string; at: number }
   const enc = () => order.map((i) => i.toString(36).padStart(2, "0")).join("");
   const readSaved = (): Saved[] | null => { try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return null; } };
   const writeSaved = (v: Saved[]) => { try { localStorage.setItem(KEY, JSON.stringify(v)); return true; } catch { return false; } };
@@ -249,13 +286,13 @@ export function startTraits(root: HTMLElement): void {
     const el = $<HTMLElement>("[data-saved]"); const list = readSaved();
     if (list == null) { el.innerHTML = `<p class="tb-empty">${esc(S.storageOff)}</p>`; return; }
     if (!list.length) { el.innerHTML = `<p class="tb-empty">${esc(S.noSaved)}</p>`; return; }
-    el.innerHTML = list.map((x, k) => `<li><button type="button" class="nm" data-open="${k}"><b>${esc(x.name)}</b><span class="tb-small">${esc(fill(S.lvShort, { n: x.lv }))} · ${x.b.length / 2} ${esc(S.points)}</span></button>`
+    el.innerHTML = list.map((x, k) => `<li><button type="button" class="nm" data-open="${k}"><b>${esc(x.name)}</b><span class="tb-small">${x.c ? `${esc(clsName(x.c))} · ` : ""}${esc(fill(S.lvShort, { n: x.lv }))} · ${x.b.length / 2} ${esc(S.points)}</span></button>`
       + `<button type="button" data-link="${k}">${esc(S.link)}</button><button type="button" class="del${armed === k ? " armed" : ""}" data-del="${k}">${esc(armed === k ? S.confirmDel : S.deleteBuild)}</button></li>`).join("");
     el.querySelectorAll<HTMLButtonElement>("[data-open]").forEach((b) => (b.onclick = () => {
-      const x = list[+b.dataset.open!]; history.replaceState(history.state, "", `${location.pathname}?lv=${x.lv}&b=${x.b}`); load(); sel = null; nameIn.value = x.name; armed = -1; render();
+      const x = list[+b.dataset.open!]; history.replaceState(history.state, "", `${location.pathname}?${savedQuery(x)}`); load(); sel = null; nameIn.value = x.name; armed = -1; render();
     }));
     el.querySelectorAll<HTMLButtonElement>("[data-link]").forEach((b) => (b.onclick = async () => {
-      const x = list[+b.dataset.link!]; const u = `${location.origin}${location.pathname}?lv=${x.lv}&b=${x.b}`;
+      const x = list[+b.dataset.link!]; const u = `${location.origin}${location.pathname}?${savedQuery(x)}`;
       try { await navigator.clipboard.writeText(u); toast(S.copied); } catch { toast(u); }
     }));
     el.querySelectorAll<HTMLButtonElement>("[data-del]").forEach((b) => (b.onclick = () => {
@@ -269,7 +306,7 @@ export function startTraits(root: HTMLElement): void {
     const name = nameIn.value.trim().slice(0, 60); if (!name) { toast(S.needName); nameIn.focus(); return; }
     const list = readSaved(); if (list == null) { toast(S.storageOff); return; }
     const k = list.findIndex((x) => x.name.toLowerCase() === name.toLowerCase());
-    const item = { name, lv: level, b: enc(), at: Date.now() };
+    const item: Saved = { name, lv: level, b: enc(), c: cls || undefined, at: Date.now() };
     if (k >= 0) list[k] = item; else list.unshift(item);
     if (!writeSaved(list)) { toast(S.storageOff); return; }
     armed = -1; toast(k >= 0 ? S.updated : S.saved); renderSaved();

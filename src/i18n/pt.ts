@@ -965,6 +965,11 @@ export const pt = {
     savedNote: "As builds ficam salvas só neste navegador. Para mostrar a alguém, mande o link.",
     needName: "Dê um nome à build",
     storageOff: "Este navegador não deixa salvar builds.",
+    cls: "Classe",
+    anyClass: "Qualquer classe",
+    rankN: "Nível {n}",
+    current: "atual",
+    next: "próximo",
     preset: { rogueSustain: "Ladino adagas · sustain", rogueDanger: "Ladino adagas · Double Danger", knightDual: "Cavaleiro duas espadas" },
   },
 } as const;
