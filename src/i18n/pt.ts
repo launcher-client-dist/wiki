@@ -900,6 +900,23 @@ export const pt = {
     count: "{n} monstros",
     meta: { lead: "{name} em Opengea", level: "nível sugerido {min}–{max}", health: "{n} de vida", exp: "{n} de experiência", drops: "{n} drops", tail: " Magias, drops e onde vive.", tailNoDrops: " Magias e onde vive.", pad: " Na wiki de Opengea." },
   },
+  og: {
+    forgeable: "Forjável",
+    stackN: "Empilha até {n}",
+    qualityRange: "Qualidade de {from} a {to}",
+    near: "perto de {town}",
+    monstersHere: "Monstros aqui",
+    more: "+{n} outros",
+    lv: "Nv. {min}–{max}",
+    descDrop: "Drop de {name} ({tier})",
+    descDropN: "Drop de {name} ({tier}) e de mais {n}",
+    descShop: "Vendido por {name} por {price} de ouro",
+    descShopNoPrice: "Vendido por {name}",
+    descMonsters: "Monstros: {list}",
+    descMore: "e mais {n}",
+    altItem: "Cartão de {name}: {type}, seus números e de onde vem.",
+    altPlace: "Cartão de {name}: uma imagem do lugar, o nível, os NPCs, os serviços e os monstros.",
+  },
 } as const;
 
 type Widen<T> = T extends string ? string : { [K in keyof T]: Widen<T[K]> };

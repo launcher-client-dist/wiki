@@ -34,12 +34,18 @@ interface Props {
   mainClass?: string;
   /** The social card (an absolute path on the site); the default card otherwise. */
   ogImage?: string;
+  /** What the card shows, for og:image:alt (the site's tagline with the default card). */
+  ogImageAlt?: string;
+  /** A short line for link previews (og:description, twitter:description); `description` otherwise. */
+  ogDescription?: string;
 }
-const { lang, title, bareTitle = false, description, alternates, crumbs, noindex = false, searchable = false, ogType = "website", jsonLd = [], current, mainClass, ogImage: ogPath = "/og/default.png" } = Astro.props;
+const { lang, title, bareTitle = false, description, alternates, crumbs, noindex = false, searchable = false, ogType = "website", jsonLd = [], current, mainClass, ogImage: ogPath = "/og/default.png", ogImageAlt, ogDescription } = Astro.props;
 const t = ui(lang);
 const fullTitle = bareTitle ? title : `${title} · ${t.siteName}`;
 const canonical = absoluteUrl(alternates[lang]);
 const ogImage = absoluteUrl(ogPath);
+const ogText = ogDescription ?? description;
+const ogImageType = ogPath.endsWith(".jpg") ? "image/jpeg" : "image/png";
 const breadcrumbLd = crumbs && crumbs.length > 1 ? {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -76,18 +82,20 @@ const ld = [...jsonLd, ...(breadcrumbLd ? [breadcrumbLd] : [])];
   <meta property="og:site_name" content={t.siteName} />
   <meta property="og:type" content={ogType} />
   <meta property="og:title" content={fullTitle} />
-  <meta property="og:description" content={description} />
+  <meta property="og:description" content={ogText} />
   <meta property="og:url" content={canonical} />
   <meta property="og:locale" content={OG_LOCALE[lang]} />
   {otherLangs(lang).map((l) => <meta property="og:locale:alternate" content={OG_LOCALE[l]} />)}
   <meta property="og:image" content={ogImage} />
+  <meta property="og:image:type" content={ogImageType} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content={`${t.siteName}: ${t.siteTagline}`} />
+  <meta property="og:image:alt" content={ogImageAlt ?? `${t.siteName}: ${t.siteTagline}`} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={fullTitle} />
-  <meta name="twitter:description" content={description} />
+  <meta name="twitter:description" content={ogText} />
   <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content={ogImageAlt ?? `${t.siteName}: ${t.siteTagline}`} />
   {ld.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
 </head>
 <body>

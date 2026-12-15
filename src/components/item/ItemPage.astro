@@ -29,6 +29,7 @@ import { metaDescription, oneInText, oz, similarItems } from "../../lib/items/vi
 import { allNames, displayName, nameWithAid } from "../../lib/names.ts";
 import InGameName from "../entity/InGameName.astro";
 import { recipesLink } from "../../lib/recipes/data.ts";
+import { itemOgAlt, itemOgDescription, itemOgPath } from "../../lib/og/item-card.ts";
 
 /** One item's page (src/pages/[lang]/[items]/[slug].astro picks it, or a group's list page). */
 interface Props {
@@ -98,7 +99,8 @@ const jsonLd = [{
 }];
 ---
 <PageShell lang={lang} title={nameWithAid(dn)} description={description} alternates={alternates} current="item"
-  searchable={{ kind: "item", image: icon?.src }} jsonLd={jsonLd} ogImage={`/og/items/${item.slug.en}.png`}
+  searchable={{ kind: "item", image: icon?.src }} jsonLd={jsonLd}
+  ogImage={itemOgPath(item, lang)} ogImageAlt={itemOgAlt(item, lang)} ogDescription={itemOgDescription(item, lang, registry)}
   crumbs={[{ label: t.home, href: homePath(lang) }, { label: ti.listTitle, href: sectionPath("item", lang) }, { label: dn.name }]}>
   <div class="container" id="item-page">
     <div class="layout">

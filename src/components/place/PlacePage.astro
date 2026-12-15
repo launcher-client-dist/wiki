@@ -29,6 +29,7 @@ import { allNames, displayName } from "../../lib/names.ts";
 import InGameName from "../entity/InGameName.astro";
 import GuidesFor from "../entity/GuidesFor.astro";
 import { huntsInPlace } from "../../lib/hunts/data.ts";
+import { placeOgAlt, placeOgDescription, placeOgPath } from "../../lib/og/place-card.ts";
 
 interface Props {
   id: string;
@@ -83,6 +84,7 @@ const cardKicker = (o: PlaceData) => (o.level ? fill(tp.levelTag, o.level) : o.k
 ---
 <PageShell lang={lang} title={dn.name} description={description} alternates={alternates} current="place"
   searchable={{ kind: "place" }} jsonLd={jsonLd}
+  ogImage={placeOgPath(p, lang, registry)} ogImageAlt={placeOgAlt(p, lang, registry)} ogDescription={placeOgDescription(p, places, lang, registry)}
   crumbs={[{ label: t.home, href: homePath(lang) }, { label: tp.listTitle, href: sectionPath("place", lang) }, { label: dn.name }]}>
   <div class="container" id="place-page">
     <div class="layout">
