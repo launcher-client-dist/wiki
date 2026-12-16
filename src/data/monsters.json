@@ -974,6 +974,16 @@
      "quality": true,
      "tier": "raro",
      "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "leather-quiver",
+     "quality": true,
+     "tier": "raro",
+     "unique": true
     }
    ],
    "family": "Bandit",
@@ -3927,6 +3937,16 @@
       1,
       1
      ],
+     "item": "knife-bandolier",
+     "quality": true,
+     "tier": "incomum",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "silver-mask",
      "quality": true,
      "tier": "incomum",
@@ -5896,6 +5916,16 @@
       1
      ],
      "item": "aureous-armor",
+     "quality": true,
+     "tier": "incomum",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "banner-of-conquest",
      "quality": true,
      "tier": "incomum",
      "unique": true
@@ -11321,6 +11351,16 @@
       1,
       1
      ],
+     "item": "leather-scabbard",
+     "quality": true,
+     "tier": "incomum",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "red-rune-hagalaz",
      "quality": false,
      "tier": "incomum",
@@ -16022,6 +16062,16 @@
      "quality": true,
      "tier": "incomum",
      "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "magic-quiver",
+     "quality": true,
+     "tier": "incomum",
+     "unique": true
     },
     {
      "amount": [
@@ -21044,6 +21094,16 @@
       1,
       1
      ],
+     "item": "scroll-case",
+     "quality": true,
+     "tier": "raro",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "silver-mask",
      "quality": true,
      "tier": "raro",
@@ -22114,6 +22174,16 @@
      "quality": false,
      "tier": "raro",
      "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "whetstone",
+     "quality": true,
+     "tier": "raro",
+     "unique": true
     },
     {
      "amount": [
@@ -33853,6 +33923,16 @@
       1,
       1
      ],
+     "item": "chained-grimoire",
+     "quality": true,
+     "tier": "incomum",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "purple-rune-raido",
      "quality": false,
      "tier": "incomum",
@@ -36105,6 +36185,16 @@
      "quality": false,
      "tier": "incomum",
      "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "belt-censer",
+     "quality": true,
+     "tier": "raro",
+     "unique": true
     },
     {
      "amount": [

@@ -6234,13 +6234,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:conquest-champion",
+      "quality": true,
+      "tier": "incomum"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -7269,13 +7278,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:tomb-diviner",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -34273,13 +34291,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:the-augur",
+      "quality": true,
+      "tier": "incomum"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -73970,13 +73997,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:capozzi-the-bandit",
+      "quality": true,
+      "tier": "incomum"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -79271,13 +79307,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:bandit",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -79426,13 +79471,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:gaglio-the-bandit",
+      "quality": true,
+      "tier": "incomum"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -81172,13 +81226,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:mateo-the-bandit",
+      "quality": true,
+      "tier": "incomum"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -126561,13 +126624,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:occultist-scholar",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
@@ -156845,13 +156917,22 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:orc-general",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
     "leftover": [],
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": [],
-    "world": true
+    "shops": []
    },
    "subtype": {
     "en": "Arrow slot gear",
