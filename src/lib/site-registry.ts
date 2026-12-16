@@ -1,6 +1,7 @@
 /**
  * The site's entity registry, built once per build from:
- *   - the game data (src/data/items.json and the stubs in src/data/entities.json: monsters, NPCs, quests, spells);
+ *   - the game data (src/data/items.json and the stubs in src/data/entities.json: monsters, NPCs, quests, spells;
+ *     src/data/traits.json: the traits);
  *   - every content collection (content.config.ts): each entry is an entity of its collection's kind (guides ->
  *     guide, builds -> build, classes -> class ...) and "mentions" every entity its MDX links to (<EntityLink to>)
  *     or lists in `related`. So a new collection that links to items shows on those items' pages by itself.
@@ -29,6 +30,7 @@ import type { NpcData, NpcsFile } from "./npcs/data.ts";
 import type { PlaceData, PlacesFile } from "./places/data.ts";
 import type { QuestLine } from "./quests/data.ts";
 import type { SpellData } from "./spells/data.ts";
+import { allRanksText, traitIcon, TRAITS, type TraitData } from "./traits/data.ts";
 
 export const KIT_ENABLED = process.env.WIKI_KIT === "1";
 
@@ -98,7 +100,7 @@ async function contentOf(name: string, kind: EntityKind) {
   return { entities, pages };
 }
 
-let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; houses: HouseData[]; hunts: HuntData[]; quests: QuestLine[]; spells: SpellData[] }> | undefined;
+let cache: Promise<{ registry: Registry; guides: GuidePage[]; items: ItemData[]; monsters: MonsterData[]; npcs: NpcData[]; places: PlaceData[]; houses: HouseData[]; hunts: HuntData[]; quests: QuestLine[]; spells: SpellData[]; traits: TraitData[] }> | undefined;
 
 async function build() {
   const entities: Entity[] = entitiesFromData(ITEMS, STUBS);
@@ -122,6 +124,11 @@ async function build() {
   // a hunt stub is a hunt page (every one is)
   const huntPage = new Set(HUNTS.map((h) => h.ref));
   for (const e of entities) if (e.ref.startsWith("hunt:") && !huntPage.has(e.ref)) e.noPage = true;
+  // the traits (src/data/traits.json): every one a page; its hover card the game's text with every rank's number
+  for (const t of TRAITS) {
+    entities.push({ ref: `trait:${t.id}`, name: t.name, slug: t.slug, icon: traitIcon(t.id),
+      summary: Object.fromEntries(LANGS.map((l) => [l, allRanksText(t, l)])) as Record<Lang, string> });
+  }
   let guides: GuidePage[] = [];
   for (const name of Object.keys(collections).sort()) {
     const kind = CONTENT_KINDS[name];
@@ -133,7 +140,7 @@ async function build() {
   if (KIT_ENABLED) entities.push(...FIXTURE_ENTITIES.map((e) => ({ ...e, noPage: true })));
   const registry = createRegistry(entities, { shippedKinds: SHIPPED_KINDS });
   guides.sort((a, b) => a.entry.data.order - b.entry.data.order || a.slug.localeCompare(b.slug));
-  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, houses: HOUSES, hunts: HUNTS, quests: QUESTLINES, spells: SPELL_PAGES };
+  return { registry, guides, items: ITEMS.items, monsters: MONSTERS, npcs: NPCS, places: PLACES, houses: HOUSES, hunts: HUNTS, quests: QUESTLINES, spells: SPELL_PAGES, traits: TRAITS };
 }
 
 /** The registry, the guide pages, the items and the monsters (cached: built once per build). */

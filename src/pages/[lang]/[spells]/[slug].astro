@@ -3,7 +3,7 @@
  * A spell's page: the hero (the game's icon, name and text, school and tab), the game's Skills
  * tooltip as facts (mana, cooldown, reach, area: the side box), the spell formula and the buff line in the game's own
  * words, the area drawn as the game's grid; how to learn it (every class, the Magic, the book and where it comes
- * from); the monsters that cast it (links only); what changes it (runes, items, traits as the game's text); "Guias"
+ * from); the monsters that cast it (links only); what changes it (runes, items, traits: linked, with the game's text); "Guias"
  * when a guide links here. Only what the game shows: never a server number the tooltip doesn't print.
  */
 import PageShell from "../../../components/layout/PageShell.astro";
@@ -20,7 +20,8 @@ import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
 import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
 import { siteData, STUB_BY_REF } from "../../../lib/site-registry.ts";
 import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
-import { gameText, spellsLink, TRAIT_BY_ID, type SpellData } from "../../../lib/spells/data.ts";
+import { gameText, spellsLink, type SpellData } from "../../../lib/spells/data.ts";
+import { allRanksText, gameText as traitText, traitRef, traitsNaming } from "../../../lib/traits/data.ts";
 
 export async function getStaticPaths() {
   const { spells } = await siteData();
@@ -79,7 +80,8 @@ const bookInfo = s.books.map((id) => {
   return { id, shops, drops, map: src.map.length };
 });
 const MAX = 4;
-const traits = s.traits.map((id) => TRAIT_BY_ID.get(id)!).filter(Boolean);
+/** The traits whose game text names this spell or its school (the trait pages' data: the live tree). */
+const traits = traitsNaming(s.ref);
 const hasChanges = s.runes.length + s.items.length + traits.length > 0;
 const jsonLd = [{
   "@context": "https://schema.org",
@@ -212,16 +214,12 @@ const jsonLd = [{
                 <h3><GameIcon name="class" fit={24} /><span>{ts.traitsTitle}</span><span class="n">{traits.length}</span></h3>
                 <p class="muted">{ts.traitsIntro}</p>
                 <ul class="rows traits">
-                  {traits.map((tr) => {
-                    const n = gameText(tr.name, lang);
-                    const x = gameText(tr.text, lang);
-                    return (
-                      <li>
-                        <span class="tname" lang={n.english ? "en" : undefined}><GameIcon name="plus" fit={18} />{n.text}</span>
-                        <span class="rtext" lang={x.english ? "en" : undefined}>{x.text}</span>
-                      </li>
-                    );
-                  })}
+                  {traits.map((tr) => (
+                    <li>
+                      <span class="tname"><EntityLink to={traitRef(tr.id)} iconSize={32} /></span>
+                      <span class="rtext" lang={traitText(tr.text, lang).english ? "en" : undefined}>{allRanksText(tr, lang)}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
             )}

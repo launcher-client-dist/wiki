@@ -28,7 +28,8 @@ import { huntsInPlace, huntsWithMonster, BANDS, WINDOW, type HuntData } from "..
 import { gathered, type PlaceData, type PlaceEntrance } from "../places/data.ts";
 import { openShifts, type NpcData, type NpcLine, type NpcShift } from "../npcs/data.ts";
 import type { QuestLine } from "../quests/data.ts";
-import { gameText, TRAIT_BY_ID, type GameText, type SpellData } from "../spells/data.ts";
+import { gameText, type GameText, type SpellData } from "../spells/data.ts";
+import { allRanksText, BRANCHES, excludes, leadsTo, rankText, TRAIT, traitRef, traitsNaming } from "../traits/data.ts";
 import type { HouseData } from "../houses/data.ts";
 import { MAP_SLUG } from "../map/links.ts";
 import { HOUSES_SLUG } from "../houses/data.ts";
@@ -39,7 +40,7 @@ export const SCHEMA_VERSION = 1;
 
 /** The kinds of the per-entity files, in the order index.json lists them. A house is a place on the site (its page is
  *  under the places) but its own kind here, with its own fields. */
-export const API_KINDS = ["monster", "item", "npc", "place", "house", "quest", "spell", "hunt", "guide"] as const;
+export const API_KINDS = ["monster", "item", "npc", "place", "house", "quest", "spell", "hunt", "guide", "trait"] as const;
 export type ApiKind = (typeof API_KINDS)[number];
 
 /** A link to another entity. `slug` and `url` are null when it has no page (its name only, as the pages show it). */
@@ -155,6 +156,7 @@ async function pageRefs(): Promise<{ kind: ApiKind; ref: string; group?: boolean
     ...d.spells.map((s) => ({ kind: "spell" as const, ref: s.ref })),
     ...d.hunts.map((h) => ({ kind: "hunt" as const, ref: h.ref })),
     ...d.guides.filter((g) => g.lang === "en").map((g) => ({ kind: "guide" as const, ref: g.ref })),
+    ...d.traits.map((t) => ({ kind: "trait" as const, ref: traitRef(t.id) })),
   ];
 }
 
@@ -215,6 +217,8 @@ async function head(kind: ApiKind, ref: string, lang: Lang) {
     summary = [place, region !== place ? region : null, h.level ? fill(t.place.levelTag, h.level) : null].filter(Boolean).join(" · ");
     image = d.places.find((p) => p.ref === h.place)?.render?.src ?? null;
     icon ??= image;
+  } else if (kind === "trait") {
+    summary = allRanksText(TRAIT.get(id)!, lang);
   } else if (kind === "guide") {
     const g = d.guides.find((x) => x.ref === ref && x.lang === lang)!;
     summary = g.entry.data.description;
@@ -269,7 +273,7 @@ export async function searchFile(lang: Lang) {
   }
   // the list pages and the tools: a "/wiki mapa" finds the map
   const desc: Partial<Record<EntityKind, string>> = { monster: t.monster.listDescription, item: t.item.listDescription, npc: t.npc.listDescription,
-    place: t.place.listDescription, quest: t.quest.listDescription, spell: t.spell.listDescription, hunt: t.hunt.listDescription };
+    place: t.place.listDescription, quest: t.quest.listDescription, spell: t.spell.listDescription, hunt: t.hunt.listDescription, trait: t.traits.description };
   for (const k of NAV_KINDS) rows.push(compact({ k: "section" as const, id: k, s: sectionPath(k, lang).split("/").at(-2)!, n: t.kindPlural[k], d: desc[k], u: absoluteUrl(sectionPath(k, lang)) }));
   rows.push({ k: "section", id: "map", s: MAP_SLUG[lang], n: t.map.title, d: t.map.description, u: absoluteUrl(`/${lang}/${MAP_SLUG[lang]}/`) });
   rows.push({ k: "section", id: "houses", s: HOUSES_SLUG[lang], n: t.house.listTitle, d: t.house.listDescription, u: absoluteUrl(`/${lang}/${HOUSES_SLUG[lang]}/`) });
@@ -318,6 +322,7 @@ export async function entityFile(kind: ApiKind, ref: string, lang: Lang, group =
     : kind === "quest" ? await quest(ref, lang)
     : kind === "spell" ? await spell(ref, lang)
     : kind === "hunt" ? await hunt(ref, lang)
+    : kind === "trait" ? await trait(ref, lang)
     : await guide(ref, lang);
   // an item's or a spell's summary is often its game text word for word: said once
   if (body.text === base.summary) delete base.summary;
@@ -606,7 +611,31 @@ async function spell(ref: string, lang: Lang): Promise<Json> {
     casters: await links(s.casters, lang),
     runes: await links(s.runes.map((id) => `item:${id}`), lang),
     items: await links(s.items.map((id) => `item:${id}`), lang),
-    traits: s.traits.map((id) => TRAIT_BY_ID.get(id)).filter((x) => !!x).map((tr) => ({ name: text(tr!.name, lang), text: text(tr!.text, lang) })),
+    traits: await Promise.all(traitsNaming(ref).map(async (tr) => ({ name: text(tr.name, lang), text: allRanksText(tr, lang), trait: await link(traitRef(tr.id), lang) }))),
+    guides: await guidesFor(ref, lang),
+  };
+}
+
+async function trait(ref: string, lang: Lang): Promise<Json> {
+  const tr = TRAIT.get(ref.slice(ref.indexOf(":") + 1))!;
+  const t = ui(lang);
+  const slots = async (req: [string, number][][]) => Promise.all(req.map(async (slot) => ({
+    oneOf: slot.length > 1,
+    traits: await Promise.all(slot.map(async ([id, n]) => ({ trait: await link(traitRef(id), lang), rank: n }))),
+  })));
+  return {
+    text: allRanksText(tr, lang),
+    branch: text(BRANCHES[tr.branch]!.name, lang),
+    seasonal: tr.seasonal,
+    maxRank: tr.max,
+    /** the game's text at each rank (a number the game has none for yet shows "?") */
+    ranks: await Promise.all(tr.ranks.map(async (r, k) => ({ rank: k + 1, value: r.v, text: rankText(tr, k, lang), needs: await slots(r.req) }))),
+    info: tr.info ? text(tr.info, lang) : null,
+    excludes: await links(excludes(tr).map((o) => traitRef(o.id)), lang),
+    opens: await links(leadsTo(tr.id).map((o) => traitRef(o.id)), lang),
+    spells: await links(tr.spells, lang),
+    builder: absoluteUrl(`${sectionPath("trait", lang)}?sel=${tr.id}`),
+    builderTitle: t.traits.builderTitle,
     guides: await guidesFor(ref, lang),
   };
 }

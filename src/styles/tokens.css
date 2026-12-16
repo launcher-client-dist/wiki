@@ -160,6 +160,10 @@
   --school-10: #fff1a8; --school-11: #a9b6ff; --school-12: #7ddf8c; --school-13: #e0668f; --school-14: #d8dde6;
   --school-15: #bcd46f; --school-16: #9fb8d6;
 
+  /* trait branches (src/data/traits.json order), each from its icons in the game: lines and marks, never colour alone */
+  --branch-0: #e8584f; --branch-1: #e0569a; --branch-2: #5fbf68; --branch-3: #e3c04a; --branch-4: #e7963c;
+  --branch-5: #6f9ee8; --branch-6: #a886e0; --branch-7: #4fc0c4; --branch-8: #ef8f62; --branch-9: #9cc34f;
+
   --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-2: 0 6px 18px rgba(0, 0, 0, 0.28);
   --shadow-3: 0 18px 44px rgba(0, 0, 0, 0.5);
@@ -247,6 +251,9 @@
   --school-5: #7a5222; --school-6: #8a6a00; --school-7: #0a5f9c; --school-8: #8e2a8e; --school-9: #0f6e62;
   --school-10: #8a7400; --school-11: #3346b0; --school-12: #1d7a33; --school-13: #a3224f; --school-14: #4a5260;
   --school-15: #5a6e10; --school-16: #3d5878;
+
+  --branch-0: #b8322a; --branch-1: #a82a68; --branch-2: #2f7d38; --branch-3: #8a6a00; --branch-4: #a35a0c;
+  --branch-5: #2f5fb0; --branch-6: #6a45ad; --branch-7: #137a7e; --branch-8: #a8481e; --branch-9: #557a12;
 
   --shadow-1: 0 1px 2px rgba(16, 24, 40, 0.08);
   --shadow-2: 0 4px 14px rgba(16, 24, 40, 0.08);

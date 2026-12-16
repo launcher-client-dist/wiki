@@ -1,0 +1,244 @@
+---
+/**
+ * A trait's page: the hero (the game's icon, name and text with every rank's number, its branch, a Season mark), the
+ * game's text at each rank (as the trait window shows it), the "?" button's text, what each rank needs (any one of a
+ * slot's traits fills it), what it can't be taken with, what it opens, the spells its text names, "Guias" when a guide
+ * links here; the side box: branch, ranks, points to max, a link into the builder with it picked. Only the game's own
+ * words and the server's numbers; nothing typed by hand (src/data/traits.json).
+ */
+import PageShell from "../../../components/layout/PageShell.astro";
+import Banner from "../../../components/ui/Banner.astro";
+import InfoBox from "../../../components/ui/InfoBox.astro";
+import GameIcon from "../../../components/ui/GameIcon.astro";
+import TipTag from "../../../components/ui/TipTag.astro";
+import IconSlot from "../../../components/ui/IconSlot.astro";
+import EntityLink from "../../../components/entity/EntityLink.astro";
+import GuidesFor from "../../../components/entity/GuidesFor.astro";
+import InGameName from "../../../components/entity/InGameName.astro";
+import { ui, fill } from "../../../i18n/index.ts";
+import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
+import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
+import { siteData } from "../../../lib/site-registry.ts";
+import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
+import { allRanksText, BRANCHES, excludes, gameText, leadsTo, rankText, TRAIT, TRAITS, traitRef, type TraitNeed } from "../../../lib/traits/data.ts";
+
+export function getStaticPaths() {
+  return TRAITS.flatMap((tr) => LANGS.map((lang) => ({ params: { lang, traits: SECTIONS.trait.slug[lang], slug: tr.slug[lang] }, props: { id: tr.id } })));
+}
+const lang = Astro.params.lang as Lang;
+const t = ui(lang);
+const tp = t.trait;
+const { registry } = await siteData();
+const tr = TRAIT.get(Astro.props.id)!;
+const ref = traitRef(tr.id);
+const ent = registry.require(ref);
+const dn = displayName(ent.name, "trait", lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(ref, l)!])) as Record<Lang, string>;
+const num = (v: number) => v.toLocaleString(LOCALE[lang]);
+const branch = BRANCHES[tr.branch]!;
+const bname = gameText(branch.name, lang);
+const builder = sectionPath("trait", lang);
+const txt = gameText(tr.text, lang);
+const heroText = allRanksText(tr, lang);
+const info = tr.info ? gameText(tr.info, lang) : null;
+const hasNumbers = txt.text.includes("{0}");
+const unknown = hasNumbers && tr.ranks.some((r) => r.v == null);
+/** The needs, once when every rank asks the same, else rank by rank. */
+const key = (req: TraitNeed[][]) => JSON.stringify(req);
+const sameNeeds = tr.ranks.every((r) => key(r.req) === key(tr.ranks[0]!.req));
+const needRows = (sameNeeds ? [{ label: tr.max > 1 ? tp.allRanks : null, req: tr.ranks[0]!.req }] : tr.ranks.map((r, k) => ({ label: fill(tp.needsRank, { n: k + 1 }), req: r.req })))
+  .filter((row) => row.req.length);
+const blocks = excludes(tr);
+const leads = leadsTo(tr.id);
+const dd = TRAIT.get("double-danger");
+/** The "extra" line, around its link to Double Danger. */
+const [exA, exB] = tp.extraNote.split("{dd}");
+const description = fill(tp.meta, { name: nameWithAid(dn) });
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Thing",
+  name: dn.name,
+  alternateName: allNames(ent.name).filter((x) => x !== dn.name),
+  description: heroText,
+  url: absoluteUrl(alternates[lang]),
+  inLanguage: HREFLANG[lang],
+  ...(ent.icon ? { image: absoluteUrl(ent.icon.src) } : {}),
+}];
+---
+<PageShell lang={lang} title={nameWithAid(dn)} description={description} alternates={alternates} current="trait"
+  searchable={{ kind: "trait", image: ent.icon?.src }} jsonLd={jsonLd}
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: t.traits.title, href: builder }, { label: dn.name }]}>
+  <div class="container" id="trait-page" style={`--bc: var(--branch-${tr.branch})`}>
+    <div class="layout">
+      <div class="hero-area">
+        <Banner>
+          <div slot="media" class="hero-icon"><IconSlot icon={ent.icon ?? null} kind="trait" size={132} /></div>
+          <p class="kicker" data-pagefind-ignore>{tp.kicker} · <a href={`${builder}?br=${branch.id}`} class="branch" lang={bname.english ? "en" : undefined}>{bname.text}</a></p>
+          <h1 lang={dn.nameLang !== lang ? HREFLANG[dn.nameLang] : undefined}>{dn.name}</h1>
+          {dn.aid && !dn.aidInGame && <p class="aid" lang={dn.aidLang ? HREFLANG[dn.aidLang] : undefined}>{dn.aid}</p>}
+          <InGameName dn={dn} lang={lang} />
+          <p class="gtext" lang={txt.english ? "en" : undefined}>{heroText}</p>
+          <div class="tags" slot="foot" data-pagefind-ignore>
+            <TipTag icon="class" tip={tr.max > 1 ? fill(tp.ranksN, { n: tr.max }) : tp.oneRank}>{tr.max > 1 ? fill(tp.ranksN, { n: tr.max }) : tp.oneRank}</TipTag>
+            {tr.seasonal && <span data-section="season"><TipTag icon="time" tip={tp.seasonTip}>{tp.seasonTag}</TipTag></span>}
+          </div>
+        </Banner>
+      </div>
+
+      <div class="main">
+        <section class="block" aria-labelledby="h-effect" data-section="effect">
+          <h2 id="h-effect">{tp.effectTitle}</h2>
+          <p class="muted">{tr.max > 1 ? `${tp.effectNote} ${tp.altTip}` : tp.effectNote}</p>
+          {tr.max > 1 ? (
+            <ol class="ranks">
+              {tr.ranks.map((_, k) => (
+                <li><span class="rk">{fill(tp.rankN, { n: k + 1 })}</span><span class="rtext" lang={txt.english ? "en" : undefined}>{rankText(tr, k, lang)}</span></li>
+              ))}
+            </ol>
+          ) : (
+            <p class="single" lang={txt.english ? "en" : undefined}>{rankText(tr, 0, lang)}</p>
+          )}
+          {unknown && <p class="muted small">{tp.unknown}</p>}
+          {info && (
+            <div class="info" data-section="info">
+              <h3><span class="q" aria-hidden="true">?</span><span>{tp.infoTitle}</span></h3>
+              <p lang={info.english ? "en" : undefined}>{info.text}</p>
+            </div>
+          )}
+          {tr.extra && dd && (
+            <p class="note" data-section="extra"><GameIcon name="plus" fit={18} /><span>{exA}<EntityLink to={traitRef(dd.id)} iconSize={20} />{exB}</span></p>
+          )}
+        </section>
+
+        <section class="block" aria-labelledby="h-needs" data-section="needs">
+          <h2 id="h-needs">{tp.needsTitle}</h2>
+          {needRows.length === 0 ? <p class="muted">{tp.needsRoot}</p> : (
+            <div class="needs">
+              {needRows.map((row) => (
+                <div class="nrow">
+                  {row.label && <span class="nlabel">{row.label}</span>}
+                  <ul class="slots">
+                    {row.req.map((slot) => (
+                      <li class:list={["slot", { multi: slot.length > 1 }]}>
+                        {slot.length > 1 && <span class="any">{tp.oneOf}</span>}
+                        <span class="opts" data-flow>
+                          {slot.map(([id, n]) => (
+                            <span class="opt"><EntityLink to={traitRef(id)} iconSize={28} />{TRAIT.get(id)!.max > 1 && <span class="rkof">{fill(tp.rankOf, { n })}</span>}</span>
+                          ))}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+
+        {blocks.length > 0 && (
+          <section class="block" aria-labelledby="h-blocks" data-section="blocks">
+            <h2 id="h-blocks">{tp.blocksTitle}</h2>
+            <p class="muted">{tp.blocksIntro}</p>
+            <p class="links" data-flow>{blocks.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} /></span>)}</p>
+          </section>
+        )}
+
+        {leads.length > 0 && (
+          <section class="block" aria-labelledby="h-leads" data-section="leads">
+            <h2 id="h-leads">{tp.leadsTitle}</h2>
+            <p class="links" data-flow>{leads.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} /></span>)}</p>
+          </section>
+        )}
+
+        {tr.spells.length > 0 && (
+          <section class="block" aria-labelledby="h-spells" data-section="spells">
+            <h2 id="h-spells">{tp.spellsTitle}</h2>
+            <p class="links" data-flow>{tr.spells.map((s) => <span class="it"><EntityLink to={s} iconSize={32} /></span>)}</p>
+          </section>
+        )}
+
+        <GuidesFor of={ref} lang={lang} />
+      </div>
+
+      <aside class="side">
+        <InfoBox title={tp.inGameTitle}>
+          <ul class="sfacts">
+            <li><span class="sicon"><span class="dot" /></span><span>{tp.branch}</span><b><a href={`${builder}?br=${branch.id}`} lang={bname.english ? "en" : undefined}>{bname.text}</a></b></li>
+            <li><span class="sicon"><GameIcon name="class" fit={28} /></span><span>{tp.ranks}</span><b class="num">{num(tr.max)}</b></li>
+            {tr.seasonal && <li><span class="sicon"><GameIcon name="time" fit={28} /></span><span>{tp.seasonTag}</span><b>{t.traits.seasonalTip}</b></li>}
+          </ul>
+          <p class="plan"><a class="btn" href={`${builder}?sel=${tr.id}`}><GameIcon name="plus" fit={20} /><span>{tp.builder}</span></a></p>
+        </InfoBox>
+      </aside>
+    </div>
+  </div>
+</PageShell>
+<style>
+  .hero-icon { position: relative; isolation: isolate; display: grid; place-items: center; }
+  .hero-icon::before { content: ""; position: absolute; inset: -18px; z-index: -1; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--bc) 35%, transparent), transparent); }
+  .kicker { margin: 0; font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); }
+  .kicker .branch { color: var(--bc); text-decoration: none; }
+  .kicker .branch:hover { text-decoration: underline; }
+  .aid { margin: 0; color: var(--banner-muted); font-size: var(--fs-md); }
+  .gtext { margin: 4px 0 0; padding-left: 12px; border-left: 3px solid var(--bc); color: var(--banner-text); line-height: 1.55; max-width: 44rem; white-space: pre-line; }
+  .tags { position: relative; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags :global(.tag) { background: var(--banner-chip-bg); color: var(--banner-text); white-space: normal; }
+
+  .layout { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); grid-template-areas: "hero" "side" "main"; }
+  .hero-area { grid-area: hero; min-width: 0; }
+  .main { grid-area: main; min-width: 0; container: main / inline-size; }
+  .side { grid-area: side; min-width: 0; }
+  @media (min-width: 1000px) {
+    .layout { grid-template-columns: minmax(0, 1fr) 330px; grid-template-areas: "hero side" "main side"; align-items: start; column-gap: var(--s-6); row-gap: var(--s-7); }
+  }
+  @media (min-width: 1000px) and (max-width: 1199px) { .layout { grid-template-areas: "hero hero" "main side"; } }
+  .block + .block { margin-top: var(--s-7); }
+  .block > h2 { margin-bottom: var(--s-4); }
+  .block > .muted { margin: calc(-1 * var(--s-2)) 0 var(--s-4); }
+  .muted { color: var(--text-muted); }
+  .small { font-size: var(--fs-sm); margin: var(--s-3) 0 0; }
+
+  .ranks { list-style: none; margin: 0; padding: 0; display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .ranks li { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); align-items: baseline; gap: 6px 16px; padding: 12px 18px; }
+  .ranks li + li { border-top: 1px solid var(--row-border); }
+  .rk { font: 700 var(--fs-sm) / 1.4 var(--font-body); color: var(--bc); white-space: nowrap; }
+  .rtext, .single { color: var(--text); line-height: 1.5; white-space: pre-line; }
+  .single { margin: 0; padding: 14px 18px; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  @container main (max-width: 459px) { .ranks li { grid-template-columns: minmax(0, 1fr); } }
+  .info { margin-top: var(--s-5); padding: 14px 18px; border-radius: var(--r-l); background: var(--surface-2); border: var(--bw) solid var(--border); }
+  .info h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--s-2); font: 700 var(--fs-md) / 1.3 var(--font-body); color: var(--heading); }
+  .info p { margin: 0; white-space: pre-line; line-height: 1.5; }
+  .q { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; background: var(--bc); color: var(--bg); font: 700 14px / 1 var(--font-body); }
+  .note { display: flex; gap: 10px; align-items: flex-start; margin: var(--s-5) 0 0; padding: 12px 16px; border-left: 3px solid var(--bc); background: var(--callout-bg); border-radius: var(--r-s); line-height: 1.5; }
+  .note > :global(svg), .note > :global(img), .note > :global(span:first-child) { flex: none; margin-top: 2px; }
+
+  .needs { display: grid; border: var(--bw) solid var(--border); border-radius: var(--r-l); background: var(--card-bg); }
+  .nrow { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 8px 16px; padding: 12px 18px; align-items: start; }
+  .nrow:not(:has(.nlabel)) { grid-template-columns: minmax(0, 1fr); }
+  .nrow + .nrow { border-top: 1px solid var(--row-border); }
+  .nlabel { font: 700 var(--fs-sm) / 2 var(--font-body); color: var(--bc); }
+  .slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .slot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+  .slot.multi { padding: 8px 12px; border: 1px dashed var(--border-strong); border-radius: var(--r-m); }
+  .any { font: 700 var(--fs-xs) / 1 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+  .opts { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .opt { display: inline-flex; align-items: center; gap: 8px; }
+  .rkof { font-size: var(--fs-sm); color: var(--text-muted); white-space: nowrap; }
+  @container main (max-width: 459px) { .nrow { grid-template-columns: minmax(0, 1fr); } }
+
+  .links { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+  .it { display: inline-flex; align-items: center; }
+
+  .num { font-family: var(--font-num); }
+  .sfacts { list-style: none; margin: 0; padding: 4px 0; display: grid; }
+  .sfacts li { display: grid; grid-template-columns: 44px max-content minmax(0, 1fr); column-gap: 14px; align-items: center; padding: 10px 18px; }
+  .sfacts li + li { border-top: 1px solid var(--row-border); }
+  .sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--well); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06); }
+  .sicon .dot { width: 16px; height: 16px; border-radius: 50%; background: var(--bc); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bc) 30%, transparent); }
+  .sfacts span:not(.sicon):not(.dot) { color: var(--text-muted); font-size: var(--fs-sm); }
+  .sfacts b { color: var(--heading); font-size: 1.0625rem; text-align: right; min-width: 0; overflow-wrap: anywhere; }
+  .sfacts a { color: inherit; }
+  .plan { margin: 0; padding: 12px 18px 16px; border-top: 1px solid var(--row-border); }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: var(--r-m); background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
+  .btn:hover { background: var(--accent-hover); }
+</style>

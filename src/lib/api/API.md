@@ -97,11 +97,18 @@ Then, by kind (each field only when the page shows it):
   game's quest log, or `hidden: true` when it would give a secret away; `npcs`, `where`, `goTo`, `handIn`, `key`),
   `rewards`, `guides`.
 - **spell**: `text`, `school`, `tab`, `mana {n, step?, min?, minAt?}`, `cooldownSeconds`, `formula`, `buff`, `needs`,
-  `reach`, `area`, `self`, `books`, `casters`, `runes`, `items`, `traits` (`name`, `text`), `guides`.
+  `reach`, `area`, `self`, `books`, `casters`, `runes`, `items`, `traits` (`name`, `text` with every rank's number,
+  `trait` the link to its page), `guides`.
 - **hunt**: `place`, `region`, `floors`, `underground`, `level`, `spawnPoints`, `map`, `monsters`, `measured`, `ranks`
   (per level band: `xp`, `gold`, `danger`, each 1 to 5 against the band's other hunts), `mix` (1 almost always solo ..
   5 almost always in a group), `classes`, `measuredDays`, `entrances`.
 - **guide**: `title`, `updated`, `checkedOnClient`, `hub`, `topics`, `related`.
+- **trait** (the live tree: the Season's): `id` is the game's own name for it (the builder's links use it), `text` (the
+  game's, with every rank's number), `branch`, `seasonal` (only the Season's tree has it), `maxRank`, `ranks` (`rank`,
+  `value` what {0} shows, null when the game has none yet, `text` the game's text at that rank, `needs`: slots, each
+  `{oneOf, traits: [{trait, rank}]}`, every slot needed, any one trait of a `oneOf` slot enough), `info` (the trait's "?"
+  button), `excludes` (traits it can't be held with), `opens` (traits that need it), `spells` (named by its text),
+  `builder` (the trait builder with it picked), `guides`.
 
 ## Example
 
