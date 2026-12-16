@@ -234,7 +234,7 @@ async function head(kind: ApiKind, ref: string, lang: Lang) {
     url: absoluteUrl(url),
     name: dn.name,
     aid: dn.aid,
-    aliases: aliases([...allNames(e.name), ...(dn.aid ? [dn.aid] : [])], dn.name),
+    aliases: aliases([...allNames(e.name), ...(dn.aid ? [dn.aid] : []), ...(kind === "trait" ? TRAIT.get(id)?.aliases ?? [] : [])], dn.name),
     summary: short(one(summary)),
     icon: abs(icon),
     image: abs(image),

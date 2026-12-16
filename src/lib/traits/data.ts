@@ -50,6 +50,8 @@ export interface TraitData {
   spells: EntityRef[];
   /** Its icon's place in the sheet (public/icons/traits.png). */
   icon: number;
+  /** Other names players search it by (not the game's: what tickets call it). */
+  aliases?: string[];
 }
 
 export interface TraitBranch {

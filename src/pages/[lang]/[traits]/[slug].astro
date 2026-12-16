@@ -4,7 +4,8 @@
  * game's text at each rank (as the trait window shows it), the "?" button's text, what each rank needs (any one of a
  * slot's traits fills it), what it can't be taken with, what it opens, the spells its text names, "Guias" when a guide
  * links here; the side box: branch, ranks, points to max, a link into the builder with it picked. Only the game's own
- * words and the server's numbers; nothing typed by hand (src/data/traits.json).
+ * words and the server's numbers; nothing typed by hand (src/data/traits.json). Its links carry no hover card (a trait
+ * page links many traits: the cards made each page heavy).
  */
 import PageShell from "../../../components/layout/PageShell.astro";
 import Banner from "../../../components/ui/Banner.astro";
@@ -106,7 +107,7 @@ const jsonLd = [{
             </div>
           )}
           {tr.extra && dd && (
-            <p class="note" data-section="extra"><GameIcon name="plus" fit={18} /><span>{exA}<EntityLink to={traitRef(dd.id)} iconSize={20} />{exB}</span></p>
+            <p class="note" data-section="extra"><GameIcon name="plus" fit={18} /><span>{exA}<EntityLink to={traitRef(dd.id)} iconSize={20} card={false} />{exB}</span></p>
           )}
         </section>
 
@@ -123,7 +124,7 @@ const jsonLd = [{
                         {slot.length > 1 && <span class="any">{tp.oneOf}</span>}
                         <span class="opts" data-flow>
                           {slot.map(([id, n]) => (
-                            <span class="opt"><EntityLink to={traitRef(id)} iconSize={28} />{TRAIT.get(id)!.max > 1 && <span class="rkof">{fill(tp.rankOf, { n })}</span>}</span>
+                            <span class="opt"><EntityLink to={traitRef(id)} iconSize={28} card={false} />{TRAIT.get(id)!.max > 1 && <span class="rkof">{fill(tp.rankOf, { n })}</span>}</span>
                           ))}
                         </span>
                       </li>
@@ -139,21 +140,21 @@ const jsonLd = [{
           <section class="block" aria-labelledby="h-blocks" data-section="blocks">
             <h2 id="h-blocks">{tp.blocksTitle}</h2>
             <p class="muted">{tp.blocksIntro}</p>
-            <p class="links" data-flow>{blocks.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} /></span>)}</p>
+            <p class="links" data-flow>{blocks.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} card={false} /></span>)}</p>
           </section>
         )}
 
         {leads.length > 0 && (
           <section class="block" aria-labelledby="h-leads" data-section="leads">
             <h2 id="h-leads">{tp.leadsTitle}</h2>
-            <p class="links" data-flow>{leads.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} /></span>)}</p>
+            <p class="links" data-flow>{leads.map((o) => <span class="it"><EntityLink to={traitRef(o.id)} iconSize={32} card={false} /></span>)}</p>
           </section>
         )}
 
         {tr.spells.length > 0 && (
           <section class="block" aria-labelledby="h-spells" data-section="spells">
             <h2 id="h-spells">{tp.spellsTitle}</h2>
-            <p class="links" data-flow>{tr.spells.map((s) => <span class="it"><EntityLink to={s} iconSize={32} /></span>)}</p>
+            <p class="links" data-flow>{tr.spells.map((s) => <span class="it"><EntityLink to={s} iconSize={32} card={false} /></span>)}</p>
           </section>
         )}
 
