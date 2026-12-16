@@ -920,7 +920,7 @@ export const pt = {
   traits: {
     title: "Talentos",
     builderTitle: "Construtor de talentos",
-    description: "A árvore de talentos de Opengea como na janela do jogo: cada talento, seus níveis, do que precisa e com o que não combina. Escolha um nível, distribua os pontos e compartilhe a build por link.",
+    description: "A árvore de talentos de Opengea como no jogo: níveis, requisitos e exclusões de cada talento. Escolha o nível, distribua os pontos e compartilhe a build.",
     intro: "Escolha o nível e distribua os pontos na árvore.",
     level: "Nível",
     points: "pontos",

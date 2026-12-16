@@ -1009,6 +1009,6 @@ export const zh: UiStrings = {
     builder: "在天赋构建器中规划",
     inGameTitle: "在天赋窗口中",
     pointsToMax: "满级所需点数",
-    meta: "{name}：Opengea 中该天赋每一级的效果、前置要求以及互斥天赋。",
+    meta: "{name}：Opengea 中该天赋在每一级的效果（游戏原文）、所属分支、需要哪些前置天赋、不能与哪些天赋同时选择，以及它会解锁的天赋。",
   },
 };

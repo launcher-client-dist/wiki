@@ -922,7 +922,7 @@ export const en: UiStrings = {
   traits: {
     title: "Traits",
     builderTitle: "Trait builder",
-    description: "Opengea's trait tree as in the game's window: every trait, its ranks, what it needs and what it can't be taken with. Set a level, spend the points and share the build with a link.",
+    description: "Opengea's trait tree as in the game: every trait's ranks, needs and exclusions. Set a level, spend the points and share the build with a link.",
     intro: "Set your level and spend the points on the tree.",
     level: "Level",
     points: "points",
