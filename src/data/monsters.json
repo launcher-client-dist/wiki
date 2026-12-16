@@ -17096,6 +17096,16 @@
       1,
       1
      ],
+     "item": "bronze-boots",
+     "quality": true,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "green-spellbook-haste",
      "quality": false,
      "tier": "raro",
@@ -17897,6 +17907,16 @@
      ],
      "item": "blue-rune-hagalaz",
      "quality": false,
+     "tier": "raro",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "bronze-boots",
+     "quality": true,
      "tier": "raro",
      "unique": false
     },

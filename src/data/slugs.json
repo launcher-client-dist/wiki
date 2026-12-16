@@ -2405,6 +2405,12 @@
   "pt": "espadao",
   "zh": "broadsword"
  },
+ "item:bronze-boots": {
+  "en": "bronze-boots",
+  "es": "botas-de-bronce",
+  "pt": "botas-de-bronze",
+  "zh": "bronze-boots"
+ },
  "item:brown-backpack": {
   "en": "brown-backpack",
   "es": "mochila-marron",

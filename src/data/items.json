@@ -29801,6 +29801,219 @@
    ]
   },
   {
+   "armourClass": "heavy",
+   "category": "armour",
+   "forgeable": true,
+   "icon": "/icons/items/61804.png",
+   "id": "bronze-boots",
+   "name": {
+    "en": "Bronze Boots",
+    "es": "Botas de Bronce",
+    "pt": "Botas de Bronze",
+    "zh": "青铜靴"
+   },
+   "primary": 61804,
+   "slots": [
+    "feet"
+   ],
+   "slug": {
+    "en": "bronze-boots",
+    "es": "botas-de-bronce",
+    "pt": "botas-de-bronze",
+    "zh": "bronze-boots"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:mireling",
+      "quality": true,
+      "tier": "raro"
+     },
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:mireling-noble",
+      "quality": true,
+      "tier": "raro"
+     }
+    ],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Heavy Boots",
+    "es": "Botas Pesadas",
+    "key": "HeavyBoots",
+    "pt": "Botas Pesadas",
+    "zh": "重型靴"
+   },
+   "types": [
+    61804
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "armor": 3
+      },
+      "mage": {
+       "armor": 2
+      },
+      "rogue": {
+       "armor": 2
+      },
+      "squire": {
+       "armor": 2
+      }
+     },
+     "icon": "/icons/items/61804.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "armor": 3
+        },
+        "mage": {
+         "armor": 2
+        },
+        "rogue": {
+         "armor": 2
+        },
+        "squire": {
+         "armor": 2
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "armor": 2
+       },
+       "weight": 40.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 3
+        },
+        "mage": {
+         "armor": 2
+        },
+        "rogue": {
+         "armor": 2
+        },
+        "squire": {
+         "armor": 2
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "armor": 2
+       },
+       "weight": 32.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5
+        },
+        "mage": {
+         "armor": 3
+        },
+        "rogue": {
+         "armor": 3
+        },
+        "squire": {
+         "armor": 3
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "armor": 3
+       },
+       "weight": 28.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5
+        },
+        "mage": {
+         "armor": 3
+        },
+        "rogue": {
+         "armor": 3
+        },
+        "squire": {
+         "armor": 3
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "armor": 3
+       },
+       "weight": 24.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5
+        },
+        "mage": {
+         "armor": 3
+        },
+        "rogue": {
+         "armor": 3
+        },
+        "squire": {
+         "armor": 3
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "armor": 3
+       },
+       "weight": 20.0
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "armor": 2
+     },
+     "text": {
+      "en": "Heavy boots of hammered bronze.",
+      "es": "Botas pesadas de bronce batido.",
+      "pt": "Botas pesadas de bronze batido.",
+      "zh": "锻打青铜制成的重靴。"
+     },
+     "type": 61804,
+     "weight": 40.0
+    }
+   ]
+  },
+  {
    "category": "container",
    "forgeable": true,
    "icon": "/icons/items/9.png",
