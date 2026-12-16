@@ -2508,10 +2508,10 @@
     }
    },
    "text": {
-    "en": "Soak incoming damage through Mana for 30 seconds.\nWhen doing so, all Damage is doubled.",
-    "es": "Absorbe el daño recibido a través de maná durante 30 segundos.\nAl hacerlo, todo el daño se duplica.",
-    "pt": "Absorve dano recebido através de mana por 30 segundos.\nAo fazer isso, todo dano é dobrado.",
-    "zh": "用法力抵挡受到的伤害，持续30秒。\n此时，所有伤害翻倍。"
+    "en": "Soak incoming damage through Mana for 60 seconds.\nWhen doing so, all Damage is doubled.",
+    "es": "Absorbe el daño recibido a través de maná durante 60 segundos.\nAl hacerlo, todo el daño se duplica.",
+    "pt": "Absorve dano recebido através de mana por 60 segundos.\nAo fazer isso, todo dano é dobrado.",
+    "zh": "用法力抵挡受到的伤害，持续60秒。\n此时，所有伤害翻倍。"
    },
    "traits": [
     "friend-of-apogea",
