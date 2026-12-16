@@ -60,8 +60,8 @@ const CLASSED: StatKey[] = ["armor", "defense", "attackSpeed", "health", "mana",
         { key: "where", label: ti.colWhere, sortable: false },
       ]}
       filters={[
-        { key: "category", label: ti.filterCategory, options: CATEGORIES.filter((c) => items.some((i) => i.category === c)).map((c) => ({ value: c, label: ti.category[c], count: items.filter((i) => i.category === c).length, icon: `cat-${c}` })) },
-        { key: "slot", label: ti.filterSlot, options: SLOT_ORDER.filter((s) => items.some((i) => i.slots.includes(s))).map((s) => ({ value: s, label: ti.slot[s as keyof typeof ti.slot], count: count(s, (i) => i.slots), icon: `slot-${s}` })) },
+        { key: "category", label: ti.filterCategory, param: "cat", options: CATEGORIES.filter((c) => items.some((i) => i.category === c)).map((c) => ({ value: c, label: ti.category[c], count: items.filter((i) => i.category === c).length, icon: `cat-${c}` })) },
+        { key: "slot", label: ti.filterSlot, param: "slot", options: SLOT_ORDER.filter((s) => items.some((i) => i.slots.includes(s))).map((s) => ({ value: s, label: ti.slot[s as keyof typeof ti.slot], count: count(s, (i) => i.slots), icon: `slot-${s}` })) },
         // a spellbook's colour (its old page, now the list of the colour's books): one chip per colour, with its face
         { key: "book", label: ti.filterBook, options: ITEMS.groups.filter((g) => g.kind === "spellbook").map((g) => {
           const e = registry.require(`item:${g.id}`);
