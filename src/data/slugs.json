@@ -2057,6 +2057,12 @@
   "pt": "bamboo-rod",
   "zh": "bamboo-rod"
  },
+ "item:banner-of-conquest": {
+  "en": "banner-of-conquest",
+  "es": "banner-of-conquest",
+  "pt": "estandarte-da-conquista",
+  "zh": "banner-of-conquest"
+ },
  "item:battle-axe": {
   "en": "battle-axe",
   "es": "hacha-de-batalla",
@@ -2074,6 +2080,12 @@
   "es": "amuleto-del-oso",
   "pt": "amuleto-do-urso",
   "zh": "bear-charm"
+ },
+ "item:belt-censer": {
+  "en": "belt-censer",
+  "es": "belt-censer",
+  "pt": "incensario-de-cinto",
+  "zh": "belt-censer"
  },
  "item:big-almanac": {
   "en": "big-almanac",
@@ -2476,6 +2488,12 @@
   "es": "cota-de-malla",
   "pt": "cota-de-malha",
   "zh": "chain-mail"
+ },
+ "item:chained-grimoire": {
+  "en": "chained-grimoire",
+  "es": "chained-grimoire",
+  "pt": "grimorio-acorrentado",
+  "zh": "chained-grimoire"
  },
  "item:char-slot": {
   "en": "char-slot",
@@ -3413,6 +3431,12 @@
   "pt": "faca",
   "zh": "knife"
  },
+ "item:knife-bandolier": {
+  "en": "knife-bandolier",
+  "es": "knife-bandolier",
+  "pt": "bandoleira-de-facas",
+  "zh": "knife-bandolier"
+ },
  "item:lamb-meat": {
   "en": "lamb-meat",
   "es": "carne-de-cordero",
@@ -3479,6 +3503,18 @@
   "pt": "luvas-de-couro",
   "zh": "leather-gloves"
  },
+ "item:leather-quiver": {
+  "en": "leather-quiver",
+  "es": "leather-quiver",
+  "pt": "aljava-de-couro",
+  "zh": "leather-quiver"
+ },
+ "item:leather-scabbard": {
+  "en": "leather-scabbard",
+  "es": "leather-scabbard",
+  "pt": "bainha-de-couro",
+  "zh": "leather-scabbard"
+ },
  "item:leviathan-rod": {
   "en": "leviathan-rod",
   "es": "leviathan-rod",
@@ -3514,6 +3550,12 @@
   "es": "flechas-magicas",
   "pt": "flechas-magicas",
   "zh": "magic-arrows"
+ },
+ "item:magic-quiver": {
+  "en": "magic-quiver",
+  "es": "magic-quiver",
+  "pt": "aljava-magica",
+  "zh": "magic-quiver"
  },
  "item:magic-star-wand": {
   "en": "magic-star-wand",
@@ -4367,6 +4409,12 @@
   "pt": "cachecol",
   "zh": "scarf"
  },
+ "item:scroll-case": {
+  "en": "scroll-case",
+  "es": "scroll-case",
+  "pt": "porta-pergaminhos",
+  "zh": "scroll-case"
+ },
  "item:serpent-sword": {
   "en": "serpent-sword",
   "es": "espada-serpiente",
@@ -4709,6 +4757,12 @@
   "pt": "restaurar-tracos",
   "zh": "trait-reset"
  },
+ "item:traveler-s-belt": {
+  "en": "traveler-s-belt",
+  "es": "traveler-s-belt",
+  "pt": "cinto-do-viajante",
+  "zh": "traveler-s-belt"
+ },
  "item:trident-token": {
   "en": "trident-token",
   "es": "emblema-del-trident",
@@ -4774,6 +4828,12 @@
   "es": "trigo",
   "pt": "trigo",
   "zh": "wheat"
+ },
+ "item:whetstone": {
+  "en": "whetstone",
+  "es": "whetstone",
+  "pt": "pedra-de-amolar",
+  "zh": "whetstone"
  },
  "item:whiskered-catfish": {
   "en": "whiskered-catfish",

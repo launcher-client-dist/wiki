@@ -6207,6 +6207,273 @@
    ]
   },
   {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61906.png",
+   "id": "banner-of-conquest",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Banner of Conquest",
+    "es": "Banner of Conquest",
+    "pt": "Estandarte da Conquista",
+    "zh": "Banner of Conquest"
+   },
+   "primary": 61906,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "banner-of-conquest",
+    "es": "banner-of-conquest",
+    "pt": "estandarte-da-conquista",
+    "zh": "banner-of-conquest"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61906
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "armor": 3,
+       "defense": 3,
+       "health": 100
+      },
+      "mage": {
+       "armor": 2,
+       "defense": 2,
+       "health": 38
+      },
+      "rogue": {
+       "armor": 2,
+       "defense": 2,
+       "health": 50
+      },
+      "squire": {
+       "armor": 2,
+       "defense": 2,
+       "health": 50
+      }
+     },
+     "icon": "/icons/items/61906.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "armor": 3,
+         "defense": 3,
+         "health": 100
+        },
+        "mage": {
+         "armor": 2,
+         "defense": 2,
+         "health": 38
+        },
+        "rogue": {
+         "armor": 2,
+         "defense": 2,
+         "health": 50
+        },
+        "squire": {
+         "armor": 2,
+         "defense": 2,
+         "health": 50
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "armor": 2,
+        "defense": 2,
+        "health": 50,
+        "moveSpeed": -1
+       },
+       "weight": 15.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 3,
+         "defense": 3,
+         "health": 120
+        },
+        "mage": {
+         "armor": 2,
+         "defense": 2,
+         "health": 45
+        },
+        "rogue": {
+         "armor": 2,
+         "defense": 2,
+         "health": 60
+        },
+        "squire": {
+         "armor": 2,
+         "defense": 2,
+         "health": 60
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "armor": 2,
+        "defense": 2,
+        "health": 60,
+        "moveSpeed": -1
+       },
+       "weight": 12.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5,
+         "defense": 5,
+         "health": 130
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 3,
+         "health": 49
+        },
+        "rogue": {
+         "armor": 3,
+         "defense": 3,
+         "health": 65
+        },
+        "squire": {
+         "armor": 3,
+         "defense": 3,
+         "health": 65
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "armor": 3,
+        "defense": 3,
+        "health": 65
+       },
+       "weight": 10.5
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5,
+         "defense": 6,
+         "health": 140
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 3,
+         "health": 53
+        },
+        "rogue": {
+         "armor": 3,
+         "defense": 3,
+         "health": 70
+        },
+        "squire": {
+         "armor": 3,
+         "defense": 4,
+         "health": 70
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "armor": 3,
+        "defense": 4,
+        "health": 70,
+        "moveSpeed": 1
+       },
+       "weight": 9.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 5,
+         "defense": 8,
+         "health": 150
+        },
+        "mage": {
+         "armor": 3,
+         "defense": 4,
+         "health": 57
+        },
+        "rogue": {
+         "armor": 3,
+         "defense": 4,
+         "health": 75
+        },
+        "squire": {
+         "armor": 3,
+         "defense": 5,
+         "health": 75
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "armor": 3,
+        "defense": 5,
+        "health": 75,
+        "moveSpeed": 2
+       },
+       "weight": 7.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "armor": 2,
+      "defense": 2,
+      "health": 50,
+      "moveSpeed": -1
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A small war banner on a short pole, carried on the back or belt.",
+      "es": "A small war banner on a short pole, carried on the back or belt.",
+      "pt": "Um pequeno estandarte de guerra num mastro curto, levado nas costas ou no cinto.",
+      "zh": "A small war banner on a short pole, carried on the back or belt."
+     },
+     "type": 61906,
+     "weight": 15.0
+    }
+   ]
+  },
+  {
    "category": "weapon",
    "forgeable": true,
    "icon": "/icons/items/452.png",
@@ -6971,6 +7238,215 @@
      },
      "type": 475,
      "weight": 1.0
+    }
+   ]
+  },
+  {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61908.png",
+   "id": "belt-censer",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Belt Censer",
+    "es": "Belt Censer",
+    "pt": "Incensário de Cinto",
+    "zh": "Belt Censer"
+   },
+   "primary": 61908,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "belt-censer",
+    "es": "belt-censer",
+    "pt": "incensario-de-cinto",
+    "zh": "belt-censer"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61908
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "mpRegen": 2
+      },
+      "mage": {
+       "mpRegen": 6
+      },
+      "rogue": {
+       "mpRegen": 4
+      },
+      "squire": {
+       "mpRegen": 3
+      }
+     },
+     "icon": "/icons/items/61908.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "light": true,
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "mpRegen": 2
+        },
+        "mage": {
+         "mpRegen": 6
+        },
+        "rogue": {
+         "mpRegen": 4
+        },
+        "squire": {
+         "mpRegen": 3
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "magic": 1,
+        "mpRegen": 3
+       },
+       "weight": 5.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "mpRegen": 2
+        },
+        "mage": {
+         "mpRegen": 6
+        },
+        "rogue": {
+         "mpRegen": 4
+        },
+        "squire": {
+         "mpRegen": 3
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "magic": 1,
+        "mpRegen": 3
+       },
+       "weight": 4.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "mpRegen": 2
+        },
+        "mage": {
+         "mpRegen": 8
+        },
+        "rogue": {
+         "mpRegen": 5
+        },
+        "squire": {
+         "mpRegen": 4
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "magic": 2,
+        "mpRegen": 4
+       },
+       "weight": 3.5
+      },
+      {
+       "classes": {
+        "knight": {
+         "mpRegen": 3
+        },
+        "mage": {
+         "mpRegen": 10
+        },
+        "rogue": {
+         "mpRegen": 7
+        },
+        "squire": {
+         "mpRegen": 5
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "magic": 3,
+        "mpRegen": 5
+       },
+       "weight": 3.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "mpRegen": 3
+        },
+        "mage": {
+         "mpRegen": 12
+        },
+        "rogue": {
+         "mpRegen": 8
+        },
+        "squire": {
+         "mpRegen": 6
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "magic": 4,
+        "mpRegen": 6
+       },
+       "weight": 2.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "magic": 1,
+      "mpRegen": 3
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A small hanging incense burner on a chain, always lit.",
+      "es": "A small hanging incense burner on a chain, always lit.",
+      "pt": "Um pequeno incensário pendurado numa corrente, sempre aceso.",
+      "zh": "A small hanging incense burner on a chain, always lit."
+     },
+     "type": 61908,
+     "weight": 5.0
     }
    ]
   },
@@ -33766,6 +34242,244 @@
      },
      "type": 84,
      "weight": 81.0
+    }
+   ]
+  },
+  {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61909.png",
+   "id": "chained-grimoire",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Chained Grimoire",
+    "es": "Chained Grimoire",
+    "pt": "Grimório Acorrentado",
+    "zh": "Chained Grimoire"
+   },
+   "primary": 61909,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "chained-grimoire",
+    "es": "chained-grimoire",
+    "pt": "grimorio-acorrentado",
+    "zh": "chained-grimoire"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61909
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "health": -80,
+       "mana": 20
+      },
+      "mage": {
+       "health": -30,
+       "mana": 80
+      },
+      "rogue": {
+       "health": -40,
+       "mana": 50
+      },
+      "squire": {
+       "health": -40,
+       "mana": 40
+      }
+     },
+     "icon": "/icons/items/61909.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "health": -80,
+         "mana": 20
+        },
+        "mage": {
+         "health": -30,
+         "mana": 80
+        },
+        "rogue": {
+         "health": -40,
+         "mana": 50
+        },
+        "squire": {
+         "health": -40,
+         "mana": 40
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "health": -40,
+        "magic": 3,
+        "mana": 40
+       },
+       "weight": 12.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": -64,
+         "mana": 24
+        },
+        "mage": {
+         "health": -24,
+         "mana": 96
+        },
+        "rogue": {
+         "health": -32,
+         "mana": 60
+        },
+        "squire": {
+         "health": -32,
+         "mana": 48
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "health": -32,
+        "magic": 3,
+        "mana": 48
+       },
+       "weight": 9.6
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": -58,
+         "mana": 26
+        },
+        "mage": {
+         "health": -22,
+         "mana": 104
+        },
+        "rogue": {
+         "health": -29,
+         "mana": 65
+        },
+        "squire": {
+         "health": -29,
+         "mana": 52
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "health": -29,
+        "magic": 4,
+        "mana": 52
+       },
+       "weight": 8.4
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": -48,
+         "mana": 28
+        },
+        "mage": {
+         "health": -18,
+         "mana": 112
+        },
+        "rogue": {
+         "health": -24,
+         "mana": 70
+        },
+        "squire": {
+         "health": -24,
+         "mana": 56
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "health": -24,
+        "magic": 5,
+        "mana": 56
+       },
+       "weight": 7.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": -40,
+         "mana": 30
+        },
+        "mage": {
+         "health": -15,
+         "mana": 120
+        },
+        "rogue": {
+         "health": -20,
+         "mana": 75
+        },
+        "squire": {
+         "health": -20,
+         "mana": 60
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "health": -20,
+        "magic": 6,
+        "mana": 60
+       },
+       "weight": 6.0
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "health": -40,
+      "magic": 3,
+      "mana": 40
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A dark spellbook chained to the belt.",
+      "es": "A dark spellbook chained to the belt.",
+      "pt": "Um livro de feitiços sombrio acorrentado ao cinto.",
+      "zh": "A dark spellbook chained to the belt."
+     },
+     "type": 61909,
+     "weight": 12.0
     }
    ]
   },
@@ -73229,6 +73943,205 @@
    ]
   },
   {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61902.png",
+   "id": "knife-bandolier",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Knife Bandolier",
+    "es": "Knife Bandolier",
+    "pt": "Bandoleira de Facas",
+    "zh": "Knife Bandolier"
+   },
+   "primary": 61902,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "knife-bandolier",
+    "es": "knife-bandolier",
+    "pt": "bandoleira-de-facas",
+    "zh": "knife-bandolier"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61902
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "defense": -1
+      },
+      "mage": {
+       "defense": -1
+      },
+      "rogue": {
+       "defense": -1
+      },
+      "squire": {
+       "defense": -1
+      }
+     },
+     "icon": "/icons/items/61902.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "defense": -1
+        },
+        "mage": {
+         "defense": -1
+        },
+        "rogue": {
+         "defense": -1
+        },
+        "squire": {
+         "defense": -1
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "defense": -1,
+        "skill": 2
+       },
+       "weight": 6.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": -1
+        },
+        "mage": {
+         "defense": -1
+        },
+        "rogue": {
+         "defense": -1
+        },
+        "squire": {
+         "defense": -1
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "defense": -1,
+        "skill": 2
+       },
+       "weight": 4.8
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {
+        "skill": 3
+       },
+       "weight": 4.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 2
+        },
+        "mage": {
+         "defense": 1
+        },
+        "rogue": {
+         "defense": 1
+        },
+        "squire": {
+         "defense": 1
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "defense": 1,
+        "skill": 4
+       },
+       "weight": 3.6
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 3
+        },
+        "mage": {
+         "defense": 2
+        },
+        "rogue": {
+         "defense": 2
+        },
+        "squire": {
+         "defense": 2
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "defense": 2,
+        "skill": 5
+       },
+       "weight": 3.0
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "defense": -1,
+      "skill": 2
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A leather strap with throwing knives across the chest.",
+      "es": "A leather strap with throwing knives across the chest.",
+      "pt": "Uma tira de couro com facas de arremesso cruzando o peito.",
+      "zh": "A leather strap with throwing knives across the chest."
+     },
+     "type": 61902,
+     "weight": 6.0
+    }
+   ]
+  },
+  {
    "category": "food",
    "icon": "/icons/items/101.png",
    "id": "lamb-meat",
@@ -78331,6 +79244,393 @@
    ]
   },
   {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61901.png",
+   "id": "leather-quiver",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Leather Quiver",
+    "es": "Leather Quiver",
+    "pt": "Aljava de Couro",
+    "zh": "Leather Quiver"
+   },
+   "primary": 61901,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "leather-quiver",
+    "es": "leather-quiver",
+    "pt": "aljava-de-couro",
+    "zh": "leather-quiver"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61901
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61901.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {
+        "skill": 1
+       },
+       "weight": 8.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {
+        "skill": 1
+       },
+       "weight": 6.4
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {
+        "skill": 2
+       },
+       "weight": 5.6
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {
+        "skill": 3
+       },
+       "weight": 4.8
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {
+        "skill": 4
+       },
+       "weight": 4.0
+      }
+     ],
+     "slots": 2,
+     "stack": 1,
+     "stats": {
+      "skill": 1
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A leather quiver for arrows and bolts.",
+      "es": "A leather quiver for arrows and bolts.",
+      "pt": "Uma aljava de couro para flechas e virotes.",
+      "zh": "A leather quiver for arrows and bolts."
+     },
+     "type": 61901,
+     "weight": 8.0
+    }
+   ]
+  },
+  {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61904.png",
+   "id": "leather-scabbard",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Leather Scabbard",
+    "es": "Leather Scabbard",
+    "pt": "Bainha de Couro",
+    "zh": "Leather Scabbard"
+   },
+   "primary": 61904,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "leather-scabbard",
+    "es": "leather-scabbard",
+    "pt": "bainha-de-couro",
+    "zh": "leather-scabbard"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61904
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "armor": 2,
+       "health": 30
+      },
+      "mage": {
+       "armor": 1,
+       "health": 12
+      },
+      "rogue": {
+       "armor": 1,
+       "health": 15
+      },
+      "squire": {
+       "armor": 1,
+       "health": 15
+      }
+     },
+     "icon": "/icons/items/61904.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "health": 30
+        },
+        "mage": {
+         "armor": 1,
+         "health": 12
+        },
+        "rogue": {
+         "armor": 1,
+         "health": 15
+        },
+        "squire": {
+         "armor": 1,
+         "health": 15
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "armor": 1,
+        "health": 15
+       },
+       "weight": 9.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "health": 36
+        },
+        "mage": {
+         "armor": 1,
+         "health": 14
+        },
+        "rogue": {
+         "armor": 1,
+         "health": 18
+        },
+        "squire": {
+         "armor": 1,
+         "health": 18
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "armor": 1,
+        "health": 18
+       },
+       "weight": 7.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "health": 38
+        },
+        "mage": {
+         "armor": 1,
+         "health": 15
+        },
+        "rogue": {
+         "armor": 1,
+         "health": 19
+        },
+        "squire": {
+         "armor": 1,
+         "health": 19
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "armor": 1,
+        "health": 19
+       },
+       "weight": 6.3
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "health": 42
+        },
+        "mage": {
+         "armor": 1,
+         "health": 16
+        },
+        "rogue": {
+         "armor": 1,
+         "health": 21
+        },
+        "squire": {
+         "armor": 1,
+         "health": 21
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "armor": 1,
+        "health": 21
+       },
+       "weight": 5.4
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "health": 44
+        },
+        "mage": {
+         "armor": 1,
+         "health": 17
+        },
+        "rogue": {
+         "armor": 1,
+         "health": 22
+        },
+        "squire": {
+         "armor": 1,
+         "health": 22
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "armor": 1,
+        "health": 22
+       },
+       "weight": 4.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "armor": 1,
+      "health": 15
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A spare blade's leather scabbard worn at the hip.",
+      "es": "A spare blade's leather scabbard worn at the hip.",
+      "pt": "A bainha de couro de uma lâmina reserva, presa ao quadril.",
+      "zh": "A spare blade's leather scabbard worn at the hip."
+     },
+     "type": 61904,
+     "weight": 9.0
+    }
+   ]
+  },
+  {
    "category": "weapon",
    "fishing": "rod",
    "icon": "/icons/items/61105.png",
@@ -79841,6 +81141,161 @@
      },
      "type": 362,
      "weight": 1.0
+    }
+   ]
+  },
+  {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61903.png",
+   "id": "magic-quiver",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Magic Quiver",
+    "es": "Magic Quiver",
+    "pt": "Aljava Mágica",
+    "zh": "Magic Quiver"
+   },
+   "primary": 61903,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "magic-quiver",
+    "es": "magic-quiver",
+    "pt": "aljava-magica",
+    "zh": "magic-quiver"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61903
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {},
+      "mage": {},
+      "rogue": {},
+      "squire": {}
+     },
+     "icon": "/icons/items/61903.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 0,
+       "stats": {
+        "skill": 3
+       },
+       "weight": 8.0
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 1,
+       "stats": {
+        "skill": 3
+       },
+       "weight": 6.4
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 2,
+       "stats": {
+        "skill": 4
+       },
+       "weight": 5.6
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 3,
+       "stats": {
+        "skill": 5
+       },
+       "weight": 4.8
+      },
+      {
+       "classes": {
+        "knight": {},
+        "mage": {},
+        "rogue": {},
+        "squire": {}
+       },
+       "rarity": 4,
+       "stats": {
+        "skill": 6
+       },
+       "weight": 4.0
+      }
+     ],
+     "slots": 2,
+     "stack": 1,
+     "stats": {
+      "skill": 3
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "An enchanted quiver.",
+      "es": "An enchanted quiver.",
+      "pt": "Uma aljava encantada.",
+      "zh": "An enchanted quiver."
+     },
+     "type": 61903,
+     "weight": 8.0
     }
    ]
   },
@@ -125079,6 +126534,238 @@
    ]
   },
   {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61907.png",
+   "id": "scroll-case",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Scroll Case",
+    "es": "Scroll Case",
+    "pt": "Porta-Pergaminhos",
+    "zh": "Scroll Case"
+   },
+   "primary": 61907,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "scroll-case",
+    "es": "scroll-case",
+    "pt": "porta-pergaminhos",
+    "zh": "scroll-case"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61907
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "mana": 10,
+       "mpRegen": 1
+      },
+      "mage": {
+       "mana": 40,
+       "mpRegen": 2
+      },
+      "rogue": {
+       "mana": 25,
+       "mpRegen": 2
+      },
+      "squire": {
+       "mana": 20,
+       "mpRegen": 1
+      }
+     },
+     "icon": "/icons/items/61907.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "mana": 10,
+         "mpRegen": 1
+        },
+        "mage": {
+         "mana": 40,
+         "mpRegen": 2
+        },
+        "rogue": {
+         "mana": 25,
+         "mpRegen": 2
+        },
+        "squire": {
+         "mana": 20,
+         "mpRegen": 1
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "mana": 20,
+        "mpRegen": 1
+       },
+       "weight": 4.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "mana": 12,
+         "mpRegen": 1
+        },
+        "mage": {
+         "mana": 48,
+         "mpRegen": 2
+        },
+        "rogue": {
+         "mana": 30,
+         "mpRegen": 2
+        },
+        "squire": {
+         "mana": 24,
+         "mpRegen": 1
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "mana": 24,
+        "mpRegen": 1
+       },
+       "weight": 3.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "mana": 13,
+         "mpRegen": 1
+        },
+        "mage": {
+         "mana": 52,
+         "mpRegen": 4
+        },
+        "rogue": {
+         "mana": 33,
+         "mpRegen": 3
+        },
+        "squire": {
+         "mana": 26,
+         "mpRegen": 2
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "mana": 26,
+        "mpRegen": 2
+       },
+       "weight": 2.8
+      },
+      {
+       "classes": {
+        "knight": {
+         "mana": 14,
+         "mpRegen": 2
+        },
+        "mage": {
+         "mana": 56,
+         "mpRegen": 6
+        },
+        "rogue": {
+         "mana": 35,
+         "mpRegen": 4
+        },
+        "squire": {
+         "mana": 28,
+         "mpRegen": 3
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "mana": 28,
+        "mpRegen": 3
+       },
+       "weight": 2.4
+      },
+      {
+       "classes": {
+        "knight": {
+         "mana": 15,
+         "mpRegen": 2
+        },
+        "mage": {
+         "mana": 60,
+         "mpRegen": 8
+        },
+        "rogue": {
+         "mana": 38,
+         "mpRegen": 5
+        },
+        "squire": {
+         "mana": 30,
+         "mpRegen": 4
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "mana": 30,
+        "mpRegen": 4
+       },
+       "weight": 2.0
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "mana": 20,
+      "mpRegen": 1
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A leather tube of spell scrolls worn at the hip.",
+      "es": "A leather tube of spell scrolls worn at the hip.",
+      "pt": "Um tubo de couro com pergaminhos de feitiço, preso ao quadril.",
+      "zh": "A leather tube of spell scrolls worn at the hip."
+     },
+     "type": 61907,
+     "weight": 4.0
+    }
+   ]
+  },
+  {
    "category": "weapon",
    "forgeable": true,
    "icon": "/icons/items/248.png",
@@ -151282,6 +152969,358 @@
    ]
   },
   {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61910.png",
+   "id": "traveler-s-belt",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Traveler's Belt",
+    "es": "Traveler's Belt",
+    "pt": "Cinto do Viajante",
+    "zh": "Traveler's Belt"
+   },
+   "primary": 61910,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "traveler-s-belt",
+    "es": "traveler-s-belt",
+    "pt": "cinto-do-viajante",
+    "zh": "traveler-s-belt"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:hester",
+      "price": 800,
+      "spoiler": false,
+      "stock": {
+       "kind": "limited",
+       "n": 5
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCBAowBBgEAAQEBAADQCRsowBgQYIBUNkdXJgc",
+       "place": {
+        "near": {
+         "en": "The Caravan",
+         "es": "La Caravana",
+         "pt": "A Caravana",
+         "zh": "商队"
+        },
+        "ref": "place:the-caravan",
+        "town": {
+         "en": "Plains Cathedral",
+         "es": "Catedral de la Llanura",
+         "pt": "Catedral da Planície",
+         "zh": "平原大教堂"
+        },
+        "townRef": "place:plains-cathedral",
+        "underground": false
+       }
+      }
+     },
+     {
+      "afterQuests": [],
+      "npc": "npc:joan",
+      "price": 800,
+      "spoiler": false,
+      "stock": {
+       "kind": "limited",
+       "n": 5
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCfBO0DBgEMAQEBAADQQcV9ErQPBBAovYW5AQ",
+       "place": {
+        "near": {
+         "en": "Merchant Square",
+         "es": "Plaza de los Mercaderes",
+         "pt": "Praça dos Mercadores",
+         "zh": "商人广场"
+        },
+        "ref": "place:merchant-square",
+        "town": {
+         "en": "Vecan",
+         "es": "Vecan",
+         "pt": "Vecan",
+         "zh": "维坎"
+        },
+        "townRef": "place:vecan",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61910
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": 800
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "health": 30,
+       "hpRegen": 2,
+       "mana": 8,
+       "mpRegen": 1
+      },
+      "mage": {
+       "health": 12,
+       "hpRegen": 1,
+       "mana": 30,
+       "mpRegen": 2
+      },
+      "rogue": {
+       "health": 15,
+       "hpRegen": 1,
+       "mana": 19,
+       "mpRegen": 2
+      },
+      "squire": {
+       "health": 15,
+       "hpRegen": 1,
+       "mana": 15,
+       "mpRegen": 1
+      }
+     },
+     "icon": "/icons/items/61910.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "health": 30,
+         "hpRegen": 2,
+         "mana": 8,
+         "mpRegen": 1
+        },
+        "mage": {
+         "health": 12,
+         "hpRegen": 1,
+         "mana": 30,
+         "mpRegen": 2
+        },
+        "rogue": {
+         "health": 15,
+         "hpRegen": 1,
+         "mana": 19,
+         "mpRegen": 2
+        },
+        "squire": {
+         "health": 15,
+         "hpRegen": 1,
+         "mana": 15,
+         "mpRegen": 1
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "health": 15,
+        "hpRegen": 1,
+        "mana": 15,
+        "mpRegen": 1
+       },
+       "weight": 7.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": 36,
+         "hpRegen": 2,
+         "mana": 9,
+         "mpRegen": 1
+        },
+        "mage": {
+         "health": 14,
+         "hpRegen": 1,
+         "mana": 36,
+         "mpRegen": 2
+        },
+        "rogue": {
+         "health": 18,
+         "hpRegen": 1,
+         "mana": 23,
+         "mpRegen": 2
+        },
+        "squire": {
+         "health": 18,
+         "hpRegen": 1,
+         "mana": 18,
+         "mpRegen": 1
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "health": 18,
+        "hpRegen": 1,
+        "mana": 18,
+        "mpRegen": 1
+       },
+       "weight": 5.6
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": 38,
+         "hpRegen": 3,
+         "mana": 10,
+         "mpRegen": 1
+        },
+        "mage": {
+         "health": 15,
+         "hpRegen": 2,
+         "mana": 38,
+         "mpRegen": 4
+        },
+        "rogue": {
+         "health": 19,
+         "hpRegen": 2,
+         "mana": 24,
+         "mpRegen": 3
+        },
+        "squire": {
+         "health": 19,
+         "hpRegen": 2,
+         "mana": 19,
+         "mpRegen": 2
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "health": 19,
+        "hpRegen": 2,
+        "mana": 19,
+        "mpRegen": 2
+       },
+       "weight": 4.9
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": 42,
+         "hpRegen": 4,
+         "mana": 11,
+         "mpRegen": 2
+        },
+        "mage": {
+         "health": 16,
+         "hpRegen": 3,
+         "mana": 42,
+         "mpRegen": 6
+        },
+        "rogue": {
+         "health": 21,
+         "hpRegen": 3,
+         "mana": 27,
+         "mpRegen": 4
+        },
+        "squire": {
+         "health": 21,
+         "hpRegen": 3,
+         "mana": 21,
+         "mpRegen": 3
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "health": 21,
+        "hpRegen": 3,
+        "mana": 21,
+        "mpRegen": 3
+       },
+       "weight": 4.2
+      },
+      {
+       "classes": {
+        "knight": {
+         "health": 44,
+         "hpRegen": 5,
+         "mana": 11,
+         "mpRegen": 2
+        },
+        "mage": {
+         "health": 17,
+         "hpRegen": 3,
+         "mana": 44,
+         "mpRegen": 8
+        },
+        "rogue": {
+         "health": 22,
+         "hpRegen": 4,
+         "mana": 28,
+         "mpRegen": 5
+        },
+        "squire": {
+         "health": 22,
+         "hpRegen": 4,
+         "mana": 22,
+         "mpRegen": 4
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "health": 22,
+        "hpRegen": 4,
+        "mana": 22,
+        "mpRegen": 4
+       },
+       "weight": 3.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "health": 15,
+      "hpRegen": 1,
+      "mana": 15,
+      "mpRegen": 1
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A sturdy belt with pouches.",
+      "es": "A sturdy belt with pouches.",
+      "pt": "Um cinto resistente com bolsinhas.",
+      "zh": "A sturdy belt with pouches."
+     },
+     "type": 61910,
+     "weight": 7.0
+    }
+   ]
+  },
+  {
    "category": "shield",
    "forgeable": true,
    "icon": "/icons/items/553.png",
@@ -154775,6 +156814,214 @@
      },
      "type": 103,
      "weight": 1.0
+    }
+   ]
+  },
+  {
+   "category": "arrowslot",
+   "forgeable": true,
+   "icon": "/icons/items/61905.png",
+   "id": "whetstone",
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Whetstone",
+    "es": "Whetstone",
+    "pt": "Pedra de Amolar",
+    "zh": "Whetstone"
+   },
+   "primary": 61905,
+   "slots": [
+    "ammo"
+   ],
+   "slug": {
+    "en": "whetstone",
+    "es": "whetstone",
+    "pt": "pedra-de-amolar",
+    "zh": "whetstone"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "world": true
+   },
+   "subtype": {
+    "en": "Arrow slot gear",
+    "es": "Objetos de la ranura de flecha",
+    "key": "ArrowSlot",
+    "pt": "Itens do espaço da flecha",
+    "zh": "箭矢栏装备"
+   },
+   "types": [
+    61905
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "defense": 3
+      },
+      "mage": {
+       "defense": 2
+      },
+      "rogue": {
+       "defense": 2
+      },
+      "squire": {
+       "defense": 2
+      }
+     },
+     "icon": "/icons/items/61905.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "defense": 3
+        },
+        "mage": {
+         "defense": 2
+        },
+        "rogue": {
+         "defense": 2
+        },
+        "squire": {
+         "defense": 2
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "damage": 2,
+        "defense": 2
+       },
+       "weight": 5.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 3
+        },
+        "mage": {
+         "defense": 2
+        },
+        "rogue": {
+         "defense": 2
+        },
+        "squire": {
+         "defense": 2
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "damage": 2,
+        "defense": 2
+       },
+       "weight": 4.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 5
+        },
+        "mage": {
+         "defense": 3
+        },
+        "rogue": {
+         "defense": 3
+        },
+        "squire": {
+         "defense": 3
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "damage": 3,
+        "defense": 3
+       },
+       "weight": 3.5
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 6
+        },
+        "mage": {
+         "defense": 3
+        },
+        "rogue": {
+         "defense": 3
+        },
+        "squire": {
+         "defense": 4
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "damage": 4,
+        "defense": 4
+       },
+       "weight": 3.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "defense": 8
+        },
+        "mage": {
+         "defense": 4
+        },
+        "rogue": {
+         "defense": 4
+        },
+        "squire": {
+         "defense": 5
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "damage": 5,
+        "defense": 5
+       },
+       "weight": 2.5
+      }
+     ],
+     "stack": 1,
+     "stats": {
+      "damage": 2,
+      "defense": 2
+     },
+     "text": {
+      "_fb": [
+       "es",
+       "zh"
+      ],
+      "en": "A sharpening stone carried on the belt.",
+      "es": "A sharpening stone carried on the belt.",
+      "pt": "Uma pedra de afiar levada no cinto.",
+      "zh": "A sharpening stone carried on the belt."
+     },
+     "type": 61905,
+     "weight": 5.0
     }
    ]
   },
