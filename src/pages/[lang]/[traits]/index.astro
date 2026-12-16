@@ -51,7 +51,6 @@ const config = {
     pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
     minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
     noText: tt.noText, add: tt.add, remove: tt.remove,
-    untitled: tt.untitled, levelN: tt.levelN, textCopied: tt.textCopied,
     rankN: tt.rankN, current: tt.current, next: tt.next,
     saved: tt.saved, updated: tt.updated, link: tt.link, deleteBuild: tt.deleteBuild, confirmDel: tt.confirmDel, noSaved: tt.noSaved, needName: tt.needName, storageOff: tt.storageOff,
     seasonal: tt.seasonal, seasonalTip: tt.seasonalTip, openPage: tt.openPage,
@@ -83,7 +82,6 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
       <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / {traitPoints(30)}</span><span class="tb-small">{tt.points}</span></div>
       <div class="tbgrp tbtools">
         <button type="button" class="tbbtn" data-reset>{tt.reset}</button>
-        <button type="button" class="tbbtn" data-discord>{tt.copyDiscord}</button>
         <button type="button" class="tbbtn primary" data-share>{tt.share}</button>
       </div>
     </div>

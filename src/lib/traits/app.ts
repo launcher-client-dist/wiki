@@ -294,13 +294,6 @@ export function startTraits(root: HTMLElement): void {
     const u = link();
     try { await navigator.clipboard.writeText(u); toast(S.copied); } catch { toast(u); }
   };
-  $<HTMLButtonElement>("[data-discord]").onclick = async () => {
-    const p = pts();
-    const head = [`**${bname() || S.untitled}**`, cls ? clsName(cls) : "", fill(S.levelN, { n: level })].filter(Boolean).join(" · ");
-    const list = [...Array(N).keys()].filter((i) => p[i]).map((i) => (T[i]!.max > 1 ? `${T[i]!.name} ${p[i]}/${T[i]!.max}` : T[i]!.name)).join(", ");
-    const txt = `${head}\n${list || S.none}\n${link()}`;
-    try { await navigator.clipboard.writeText(txt); toast(S.textCopied); } catch { toast(txt); }
-  };
   addEventListener("popstate", () => { load(); render(); });
 
   // my builds: saved by name in this browser (localStorage); sharing one is its link
