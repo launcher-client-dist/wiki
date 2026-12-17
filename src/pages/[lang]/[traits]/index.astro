@@ -55,7 +55,7 @@ const STATK = ["health", "mana", "armor", "defense", "attackSpeed", "hpRegen", "
 const buildCfg = {
   items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
   stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
-  icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality|stat)-/.test(k))),
+  icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
   s: { emptySlot: tt.emptySlot, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
     statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
     noTraits: tt.noTraits, capacity: tt.capacity },
@@ -330,12 +330,13 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-tree { grid-area: tree; min-width: 0; }
   .bb-equip h2, .bb-stats h2 { margin: 0 0 10px; font: var(--display-weight) 1.25rem / 1.2 var(--font-display); color: var(--heading); }
   .bb-stats h3 { margin: 18px 0 4px; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); color: var(--heading); }
-  .bb-fig { display: grid; grid-template-columns: repeat(3, 84px); grid-auto-rows: 84px; gap: 8px; justify-content: center; padding: 16px; margin: 0 auto 10px; width: max-content; max-width: 100%;
+  .bb-fig { display: grid; grid-template-columns: repeat(3, 100px); grid-auto-rows: 100px; gap: 10px; justify-content: center; padding: 16px; margin: 0 auto 10px; width: max-content; max-width: 100%;
     border: var(--bw) solid var(--border-strong); border-radius: var(--r-m); background: var(--well); box-shadow: inset 0 0 0 3px var(--surface); }
-  .bb-slot { position: relative; display: grid; place-items: center; width: 84px; height: 84px; padding: 0; border-radius: 8px; border: 3px solid var(--q, var(--border)); background: var(--surface-2); cursor: pointer; color: var(--text-muted); }
+  .bb-slot { position: relative; display: grid; place-items: center; width: 100px; height: 100px; padding: 0; border-radius: 8px; border: 3px solid var(--q, var(--border)); background: var(--surface-2); cursor: pointer; color: var(--text-muted); }
   .bb-slot:hover { background: var(--hover); border-color: var(--heading); }
   .bb-slot:not(.on) .bb-gi { opacity: .55; }
   .bb-gi, .bb-ii { image-rendering: pixelated; flex: none; vertical-align: middle; }
+  .bb-cap { position: absolute; left: 5px; right: 5px; top: 3px; font-size: 10px; line-height: 1.1; color: var(--text-muted); text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; pointer-events: none; }
   .bb-q { position: absolute; right: 3px; bottom: 2px; line-height: 0; }
   .bb-sp { display: flex; justify-content: space-between; align-items: center; margin: 0 0 6px; padding: 8px 12px; border-radius: var(--r-m); background: var(--well); font-weight: 600; }
   .bb-sp b { font: var(--display-weight) 1.3rem / 1 var(--font-display); color: var(--accent-text); } .bb-sp b.over { color: var(--danger); }

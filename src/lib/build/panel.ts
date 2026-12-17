@@ -63,9 +63,9 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       b.classList.toggle("on", !!it);
       b.dataset.q = it ? String(w!.rarity) : "";
       b.setAttribute("aria-label", it ? `${nm}: ${it.n}, ${C.quality[w!.rarity]}` : `${nm}: ${S.emptySlot}`);
-      b.innerHTML = it
+      b.innerHTML = `<span class="bb-cap" aria-hidden="true">${esc(nm)}</span>` + (it
         ? `${itemImg(it, 2)}<span class="bb-q" aria-hidden="true">${icon(`quality-${w!.rarity}`, 2)}</span>`
-        : icon(`slot-${baseSlot(slot)}`, 3);
+        : icon(`slot-${baseSlot(slot)}`, 3));
       b.title = it ? `${it.n} · ${C.quality[w!.rarity]}` : nm;
     }
     void cls;
