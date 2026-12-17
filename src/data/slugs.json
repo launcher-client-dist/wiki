@@ -65,17 +65,17 @@
   "pt": "tumbas-antigas-conquest-priestess",
   "zh": "ancient-tombs-conquest-priestess"
  },
+ "hunt:ancient-tombs-ghoul-and-skeleton": {
+  "en": "ancient-tombs-ghoul-and-skeleton",
+  "es": "tumbas-antiguas-ghoul-y-skeleton",
+  "pt": "tumbas-antigas-ghoul-e-skeleton",
+  "zh": "ancient-tombs-ghoul-and-skeleton"
+ },
  "hunt:ancient-tombs-pestilence-stinger": {
   "en": "ancient-tombs-pestilence-stinger",
   "es": "ancient-tombs-pestilence-stinger",
   "pt": "tumbas-antigas-pestilence-stinger",
   "zh": "ancient-tombs-pestilence-stinger"
- },
- "hunt:ancient-tombs-skeleton-and-thug": {
-  "en": "ancient-tombs-skeleton-and-thug",
-  "es": "ancient-tombs-skeleton-and-thug",
-  "pt": "tumbas-antigas-skeleton-e-thug",
-  "zh": "ancient-tombs-skeleton-and-thug"
  },
  "hunt:ancient-tombs-tundra-rat": {
   "en": "ancient-tombs-tundra-rat",
@@ -623,11 +623,11 @@
   "pt": "dorosam-o-pantano-viscid-goblin-e-walking-boletus",
   "zh": "dorosam-the-swamp-viscid-goblin-and-walking-boletus"
  },
- "hunt:draughtwood-banshee": {
-  "en": "draughtwood-banshee",
-  "es": "draughtwood-banshee",
-  "pt": "draughtwood-banshee",
-  "zh": "draughtwood-banshee"
+ "hunt:draughtwood-banshee-and-ghoul": {
+  "en": "draughtwood-banshee-and-ghoul",
+  "es": "draughtwood-banshee-y-ghoul",
+  "pt": "draughtwood-banshee-e-ghoul",
+  "zh": "draughtwood-banshee-and-ghoul"
  },
  "hunt:draughtwood-cave-spider-and-pestilence-spawn": {
   "en": "draughtwood-cave-spider-and-pestilence-spawn",
@@ -713,11 +713,11 @@
   "pt": "portao-leste-digger",
   "zh": "eastern-gate-digger"
  },
- "hunt:edmund-s-cottage-underground-skeleton-and-ghoul": {
-  "en": "edmund-s-cottage-underground-skeleton-and-ghoul",
-  "es": "edmund-s-cottage-underground-skeleton-and-ghoul",
-  "pt": "chale-de-edmund-subsolo-skeleton-e-ghoul",
-  "zh": "edmund-s-cottage-underground-skeleton-and-ghoul"
+ "hunt:edmund-s-cottage-underground-ghoul-and-skeleton": {
+  "en": "edmund-s-cottage-underground-ghoul-and-skeleton",
+  "es": "cabana-de-edmund-subsuelo-ghoul-y-skeleton",
+  "pt": "chale-de-edmund-subsolo-ghoul-e-skeleton",
+  "zh": "edmund-s-cottage-underground-ghoul-and-skeleton"
  },
  "hunt:el-chad-village-monk": {
   "en": "el-chad-village-monk",
@@ -899,17 +899,29 @@
   "pt": "loja-de-ferramentas-de-hoder-rat",
   "zh": "hoder-s-tool-shop-rat"
  },
- "hunt:ice-spiral-frozen-chest": {
-  "en": "ice-spiral-frozen-chest",
-  "es": "ice-spiral-frozen-chest",
-  "pt": "espiral-de-gelo-frozen-chest",
-  "zh": "ice-spiral-frozen-chest"
+ "hunt:ice-spiral-frozen-chest-and-ghoul-floor-3": {
+  "en": "ice-spiral-frozen-chest-and-ghoul-floor-3",
+  "es": "espiral-de-hielo-frozen-chest-y-ghoul-piso-3",
+  "pt": "espiral-de-gelo-frozen-chest-e-ghoul-andar-3",
+  "zh": "ice-spiral-frozen-chest-and-ghoul-floor-3"
  },
- "hunt:ice-spiral-frozen-chest-and-ghost": {
-  "en": "ice-spiral-frozen-chest-and-ghost",
-  "es": "ice-spiral-frozen-chest-and-ghost",
-  "pt": "espiral-de-gelo-frozen-chest-e-ghost",
-  "zh": "ice-spiral-frozen-chest-and-ghost"
+ "hunt:ice-spiral-frozen-chest-and-ghoul-floor-6": {
+  "en": "ice-spiral-frozen-chest-and-ghoul-floor-6",
+  "es": "espiral-de-hielo-frozen-chest-y-ghoul-piso-6",
+  "pt": "espiral-de-gelo-frozen-chest-e-ghoul-andar-6",
+  "zh": "ice-spiral-frozen-chest-and-ghoul-floor-6"
+ },
+ "hunt:imp-hill-pestilence-imp": {
+  "en": "imp-hill-pestilence-imp",
+  "es": "colina-de-los-imps-pestilence-imp",
+  "pt": "colina-dos-imps-pestilence-imp",
+  "zh": "imp-hill-pestilence-imp"
+ },
+ "hunt:jebidiah-s-hut-deadly-webcap-and-swamp-troll": {
+  "en": "jebidiah-s-hut-deadly-webcap-and-swamp-troll",
+  "es": "cabana-de-jebidiah-deadly-webcap-y-swamp-troll",
+  "pt": "cabana-de-jebidiah-deadly-webcap-e-swamp-troll",
+  "zh": "jebidiah-s-hut-deadly-webcap-and-swamp-troll"
  },
  "hunt:jebidiah-s-hut-rubellus-and-walking-boletus": {
   "en": "jebidiah-s-hut-rubellus-and-walking-boletus",
@@ -947,6 +959,12 @@
   "pt": "cabana-de-jebidiah-swamp-troll-4",
   "zh": "jebidiah-s-hut-swamp-troll-4"
  },
+ "hunt:jebidiah-s-hut-swamp-troll-5": {
+  "en": "jebidiah-s-hut-swamp-troll-5",
+  "es": "cabana-de-jebidiah-swamp-troll-5",
+  "pt": "cabana-de-jebidiah-swamp-troll-5",
+  "zh": "jebidiah-s-hut-swamp-troll-5"
+ },
  "hunt:jebidiah-s-hut-terror-spider": {
   "en": "jebidiah-s-hut-terror-spider",
   "es": "cabana-de-jebidiah-terror-spider",
@@ -965,6 +983,18 @@
   "pt": "cabana-de-jebidiah-terror-spider-3",
   "zh": "jebidiah-s-hut-terror-spider-3"
  },
+ "hunt:jebidiah-s-hut-terror-spider-4": {
+  "en": "jebidiah-s-hut-terror-spider-4",
+  "es": "cabana-de-jebidiah-terror-spider-4",
+  "pt": "cabana-de-jebidiah-terror-spider-4",
+  "zh": "jebidiah-s-hut-terror-spider-4"
+ },
+ "hunt:jebidiah-s-hut-terror-spider-5": {
+  "en": "jebidiah-s-hut-terror-spider-5",
+  "es": "cabana-de-jebidiah-terror-spider-5",
+  "pt": "cabana-de-jebidiah-terror-spider-5",
+  "zh": "jebidiah-s-hut-terror-spider-5"
+ },
  "hunt:king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte": {
   "en": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
   "es": "king-s-chamber-underground-occultist-apprentice-and-occultist-acolyte",
@@ -977,11 +1007,11 @@
   "pt": "mary-e-sal-plea-occultist",
   "zh": "mary-and-sal-s-plea-occultist"
  },
- "hunt:morrigan-s-boutique-ghoul-and-imp": {
-  "en": "morrigan-s-boutique-ghoul-and-imp",
-  "es": "morrigan-s-boutique-ghoul-and-imp",
-  "pt": "boutique-de-morrigan-ghoul-e-imp",
-  "zh": "morrigan-s-boutique-ghoul-and-imp"
+ "hunt:morrigan-s-boutique-ghoul": {
+  "en": "morrigan-s-boutique-ghoul",
+  "es": "boutique-de-morrigan-ghoul",
+  "pt": "boutique-de-morrigan-ghoul",
+  "zh": "morrigan-s-boutique-ghoul"
  },
  "hunt:morrigan-s-boutique-tundra-rat-and-imp": {
   "en": "morrigan-s-boutique-tundra-rat-and-imp",
@@ -1493,11 +1523,11 @@
   "pt": "guilda-dos-sentinelas-subsolo-devil-spider",
   "zh": "sentinel-s-guild-underground-devil-spider"
  },
- "hunt:sentinel-s-guild-underground-skeleton-and-ghoul": {
-  "en": "sentinel-s-guild-underground-skeleton-and-ghoul",
-  "es": "sentinel-s-guild-underground-skeleton-and-ghoul",
-  "pt": "guilda-dos-sentinelas-subsolo-skeleton-e-ghoul",
-  "zh": "sentinel-s-guild-underground-skeleton-and-ghoul"
+ "hunt:sentinel-s-guild-underground-ghoul-and-skeleton": {
+  "en": "sentinel-s-guild-underground-ghoul-and-skeleton",
+  "es": "gremio-de-los-centinelas-subsuelo-ghoul-y-skeleton",
+  "pt": "guilda-dos-sentinelas-subsolo-ghoul-e-skeleton",
+  "zh": "sentinel-s-guild-underground-ghoul-and-skeleton"
  },
  "hunt:seymour-s-mausoleum-rat-shipper-and-sheep": {
   "en": "seymour-s-mausoleum-rat-shipper-and-sheep",
@@ -1505,17 +1535,17 @@
   "pt": "mausoleu-de-seymour-rat-shipper-e-sheep",
   "zh": "seymour-s-mausoleum-rat-shipper-and-sheep"
  },
- "hunt:snowy-mountains-wolf": {
-  "en": "snowy-mountains-wolf",
-  "es": "snowy-mountains-wolf",
-  "pt": "montanhas-nevadas-wolf",
-  "zh": "snowy-mountains-wolf"
- },
  "hunt:snowy-mountains-wolf-and-crazed-occultist": {
   "en": "snowy-mountains-wolf-and-crazed-occultist",
   "es": "snowy-mountains-wolf-and-crazed-occultist",
   "pt": "montanhas-nevadas-wolf-e-crazed-occultist",
   "zh": "snowy-mountains-wolf-and-crazed-occultist"
+ },
+ "hunt:snowy-mountains-wolf-and-ghoul": {
+  "en": "snowy-mountains-wolf-and-ghoul",
+  "es": "montanas-nevadas-wolf-y-ghoul",
+  "pt": "montanhas-nevadas-wolf-e-ghoul",
+  "zh": "snowy-mountains-wolf-and-ghoul"
  },
  "hunt:south-temple-cave-spider-and-rat": {
   "en": "south-temple-cave-spider-and-rat",
@@ -1655,35 +1685,35 @@
   "pt": "a-cidadela-frozen-chest-e-tundra-rat",
   "zh": "the-citadel-frozen-chest-and-tundra-rat"
  },
- "hunt:the-citadel-ghost-floor-1": {
-  "en": "the-citadel-ghost-floor-1",
-  "es": "the-citadel-ghost-floor-1",
-  "pt": "a-cidadela-ghost-andar-1",
-  "zh": "the-citadel-ghost-floor-1"
+ "hunt:the-citadel-ghost": {
+  "en": "the-citadel-ghost",
+  "es": "la-ciudadela-ghost",
+  "pt": "a-cidadela-ghost",
+  "zh": "the-citadel-ghost"
  },
- "hunt:the-citadel-ghost-floor-5": {
-  "en": "the-citadel-ghost-floor-5",
-  "es": "the-citadel-ghost-floor-5",
-  "pt": "a-cidadela-ghost-andar-5",
-  "zh": "the-citadel-ghost-floor-5"
+ "hunt:the-citadel-ghost-and-ghoul": {
+  "en": "the-citadel-ghost-and-ghoul",
+  "es": "la-ciudadela-ghost-y-ghoul",
+  "pt": "a-cidadela-ghost-e-ghoul",
+  "zh": "the-citadel-ghost-and-ghoul"
  },
- "hunt:the-citadel-ghoul-and-ghost": {
-  "en": "the-citadel-ghoul-and-ghost",
-  "es": "the-citadel-ghoul-and-ghost",
-  "pt": "a-cidadela-ghoul-e-ghost",
-  "zh": "the-citadel-ghoul-and-ghost"
+ "hunt:the-citadel-ghoul": {
+  "en": "the-citadel-ghoul",
+  "es": "la-ciudadela-ghoul",
+  "pt": "a-cidadela-ghoul",
+  "zh": "the-citadel-ghoul"
+ },
+ "hunt:the-citadel-ghoul-and-tundra-rat": {
+  "en": "the-citadel-ghoul-and-tundra-rat",
+  "es": "la-ciudadela-ghoul-y-tundra-rat",
+  "pt": "a-cidadela-ghoul-e-tundra-rat",
+  "zh": "the-citadel-ghoul-and-tundra-rat"
  },
  "hunt:the-citadel-imp-and-tundra-rat": {
   "en": "the-citadel-imp-and-tundra-rat",
   "es": "the-citadel-imp-and-tundra-rat",
   "pt": "a-cidadela-imp-e-tundra-rat",
   "zh": "the-citadel-imp-and-tundra-rat"
- },
- "hunt:the-citadel-tundra-rat-and-frozen-chest": {
-  "en": "the-citadel-tundra-rat-and-frozen-chest",
-  "es": "the-citadel-tundra-rat-and-frozen-chest",
-  "pt": "a-cidadela-tundra-rat-e-frozen-chest",
-  "zh": "the-citadel-tundra-rat-and-frozen-chest"
  },
  "hunt:the-citadel-underground-orc-general-and-orc-shaman": {
   "en": "the-citadel-underground-orc-general-and-orc-shaman",
@@ -1769,23 +1799,23 @@
   "pt": "os-esgotos-rat",
   "zh": "the-sewers-rat"
  },
- "hunt:tourmaline-shafts-ghost-and-ghoul": {
-  "en": "tourmaline-shafts-ghost-and-ghoul",
-  "es": "tourmaline-shafts-ghost-and-ghoul",
-  "pt": "pocos-de-turmalina-ghost-e-ghoul",
-  "zh": "tourmaline-shafts-ghost-and-ghoul"
+ "hunt:tourmaline-shafts-ghost": {
+  "en": "tourmaline-shafts-ghost",
+  "es": "pozos-de-turmalina-ghost",
+  "pt": "pocos-de-turmalina-ghost",
+  "zh": "tourmaline-shafts-ghost"
  },
- "hunt:tourmaline-shafts-ghost-floor-13": {
-  "en": "tourmaline-shafts-ghost-floor-13",
-  "es": "tourmaline-shafts-ghost-floor-13",
-  "pt": "pocos-de-turmalina-ghost-andar-13",
-  "zh": "tourmaline-shafts-ghost-floor-13"
+ "hunt:tourmaline-shafts-ghost-and-ghoul-floor-6": {
+  "en": "tourmaline-shafts-ghost-and-ghoul-floor-6",
+  "es": "pozos-de-turmalina-ghost-y-ghoul-piso-6",
+  "pt": "pocos-de-turmalina-ghost-e-ghoul-andar-6",
+  "zh": "tourmaline-shafts-ghost-and-ghoul-floor-6"
  },
- "hunt:tourmaline-shafts-ghost-floor-6": {
-  "en": "tourmaline-shafts-ghost-floor-6",
-  "es": "tourmaline-shafts-ghost-floor-6",
-  "pt": "pocos-de-turmalina-ghost-andar-6",
-  "zh": "tourmaline-shafts-ghost-floor-6"
+ "hunt:tourmaline-shafts-ghost-and-ghoul-floor-8": {
+  "en": "tourmaline-shafts-ghost-and-ghoul-floor-8",
+  "es": "pozos-de-turmalina-ghost-y-ghoul-piso-8",
+  "pt": "pocos-de-turmalina-ghost-e-ghoul-andar-8",
+  "zh": "tourmaline-shafts-ghost-and-ghoul-floor-8"
  },
  "hunt:trader-s-square-underground-skeleton-and-rat": {
   "en": "trader-s-square-underground-skeleton-and-rat",
@@ -1877,11 +1907,11 @@
   "pt": "portao-oeste-subsolo-swamp-troll",
   "zh": "west-gate-underground-swamp-troll"
  },
- "hunt:wheat-fields-underground-skeleton-and-ghoul": {
-  "en": "wheat-fields-underground-skeleton-and-ghoul",
-  "es": "wheat-fields-underground-skeleton-and-ghoul",
-  "pt": "campos-de-trigo-subsolo-skeleton-e-ghoul",
-  "zh": "wheat-fields-underground-skeleton-and-ghoul"
+ "hunt:wheat-fields-underground-ghoul-and-skeleton": {
+  "en": "wheat-fields-underground-ghoul-and-skeleton",
+  "es": "campos-de-trigo-subsuelo-ghoul-y-skeleton",
+  "pt": "campos-de-trigo-subsolo-ghoul-e-skeleton",
+  "zh": "wheat-fields-underground-ghoul-and-skeleton"
  },
  "hunt:yordin-s-cemetery-underground-devil-spider-floor-13": {
   "en": "yordin-s-cemetery-underground-devil-spider-floor-13",
@@ -2675,6 +2705,12 @@
   "pt": "peixe-inteiro-cozido",
   "zh": "cooked-whole-fish"
  },
+ "item:cooking-pot": {
+  "en": "cooking-pot",
+  "es": "olla-de-cocina",
+  "pt": "caldeirao",
+  "zh": "cooking-pot"
+ },
  "item:copper-pan": {
   "en": "copper-pan",
   "es": "sarten-de-cobre",
@@ -3455,6 +3491,12 @@
   "pt": "lanterna-acesa",
   "zh": "lantern-lit"
  },
+ "item:larder": {
+  "en": "larder",
+  "es": "despensa",
+  "pt": "despensa",
+  "zh": "larder"
+ },
  "item:leaf-blade": {
   "en": "leaf-blade",
   "es": "hoja-de-hoja",
@@ -3808,12 +3850,6 @@
   "es": "orbe",
   "pt": "orbe",
   "zh": "orb"
- },
- "item:outfit-change": {
-  "en": "outfit-change",
-  "es": "cambio-de-atuendo",
-  "pt": "mudanca-de-roupa",
-  "zh": "outfit-change"
  },
  "item:papaya": {
   "en": "papaya",
@@ -4655,6 +4691,12 @@
   "pt": "faca-de-aco",
   "zh": "steel-knife"
  },
+ "item:steel-pan": {
+  "en": "steel-pan",
+  "es": "sarten-de-acero",
+  "pt": "panela-de-aco",
+  "zh": "steel-pan"
+ },
  "item:steelsword": {
   "en": "steelsword",
   "es": "espada-de-acero",
@@ -4672,6 +4714,12 @@
   "es": "baston-de-piedra",
   "pt": "cajado-de-pedra",
   "zh": "stone-staff"
+ },
+ "item:stove": {
+  "en": "stove",
+  "es": "fogon",
+  "pt": "fogao",
+  "zh": "stove"
  },
  "item:strawberries": {
   "en": "strawberries",
@@ -5470,6 +5518,12 @@
   "es": "pestilence-guardian",
   "pt": "guardiao-da-pestilencia",
   "zh": "pestilence-guardian"
+ },
+ "monster:pestilence-imp": {
+  "en": "pestilence-imp",
+  "es": "pestilence-imp",
+  "pt": "pestilence-imp",
+  "zh": "pestilence-imp"
  },
  "monster:pestilence-knight": {
   "en": "pestilence-knight",
@@ -7306,6 +7360,12 @@
   "es": "espiral-de-hielo",
   "pt": "espiral-de-gelo",
   "zh": "ice-spiral"
+ },
+ "place:imp-hill": {
+  "en": "imp-hill",
+  "es": "colina-de-los-imps",
+  "pt": "colina-dos-imps",
+  "zh": "imp-hill"
  },
  "place:jebidiah-s-hut": {
   "en": "jebidiah-s-hut",

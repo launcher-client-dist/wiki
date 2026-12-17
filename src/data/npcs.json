@@ -1111,7 +1111,7 @@
       "en": "ME BRIDGE TROLL!",
       "es": "¡YO TROL DEL PUENTE!",
       "pt": "EU TROLL DA PONTE!",
-      "zh": "我是桥下巨魔！"
+      "zh": "我是 Bridge Troll！"
      }
     },
     {
@@ -1161,7 +1161,7 @@
     "en": "ME BRIDGE TROLL!",
     "es": "¡YO TROL DEL PUENTE!",
     "pt": "EU TROLL DA PONTE!",
-    "zh": "我是桥下巨魔！"
+    "zh": "我是 Bridge Troll！"
    },
    "near": [
     "npc:sky"
@@ -2260,7 +2260,7 @@
       "en": "Blood of the moon, ash of the sun! Dance with the phantoms, sing with the banshees! The Pestilence Knight awakens, his breath is the plague. Ink the runes with insanity, whisper the forgotten names. Embrace the void, become one with the nightmare!",
       "es": "¡Sangre de la luna, ceniza del sol! ¡Baila con los fantasmas, canta con las banshees! El Caballero Pestilence despierta, su aliento es la plaga. Marca las runas con locura, susurra los nombres olvidados. ¡Abraza el vacío, conviértete en uno con la pesadilla!",
       "pt": "Sangue da lua, cinza do sol! Dance com os fantasmas, cante com as banshees! O Cavaleiro Pestilence desperta, seu hálito é a praga. Inscreva as runas com insanidade, sussurre os nomes esquecidos. Abrace o vazio, torne-se um com o pesadelo!",
-      "zh": "月之血，日之灰！与幻影共舞，与女妖同歌！瘟疫骑士苏醒了，他的吐息便是瘟疫。以疯狂为墨水书写符文，低语那些被遗忘的名字。拥抱虚空，与梦魇合而为一！"
+      "zh": "月之血，日之灰！与幻影共舞，与女妖同歌！Pestilence Knight 苏醒了，他的吐息便是瘟疫。以疯狂为墨水书写符文，低语那些被遗忘的名字。拥抱虚空，与梦魇合而为一！"
      }
     },
     {
@@ -3110,7 +3110,7 @@
       "en": "I'm learning the ropes, quite literally! Torvan and Rasobar are teaching me to be a sailor.",
       "es": "Estoy aprendiendo el oficio, ¡literalmente! Torvan y Rasobar me están enseñando a ser marinero.",
       "pt": "Estou aprendendo o ofício, literalmente! Torvan e Rasobar estão me ensinando a ser marinheiro.",
-      "zh": "我正在学规矩，字面意思上的“学绳索”！托尔万和拉索巴在教我当水手。"
+      "zh": "我正在学规矩，字面意思上的“学绳索”！Torvan 和 Rasobar 在教我当水手。"
      }
     },
     {
@@ -3373,7 +3373,7 @@
       "en": "Captain Rasobar's been patient with my learning, and I respect that.",
       "es": "El Capitán Rasobar ha sido paciente con mi aprendizaje, y respeto eso.",
       "pt": "Capitão Rasobar tem sido paciente com meu aprendizado, e eu respeito isso.",
-      "zh": "拉索巴船长对我的学习很有耐心，我很敬重他。"
+      "zh": "Rasobar 船长对我的学习很有耐心，我很敬重他。"
      }
     },
     {
@@ -3403,7 +3403,7 @@
       "en": "A passage? Well, Rasobar runs a cargo ship, he doesn't transport anyone. But maybe talk to him?",
       "es": "¿Un pasaje? Bueno, Rasobar dirige un barco de carga, no transporta a nadie. ¿Pero tal vez hablar con él?",
       "pt": "Uma passagem? Bem, Rasobar comanda um navio de carga, ele não transporta ninguém. Mas talvez fale com ele?",
-      "zh": "搭船？嗯，拉索巴开的是货船，不载客。不过也许你可以去跟他谈谈？"
+      "zh": "搭船？嗯，Rasobar 开的是货船，不载客。不过也许你可以去跟他谈谈？"
      }
     },
     {
@@ -3433,7 +3433,7 @@
       "en": "Gil is our pal, he loves scavenging when he can, comes back with goodies and we feed him in return.",
       "es": "Gil es nuestro amigo, le encanta rebuscar cuando puede, vuelve con cosas buenas y le damos de comer a cambio.",
       "pt": "Gil é nosso companheiro, ele adora vasculhar quando pode, volta com bugigangas e nós o alimentamos em troca.",
-      "zh": "吉尔是我们的伙伴，他一有空就爱去搜刮，带回些小玩意儿，我们就给他喂吃的作为回报。"
+      "zh": "Gil 是我们的伙伴，他一有空就爱去搜刮，带回些小玩意儿，我们就给他喂吃的作为回报。"
      }
     },
     {
@@ -3454,7 +3454,7 @@
     "en": "I'm learning the ropes, quite literally! Torvan and Rasobar are teaching me to be a sailor.",
     "es": "Estoy aprendiendo el oficio, ¡literalmente! Torvan y Rasobar me están enseñando a ser marinero.",
     "pt": "Estou aprendendo o ofício, literalmente! Torvan e Rasobar estão me ensinando a ser marinheiro.",
-    "zh": "我正在学规矩，字面意思上的“学绳索”！托尔万和拉索巴在教我当水手。"
+    "zh": "我正在学规矩，字面意思上的“学绳索”！Torvan 和 Rasobar 在教我当水手。"
    },
    "near": [
     "npc:torvan"
@@ -3540,7 +3540,7 @@
       "en": "I assist Seymour with the deceased and manage the mausoleum.",
       "es": "Ayudo a Seymour con los difuntos y administro el mausoleo.",
       "pt": "Eu auxilio Seymour com os falecidos e administro o mausoléu.",
-      "zh": "我协助西摩处理逝者，并管理陵墓。"
+      "zh": "我协助 Seymour 处理逝者，并管理陵墓。"
      }
     },
     {
@@ -3676,7 +3676,7 @@
       "en": "It's a quiet place, except for the recent bandit trouble. Seymour's taught me a lot about managing the dead here.",
       "es": "Es un lugar tranquilo, excepto por los recientes problemas con bandidos. Seymour me ha enseñado mucho sobre cómo manejar a los muertos aquí.",
       "pt": "É um lugar tranquilo, exceto pelos recentes problemas com bandidos. Seymour me ensinou muito sobre como cuidar dos mortos aqui.",
-      "zh": "这里很安静，只是最近闹了强盗。西摩教了我很多管理这里亡者的事。"
+      "zh": "这里很安静，只是最近闹了强盗。Seymour 教了我很多管理这里亡者的事。"
      }
     },
     {
@@ -3741,7 +3741,7 @@
       "en": "Seymour is a skilled mentor, and I respect his expertise in handling the deceased.",
       "es": "Seymour es un mentor hábil, y respeto su experiencia en el manejo de los difuntos.",
       "pt": "Seymour é um mentor habilidoso, e respeito sua expertise em lidar com os mortos.",
-      "zh": "西摩是位技艺精湛的导师，我很敬佩他处理逝者的专业本领。"
+      "zh": "Seymour 是位技艺精湛的导师，我很敬佩他处理逝者的专业本领。"
      }
     },
     {
@@ -3837,7 +3837,7 @@
       "en": "I help domesticate the rats whenever I can. Seymour likes to do it.",
       "es": "Ayudo a domesticar las ratas siempre que puedo. A Seymour le gusta hacerlo.",
       "pt": "Eu ajudo a domesticar os ratos sempre que posso. Seymour gosta de fazer isso.",
-      "zh": "我一有空就帮忙驯养老鼠。西摩很喜欢做这事。"
+      "zh": "我一有空就帮忙驯养老鼠。Seymour 很喜欢做这事。"
      }
     },
     {
@@ -3858,7 +3858,7 @@
     "en": "I assist Seymour with the deceased and manage the mausoleum.",
     "es": "Ayudo a Seymour con los difuntos y administro el mausoleo.",
     "pt": "Eu auxilio Seymour com os falecidos e administro o mausoléu.",
-    "zh": "我协助西摩处理逝者，并管理陵墓。"
+    "zh": "我协助 Seymour 处理逝者，并管理陵墓。"
    },
    "near": [],
    "quests": [
@@ -4461,7 +4461,7 @@
       "en": "Right now, my friend, we are at El Chad's village! Very rustic and cozy, don't you think?",
       "es": "Ahora mismo, amigo mío, ¡estamos en la aldea de El Chad! Muy rústica y acogedora, ¿no crees?",
       "pt": "Neste momento, meu amigo, estamos no vilarejo de El Chad! Bem rústico e aconchegante, não acha?",
-      "zh": "朋友，咱们现在身处埃尔查德的村子！朴素又舒适，你说是吧？"
+      "zh": "朋友，咱们现在身处 El Chad 的村子！朴素又舒适，你说是吧？"
      }
     },
     {
@@ -4508,7 +4508,7 @@
       "en": "I am Amlon! People know me as the travelling gray mage.",
       "es": "¡Soy Amlon! La gente me conoce como el mago gris viajero.",
       "pt": "Eu sou Amlon! As pessoas me conhecem como o mago cinzento viajante.",
-      "zh": "我是阿姆隆！大家都叫我云游的灰袍法师。"
+      "zh": "我是 Amlon！大家都叫我云游的灰袍法师。"
      }
     },
     {
@@ -4596,7 +4596,7 @@
       "en": "I am Amlon, the gray wizard! At your service.",
       "es": "¡Soy Amlon, el mago gris! A tu servicio.",
       "pt": "Sou Amlon, o mago cinzento! Ao seu dispor.",
-      "zh": "我是阿姆隆，灰袍巫师！听候你的吩咐。"
+      "zh": "我是 Amlon，灰袍巫师！听候你的吩咐。"
      }
     },
     {
@@ -4620,7 +4620,7 @@
       "en": "El Chad's village is one of my favorite travel stops, ho!",
       "es": "¡La aldea de El Chad es una de mis paradas favoritas, jo!",
       "pt": "A vila de El Chad é uma das minhas paradas favoritas, ho!",
-      "zh": "埃尔查德的村子是我最喜欢的落脚点之一，嚯！"
+      "zh": "El Chad 的村子是我最喜欢的落脚点之一，嚯！"
      }
     },
     {
@@ -4732,7 +4732,7 @@
       "en": "Oh yes, the tools! I will deliver them once Elmo's back from his exploring trip, ho!",
       "es": "¡Oh sí, las herramientas! Las entregaré cuando Elmo regrese de su viaje de exploración, ¡jo!",
       "pt": "Ah sim, as ferramentas! Vou entregá-las quando Elmo voltar de sua viagem de exploração, ho!",
-      "zh": "哦对，那些工具！等埃尔莫探险回来，我就送过去，嚯！"
+      "zh": "哦对，那些工具！等 Elmo 探险回来，我就送过去，嚯！"
      }
     },
     {
@@ -4944,7 +4944,7 @@
         "en": "I am Amlon! But, right now, I must focus on my troubles.",
         "es": "¡Soy Amlon! Pero, ahora mismo, debo concentrarme en mis problemas.",
         "pt": "Sou Amlon! Mas, agora, preciso focar nos meus problemas.",
-        "zh": "我是阿姆隆！不过眼下，我得专心处理我的麻烦。"
+        "zh": "我是 Amlon！不过眼下，我得专心处理我的麻烦。"
        }
       },
       {
@@ -4985,7 +4985,7 @@
         "en": "Apogea is such a vast land... where could Elmo have dug himself into?",
         "es": "Apogea es una tierra tan vasta... ¿dónde podría haberse metido Elmo?",
         "pt": "Apogea é uma terra tão vasta... onde Elmo poderia ter se enfiado?",
-        "zh": "阿波吉亚这么辽阔……埃尔莫到底会钻到哪里去了？"
+        "zh": "阿波吉亚这么辽阔……Elmo 到底会钻到哪里去了？"
        }
       },
       {
@@ -5027,7 +5027,7 @@
         "en": "I am Amlon, the gray wizard... though I feel powerless right now, I need some help!",
         "es": "Soy Amlon, el mago gris... aunque me siento impotente ahora, ¡necesito ayuda!",
         "pt": "Eu sou Amlon, o mago cinzento... embora me sinta impotente agora, preciso de ajuda!",
-        "zh": "我是灰袍巫师阿姆隆……可眼下我觉得自己无能为力，我需要帮助！"
+        "zh": "我是灰袍巫师 Amlon……可眼下我觉得自己无能为力，我需要帮助！"
        }
       },
       {
@@ -5409,7 +5409,7 @@
         "en": "I am Amlon! You must've gotten used to it by now, friend.",
         "es": "¡Soy Amlon! Ya debes estar acostumbrado, amigo.",
         "pt": "Sou Amlon! Você já deve estar acostumado com isso, amigo.",
-        "zh": "我是阿姆隆！你想必早就习惯了，朋友。"
+        "zh": "我是 Amlon！你想必早就习惯了，朋友。"
        }
       },
       {
@@ -5497,7 +5497,7 @@
         "en": "I am Amlon, the gray wizard! At your service... but you already know that!",
         "es": "¡Soy Amlon, el mago gris! A tu servicio... ¡pero eso ya lo sabes!",
         "pt": "Sou Amlon, o mago cinzento! Ao seu dispor... mas você já sabe disso!",
-        "zh": "我是阿姆隆，灰袍巫师！听候你的吩咐……不过这你早就知道了！"
+        "zh": "我是 Amlon，灰袍巫师！听候你的吩咐……不过这你早就知道了！"
        }
       },
       {
@@ -5632,7 +5632,7 @@
         "en": "Ah yes! I will take off to the capital once Elmo's back... hopefully he is okay!",
         "es": "¡Ah sí! Partiré a la capital cuando Elmo regrese... ¡espero que esté bien!",
         "pt": "Ah sim! Vou partir para a capital assim que Elmo voltar... espero que ele esteja bem!",
-        "zh": "啊，对！等埃尔莫一回来，我就动身去首都……但愿他平安无事！"
+        "zh": "啊，对！等 Elmo 一回来，我就动身去首都……但愿他平安无事！"
        }
       },
       {
@@ -5960,7 +5960,7 @@
         "en": "My best skill is to keep losing Elmo, as you can tell my friend, ho!",
         "es": "Mi mejor habilidad es seguir perdiendo a Elmo, como puedes ver mi amigo, ¡jo!",
         "pt": "Minha melhor habilidade é continuar perdendo Elmo, como você pode perceber meu amigo, ho!",
-        "zh": "我最拿手的技能就是一次次弄丢埃尔莫，你也看出来了吧，朋友，嚯！"
+        "zh": "我最拿手的技能就是一次次弄丢 Elmo，你也看出来了吧，朋友，嚯！"
        }
       },
       {
@@ -6164,7 +6164,7 @@
         "en": "Ah yes, little Elmo is exploring a bit around, I saw him last him up north by the river.",
         "es": "Ah sí, el pequeño Elmo está explorando un poco por ahí, lo vi por última vez al norte, cerca del río.",
         "pt": "Ah sim, o pequeno Elmo está explorando um pouco por aí, vi ele pela última vez ao norte, perto do rio.",
-        "zh": "啊，对，小埃尔莫正在周围四处探险呢，我最后一次见到它是在北方的河边。"
+        "zh": "啊，对，小 Elmo 正在周围四处探险呢，我最后一次见到它是在北方的河边。"
        }
       },
       {
@@ -6224,7 +6224,7 @@
         "en": "The tools are all delivered, my dear friend! Safe and sound, like Amlon always does, ho!",
         "es": "¡Las herramientas están todas entregadas, mi querido amigo! Sanas y salvas, como Amlon siempre hace, ¡jo!",
         "pt": "As ferramentas foram todas entregues, meu caro amigo! Seguras e intactas, como Amlon sempre faz, ho!",
-        "zh": "工具都送到了，我亲爱的朋友！安安全全，完好无损，阿姆隆向来如此，嚯！"
+        "zh": "工具都送到了，我亲爱的朋友！安安全全，完好无损，Amlon 向来如此，嚯！"
        }
       },
       {
@@ -7946,7 +7946,7 @@
       "en": "Fergus bears weight few could carry. We follow, because he never falters.",
       "es": "Fergus carga un peso que pocos podrían soportar. Lo seguimos, porque nunca vacila.",
       "pt": "Fergus carrega um peso que poucos poderiam suportar. Nós o seguimos, porque ele nunca vacila.",
-      "zh": "弗格斯肩负着鲜有人能承受的重担。我们追随他，因为他从不动摇。"
+      "zh": "Fergus 肩负着鲜有人能承受的重担。我们追随他，因为他从不动摇。"
      }
     },
     {
@@ -7964,7 +7964,7 @@
       "en": "If Loke steps near this land, I'll see him bound in cold iron.",
       "es": "Si Loke pisa esta tierra, lo veré atado en hierro frío.",
       "pt": "Se Loke pisar nesta terra, verei ele preso em ferro frio.",
-      "zh": "若洛克敢踏进这片土地，我定叫他被冷铁锁住。"
+      "zh": "若 Loke 敢踏进这片土地，我定叫他被冷铁锁住。"
      }
     },
     {
@@ -8453,7 +8453,7 @@
       "en": "Greetings. Benedict is the name.",
       "es": "Saludos. Benedict es el nombre.",
       "pt": "Saudações. Benedict é o nome.",
-      "zh": "幸会。在下名叫本尼迪克特。"
+      "zh": "幸会。在下名叫 Benedict。"
      }
     },
     {
@@ -8543,7 +8543,7 @@
       "en": "Have you spoken to Sigurd downstairs? He knows every corner of this town.",
       "es": "¿Has hablado con Sigurd en el piso de abajo? Conoce cada rincón de esta ciudad.",
       "pt": "Você falou com Sigurd lá embaixo? Ele conhece cada canto desta cidade.",
-      "zh": "你和楼下的西古德谈过了吗？这座城里的每个角落他都了如指掌。"
+      "zh": "你和楼下的 Sigurd 谈过了吗？这座城里的每个角落他都了如指掌。"
      }
     },
     {
@@ -8836,7 +8836,7 @@
       "en": "Yes, I'm familiar with them. Bresenham, Perlin, and Euler, if I'm not mistaken. They're the ones who watch over Basile from the towers.",
       "es": "Sí, los conozco. Bresenham, Perlin y Euler, si no me equivoco. Son ellos quienes vigilan Basile desde las torres.",
       "pt": "Sim, conheço-os. Bresenham, Perlin e Euler, se não me engano. São eles que vigiam Basile das torres.",
-      "zh": "是的，我知道他们。布雷森汉姆、珀林和欧拉，如果我没记错的话。就是他们在塔楼上守望着巴西尔。"
+      "zh": "是的，我知道他们。Bresenham、Perlin 和 Euler，如果我没记错的话。就是他们在塔楼上守望着巴西尔。"
      }
     },
     {
@@ -8875,10 +8875,6 @@
     {
      "afterQuests": [],
      "buys": [
-      {
-       "item": "blessed-amulet",
-       "price": 1500
-      },
       {
        "item": "stone-staff",
        "price": 1000
@@ -9376,7 +9372,7 @@
       "en": "Ahoy! Name's Berk.",
       "es": "¡Ahoy! Me llamo Berk.",
       "pt": "Ahoy! Me chamo Berk.",
-      "zh": "啊嗬！俺叫伯克。"
+      "zh": "啊嗬！俺叫 Berk。"
      }
     },
     {
@@ -9518,7 +9514,7 @@
       "en": "Saw them tourmaline mines got shut down. Doruk say it's haunted... Scary!",
       "es": "Vi que cerraron las minas de turmalina. Doruk dice que están embrujadas... ¡Aterrador!",
       "pt": "Vi que as minas de turmalina foram fechadas. Doruk diz que são assombradas... Assustador!",
-      "zh": "瞅见那些电气石矿给关了。多鲁克说闹鬼……吓人！"
+      "zh": "瞅见那些电气石矿给关了。Doruk 说闹鬼……吓人！"
      }
     },
     {
@@ -9560,7 +9556,7 @@
       "en": "Berk! That's me name! Ahoy.",
       "es": "¡Berk! ¡Ese es mi nombre! Ahoy.",
       "pt": "Berk! Esse é meu nome! Ahoy.",
-      "zh": "伯克！这就是俺的名字！啊嗬。"
+      "zh": "Berk！这就是俺的名字！啊嗬。"
      }
     },
     {
@@ -9590,7 +9586,7 @@
       "en": "Tink? Talking cat! Trades magic like it's fish! Garadum's weird, ahoy!",
       "es": "¿Tink? ¡Gato parlante! ¡Comercia magia como si fuera pescado! ¡Garadum es raro, ahoy!",
       "pt": "Tink? Gato falante! Troca magia como se fosse peixe! Garadum é estranho, ahoy!",
-      "zh": "叮叮？会说话的猫！把法术当鱼来卖！加拉杜姆真怪，啊嗬！"
+      "zh": "Tink？会说话的猫！把法术当鱼来卖！加拉杜姆真怪，啊嗬！"
      }
     },
     {
@@ -9620,7 +9616,7 @@
       "en": "Kazim? Hah! Loud thoughts, louder rocks! Boom-Scal!",
       "es": "¿Kazim? ¡Hah! ¡Pensamientos ruidosos, rocas más ruidosas! ¡Boom-Scal!",
       "pt": "Kazim? Hah! Pensamentos altos, pedras mais altas! Boom-Scal!",
-      "zh": "卡齐姆？哈！想法嗓门大，石头更响！轰——斯卡！"
+      "zh": "Kazim？哈！想法嗓门大，石头更响！轰——斯卡！"
      }
     },
     {
@@ -9644,7 +9640,7 @@
       "en": "Kaan? Big voice! Bigger orders! Arena gets quiet when he talks.",
       "es": "¿Kaan? ¡Gran voz! ¡Órdenes más grandes! La arena se queda en silencio cuando habla.",
       "pt": "Kaan? Voz grande! Ordens maiores! A arena fica quieta quando ele fala.",
-      "zh": "卡安？嗓门大！命令更大！他一开口，竞技场就静了。"
+      "zh": "Kaan？嗓门大！命令更大！他一开口，竞技场就静了。"
      }
     },
     {
@@ -9674,7 +9670,7 @@
       "en": "Faysal's calm like stone. Makes me itch. Wise though!",
       "es": "Faysal es tranquilo como piedra. Me da comezón. ¡Pero sabio!",
       "pt": "Faysal é calmo como pedra. Me dá coceira. Mas é sábio!",
-      "zh": "法伊萨尔冷静得像块石头。看得俺直发痒。不过他有智慧！"
+      "zh": "Faysal 冷静得像块石头。看得俺直发痒。不过他有智慧！"
      }
     },
     {
@@ -9704,7 +9700,7 @@
       "en": "Egemen forges armor that laughs at punches! I tested it! Ahoy!",
       "es": "¡Egemen forja armadura que se ríe de los golpes! ¡Lo probé! ¡Ahoy!",
       "pt": "Egemen forja armadura que ri de socos! Eu testei! Ahoy!",
-      "zh": "埃盖曼打的防具，挨了拳头都能笑出声！俺试过的！啊嗬！"
+      "zh": "Egemen 打的防具，挨了拳头都能笑出声！俺试过的！啊嗬！"
      }
     },
     {
@@ -9734,7 +9730,7 @@
       "en": "Faruq drinks like a champion! Heals folk too. Good Skal.",
       "es": "¡Faruq bebe como campeón! También cura gente. Buen Skal.",
       "pt": "Faruq bebe como campeão! Cura gente também. Bom Skal.",
-      "zh": "法鲁克喝酒像冠军！也给人治病。是条好斯卡尔。"
+      "zh": "Faruq 喝酒像冠军！也给人治病。是条好斯卡尔。"
      }
     },
     {
@@ -9758,7 +9754,7 @@
       "en": "Isra the Monkeyskal! Fast hands, faster mouth! Good trader though!",
       "es": "¡Isra el Monkeyskal! ¡Manos rápidas, boca más rápida! ¡Aunque es buen comerciante!",
       "pt": "Isra, o Skal Macaco! Mãos rápidas, boca mais rápida ainda! Bom negociante, no entanto!",
-      "zh": "伊斯拉，猴斯卡尔！手快，嘴更快！不过是个好商人！"
+      "zh": "Isra，猴斯卡尔！手快，嘴更快！不过是个好商人！"
      }
     },
     {
@@ -9921,7 +9917,7 @@
       "en": "I can try, but I’m still learning myself. Maybe if it’s something simple, or you could ask Heinrich? He’s much better at these things than I am.",
       "es": "Puedo intentarlo, pero todavía estoy aprendiendo. Quizás si es algo sencillo, ¿o podrías preguntarle a Heinrich? Él es mucho mejor en estas cosas que yo.",
       "pt": "Posso tentar, mas ainda estou aprendendo. Talvez se for algo simples, ou você poderia perguntar ao Heinrich? Ele é muito melhor nisso do que eu.",
-      "zh": "我可以试试，不过我自己也还在学。也许要是简单的事还行，或者你可以去问问海因里希？他在这方面比我强多了。"
+      "zh": "我可以试试，不过我自己也还在学。也许要是简单的事还行，或者你可以去问问 Heinrich？他在这方面比我强多了。"
      }
     },
     {
@@ -9939,7 +9935,7 @@
       "en": "If you're looking for a quest, you should talk to Heinrich. He has been looking for help towards investigating something...",
       "es": "Si buscas una misión, deberías hablar con Heinrich. Está buscando ayuda para investigar algo...",
       "pt": "Se você procura uma missão, deveria falar com Heinrich. Ele está procurando ajuda para investigar algo...",
-      "zh": "如果你在找任务，应该去找海因里希谈谈。他一直在找人帮忙调查一些事情……"
+      "zh": "如果你在找任务，应该去找 Heinrich 谈谈。他一直在找人帮忙调查一些事情……"
      }
     },
     {
@@ -9975,7 +9971,7 @@
       "en": "Best skill? I'm good at following orders, I guess. Heinrich has been teaching me a lot.",
       "es": "¿Mejor habilidad? Soy bueno siguiendo órdenes, supongo. Heinrich me ha estado enseñando mucho.",
       "pt": "Melhor habilidade? Sou bom em seguir ordens, acho. Heinrich tem me ensinado muito.",
-      "zh": "最擅长的技能？我大概擅长服从命令吧。海因里希教了我很多。"
+      "zh": "最擅长的技能？我大概擅长服从命令吧。Heinrich 教了我很多。"
      }
     },
     {
@@ -10292,7 +10288,7 @@
       "en": "I'm a botanist, I help gather flowers and such for Violet.",
       "es": "Soy botánica, ayudo a recoger flores y demás para Violet.",
       "pt": "Sou botânica, ajudo a coletar flores e coisas do tipo para Violet.",
-      "zh": "我是个植物学家，帮薇尔莉特采集花草之类的东西。"
+      "zh": "我是个植物学家，帮 Violet 采集花草之类的东西。"
      }
     },
     {
@@ -10531,7 +10527,7 @@
       "en": "Miss Violet's a powerful witch, no doubt about it. She's good to us botanists.",
       "es": "La señorita Violet es una bruja poderosa, sin duda. Es buena con nosotros los botánicos.",
       "pt": "Senhorita Violet é uma bruxa poderosa, sem dúvida. Ela é boa conosco botânicos.",
-      "zh": "薇尔莉特小姐是位强大的女巫，这点毫无疑问。她对我们这些植物学家很好。"
+      "zh": "Violet 小姐是位强大的女巫，这点毫无疑问。她对我们这些植物学家很好。"
      }
     },
     {
@@ -10585,7 +10581,7 @@
       "en": "That door is where we keep our botanist stuff, dear. Violet's in charge of it.",
       "es": "Esa puerta es donde guardamos nuestras cosas de botánica, querido. Violet está a cargo de eso.",
       "pt": "Aquela porta é onde guardamos nossas coisas de botânica, querido. Violet é a responsável por isso.",
-      "zh": "那扇门后面放着我们植物学家的东西，亲爱的。由薇尔莉特负责。"
+      "zh": "那扇门后面放着我们植物学家的东西，亲爱的。由 Violet 负责。"
      }
     },
     {
@@ -10603,7 +10599,7 @@
       "en": "Philip... Philip... nope, that name doesn't ring a bell.",
       "es": "Philip... Philip... no, ese nombre no me suena.",
       "pt": "Philip... Philip... não, esse nome não me diz nada.",
-      "zh": "菲利普……菲利普……不，这名字我没印象。"
+      "zh": "Philip……Philip……不，这名字我没印象。"
      }
     },
     {
@@ -10663,7 +10659,7 @@
       "en": "The way to the fields is a dangerous one, Violet usually keeps it closed.",
       "es": "El camino a los campos es peligroso, Violet suele mantenerlo cerrado.",
       "pt": "O caminho para os campos é perigoso, Violet geralmente o mantém fechado.",
-      "zh": "通往田野的路很危险，薇尔莉特通常把它封着。"
+      "zh": "通往田野的路很危险，Violet 通常把它封着。"
      }
     },
     {
@@ -10720,7 +10716,7 @@
     "en": "I'm a botanist, I help gather flowers and such for Violet.",
     "es": "Soy botánica, ayudo a recoger flores y demás para Violet.",
     "pt": "Sou botânica, ajudo a coletar flores e coisas do tipo para Violet.",
-    "zh": "我是个植物学家，帮薇尔莉特采集花草之类的东西。"
+    "zh": "我是个植物学家，帮 Violet 采集花草之类的东西。"
    },
    "near": [],
    "quests": [],
@@ -11142,7 +11138,7 @@
       "en": "Drystan is our commander, he is leading the quest to investigate the occultists.",
       "es": "Drystan es nuestro comandante, está liderando la misión para investigar a los ocultistas.",
       "pt": "Drystan é nosso comandante, ele está liderando a missão para investigar os ocultistas.",
-      "zh": "德里斯坦是我们的指挥官，正由他带领调查秘教徒的任务。"
+      "zh": "Drystan 是我们的指挥官，正由他带领调查秘教徒的任务。"
      }
     },
     {
@@ -11250,7 +11246,7 @@
       "en": "You should talk to Drystan about that.",
       "es": "Deberías hablar con Drystan sobre eso.",
       "pt": "Você deveria falar com Drystan sobre isso.",
-      "zh": "这事你该去问德里斯坦。"
+      "zh": "这事你该去问 Drystan。"
      }
     },
     {
@@ -11450,7 +11446,7 @@
       "en": "We're in the vast stretches of golden grain, the wheat fields. Going south-east you'll find the church, where Edmund is.",
       "es": "Estamos en las vastas extensiones de grano dorado, los campos de trigo. Yendo al sureste encontrarás la iglesia, donde está Edmund.",
       "pt": "Estamos nas vastas extensões de grãos dourados, os campos de trigo. Indo para sudeste você encontrará a igreja, onde Edmund está.",
-      "zh": "我们这儿是一望无际的金色麦浪，也就是麦田。往东南走就是教堂，埃德蒙就在那儿。"
+      "zh": "我们这儿是一望无际的金色麦浪，也就是麦田。往东南走就是教堂，Edmund 就在那儿。"
      }
     },
     {
@@ -11569,7 +11565,7 @@
       "en": "Seymour is a dedicated worker, and I appreciate the service he provides to the community.",
       "es": "Seymour es un trabajador dedicado, y aprecio el servicio que brinda a la comunidad.",
       "pt": "Seymour é um trabalhador dedicado, e aprecio o serviço que ele presta à comunidade.",
-      "zh": "西摩是个敬业的人，我很感激他为大家提供的服务。"
+      "zh": "Seymour 是个敬业的人，我很感激他为大家提供的服务。"
      }
     },
     {
@@ -11623,7 +11619,7 @@
       "en": "The mausoleum is where Aldric works, I believe. It's where they handle the bodies before burial, I suppose.",
       "es": "El mausoleo es donde trabaja Aldric, creo. Es donde se encargan de los cuerpos antes del entierro, supongo.",
       "pt": "O mausoléu é onde Aldric trabalha, eu acredito. É onde eles cuidam dos corpos antes do enterro, suponho.",
-      "zh": "我记得陵墓是奥尔德里克干活的地方。我想，下葬前他们就在那儿处理遗体吧。"
+      "zh": "我记得陵墓是 Aldric 干活的地方。我想，下葬前他们就在那儿处理遗体吧。"
      }
     },
     {
@@ -12079,7 +12075,7 @@
       "en": "Aye. One looked like Fergus, back when we were still friends.",
       "es": "Sí. Uno se parecía a Fergus, cuando aún éramos amigos.",
       "pt": "Sim. Um parecia o Fergus, quando ainda éramos amigos.",
-      "zh": "嗯。有一个长得像弗格斯，那时我们还是朋友。"
+      "zh": "嗯。有一个长得像 Fergus，那时我们还是朋友。"
      }
     },
     {
@@ -12097,7 +12093,7 @@
       "en": "Fergus and I… go back far. Good man. Strong. Smart. Smarter than me.",
       "es": "Fergus y yo… venimos de lejos. Buen hombre. Fuerte. Inteligente. Más inteligente que yo.",
       "pt": "Fergus e eu... vimos de longe. Bom homem. Forte. Inteligente. Mais inteligente que eu.",
-      "zh": "我跟弗格斯……交情很久了。好人。强壮。聪明。比我聪明。"
+      "zh": "我跟 Fergus……交情很久了。好人。强壮。聪明。比我聪明。"
      }
     },
     {
@@ -12151,7 +12147,7 @@
       "en": "I'm not a good teacher. You should try talking to Baldwin, at the capital.",
       "es": "No soy un buen maestro. Deberías intentar hablar con Baldwin, en la capital.",
       "pt": "Não sou um bom professor. Você deveria tentar falar com Baldwin, na capital.",
-      "zh": "我不是好老师。你该去首都找鲍德温谈谈。"
+      "zh": "我不是好老师。你该去首都找 Baldwin 谈谈。"
      }
     },
     {
@@ -12519,7 +12515,7 @@
       "en": "I won't say much about it, but I know Perlin knows a thing or two.",
       "es": "No diré mucho al respecto, pero sé que Perlin sabe una cosa o dos.",
       "pt": "Não direi muito sobre isso, mas sei que Perlin sabe uma coisa ou duas.",
-      "zh": "这事我不多说，不过我知道珀林多少了解一些。"
+      "zh": "这事我不多说，不过我知道 Perlin 多少了解一些。"
      }
     },
     {
@@ -12639,7 +12635,7 @@
       "en": "Cedric, yes, he works at the monastery. That's all I know.",
       "es": "Cedric, sí, trabaja en el monasterio. Eso es todo lo que sé.",
       "pt": "Cedric, sim, ele trabalha no mosteiro. É tudo que sei.",
-      "zh": "塞德里克啊，对，他在修道院工作。我只知道这些。"
+      "zh": "Cedric 啊，对，他在修道院工作。我只知道这些。"
      }
     },
     {
@@ -12663,7 +12659,7 @@
       "en": "I don't teach item enchantment. you should seek Brigitte, south from the plains.",
       "es": "No enseño encantamiento de objetos. Deberías buscar a Brigitte, al sur de las llanuras.",
       "pt": "Não ensino encantamento de itens. você deveria procurar Brigitte, ao sul das planícies.",
-      "zh": "我不教物品附魔。你该去找布丽吉特，从平原往南走。"
+      "zh": "我不教物品附魔。你该去找 Brigitte，从平原往南走。"
      }
     },
     {
@@ -13395,7 +13391,7 @@
       "en": "Yes! Yes! You can help me spread the word about my ale! Tell folks how good it is! Get Sigurd interested! ... If you can.",
       "es": "¡Sí! ¡Sí! ¡Puedes ayudarme a correr la voz sobre mi cerveza! ¡Dile a la gente lo buena que es! ¡Haz que Sigurd se interese! ... Si puedes.",
       "pt": "Sim! Sim! Você pode me ajudar a espalhar a palavra sobre minha cerveja! Diga às pessoas como ela é boa! Desperte o interesse de Sigurd! ... Se você conseguir.",
-      "zh": "对！对！你可以帮我把我的麦酒宣传出去！告诉大家它有多好喝！让西古德也感兴趣！……要是你办得到的话。"
+      "zh": "对！对！你可以帮我把我的麦酒宣传出去！告诉大家它有多好喝！让 Sigurd 也感兴趣！……要是你办得到的话。"
      }
     },
     {
@@ -14191,7 +14187,7 @@
       "en": "Name's Cain. Cain King.",
       "es": "Me llamo Cain. Cain King.",
       "pt": "Meu nome é Cain. Cain King.",
-      "zh": "我叫凯恩。凯恩·金。"
+      "zh": "我叫 Cain。Cain·金。"
      }
     },
     {
@@ -14370,7 +14366,7 @@
       "en": "Edmund is stationed in the plains region, right? Haven't seen him ever since the last reunion.",
       "es": "Edmund está estacionado en la región de las llanuras, ¿verdad? No lo he visto desde la última reunión.",
       "pt": "Edmund está estacionado na região das planícies, certo? Não o vejo desde a última reunião.",
-      "zh": "埃德蒙驻守在平原地区，对吧？上次聚会之后我就没见过他了。"
+      "zh": "Edmund 驻守在平原地区，对吧？上次聚会之后我就没见过他了。"
      }
     },
     {
@@ -14388,7 +14384,7 @@
       "en": "Maxwell used to be my drinking pal! I miss the days we sneaked out the monastery and got dozed on ale!",
       "es": "¡Maxwell solía ser mi compañero de bebida! ¡Echo de menos los días en que escapábamos del monasterio y nos emborrachábamos con cerveza!",
       "pt": "Maxwell costumava ser meu parceiro de bebida! Sinto falta dos dias em que escapávamos do mosteiro e ficávamos bêbados de cerveja!",
-      "zh": "麦克斯韦以前是我的酒友！我真怀念我们偷溜出修道院、喝麦酒喝得烂醉的日子！"
+      "zh": "Maxwell 以前是我的酒友！我真怀念我们偷溜出修道院、喝麦酒喝得烂醉的日子！"
      }
     },
     {
@@ -14850,7 +14846,7 @@
       "en": "Rats... what about them?",
       "es": "Ratas... ¿qué hay de ellas?",
       "pt": "Ratos... o que há com eles?",
-      "zh": "老鼠……它们怎么了？"
+      "zh": "Rat……它们怎么了？"
      }
     },
     {
@@ -15305,7 +15301,7 @@
       "en": "My dear wife, Merida, is a capable and dedicated queen. She plays a vital role in our kingdom's future.",
       "es": "Mi querida esposa, Merida, es una reina capaz y dedicada. Desempeña un papel vital en el futuro de nuestro reino.",
       "pt": "Minha querida esposa, Merida, é uma rainha capaz e dedicada. Ela desempenha um papel vital no futuro do nosso reino.",
-      "zh": "我亲爱的妻子梅里达是一位能干又尽心的王后。她对我们王国的未来至关重要。"
+      "zh": "我亲爱的妻子 Merida 是一位能干又尽心的王后。她对我们王国的未来至关重要。"
      }
     },
     {
@@ -15377,7 +15373,7 @@
       "en": "What about Cedric? He is the monastery keeper, that is all.",
       "es": "¿Qué hay de Cedric? Él es el guardián del monasterio, eso es todo.",
       "pt": "E quanto a Cedric? Ele é o guardião do monastério, só isso.",
-      "zh": "塞德里克怎么了？他不过是修道院的看守，仅此而已。"
+      "zh": "Cedric 怎么了？他不过是修道院的看守，仅此而已。"
      }
     },
     {
@@ -15460,7 +15456,7 @@
       "en": "Yseult is in charge of managing the shippers. Let me know if there are any problems, citizen.",
       "es": "Yseult está a cargo de gestionar a los transportistas. Avísame si hay algún problema, ciudadano.",
       "pt": "Yseult está encarregada de gerenciar os embarcadores. Avise-me se houver algum problema, cidadão.",
-      "zh": "伊索尔特负责管理运货鼠。公民，若有任何问题，请告诉我。"
+      "zh": "Yseult 负责管理运货鼠。公民，若有任何问题，请告诉我。"
      }
     },
     {
@@ -15637,7 +15633,7 @@
       "en": "I'm a young botanist, just like Myrtle.",
       "es": "Soy un joven botánico, igual que Myrtle.",
       "pt": "Sou um jovem botânico, assim como Myrtle.",
-      "zh": "我是个年轻的植物学家，和默特尔一样。"
+      "zh": "我是个年轻的植物学家，和 Myrtle 一样。"
      }
     },
     {
@@ -15655,7 +15651,7 @@
       "en": "Right now I only trade with Violet, sorry.",
       "es": "Ahora mismo solo comercio con Violet, lo siento.",
       "pt": "No momento só faço negócios com Violet, desculpe.",
-      "zh": "眼下我只和薇尔莉特做买卖，抱歉。"
+      "zh": "眼下我只和 Violet 做买卖，抱歉。"
      }
     },
     {
@@ -15876,7 +15872,7 @@
       "en": "Violet's... well, she's somethin', ain't she? But Myrtle seems to like her.",
       "es": "Violet es... bueno, es algo especial, ¿no? Pero Myrtle parece apreciarla.",
       "pt": "Violet é... bem, ela é algo especial, não é? Mas Myrtle parece gostar dela.",
-      "zh": "薇尔莉特嘛……唔，她这人挺特别的，是吧？不过默特尔好像挺喜欢她。"
+      "zh": "Violet 嘛……唔，她这人挺特别的，是吧？不过 Myrtle 好像挺喜欢她。"
      }
     },
     {
@@ -15989,7 +15985,7 @@
       "en": "Cain is a nice guy, but, the botanists are not used to the gospel of the church.",
       "es": "Cain es un buen tipo, pero los botánicos no están acostumbrados al evangelio de la iglesia.",
       "pt": "Cain é um cara legal, mas os botânicos não estão acostumados com o evangelho da igreja.",
-      "zh": "凯恩人不错，可是，植物学家们不习惯教会的福音。"
+      "zh": "Cain 人不错，可是，植物学家们不习惯教会的福音。"
      }
     },
     {
@@ -16076,7 +16072,7 @@
     "en": "I'm a young botanist, just like Myrtle.",
     "es": "Soy un joven botánico, igual que Myrtle.",
     "pt": "Sou um jovem botânico, assim como Myrtle.",
-    "zh": "我是个年轻的植物学家，和默特尔一样。"
+    "zh": "我是个年轻的植物学家，和 Myrtle 一样。"
    },
    "near": [],
    "quests": [
@@ -16367,7 +16363,7 @@
       "en": "Banshees up north, shrieking at night. Not good for business.",
       "es": "Banshees al norte, chillando por la noche. No es bueno para el negocio.",
       "pt": "Banshees ao norte, gritando à noite. Não é bom para os negócios.",
-      "zh": "北边有女妖，夜里尖叫。对生意可不好。"
+      "zh": "北边有 Banshee，夜里尖叫。对生意可不好。"
      }
     },
     {
@@ -16481,7 +16477,7 @@
       "en": "I don't have time for that! However, you should talk with my mentor, Dewey. I've heard he lives in the Caravan now.",
       "es": "¡No tengo tiempo para eso! Sin embargo, deberías hablar con mi mentor, Dewey. He oído que vive en la Caravana ahora.",
       "pt": "Não tenho tempo para isso! Mas você deveria falar com meu mentor, Dewey. Ouvi dizer que ele vive na Caravana agora.",
-      "zh": "我没空管这个！不过你该去找我的师父杜威谈谈。听说他现在住在商队里。"
+      "zh": "我没空管这个！不过你该去找我的师父 Dewey 谈谈。听说他现在住在商队里。"
      }
     },
     {
@@ -16688,7 +16684,7 @@
       "en": "I farm, yes. Rice, soy. Simple. No battail, warrior no more... too old, eh?",
       "es": "Cultivo, sí. Arroz, soja. Sencillo. Sin battail, guerrero ya no... demasiado viejo, ¿eh?",
       "pt": "Eu cultivo, sim. Arroz, soja. Simples. Sem batail, guerreiro não mais... velho demais, eh?",
-      "zh": "我种地，对。大米，大豆。简单。不 battail 了，不做战士了……太老了，嗯？"
+      "zh": "我种地，对。Rice，大豆。简单。不 battail 了，不做战士了……太老了，嗯？"
      }
     },
     {
@@ -17056,7 +17052,7 @@
     "en": "I farm, yes. Rice, soy. Simple. No battail, warrior no more... too old, eh?",
     "es": "Cultivo, sí. Arroz, soja. Sencillo. Sin battail, guerrero ya no... demasiado viejo, ¿eh?",
     "pt": "Eu cultivo, sim. Arroz, soja. Simples. Sem batail, guerreiro não mais... velho demais, eh?",
-    "zh": "我种地，对。大米，大豆。简单。不 battail 了，不做战士了……太老了，嗯？"
+    "zh": "我种地，对。Rice，大豆。简单。不 battail 了，不做战士了……太老了，嗯？"
    },
    "near": [],
    "quests": [],
@@ -17131,7 +17127,7 @@
        "en": "Sunskin Mountain",
        "es": "Montaña Sunskin",
        "pt": "Montanha Sunskin",
-       "zh": "日肤山"
+       "zh": "灼皮山"
       },
       "ref": "place:sunskin-mountain",
       "town": {
@@ -18217,7 +18213,7 @@
       "en": "I am known to be very good at tutoring! Maxwell have been under my guidance for a while now!",
       "es": "¡Soy conocido por ser muy bueno enseñando! ¡Maxwell ha estado bajo mi tutela durante un tiempo!",
       "pt": "Sou conhecido por ser muito bom em ensinar! Maxwell está sob minha orientação há algum tempo!",
-      "zh": "大家都知道我特别会教人！麦克斯韦在我的指引下已经有一段时间了！"
+      "zh": "大家都知道我特别会教人！Maxwell 在我的指引下已经有一段时间了！"
      }
     },
     {
@@ -18318,7 +18314,7 @@
       "en": "Well, the hot rumor around town is that new market has been inaugurated! In fact, you should go talk to my friend Rubius there, by the morning. He told me hes been very busy and in need of help!",
       "es": "Bueno, el rumor candente en la ciudad es que se ha inaugurado un nuevo mercado. De hecho, deberías ir a hablar con mi amigo Rubius allí, por la mañana. ¡Me dijo que ha estado muy ocupado y necesita ayuda!",
       "pt": "Bem, o boato quente da cidade é que um novo mercado foi inaugurado! Aliás, você deveria falar com meu amigo Rubius lá, pela manhã. Ele me disse que está muito ocupado e precisa de ajuda!",
-      "zh": "嗯，城里最热的传闻就是新集市开张了！其实，你该早上去那儿找我的朋友鲁比乌斯谈谈。他告诉我他一直很忙，需要人帮忙！"
+      "zh": "嗯，城里最热的传闻就是新集市开张了！其实，你该早上去那儿找我的朋友 Rubius 谈谈。他告诉我他一直很忙，需要人帮忙！"
      }
     },
     {
@@ -18336,7 +18332,7 @@
       "en": "Edmund is a friend of mine, ja! We go back a number of years, I actually taught him a lot of things!",
       "es": "Edmund es amigo mío, ¡ja! Nos conocemos desde hace años, ¡de hecho le enseñé muchas cosas!",
       "pt": "Edmund é um amigo meu, ja! Nos conhecemos há muitos anos, na verdade eu ensinei muitas coisas a ele!",
-      "zh": "埃德蒙是我的朋友，ja！我们认识好多年了，其实我教了他不少东西呢！"
+      "zh": "Edmund 是我的朋友，ja！我们认识好多年了，其实我教了他不少东西呢！"
      }
     },
     {
@@ -18395,7 +18391,7 @@
       "en": "Charles is a mostly busy man, ja. He takes big decisions for the city.",
       "es": "Charles es un hombre muy ocupado, ja. Toma grandes decisiones por la ciudad.",
       "pt": "Charles é um homem muito ocupado, ja. Ele toma grandes decisões pela cidade.",
-      "zh": "查尔斯大多时候都很忙，ja。他为城市做重大决定。"
+      "zh": "Charles 大多时候都很忙，ja。他为城市做重大决定。"
      }
     },
     {
@@ -18539,7 +18535,7 @@
       "en": "Haha! I am not a traditionally trained monk, no no. But I do lend a hand here in the temple to Maxwell.",
       "es": "¡Jaja! No soy un monje entrenado tradicionalmente, no no. Pero echo una mano aquí en el templo a Maxwell.",
       "pt": "Haha! Eu não sou um monge treinado tradicionalmente, não não. Mas eu ajudo aqui no templo para Maxwell.",
-      "zh": "哈哈！我可不是传统训练出来的僧侣，不是不是。不过我确实在这座神殿里帮麦克斯韦打打下手。"
+      "zh": "哈哈！我可不是传统训练出来的僧侣，不是不是。不过我确实在这座神殿里帮 Maxwell 打打下手。"
      }
     },
     {
@@ -18940,7 +18936,7 @@
         "en": "Edmund is a friend of mine, ja! We go back a number of years, I actually taught him a lot of things!",
         "es": "Edmund es amigo mío, ¡ja! Nos conocemos desde hace años, ¡de hecho le enseñé muchas cosas!",
         "pt": "Edmund é um amigo meu, ja! Nos conhecemos há muitos anos, na verdade eu ensinei muitas coisas a ele!",
-        "zh": "埃德蒙是我的朋友，ja！我们认识好多年了，其实我教了他不少东西呢！"
+        "zh": "Edmund 是我的朋友，ja！我们认识好多年了，其实我教了他不少东西呢！"
        }
       },
       {
@@ -18976,7 +18972,7 @@
         "en": "Charles! A busy man, ja.",
         "es": "¡Charles! Un hombre ocupado, ja.",
         "pt": "Charles! Um homem ocupado, ja.",
-        "zh": "查尔斯！大忙人一个，ja。"
+        "zh": "Charles！大忙人一个，ja。"
        }
       },
       {
@@ -19375,7 +19371,7 @@
       "en": "Everyone has a role to play in this, even Charles and his minions.",
       "es": "Todos tienen un rol que desempeñar en esto, incluso Charles y sus secuaces.",
       "pt": "Todos têm um papel a desempenhar nisso, até Charles e seus capangas.",
-      "zh": "每个人在这件事里都有自己的角色，连查尔斯和他的爪牙也不例外。"
+      "zh": "每个人在这件事里都有自己的角色，连 Charles 和他的爪牙也不例外。"
      }
     },
     {
@@ -20218,7 +20214,7 @@
       "en": "I am not too fond of the rat shippers, always found them odd.",
       "es": "No me gustan mucho los transportistas de ratas, siempre me parecieron extraños.",
       "pt": "Não gosto muito dos transportadores de ratos, sempre os achei estranhos.",
-      "zh": "我不太喜欢那些运货鼠，总觉得它们古怪。"
+      "zh": "我不太喜欢那些 Rat Shipper，总觉得它们古怪。"
      }
     },
     {
@@ -21217,7 +21213,7 @@
       "en": "We're at Garadum! City of Gems! Right next to Faysal's townhall and the arena.",
       "es": "¡Estamos en Garadum! ¡Ciudad de las Gemas! Justo al lado del ayuntamiento de Faysal y la arena.",
       "pt": "Estamos em Garadum! Cidade das Gemas! Bem ao lado da prefeitura de Faysal e da arena.",
-      "zh": "我们在加拉杜姆！宝石之城！就在法伊萨尔的市政厅和竞技场旁边。"
+      "zh": "我们在加拉杜姆！宝石之城！就在 Faysal 的市政厅和竞技场旁边。"
      }
     },
     {
@@ -21347,7 +21343,7 @@
       "en": "Kaan keeps the invaders in line with force. Useful. Dangerous. I watch him closely.",
       "es": "Kaan mantiene a los invasores a raya con fuerza. Útil. Peligroso. Lo observo de cerca.",
       "pt": "Kaan mantém os invasores na linha com força. Útil. Perigoso. Eu o observo de perto.",
-      "zh": "卡安用武力让那些入侵者服服帖帖。有用，也危险。我盯他盯得很紧。"
+      "zh": "Kaan 用武力让那些入侵者服服帖帖。有用，也危险。我盯他盯得很紧。"
      }
     },
     {
@@ -21395,7 +21391,7 @@
       "en": "Faysal guards the soul of Garadum. I guard its future.",
       "es": "Faysal guarda el alma de Garadum. Yo guardo su futuro.",
       "pt": "Faysal guarda a alma de Garadum. Eu guardo seu futuro.",
-      "zh": "法伊萨尔守护加拉杜姆的灵魂，我守护它的未来。"
+      "zh": "Faysal 守护加拉杜姆的灵魂，我守护它的未来。"
      }
     },
     {
@@ -21425,7 +21421,7 @@
       "en": "War is chained deep below. Magic binds it. Mine and Kaan's. If it breaks free, Garadum follows.",
       "es": "La Guerra está encadenada en las profundidades. La magia la ata. La mía y la de Kaan. Si se libera, Garadum la sigue.",
       "pt": "A Guerra está acorrentada nas profundezas. Magia a prende. Minha e de Kaan. Se ela se libertar, Garadum a segue.",
-      "zh": "战争被锁链困在深深的地下。魔法将其束缚，是我和卡安的魔法。若它挣脱，加拉杜姆也将随之覆灭。"
+      "zh": "战争被锁链困在深深的地下。魔法将其束缚，是我和 Kaan 的魔法。若它挣脱，加拉杜姆也将随之覆灭。"
      }
     },
     {
@@ -21479,7 +21475,7 @@
       "en": "If Charles answers, we listen.",
       "es": "Si Charles responde, escuchamos.",
       "pt": "Se Charles responder, nós escutamos.",
-      "zh": "若查尔斯回应，我们便倾听。"
+      "zh": "若 Charles 回应，我们便倾听。"
      }
     },
     {
@@ -21905,7 +21901,7 @@
       "en": "Gareth is a competent warrior, he tries to make light of our situation, though in my view its a little in vain.",
       "es": "Gareth es un guerrero competente, intenta aligerar nuestra situación, aunque en mi opinión es un poco en vano.",
       "pt": "Gareth é um guerreiro competente, ele tenta amenizar nossa situação, embora na minha opinião seja um pouco em vão.",
-      "zh": "加雷思是个称职的战士，他试图把我们的处境说得轻松些，不过依我看有点徒劳。"
+      "zh": "Gareth 是个称职的战士，他试图把我们的处境说得轻松些，不过依我看有点徒劳。"
      }
     },
     {
@@ -23184,7 +23180,7 @@
       "en": "Oh, a house? I see... Well, if you're looking to rent a house, I suggest you check El Chad's village to the west. You might find what you're looking for!",
       "es": "Oh, ¿una casa? Ya veo... Bueno, si buscas alquilar una casa, te sugiero que visites la aldea de El Chad al oeste. ¡Podrías encontrar lo que buscas!",
       "pt": "Ah, uma casa? Entendo... Bem, se você está procurando alugar uma casa, sugiro verificar a vila de El Chad a oeste. Você pode encontrar o que procura!",
-      "zh": "哦，房子？我明白了……嗯，如果你想租房子，我建议你去西边埃尔查德的村子看看。说不定能找到你想要的！"
+      "zh": "哦，房子？我明白了……嗯，如果你想租房子，我建议你去西边 El Chad 的村子看看。说不定能找到你想要的！"
      }
     },
     {
@@ -23768,7 +23764,7 @@
       "en": "They know me for Kaan's and Faysal's armor. Emeralds. Rubies. No flaws.",
       "es": "Me conocen por las armaduras de Kaan y Faysal. Esmeraldas. Rubíes. Sin defectos.",
       "pt": "Conhecem-me pelas armaduras de Kaan e Faysal. Esmeraldas. Rubis. Sem falhas.",
-      "zh": "人们认得俺，是因为卡安和法伊萨尔的护甲。祖母绿。红宝石。毫无瑕疵。"
+      "zh": "人们认得俺，是因为 Kaan 和 Faysal 的护甲。祖母绿。红宝石。毫无瑕疵。"
      }
     },
     {
@@ -23862,7 +23858,7 @@
       "en": "Kaan knows what armor needs to endure. That's why his was gem-forged.",
       "es": "Kaan sabe lo que una armadura necesita para resistir. Por eso la suya fue forjada con gemas.",
       "pt": "Kaan sabe o que uma armadura precisa para resistir. Por isso a dele foi forjada com gemas.",
-      "zh": "卡安懂得护甲要怎样才能经久耐用。所以他那套是用宝石锻造的。"
+      "zh": "Kaan 懂得护甲要怎样才能经久耐用。所以他那套是用宝石锻造的。"
      }
     },
     {
@@ -23880,7 +23876,7 @@
       "en": "Kazim's blasts open stone cleanly. When he's calm. That's rare.",
       "es": "Las explosiones de Kazim abren piedra limpiamente. Cuando está calmado. Eso es raro.",
       "pt": "As explosões de Kazim abrem pedra com precisão. Quando ele está calmo. Isso é raro.",
-      "zh": "卡齐姆的爆破能干净利落地炸开岩石。在他冷静的时候。那可少见。"
+      "zh": "Kazim 的爆破能干净利落地炸开岩石。在他冷静的时候。那可少见。"
      }
     },
     {
@@ -24139,7 +24135,7 @@
       "en": "Well, I'm El Chad, and I'm the protector of this small village. I also rent out some cozy houses to new residents for a fair price.",
       "es": "Bueno, soy El Chad, y soy el protector de este pequeño pueblo. También alquilo algunas casas acogedoras a nuevos residentes por un precio justo.",
       "pt": "Bem, eu sou El Chad, e sou o protetor desta pequena vila. Também alugo algumas casas aconchegantes para novos residentes por um preço justo.",
-      "zh": "嗯，我是埃尔查德，是这座小村庄的守护者。我也把一些舒适的房子以公道的价格租给新来的居民。"
+      "zh": "嗯，我是 El Chad，是这座小村庄的守护者。我也把一些舒适的房子以公道的价格租给新来的居民。"
      }
     },
     {
@@ -24371,7 +24367,7 @@
       "en": "The farms? They're the lifeblood of our region, supplying us with food and livelihoods. Branor and Selene run the wheat farm nearby, and they do a mighty fine job of it.",
       "es": "¿Las granjas? Son el alma de nuestra región, nos proveen de alimento y sustento. Branor y Selene dirigen la granja de trigo cercana, y hacen un trabajo excelente.",
       "pt": "As fazendas? São a força vital de nossa região, nos fornecendo comida e sustento. Branor e Selene administram a fazenda de trigo nas proximidades, e fazem um trabalho excelente.",
-      "zh": "农场？那是我们这一带的命脉，给我们提供食物和生计。布拉诺和塞勒涅经营着附近的小麦农场，他们干得相当出色。"
+      "zh": "农场？那是我们这一带的命脉，给我们提供食物和生计。Branor 和 Selene 经营着附近的小麦农场，他们干得相当出色。"
      }
     },
     {
@@ -24395,7 +24391,7 @@
       "en": "The mausoleum? It's a solemn place, tended to by Seymour and his apprentice Aldric. They take care of the departed and ensure they rest in peace.",
       "es": "¿El mausoleo? Es un lugar solemne, atendido por Seymour y su aprendiz Aldric. Cuidan de los difuntos y se aseguran de que descansen en paz.",
       "pt": "O mausoléu? É um lugar solene, cuidado por Seymour e seu aprendiz Aldric. Eles cuidam dos falecidos e garantem que descansem em paz.",
-      "zh": "陵墓？那是个庄严肃穆的地方，由西摩和他的学徒奥尔德里克照看。他们照料逝者，确保他们安息。"
+      "zh": "陵墓？那是个庄严肃穆的地方，由 Seymour 和他的学徒 Aldric 照看。他们照料逝者，确保他们安息。"
      }
     },
     {
@@ -24437,7 +24433,7 @@
       "en": "The church? Well, it's a vital part of our community, led by a wise priest named Edmund. He's seen a lot and knows how to keep our spirits up, even in tough times.",
       "es": "¿La iglesia? Bueno, es una parte vital de nuestra comunidad, dirigida por un sabio sacerdote llamado Edmund. Ha visto mucho y sabe cómo mantener nuestros ánimos en alto, incluso en tiempos difíciles.",
       "pt": "A igreja? Bem, é uma parte vital da nossa comunidade, liderada por um sábio sacerdote chamado Edmund. Ele viu muita coisa e sabe como manter nossos ânimos elevados, mesmo em tempos difíceis.",
-      "zh": "教堂？嗯，它是我们社区的重要部分，由一位名叫埃德蒙的睿智牧师主持。他阅历丰富，即使在艰难的时候也懂得怎么让我们打起精神。"
+      "zh": "教堂？嗯，它是我们社区的重要部分，由一位名叫 Edmund 的睿智牧师主持。他阅历丰富，即使在艰难的时候也懂得怎么让我们打起精神。"
      }
     },
     {
@@ -24552,7 +24548,7 @@
     "en": "Well, I'm El Chad, and I'm the protector of this small village. I also rent out some cozy houses to new residents for a fair price.",
     "es": "Bueno, soy El Chad, y soy el protector de este pequeño pueblo. También alquilo algunas casas acogedoras a nuevos residentes por un precio justo.",
     "pt": "Bem, eu sou El Chad, e sou o protetor desta pequena vila. Também alugo algumas casas aconchegantes para novos residentes por um preço justo.",
-    "zh": "嗯，我是埃尔查德，是这座小村庄的守护者。我也把一些舒适的房子以公道的价格租给新来的居民。"
+    "zh": "嗯，我是 El Chad，是这座小村庄的守护者。我也把一些舒适的房子以公道的价格租给新来的居民。"
    },
    "near": [],
    "quests": [
@@ -25180,7 +25176,7 @@
         "en": "You're better off asking for help at the cathedral, seek Edmund.",
         "es": "Es mejor pedir ayuda en la catedral, busca a Edmund.",
         "pt": "É melhor pedir ajuda na catedral, procure Edmund.",
-        "zh": "你最好去大教堂求助，找埃德蒙。"
+        "zh": "你最好去大教堂求助，找 Edmund。"
        }
       },
       {
@@ -25604,7 +25600,7 @@
       "en": "OH! A quest you say? How about you help me get some alone time with the Queen? Hmm? I'm sure Charles would love to watch that! Heheheh.",
       "es": "¡OH! ¿Una misión dices? ¿Qué tal si me ayudas a conseguir tiempo a solas con la Reina? ¿Hmm? ¡Estoy seguro de que a Charles le encantaría ver eso! Jejejej.",
       "pt": "AH! Uma missão, você diz? Que tal me ajudar a conseguir um tempo a sós com a Rainha? Hmm? Tenho certeza que Charles adoraria assistir isso! Heheheh.",
-      "zh": "哦！你说任务？不如你帮我跟女王单独待一会儿？嗯？我肯定查尔斯会爱看的！嘿嘿嘿。"
+      "zh": "哦！你说任务？不如你帮我跟女王单独待一会儿？嗯？我肯定 Charles 会爱看的！嘿嘿嘿。"
      }
     },
     {
@@ -25806,7 +25802,7 @@
       "en": "We only lost that battle cause I wasn't there! Elgifu would've taken care of them orcs! <waves hands in air>",
       "es": "¡Solo perdimos esa batalla porque yo no estaba allí! ¡Elgifu se habría encargado de esos orcos! <agita las manos en el aire>",
       "pt": "Só perdemos aquela batalha porque eu não estava lá! Elgifu teria dado conta daqueles orcs! <acena as mãos no ar>",
-      "zh": "我们输掉那场仗，只是因为我不在！要是埃尔吉福在，准能收拾了那些兽人！<在空中挥舞双手>"
+      "zh": "我们输掉那场仗，只是因为我不在！要是 Elgifu 在，准能收拾了那些兽人！<在空中挥舞双手>"
      }
     },
     {
@@ -25944,7 +25940,7 @@
       "en": "Broadsword's a club! Broadsword's a club!",
       "es": "¡La espada ancha es una maza! ¡La espada ancha es una maza!",
       "pt": "Espada larga é uma clava! Espada larga é uma clava!",
-      "zh": "阔剑是根棍子！阔剑是根棍子！"
+      "zh": "Broadsword 是根棍子！Broadsword 是根棍子！"
      }
     },
     {
@@ -26107,7 +26103,7 @@
        "en": "Sunskin Mountain",
        "es": "Montaña Sunskin",
        "pt": "Montanha Sunskin",
-       "zh": "日肤山"
+       "zh": "灼皮山"
       },
       "ref": "place:sunskin-mountain",
       "town": {
@@ -26203,7 +26199,7 @@
        "en": "Sunskin Mountain",
        "es": "Montaña Sunskin",
        "pt": "Montanha Sunskin",
-       "zh": "日肤山"
+       "zh": "灼皮山"
       },
       "ref": "place:sunskin-mountain",
       "town": {
@@ -27268,7 +27264,7 @@
         "en": "Wilfred... yes! I have seen him before, delivered some packages to him.",
         "es": "Wilfred... ¡sí! Lo he visto antes, le he entregado algunos paquetes.",
         "pt": "Wilfred... sim! Já o vi antes, entreguei alguns pacotes para ele.",
-        "zh": "威尔弗雷德……对！我以前见过他，还给他送过几个包裹。"
+        "zh": "Wilfred……对！我以前见过他，还给他送过几个包裹。"
        }
       },
       {
@@ -27982,7 +27978,7 @@
       "en": "Oh. Sure, you can take what's in that chest over there, I left some lamb meat there.",
       "es": "Oh. Claro, puedes tomar lo que hay en ese cofre de allí, dejé algo de Lamb Meat ahí.",
       "pt": "Ah. Claro, pode pegar o que tem naquele baú ali, deixei um pouco de Lamb Meat lá.",
-      "zh": "哦，当然，那边箱子里的东西你拿去吧，我在里面留了些羊肉。"
+      "zh": "哦，当然，那边箱子里的东西你拿去吧，我在里面留了些 Lamb Meat。"
      }
     },
     {
@@ -28408,7 +28404,7 @@
       "en": "Around the Caravan? You should probably ask Gavin for that, he will be more than happy to help.",
       "es": "¿Sobre la Caravana? Probablemente deberías preguntarle a Gavin, él estará más que feliz de ayudar.",
       "pt": "Sobre a Caravana? Você provavelmente deveria perguntar ao Gavin, ele ficará mais que feliz em ajudar.",
-      "zh": "商队里的事？你多半该去问加文，他乐意帮忙的。"
+      "zh": "商队里的事？你多半该去问 Gavin，他乐意帮忙的。"
      }
     },
     {
@@ -28670,7 +28666,7 @@
       "en": "So you've met the outlaws, huh? We used to be friends, before their dispute with Gavin.",
       "es": "Así que has conocido a los forajidos, ¿eh? Solíamos ser amigos, antes de su disputa con Gavin.",
       "pt": "Então você conheceu os foras da lei, hein? Éramos amigos, antes de sua disputa com Gavin.",
-      "zh": "这么说，你见过那些亡命徒了，嗯？在他们和加文闹矛盾之前，我们曾是朋友。"
+      "zh": "这么说，你见过那些亡命徒了，嗯？在他们和 Gavin 闹矛盾之前，我们曾是朋友。"
      }
     },
     {
@@ -28688,7 +28684,7 @@
       "en": "Gavin is the one that found me, when I was lurking the deep marshes of Dorosam. I have a great deal of respect for him.",
       "es": "Gavin fue quien me encontró, cuando acechaba los pantanos profundos de Dorosam. Le tengo un gran respeto.",
       "pt": "Gavin foi quem me encontrou, quando eu espreitava os pântanos profundos de Dorosam. Tenho grande respeito por ele.",
-      "zh": "当年我在多罗萨姆的深沼里潜行时，是加文找到了我。我很敬重他。"
+      "zh": "当年我在多罗萨姆的深沼里潜行时，是 Gavin 找到了我。我很敬重他。"
      }
     },
     {
@@ -28953,8 +28949,7 @@
        "item": "arrow",
        "price": 1,
        "stock": {
-        "kind": "limited",
-        "n": 100
+        "kind": "unlimited"
        }
       },
       {
@@ -29059,7 +29054,7 @@
       "en": "My job is one of a mage! But, right now, it generally consists of helping Torvan guarding this boat.",
       "es": "¡Mi trabajo es el de un mago! Pero, ahora mismo, generalmente consiste en ayudar a Torvan a vigilar este barco.",
       "pt": "Meu trabalho é o de um mago! Mas, agora, geralmente consiste em ajudar Torvan a guardar este barco.",
-      "zh": "我的职业是法师！不过眼下，主要就是帮托尔万看守这艘船。"
+      "zh": "我的职业是法师！不过眼下，主要就是帮 Torvan 看守这艘船。"
      }
     },
     {
@@ -29279,7 +29274,7 @@
       "en": "Rats? I haven't seen any rats around here.",
       "es": "¿Ratas? No he visto ninguna rata por aquí.",
       "pt": "Ratos? Não vi nenhum rato por aqui.",
-      "zh": "老鼠？这附近我可没见过什么老鼠。"
+      "zh": "Rat？这附近我可没见过什么 Rat。"
      }
     },
     {
@@ -29390,7 +29385,7 @@
     "en": "My job is one of a mage! But, right now, it generally consists of helping Torvan guarding this boat.",
     "es": "¡Mi trabajo es el de un mago! Pero, ahora mismo, generalmente consiste en ayudar a Torvan a vigilar este barco.",
     "pt": "Meu trabalho é o de um mago! Mas, agora, geralmente consiste em ajudar Torvan a guardar este barco.",
-    "zh": "我的职业是法师！不过眼下，主要就是帮托尔万看守这艘船。"
+    "zh": "我的职业是法师！不过眼下，主要就是帮 Torvan 看守这艘船。"
    },
    "near": [],
    "quests": [],
@@ -29665,7 +29660,7 @@
       "en": "Wheat storage is just there, by the townhall. Just follow the smell of grain.",
       "es": "El almacén de trigo está justo ahí, junto al ayuntamiento. Solo sigue el olor a grano.",
       "pt": "O armazém de trigo fica ali, perto da prefeitura. Só siga o cheiro de grãos.",
-      "zh": "小麦仓库就在那边，市政厅旁边。顺着谷物的香味走就是了。"
+      "zh": "Wheat 仓库就在那边，市政厅旁边。顺着谷物的香味走就是了。"
      }
     },
     {
@@ -29777,7 +29772,7 @@
       "en": "Faruq's the name. If ye forget it, I won't mind.",
       "es": "Faruq es el nombre. Si lo olvidas, no me importa.",
       "pt": "Faruq é o nome. Se esquecer, não me importo.",
-      "zh": "我叫法鲁克。你要是忘了，我也不介意。"
+      "zh": "我叫 Faruq。你要是忘了，我也不介意。"
      }
     },
     {
@@ -29824,7 +29819,7 @@
       "en": "Faysal's good company. Quiet drinker. Knows when to listen.",
       "es": "Faysal es buena compañía. Bebe en silencio. Sabe cuándo escuchar.",
       "pt": "Faysal é boa companhia. Bebe em silêncio. Sabe quando ouvir.",
-      "zh": "法伊萨尔是个好伙伴。喝酒不吭声，知道什么时候该听。"
+      "zh": "Faysal 是个好伙伴。喝酒不吭声，知道什么时候该听。"
      }
     },
     {
@@ -29896,7 +29891,7 @@
       "en": "Hagar feeds bellies. Heh.",
       "es": "Hagar llena barrigas. Heh.",
       "pt": "Hagar enche barrigas. Heh.",
-      "zh": "哈加尔管喂饱大伙的肚子。嘿。"
+      "zh": "Hagar 管喂饱大伙的肚子。嘿。"
      }
     },
     {
@@ -30235,7 +30230,7 @@
       "en": "You should ask Faruq. He does it better than I do, I'm too old.",
       "es": "Deberías preguntarle a Faruq. Él lo hace mejor que yo, soy demasiado viejo.",
       "pt": "Você deveria perguntar ao Faruq. Ele faz isso melhor do que eu, sou velho demais.",
-      "zh": "你该去问法鲁克。他做得比我好，我太老了。"
+      "zh": "你该去问 Faruq。他做得比我好，我太老了。"
      }
     },
     {
@@ -30289,7 +30284,7 @@
       "en": "Timur dug too deep, but not blindly. Fear is not foolish.",
       "es": "Timur cavó demasiado profundo, pero no a ciegas. El miedo no es necedad.",
       "pt": "Timur cavou fundo demais, mas não às cegas. Medo não é tolice.",
-      "zh": "帖木尔挖得太深了，但并非盲目。恐惧并不愚蠢。"
+      "zh": "Timur 挖得太深了，但并非盲目。恐惧并不愚蠢。"
      }
     },
     {
@@ -30313,7 +30308,7 @@
       "en": "Runes... Well, did ye talk to Brigitte, on the way here?",
       "es": "Runas... Bueno, ¿hablaste con Brigitte, de camino aquí?",
       "pt": "Runas... Bem, você falou com Brigitte, no caminho até aqui?",
-      "zh": "符文啊……嗯，你来的路上跟布丽吉特谈过没？"
+      "zh": "符文啊……嗯，你来的路上跟 Brigitte 谈过没？"
      }
     },
     {
@@ -31585,7 +31580,7 @@
       "en": "Not me, but old Salazar by the coast swears he saw a woman in white humming under the moon.",
       "es": "Yo no, pero el viejo Salazar cerca de la costa jura que vio a una mujer de blanco tarareando bajo la luna.",
       "pt": "Eu não, mas o velho Salazar perto da costa jura que viu uma mulher de branco cantarolando sob a lua.",
-      "zh": "我倒没见过，不过海岸边的老萨拉查发誓说，他见过一个白衣女人在月下哼着歌。"
+      "zh": "我倒没见过，不过海岸边的老 Salazar 发誓说，他见过一个白衣女人在月下哼着歌。"
      }
     },
     {
@@ -31962,7 +31957,7 @@
         "en": "Not me, but old Salazar by the coast swears he saw a woman in white humming under the moon.",
         "es": "Yo no, pero el viejo Salazar cerca de la costa jura que vio a una mujer de blanco tarareando bajo la luna.",
         "pt": "Eu não, mas o velho Salazar perto da costa jura que viu uma mulher de branco cantarolando sob a lua.",
-        "zh": "我倒没见过，不过海岸边的老萨拉查发誓说，他见过一个白衣女人在月下哼着歌。"
+        "zh": "我倒没见过，不过海岸边的老 Salazar 发誓说，他见过一个白衣女人在月下哼着歌。"
        }
       },
       {
@@ -32370,7 +32365,7 @@
       "en": "Loke moves in the dark with whispers of poison.",
       "es": "Loke se mueve en la oscuridad con susurros de veneno.",
       "pt": "Loke se move na escuridão com sussurros de veneno.",
-      "zh": "洛克在黑暗中行走，带着毒素般的低语。"
+      "zh": "Loke 在黑暗中行走，带着毒素般的低语。"
      }
     },
     {
@@ -33270,7 +33265,7 @@
       "en": "Rats, yes... Rats, they are important for sure.",
       "es": "Ratas, sí... Ratas, son importantes sin duda.",
       "pt": "Ratos, sim... Ratos, eles são importantes com certeza.",
-      "zh": "老鼠，对……老鼠，它们肯定很重要。"
+      "zh": "Rat，对……Rat，它们肯定很重要。"
      }
     },
     {
@@ -33400,10 +33395,6 @@
        "price": 50
       },
       {
-       "item": "outfit-change",
-       "price": 25
-      },
-      {
        "item": "world-chat",
        "price": 25
       }
@@ -33451,14 +33442,6 @@
       {
        "item": "house-voucher",
        "price": 50,
-       "stock": {
-        "kind": "limited",
-        "n": 10
-       }
-      },
-      {
-       "item": "outfit-change",
-       "price": 25,
        "stock": {
         "kind": "limited",
         "n": 10
@@ -33542,7 +33525,7 @@
       "en": "I'm here with Branigan, helping him on this mission. We're old friends, you see.",
       "es": "Estoy aquí con Branigan, ayudándole en esta misión. Somos viejos amigos, sabes.",
       "pt": "Estou aqui com Branigan, ajudando-o nesta missão. Somos velhos amigos, sabe.",
-      "zh": "我和布拉尼根一起来的，在这次任务里帮他的忙。你看，我们是老朋友了。"
+      "zh": "我和 Branigan 一起来的，在这次任务里帮他的忙。你看，我们是老朋友了。"
      }
     },
     {
@@ -33708,7 +33691,7 @@
       "en": "Ah, these plains have seen their share of odd happenings. With Drystan here, it's bound to get even more interesting.",
       "es": "Ah, estas llanuras han visto su cuota de sucesos extraños. Con Drystan aquí, seguro que será aún más interesante.",
       "pt": "Ah, essas planícies já viram sua parcela de acontecimentos estranhos. Com Drystan aqui, isso deve ficar ainda mais interessante.",
-      "zh": "啊，这片平原上怪事可没少发生。有德里斯坦在这儿，只会更有意思。"
+      "zh": "啊，这片平原上怪事可没少发生。有 Drystan 在这儿，只会更有意思。"
      }
     },
     {
@@ -33744,7 +33727,7 @@
       "en": "Apogea's a fine place, and it's even more interesting with Drystan and me here on this quest.",
       "es": "Apogea es un buen lugar, y es aún más interesante con Drystan y yo aquí en esta misión.",
       "pt": "Apogea é um bom lugar, e fica ainda mais interessante com Drystan e eu aqui nesta missão.",
-      "zh": "阿波吉亚是个好地方，有德里斯坦和我在这儿做这个任务，就更有意思了。"
+      "zh": "阿波吉亚是个好地方，有 Drystan 和我在这儿做这个任务，就更有意思了。"
      }
     },
     {
@@ -33804,7 +33787,7 @@
       "en": "Branigan is terrified of them! You should see his face when he got jumped by one of them! Haha!",
       "es": "¡Branigan les tiene terror! ¡Deberías ver su cara cuando uno de ellos le saltó encima! ¡Jaja!",
       "pt": "Branigan está apavorado com eles! Você deveria ver a cara dele quando foi atacado por um deles! Haha!",
-      "zh": "布拉尼根怕他们怕得要命！你真该看看他被其中之一扑倒时的表情！哈哈！"
+      "zh": "Branigan 怕他们怕得要命！你真该看看他被其中之一扑倒时的表情！哈哈！"
      }
     },
     {
@@ -33890,7 +33873,7 @@
     "en": "I'm here with Branigan, helping him on this mission. We're old friends, you see.",
     "es": "Estoy aquí con Branigan, ayudándole en esta misión. Somos viejos amigos, sabes.",
     "pt": "Estou aqui com Branigan, ajudando-o nesta missão. Somos velhos amigos, sabe.",
-    "zh": "我和布拉尼根一起来的，在这次任务里帮他的忙。你看，我们是老朋友了。"
+    "zh": "我和 Branigan 一起来的，在这次任务里帮他的忙。你看，我们是老朋友了。"
    },
    "near": [
     "npc:gabe"
@@ -34414,7 +34397,7 @@
       "en": "Bonjour! I'm Gavin, the leader of this fine caravan. What can I do for you today?",
       "es": "¡Bonjour! Soy Gavin, el líder de esta excelente caravana. ¿Qué puedo hacer por ti hoy?",
       "pt": "Bonjour! Sou Gavin, o líder desta bela caravana. O que posso fazer por você hoje?",
-      "zh": "Bonjour！我是加文，这支优秀商队的领队。今天有什么能为你效劳的？"
+      "zh": "Bonjour！我是 Gavin，这支优秀商队的领队。今天有什么能为你效劳的？"
      }
     },
     {
@@ -34610,7 +34593,7 @@
       "en": "Basile, my friend, is a city of great potential and opportunity. It's got a booming port and is currently under construction. King Charles and Queen Merida hold court there, though rumors of a hidden cult persist.",
       "es": "Basile, amigo mío, es una ciudad de gran potencial y oportunidad. Tiene un puerto próspero y actualmente está en construcción. El Rey Charles y la Reina Merida mantienen su corte allí, aunque persisten rumores de un culto oculto.",
       "pt": "Basile, meu amigo, é uma cidade de grande potencial e oportunidade. Tem um porto em expansão e está atualmente em construção. O Rei Charles e a Rainha Merida mantêm sua corte lá, embora persistam rumores de um culto oculto.",
-      "zh": "巴西尔啊，朋友，是一座潜力无限、机遇满满的城市。那里有一座蓬勃发展的港口，城市目前正在建设中。查尔斯国王和梅里达王后在那里坐朝，不过关于一个隐秘教团的传闻始终没有断过。"
+      "zh": "巴西尔啊，朋友，是一座潜力无限、机遇满满的城市。那里有一座蓬勃发展的港口，城市目前正在建设中。Charles 国王和 Merida 王后在那里坐朝，不过关于一个隐秘教团的传闻始终没有断过。"
      }
     },
     {
@@ -34783,7 +34766,7 @@
       "en": "The great hunter Erastus! He is my partner and one of the founders of the caravan!",
       "es": "¡El gran cazador Erastus! ¡Es mi compañero y uno de los fundadores de la caravana!",
       "pt": "O grande caçador Erastus! Ele é meu parceiro e um dos fundadores da caravana!",
-      "zh": "伟大的猎人伊拉斯图斯！他是我的搭档，也是商队的创始人之一！"
+      "zh": "伟大的猎人 Erastus！他是我的搭档，也是商队的创始人之一！"
      }
     },
     {
@@ -35208,7 +35191,7 @@
       "en": "I helped build this city's sewer system, but now I'm just enjoying retirement and a pint at Sigurd's. Have much to talk about",
       "es": "Ayudé a construir el sistema de alcantarillado de esta ciudad, pero ahora solo disfruto de la jubilación y una jarra en la taberna de Sigurd. Tengo mucho de qué hablar",
       "pt": "Ajudei a construir o sistema de esgoto desta cidade, mas agora estou apenas aproveitando a aposentadoria e uma caneca na taverna do Sigurd. Tenho muito para conversar",
-      "zh": "我帮忙修建了这座城的下水道系统，不过现在我只想安享退休生活，在西古德的酒馆喝上一杯。我有好多话要说呢"
+      "zh": "我帮忙修建了这座城的下水道系统，不过现在我只想安享退休生活，在 Sigurd 的酒馆喝上一杯。我有好多话要说呢"
      }
     },
     {
@@ -35244,7 +35227,7 @@
       "en": "Well, I know you can find Sigurd's Pub just around... eh... here! Great place for a drink too.",
       "es": "Bueno, sé que puedes encontrar la Taberna de Sigurd justo por... eh... ¡aquí! Gran lugar para tomar algo también.",
       "pt": "Bem, eu sei que você pode encontrar o Pub do Sigurd logo ali... eh... aqui! Ótimo lugar para beber também.",
-      "zh": "嗯，我知道西古德的酒馆就在附近……呃……就在这儿！喝一杯也是个好地方。"
+      "zh": "嗯，我知道 Sigurd 的酒馆就在附近……呃……就在这儿！喝一杯也是个好地方。"
      }
     },
     {
@@ -35393,7 +35376,7 @@
       "en": "Oh, I hear all sorts of tales at Sigurd's, but who knows what's true?",
       "es": "Oh, escucho todo tipo de historias en la taberna de Sigurd, pero ¿quién sabe qué es verdad?",
       "pt": "Ah, ouço todo tipo de história no Sigurd's, mas quem sabe o que é verdade?",
-      "zh": "哦，我在西古德那儿什么故事都听过，可谁知道哪些是真的呢？"
+      "zh": "哦，我在 Sigurd 那儿什么故事都听过，可谁知道哪些是真的呢？"
      }
     },
     {
@@ -35483,7 +35466,7 @@
       "en": "Rasobar's the man! Lots of respect for him... yes yes.",
       "es": "¡Rasobar es lo máximo! Mucho respeto por él... sí, sí.",
       "pt": "Rasobar é o cara! Muito respeito por ele... sim sim.",
-      "zh": "拉索巴可是个人物！我很敬重他……是啊是啊。"
+      "zh": "Rasobar 可是个人物！我很敬重他……是啊是啊。"
      }
     },
     {
@@ -35501,7 +35484,7 @@
       "en": "Rats! I like them. They don't like me. Have been bitten several times!",
       "es": "¡Ratas! Me gustan. A ellas no les gusto. ¡Me han mordido varias veces!",
       "pt": "Ratos! Eu gosto deles. Eles não gostam de mim. Já fui mordido várias vezes!",
-      "zh": "老鼠！我喜欢它们。它们可不喜欢我。被咬过好几次了！"
+      "zh": "Rat！我喜欢它们。它们可不喜欢我。被咬过好几次了！"
      }
     },
     {
@@ -35522,7 +35505,7 @@
     "en": "I helped build this city's sewer system, but now I'm just enjoying retirement and a pint at Sigurd's. Have much to talk about",
     "es": "Ayudé a construir el sistema de alcantarillado de esta ciudad, pero ahora solo disfruto de la jubilación y una jarra en la taberna de Sigurd. Tengo mucho de qué hablar",
     "pt": "Ajudei a construir o sistema de esgoto desta cidade, mas agora estou apenas aproveitando a aposentadoria e uma caneca na taverna do Sigurd. Tenho muito para conversar",
-    "zh": "我帮忙修建了这座城的下水道系统，不过现在我只想安享退休生活，在西古德的酒馆喝上一杯。我有好多话要说呢"
+    "zh": "我帮忙修建了这座城的下水道系统，不过现在我只想安享退休生活，在 Sigurd 的酒馆喝上一杯。我有好多话要说呢"
    },
    "near": [
     "npc:osbert",
@@ -36003,7 +35986,7 @@
       "en": "If the blacksmith has a message to the king, it should go through his assistant first, Yseult.",
       "es": "Si el herrero tiene un mensaje para el rey, debe pasar primero por su asistente, Yseult.",
       "pt": "Se o ferreiro tem uma mensagem para o rei, ela deve passar primeiro por sua assistente, Yseult.",
-      "zh": "如果铁匠有消息要带给国王，应当先经过他的助手伊索尔特转达。"
+      "zh": "如果铁匠有消息要带给国王，应当先经过他的助手 Yseult 转达。"
      }
     },
     {
@@ -36866,7 +36849,7 @@
       "en": "Yeah. Sercha is always around the shrine west, near the spire.",
       "es": "Sí. Sercha siempre está cerca del santuario al oeste, junto a la aguja.",
       "pt": "Sim. Sercha está sempre perto do santuário a oeste, próximo à torre.",
-      "zh": "嗯。塞尔查总在西边的神龛附近，就在尖塔旁边。"
+      "zh": "嗯。Sercha 总在西边的神龛附近，就在尖塔旁边。"
      }
     },
     {
@@ -37355,7 +37338,7 @@
       "en": "Cargo, food, or my pet rat, Gil. Your pick.",
       "es": "Carga, comida o mi rata mascota, Gil. Tú eliges.",
       "pt": "Carga, comida ou meu rato de estimação, Gil. Você escolhe.",
-      "zh": "货物、吃的，还是我的宠物老鼠吉尔。你挑吧。"
+      "zh": "货物、吃的，还是我的宠物老鼠 Gil。你挑吧。"
      }
     },
     {
@@ -37373,7 +37356,7 @@
       "en": "Folks know I keep to myself, and my rat Gil is infamous for scavenging. Some respect that.",
       "es": "La gente sabe que me mantengo al margen, y mi rata Gil es infame por hurgar. Algunos respetan eso.",
       "pt": "As pessoas sabem que eu fico na minha, e meu rato Gil é infame por vasculhar. Alguns respeitam isso.",
-      "zh": "大伙都知道我不爱凑热闹，我那只老鼠吉尔更是以到处搜刮出了名。有些人还挺服这个。"
+      "zh": "大伙都知道我不爱凑热闹，我那只老鼠 Gil 更是以到处搜刮出了名。有些人还挺服这个。"
      }
     },
     {
@@ -37463,7 +37446,7 @@
       "en": "Queen Merida? Never met her. Don't much care.",
       "es": "¿Reina Merida? Nunca la conocí. No me importa mucho.",
       "pt": "Rainha Merida? Nunca a conheci. Não me importo muito.",
-      "zh": "梅里达女王？没见过。也不怎么在乎。"
+      "zh": "Merida 女王？没见过。也不怎么在乎。"
      }
     },
     {
@@ -37535,7 +37518,7 @@
       "en": "Rasobar's a tough captain, but he gets the job done.",
       "es": "Rasobar es un capitán duro, pero hace el trabajo.",
       "pt": "Rasobar é um capitão duro, mas ele faz o trabalho.",
-      "zh": "拉索巴是个严厉的船长，不过活儿他干得漂亮。"
+      "zh": "Rasobar 是个严厉的船长，不过活儿他干得漂亮。"
      }
     },
     {
@@ -37565,7 +37548,7 @@
       "en": "I don't deal with that. Torvan might know more, I think.",
       "es": "Yo no trato con eso. Torvan podría saber más, creo.",
       "pt": "Eu não lido com isso. Torvan deve saber mais, acho.",
-      "zh": "这事我不管。托尔万可能知道得多些，我想。"
+      "zh": "这事我不管。Torvan 可能知道得多些，我想。"
      }
     },
     {
@@ -38041,7 +38024,7 @@
       "en": "Sushi likes him, so I like him.",
       "es": "A Sushi le gusta, así que me gusta.",
       "pt": "Sushi gosta dele, então eu gosto dele.",
-      "zh": "寿司喜欢他，所以我也喜欢他。"
+      "zh": "Sushi 喜欢他，所以我也喜欢他。"
      }
     },
     {
@@ -38083,7 +38066,7 @@
       "en": "Faruq knows when ale heals better than salves.",
       "es": "Faruq sabe cuándo la cerveza cura mejor que los ungüentos.",
       "pt": "Faruq sabe quando cerveja cura melhor que unguentos.",
-      "zh": "法鲁克知道什么时候麦酒比药膏更管用。"
+      "zh": "Faruq 知道什么时候麦酒比药膏更管用。"
      }
     },
     {
@@ -38996,7 +38979,7 @@
       "en": "Well, hello, stranger! I'm Hester, and I've got a bit of everything for sale. What can I tempt you with today?",
       "es": "¡Vaya, hola, forastero! Soy Hester, y tengo un poco de todo en venta. ¿Con qué puedo tentarte hoy?",
       "pt": "Bem, olá, estranho! Sou Hester, e tenho um pouco de tudo à venda. Com o que posso te tentar hoje?",
-      "zh": "哎呀，你好啊，陌生人！我是赫斯特，各色货物我这儿都有一点。今天想买点什么？"
+      "zh": "哎呀，你好啊，陌生人！我是 Hester，各色货物我这儿都有一点。今天想买点什么？"
      }
     },
     {
@@ -39068,7 +39051,7 @@
       "en": "If you want to check out the other traders, head towards the center of the caravan and talk to Gavin.",
       "es": "Si quieres visitar a los otros mercaderes, dirígete hacia el centro de la caravana y habla con Gavin.",
       "pt": "Se quiser conhecer os outros mercadores, vá em direção ao centro da caravana e fale com Gavin.",
-      "zh": "想看看其他商人的话，就往商队中央走，去找加文谈谈。"
+      "zh": "想看看其他商人的话，就往商队中央走，去找 Gavin 谈谈。"
      }
     },
     {
@@ -39472,6 +39455,14 @@
         "kind": "limited",
         "n": 30
        }
+      },
+      {
+       "item": "traveler-s-belt",
+       "price": 800,
+       "stock": {
+        "kind": "limited",
+        "n": 5
+       }
       }
      ],
      "spoiler": false,
@@ -39752,7 +39743,7 @@
       "en": "The blacksmith requires to speak to the king? Any word to the king should be adressed to Yseult first.",
       "es": "¿El herrero requiere hablar con el rey? Cualquier mensaje al rey debe dirigirse primero a Yseult.",
       "pt": "O ferreiro precisa falar com o rei? Qualquer mensagem ao rei deve ser direcionada primeiro a Yseult.",
-      "zh": "铁匠想要面见国王？任何要呈给国王的话，都应先报给伊索尔特。"
+      "zh": "铁匠想要面见国王？任何要呈给国王的话，都应先报给 Yseult。"
      }
     },
     {
@@ -40181,7 +40172,7 @@
       "en": "Violet's somethin' else, I'll tell ya. But she pays well, so I don't complain.",
       "es": "Violet es algo especial, te lo digo. Pero paga bien, así que no me quejo.",
       "pt": "Violet é algo diferente, te digo. Mas ela paga bem, então não reclamo.",
-      "zh": "薇尔莉特这人嘛，真是不一般，跟你说。不过她给的钱多，我也就不抱怨了。"
+      "zh": "Violet 这人嘛，真是不一般，跟你说。不过她给的钱多，我也就不抱怨了。"
      }
     },
     {
@@ -40802,7 +40793,7 @@
       "en": "Fergus is a good man, been good to us.",
       "es": "Fergus es un buen hombre, ha sido bueno con nosotros.",
       "pt": "Fergus é um bom homem, tem sido bom conosco.",
-      "zh": "弗格斯是个好人，一直对我们不错。"
+      "zh": "Fergus 是个好人，一直对我们不错。"
      }
     },
     {
@@ -41841,7 +41832,7 @@
       "en": "If ye seek work, seek Doruk, at the arena. Ye may find a job.",
       "es": "Si buscas trabajo, busca a Doruk, en la arena. Quizás encuentres trabajo allí.",
       "pt": "Se procuras trabalho, procura Doruk, na arena. Podes encontrar um emprego.",
-      "zh": "要是想找活干，去竞技场找多鲁克。兴许有差事。"
+      "zh": "要是想找活干，去竞技场找 Doruk。兴许有差事。"
      }
     },
     {
@@ -41859,7 +41850,7 @@
       "en": "We're at the trader square. West, you'll find Yacht's portfall.",
       "es": "Estamos en la plaza de comerciantes. Al oeste, encontrarás el puerto de Yacht.",
       "pt": "Estamos na praça dos mercadores. A oeste, encontrarás o porto de Yacht.",
-      "zh": "咱们这儿是交易广场。往西走，就是亚特的港口。"
+      "zh": "咱们这儿是交易广场。往西走，就是 Yacht 的港口。"
      }
     },
     {
@@ -41966,7 +41957,7 @@
       "en": "Ismet. Me father taught me trade. Me son reminds me why it matters.",
       "es": "Ismet. Mi padre me enseñó el oficio. Mi hijo me recuerda por qué importa.",
       "pt": "Ismet. Meu pai me ensinou o ofício. Meu filho me lembra por que isso importa.",
-      "zh": "伊斯梅特。我爹教会了我这门手艺。我儿子让我记得它为什么重要。"
+      "zh": "Ismet。我爹教会了我这门手艺。我儿子让我记得它为什么重要。"
      }
     },
     {
@@ -42049,7 +42040,7 @@
       "en": "Timur's silence worries me. Mines don't go quiet without reason.",
       "es": "El silencio de Timur me preocupa. Las minas no se quedan calladas sin razón.",
       "pt": "O silêncio de Timur me preocupa. Minas não ficam quietas sem motivo.",
-      "zh": "帖木尔不吭声，让我心里不踏实。矿井不会无缘无故安静下来。"
+      "zh": "Timur 不吭声，让我心里不踏实。矿井不会无缘无故安静下来。"
      }
     },
     {
@@ -42067,7 +42058,7 @@
       "en": "If Tink avoids a tunnel, I avoid it too.",
       "es": "Si Tink evita un túnel, yo también lo evito.",
       "pt": "Se Tink evita um túnel, eu também evito.",
-      "zh": "叮叮要是绕开哪条坑道，我也绕开。"
+      "zh": "Tink 要是绕开哪条坑道，我也绕开。"
      }
     },
     {
@@ -42085,7 +42076,7 @@
       "en": "Rat shippers avoid Garadum. Good.",
       "es": "Los transportistas de ratas evitan Garadum. Bien.",
       "pt": "Transportadores de ratos evitam Garadum. Bom.",
-      "zh": "运货鼠都躲着加拉杜姆。好事。"
+      "zh": "Rat Shipper 都躲着加拉杜姆。好事。"
      }
     },
     {
@@ -42103,7 +42094,7 @@
       "en": "Nebil trades luxury. I trade survival.",
       "es": "Nebil comercia lujo. Yo comercio supervivencia.",
       "pt": "Nebil comercia luxo. Eu comercio sobrevivência.",
-      "zh": "内比尔做的是奢侈品买卖，我做的是保命的买卖。"
+      "zh": "Nebil 做的是奢侈品买卖，我做的是保命的买卖。"
      }
     },
     {
@@ -42399,7 +42390,7 @@
       "en": "Hagar has been asking for help. Something about Sushi.",
       "es": "Hagar ha estado pidiendo ayuda. Algo sobre Sushi.",
       "pt": "Hagar está pedindo ajuda. Algo sobre Sushi.",
-      "zh": "哈加尔一直在求人帮忙，好像是关于寿司的事。"
+      "zh": "Hagar 一直在求人帮忙，好像是关于 Sushi 的事。"
      }
     },
     {
@@ -42535,7 +42526,7 @@
       "en": "Isra! Also known as Skalsmonkey. Ahoy!",
       "es": "¡Isra! También conocida como Skalsmonkey. ¡Ahoy!",
       "pt": "Isra! Também conhecida como Skalsmonkey. Ahoy!",
-      "zh": "伊斯拉！也叫斯卡尔猴子。啊嗬！"
+      "zh": "Isra！也叫斯卡尔猴子。啊嗬！"
      }
     },
     {
@@ -42612,7 +42603,7 @@
       "en": "Ismet's me father. Old stone, sharp mind. Learned everything from him.",
       "es": "Ismet es mi padre. Piedra vieja, mente aguda. Aprendí todo de él.",
       "pt": "Ismet é meu pai. Pedra velha, mente afiada. Aprendi tudo com ele.",
-      "zh": "伊斯梅特是我爹。老石头一块，脑子却灵光。我什么都是跟他学的。"
+      "zh": "Ismet 是我爹。老石头一块，脑子却灵光。我什么都是跟他学的。"
      }
     },
     {
@@ -42630,7 +42621,7 @@
       "en": "Tink always knows what'll sell. Creepy. Useful.",
       "es": "Tink siempre sabe qué venderá. Inquietante. Útil.",
       "pt": "Tink sempre sabe o que vai vender. Assustador. Útil.",
-      "zh": "叮叮总能知道什么东西好卖。瘆人，不过有用。"
+      "zh": "Tink 总能知道什么东西好卖。瘆人，不过有用。"
      }
     },
     {
@@ -42648,7 +42639,7 @@
       "en": "Doruk sends folk to work. I send them prepared!",
       "es": "Doruk envía gente a trabajar. ¡Yo los envío preparados!",
       "pt": "Doruk manda o povo trabalhar. Eu os mando preparados!",
-      "zh": "多鲁克打发人去干活，我打发他们有备而去！"
+      "zh": "Doruk 打发人去干活，我打发他们有备而去！"
      }
     },
     {
@@ -42666,7 +42657,7 @@
       "en": "If ye want rare, climb high. Nebil hates company.",
       "es": "Si quieres algo raro, sube alto. Nebil odia la compañía.",
       "pt": "Se queres algo raro, sobe alto. Nebil odeia companhia.",
-      "zh": "想要稀有货，就往高处爬。内比尔不喜欢有人作伴。"
+      "zh": "想要稀有货，就往高处爬。Nebil 不喜欢有人作伴。"
      }
     },
     {
@@ -42684,7 +42675,7 @@
       "en": "Rats don't last here. Too many cats. Too many eyes.",
       "es": "Las ratas no duran aquí. Demasiados gatos. Demasiados ojos.",
       "pt": "Ratos não duram aqui. Gatos demais. Olhos demais.",
-      "zh": "老鼠在这儿活不长。猫太多，眼睛也太多。"
+      "zh": "Rat 在这儿活不长。猫太多，眼睛也太多。"
      }
     },
     {
@@ -43164,7 +43155,7 @@
       "en": "Rasobar's a competent captain, and I respect his authority on the docks.",
       "es": "Rasobar es un capitán competente, y respeto su autoridad en los muelles.",
       "pt": "Rasobar é um capitão competente, e respeito sua autoridade nas docas.",
-      "zh": "拉索巴是位称职的船长，我尊重他在码头的权威。"
+      "zh": "Rasobar 是位称职的船长，我尊重他在码头的权威。"
      }
     },
     {
@@ -44557,6 +44548,14 @@
         "kind": "limited",
         "n": 30
        }
+      },
+      {
+       "item": "traveler-s-belt",
+       "price": 800,
+       "stock": {
+        "kind": "limited",
+        "n": 5
+       }
       }
      ],
      "spoiler": false,
@@ -44605,7 +44604,7 @@
       "en": "I'm a sailor under Dylan's commands, I used to work at Rasobar's, but he has moved me here since, for an apprenticeship.",
       "es": "Soy un marinero bajo las órdenes de Dylan, solía trabajar en el establecimiento de Rasobar, pero me trasladó aquí desde entonces, para un aprendizaje.",
       "pt": "Sou um marinheiro sob o comando de Dylan, costumava trabalhar no estabelecimento de Rasobar, mas ele me transferiu para cá desde então, para um aprendizado.",
-      "zh": "我是迪伦手下的水手，以前在拉索巴那里干活，后来他把我调到这儿来当学徒。"
+      "zh": "我是 Dylan 手下的水手，以前在 Rasobar 那里干活，后来他把我调到这儿来当学徒。"
      }
     },
     {
@@ -44700,7 +44699,7 @@
       "en": "I am good at following orders... Dylan's are suprisingly easy, compared to Rasobar's.",
       "es": "Soy bueno siguiendo órdenes... las de Dylan son sorprendentemente fáciles, comparadas con las de Rasobar.",
       "pt": "Sou bom em seguir ordens... as de Dylan são surpreendentemente fáceis, comparadas às de Rasobar.",
-      "zh": "我挺擅长听命行事的……跟拉索巴比起来，迪伦的命令简单得出奇。"
+      "zh": "我挺擅长听命行事的……跟 Rasobar 比起来，Dylan 的命令简单得出奇。"
      }
     },
     {
@@ -44777,7 +44776,7 @@
       "en": "Dylan has been talking about a pirate ship for weeks now, very scary...",
       "es": "Dylan lleva semanas hablando de un barco pirata, muy aterrador...",
       "pt": "Dylan tem falado sobre um navio pirata há semanas, muito assustador...",
-      "zh": "迪伦都念叨海盗船好几个星期了，怪吓人的……"
+      "zh": "Dylan 都念叨海盗船好几个星期了，怪吓人的……"
      }
     },
     {
@@ -44813,7 +44812,7 @@
       "en": "Rasobar was very kind to me, but he thought it would be a better idea to send me here, to gain some experience under Dylan's wings.",
       "es": "Rasobar fue muy amable conmigo, pero pensó que sería mejor enviarme aquí, para ganar experiencia bajo las alas de Dylan.",
       "pt": "Rasobar foi muito gentil comigo, mas achou que seria melhor me enviar para cá, para ganhar experiência sob as asas de Dylan.",
-      "zh": "拉索巴待我很好，不过他觉得把我送到这儿来更合适，在迪伦的羽翼下积累些经验。"
+      "zh": "Rasobar 待我很好，不过他觉得把我送到这儿来更合适，在 Dylan 的羽翼下积累些经验。"
      }
     },
     {
@@ -44843,7 +44842,7 @@
       "en": "You should talk to Dylan, he can help you with that.",
       "es": "Deberías hablar con Dylan, él puede ayudarte con eso.",
       "pt": "Você deveria falar com Dylan, ele pode te ajudar com isso.",
-      "zh": "你该去找迪伦谈谈，他能帮你。"
+      "zh": "你该去找 Dylan 谈谈，他能帮你。"
      }
     },
     {
@@ -44882,7 +44881,7 @@
     "en": "I'm a sailor under Dylan's commands, I used to work at Rasobar's, but he has moved me here since, for an apprenticeship.",
     "es": "Soy un marinero bajo las órdenes de Dylan, solía trabajar en el establecimiento de Rasobar, pero me trasladó aquí desde entonces, para un aprendizaje.",
     "pt": "Sou um marinheiro sob o comando de Dylan, costumava trabalhar no estabelecimento de Rasobar, mas ele me transferiu para cá desde então, para um aprendizado.",
-    "zh": "我是迪伦手下的水手，以前在拉索巴那里干活，后来他把我调到这儿来当学徒。"
+    "zh": "我是 Dylan 手下的水手，以前在 Rasobar 那里干活，后来他把我调到这儿来当学徒。"
    },
    "near": [
     "npc:logan"
@@ -45478,7 +45477,7 @@
       "en": "If ye looking for help, talk to Doruk, our king. He's right next to the townhall.",
       "es": "Si buscas ayuda, habla con Doruk, nuestro rey. Está junto al ayuntamiento.",
       "pt": "Se procura ajuda, fale com Doruk, nosso rei. Ele está ao lado da prefeitura.",
-      "zh": "要是你想找人帮忙，去找多鲁克，我们的国王。他就在市政厅旁边。"
+      "zh": "要是你想找人帮忙，去找 Doruk，我们的国王。他就在市政厅旁边。"
      }
     },
     {
@@ -45668,7 +45667,7 @@
       "en": "Doruk carries the mountain on his shoulders. I carry what tries to break it.",
       "es": "Doruk carga la montaña sobre sus hombros. Yo cargo lo que intenta romperla.",
       "pt": "Doruk carrega a montanha em seus ombros. Eu carrego o que tenta quebrá-la.",
-      "zh": "多鲁克把山扛在肩上。我扛的是想要毁掉它的东西。"
+      "zh": "Doruk 把山扛在肩上。我扛的是想要毁掉它的东西。"
      }
     },
     {
@@ -45710,7 +45709,7 @@
       "en": "Kazim worries too much. But he's right often enough to listen.",
       "es": "Kazim se preocupa demasiado. Pero tiene razón con suficiente frecuencia como para escucharlo.",
       "pt": "Kazim se preocupa demais. Mas ele está certo com frequência suficiente para ouvi-lo.",
-      "zh": "卡齐姆操心太多。但他说对的次数多到值得一听。"
+      "zh": "Kazim 操心太多。但他说对的次数多到值得一听。"
      }
     },
     {
@@ -45728,7 +45727,7 @@
       "en": "Egemen's armor saves lives. Mine included.",
       "es": "La armadura de Egemen salva vidas. La mía incluida.",
       "pt": "A armadura de Egemen salva vidas. A minha inclusive.",
-      "zh": "埃盖曼的护甲能救命。包括我的命。"
+      "zh": "Egemen 的护甲能救命。包括我的命。"
      }
     },
     {
@@ -46025,7 +46024,7 @@
       "en": "I… don't have one. I help Roni when he lets me.",
       "es": "Yo… no tengo una. Ayudo a Roni cuando me deja.",
       "pt": "Eu… não tenho uma. Eu ajudo Roni quando ele me deixa.",
-      "zh": "我……没有。罗尼肯让我帮忙的时候，我就帮他。"
+      "zh": "我……没有。Roni 肯让我帮忙的时候，我就帮他。"
      }
     },
     {
@@ -46079,7 +46078,7 @@
       "en": "Mama said my task is to be near Roni.",
       "es": "Mamá dijo que mi tarea es estar cerca de Roni.",
       "pt": "Mamãe disse que minha tarefa é ficar perto de Roni.",
-      "zh": "妈妈说，我的任务就是待在罗尼身边。"
+      "zh": "妈妈说，我的任务就是待在 Roni 身边。"
      }
     },
     {
@@ -46097,7 +46096,7 @@
       "en": "Um… if you go past the kitchen, and then downstairs, that’s where Guri likes to be.",
       "es": "Eh… si pasas por la cocina y luego bajas las escaleras, ahí es donde a Guri le gusta estar.",
       "pt": "Hum… se você passar pela cozinha e depois descer as escadas, é lá que Guri gosta de ficar.",
-      "zh": "嗯……你从厨房那边过去，再下楼，古里就喜欢待在那儿。"
+      "zh": "嗯……你从厨房那边过去，再下楼，Guri 就喜欢待在那儿。"
      }
     },
     {
@@ -46434,7 +46433,7 @@
     "en": "I… don't have one. I help Roni when he lets me.",
     "es": "Yo… no tengo una. Ayudo a Roni cuando me deja.",
     "pt": "Eu… não tenho uma. Eu ajudo Roni quando ele me deixa.",
-    "zh": "我……没有。罗尼肯让我帮忙的时候，我就帮他。"
+    "zh": "我……没有。Roni 肯让我帮忙的时候，我就帮他。"
    },
    "near": [
     "npc:roni",
@@ -46948,7 +46947,7 @@
       "en": "Ah! Ahoy! I'm Kazim!",
       "es": "¡Ah! ¡Ahoy! ¡Soy Kazim!",
       "pt": "Ah! Ahoy! Sou Kazim!",
-      "zh": "啊！喂！我是卡齐姆！"
+      "zh": "啊！喂！我是 Kazim！"
      }
     },
     {
@@ -47002,7 +47001,7 @@
       "en": "I can help! Yes! Kazim trades!",
       "es": "¡Puedo ayudar! ¡Sí! ¡Kazim comercia!",
       "pt": "Posso ajudar! Sim! Kazim negocia!",
-      "zh": "我能帮忙！对！卡齐姆做买卖！"
+      "zh": "我能帮忙！对！Kazim 做买卖！"
      }
     },
     {
@@ -47108,7 +47107,7 @@
       "en": "Invaders down there… Kaan's putting them on chains. Not smart. Destabilization!",
       "es": "Invasores allá abajo... Kaan los está poniendo en cadenas. No es inteligente. ¡Desestabilización!",
       "pt": "Invasores lá embaixo... Kaan está pondo eles em correntes. Não é esperto. Desestabilização!",
-      "zh": "下面有入侵者……卡安在拿锁链锁他们。不聪明。会失稳的！"
+      "zh": "下面有入侵者……Kaan 在拿锁链锁他们。不聪明。会失稳的！"
      }
     },
     {
@@ -47150,7 +47149,7 @@
       "en": "Kazim! Remember the name if something explodes safely!",
       "es": "¡Kazim! ¡Recuerda el nombre si algo explota con seguridad!",
       "pt": "Kazim! Lembre-se do nome se algo explodir com segurança!",
-      "zh": "卡齐姆！要是有东西安全地爆炸了，记住这个名字！"
+      "zh": "Kazim！要是有东西安全地爆炸了，记住这个名字！"
      }
     },
     {
@@ -47168,7 +47167,7 @@
       "en": "Egemen understands structure. Good! Explosions need structure!",
       "es": "Egemen entiende de estructura. ¡Bien! ¡Las explosiones necesitan estructura!",
       "pt": "Egemen entende de estrutura. Bom! Explosões precisam de estrutura!",
-      "zh": "埃盖曼懂结构。好！爆炸需要结构！"
+      "zh": "Egemen 懂结构。好！爆炸需要结构！"
      }
     },
     {
@@ -47204,7 +47203,7 @@
       "en": "Nebil trades rare stone... Overpriced, but stable. Stability matters.",
       "es": "Nebil comercia piedra rara... Cara, pero estable. La estabilidad importa.",
       "pt": "Nebil negocia pedra rara... Cara demais, mas estável. Estabilidade importa.",
-      "zh": "内比尔卖稀有的石头……价格太高，但稳定。稳定很重要。"
+      "zh": "Nebil 卖稀有的石头……价格太高，但稳定。稳定很重要。"
      }
     },
     {
@@ -48221,7 +48220,7 @@
       "en": "Ghouls? Sounds like foes to me.",
       "es": "¿Necrófagos? Me parecen enemigos.",
       "pt": "Carniçais? Parecem inimigos para mim.",
-      "zh": "食尸鬼？听起来就是敌人。"
+      "zh": "Ghoul？听起来就是敌人。"
      }
     },
     {
@@ -48531,7 +48530,7 @@
       "en": "Gabe says the stars above Dorosam blink in a new pattern. Newell disagrees. I believe them both.",
       "es": "Gabe dice que las estrellas sobre Dorosam parpadean en un nuevo patrón. Newell no está de acuerdo. Yo les creo a ambos.",
       "pt": "Gabe diz que as estrelas sobre Dorosam piscam em um novo padrão. Newell discorda. Eu acredito em ambos.",
-      "zh": "盖布说多罗萨姆上空的星星以新的样式闪烁。纽厄尔不同意。两人的话我都信。"
+      "zh": "Gabe 说多罗萨姆上空的星星以新的样式闪烁。Newell 不同意。两人的话我都信。"
      }
     },
     {
@@ -48663,7 +48662,7 @@
       "en": "I still meet with my brothers, I believe Yacht is making a name for him down in Garadum.",
       "es": "Aún me encuentro con mis hermanos, creo que Yacht se está haciendo un nombre en Garadum.",
       "pt": "Ainda me encontro com meus irmãos, acredito que Yacht está fazendo um nome para ele em Garadum.",
-      "zh": "我仍和兄弟们见面，我想亚特正在加拉杜姆闯出自己的名声。"
+      "zh": "我仍和兄弟们见面，我想 Yacht 正在加拉杜姆闯出自己的名声。"
      }
     },
     {
@@ -48693,7 +48692,7 @@
       "en": "I've lived half of my life without knowing my name properly! But now I do, and it's Logan.",
       "es": "¡He vivido la mitad de mi vida sin conocer mi nombre correctamente! Pero ahora lo sé, y es Logan.",
       "pt": "Vivi metade da minha vida sem conhecer meu nome direito! Mas agora eu sei, e é Logan.",
-      "zh": "我有半辈子都没好好弄清自己的名字！不过现在我知道了，就是洛根。"
+      "zh": "我有半辈子都没好好弄清自己的名字！不过现在我知道了，就是 Logan。"
      }
     },
     {
@@ -48757,10 +48756,6 @@
        "price": 50
       },
       {
-       "item": "outfit-change",
-       "price": 25
-      },
-      {
        "item": "world-chat",
        "price": 25
       }
@@ -48808,14 +48803,6 @@
       {
        "item": "house-voucher",
        "price": 50,
-       "stock": {
-        "kind": "limited",
-        "n": 10
-       }
-      },
-      {
-       "item": "outfit-change",
-       "price": 25,
        "stock": {
         "kind": "limited",
         "n": 10
@@ -48881,7 +48868,7 @@
       "en": "Hey there! Welcome to Loke's humble shop! How can I help?",
       "es": "¡Hola! ¡Bienvenido a la humilde tienda de Loke! ¿Cómo puedo ayudarte?",
       "pt": "Olá! Bem-vindo à humilde loja de Loke! Como posso ajudar?",
-      "zh": "嘿！欢迎来到洛克的小店！有什么能帮你的？"
+      "zh": "嘿！欢迎来到 Loke 的小店！有什么能帮你的？"
      }
     },
     {
@@ -48953,7 +48940,7 @@
       "en": "FINALLY! You're a slow one, aren't you? Eitherway... Morrigan's fine, don't worry. Her stay at the capital sewers has been lovely! Haha!",
       "es": "¡POR FIN! Eres un poco lento, ¿no? Como sea... Morrigan está bien, no te preocupes. ¡Su estadía en las alcantarillas de la capital ha sido encantadora! ¡Jaja!",
       "pt": "FINALMENTE! Você é meio devagar, não é? De qualquer forma... Morrigan está bem, não se preocupe. A estadia dela nos esgotos da capital tem sido adorável! Haha!",
-      "zh": "总算来了！你可真慢啊，是吧？不过嘛……莫里甘好着呢，别担心。她在首都下水道里住得可惬意了！哈哈！"
+      "zh": "总算来了！你可真慢啊，是吧？不过嘛……Morrigan 好着呢，别担心。她在首都下水道里住得可惬意了！哈哈！"
      }
     },
     {
@@ -49472,7 +49459,7 @@
       "en": "Oh, I'm not really working with the caravan, dear. I have a flower shop back in Basile. I'm just here to visit my brother, Hester, and spread a bit of floral joy.",
       "es": "Oh, en realidad no trabajo con la caravana, querido. Tengo una floristería en Basile. Solo estoy aquí para visitar a mi hermano, Hester, y compartir un poco de alegría floral.",
       "pt": "Oh, não estou realmente trabalhando com a caravana, querido. Tenho uma floricultura em Basile. Estou aqui apenas para visitar meu irmão, Hester, e espalhar um pouco de alegria floral.",
-      "zh": "哦，我其实不是商队的人，亲爱的。我在巴西尔开了一家花店。我只是来看看我弟弟赫斯特，顺便带来一点花香的快乐。"
+      "zh": "哦，我其实不是商队的人，亲爱的。我在巴西尔开了一家花店。我只是来看看我弟弟 Hester，顺便带来一点花香的快乐。"
      }
     },
     {
@@ -49490,7 +49477,7 @@
       "en": "I've got the most beautiful flowers you'll ever lay eyes on. Roses, lilies, daisies, you name it.",
       "es": "Tengo las flores más hermosas que verás en tu vida. Rosas, lirios, margaritas, lo que quieras.",
       "pt": "Tenho as flores mais lindas que você já viu. Rosas, lírios, margaridas, o que você quiser.",
-      "zh": "我这儿有你见过的最美的花。玫瑰、百合、雏菊，你想要什么都有。"
+      "zh": "我这儿有你见过的最美的花。Rose、百合、雏菊，你想要什么都有。"
      }
     },
     {
@@ -49544,7 +49531,7 @@
       "en": "Well, dearie, I'm not the best guide around town. Have you tried talking with my husband, Sigurd? He's just south from here!",
       "es": "Bueno, querido, no soy la mejor guía de la ciudad. ¿Has intentado hablar con mi esposo, Sigurd? ¡Está justo al sur de aquí!",
       "pt": "Bem, querido, não sou a melhor guia da cidade. Você já tentou falar com meu marido, Sigurd? Ele está logo ao sul daqui!",
-      "zh": "嗯，小家伙，我可不是什么好向导。你找我丈夫西古德聊过吗？他就在这儿往南一点！"
+      "zh": "嗯，小家伙，我可不是什么好向导。你找我丈夫 Sigurd 聊过吗？他就在这儿往南一点！"
      }
     },
     {
@@ -49621,7 +49608,7 @@
       "en": "Basile is a bustling city with a big port. I live there with my husband Sigurd. It's under construction, but it's going to be a lovely place once it's done.",
       "es": "Basile es una ciudad bulliciosa con un gran puerto. Vivo allí con mi esposo Sigurd. Está en construcción, pero será un lugar encantador cuando esté terminado.",
       "pt": "Basile é uma cidade movimentada com um grande porto. Eu moro lá com meu marido Sigurd. Está em construção, mas vai ser um lugar encantador quando estiver pronto.",
-      "zh": "巴西尔是一座熙熙攘攘的大城市，有个大港口。我和我丈夫西古德就住在那儿。现在还在建设中，不过建好以后一定会是个可爱的地方。"
+      "zh": "巴西尔是一座熙熙攘攘的大城市，有个大港口。我和我丈夫 Sigurd 就住在那儿。现在还在建设中，不过建好以后一定会是个可爱的地方。"
      }
     },
     {
@@ -49782,7 +49769,7 @@
       "en": "Cedric! Yes, I know him, he oversees the monastery just up north. Not much of a talker.",
       "es": "¡Cedric! Sí, lo conozco, supervisa el monasterio al norte. No habla mucho.",
       "pt": "Cedric! Sim, eu o conheço, ele supervisiona o mosteiro ao norte. Não fala muito.",
-      "zh": "塞德里克！是啊，我认识他，他负责管理北边不远的修道院。不太爱说话。"
+      "zh": "Cedric！是啊，我认识他，他负责管理北边不远的修道院。不太爱说话。"
      }
     },
     {
@@ -49812,7 +49799,7 @@
       "en": "My husband Sigurd owns the pub to the south. Go check him out when you can!",
       "es": "Mi esposo Sigurd es dueño de la taberna al sur. ¡Visítalo cuando puedas!",
       "pt": "Meu marido Sigurd é dono da taverna ao sul. Visite-o quando puder!",
-      "zh": "我丈夫西古德在南边开了家酒馆。有空去看看他吧！"
+      "zh": "我丈夫 Sigurd 在南边开了家酒馆。有空去看看他吧！"
      }
     },
     {
@@ -49877,7 +49864,7 @@
       "en": "Wilfred? I think I know him, he works in the trader's square if I remember correctly.",
       "es": "¿Wilfred? Creo que lo conozco, trabaja en la plaza de los mercaderes si recuerdo correctamente.",
       "pt": "Wilfred? Acho que o conheço, ele trabalha na praça dos mercadores se não me engano.",
-      "zh": "威尔弗雷德？我想我认识他，要是我没记错的话，他在商贩广场干活。"
+      "zh": "Wilfred？我想我认识他，要是我没记错的话，他在商贩广场干活。"
      }
     },
     {
@@ -49916,7 +49903,7 @@
     "en": "Oh, I'm not really working with the caravan, dear. I have a flower shop back in Basile. I'm just here to visit my brother, Hester, and spread a bit of floral joy.",
     "es": "Oh, en realidad no trabajo con la caravana, querido. Tengo una floristería en Basile. Solo estoy aquí para visitar a mi hermano, Hester, y compartir un poco de alegría floral.",
     "pt": "Oh, não estou realmente trabalhando com a caravana, querido. Tenho uma floricultura em Basile. Estou aqui apenas para visitar meu irmão, Hester, e espalhar um pouco de alegria floral.",
-    "zh": "哦，我其实不是商队的人，亲爱的。我在巴西尔开了一家花店。我只是来看看我弟弟赫斯特，顺便带来一点花香的快乐。"
+    "zh": "哦，我其实不是商队的人，亲爱的。我在巴西尔开了一家花店。我只是来看看我弟弟 Hester，顺便带来一点花香的快乐。"
    },
    "near": [],
    "quests": [
@@ -50280,7 +50267,7 @@
       "en": "King Charles? He's the king, I suppose. I don't really have much of an opinion on him.",
       "es": "¿Rey Charles? Es el rey, supongo. Realmente no tengo mucha opinión sobre él.",
       "pt": "Rei Charles? Ele é o rei, suponho. Não tenho muito o que dizer sobre ele.",
-      "zh": "查尔斯国王？他是国王，我想是吧。我对他也没什么特别的看法。"
+      "zh": "Charles 国王？他是国王，我想是吧。我对他也没什么特别的看法。"
      }
     },
     {
@@ -50822,7 +50809,7 @@
       "en": "King Charles, as the ruler, has his responsibilities. I hope he can bring safety and stability to Basile.",
       "es": "El Rey Charles, como gobernante, tiene sus responsabilidades. Espero que pueda traer seguridad y estabilidad a Basile.",
       "pt": "Rei Charles, como governante, tem suas responsabilidades. Espero que ele possa trazer segurança e estabilidade para Basile.",
-      "zh": "查尔斯国王身为统治者，自有他的责任。我希望他能给巴西尔带来安全与稳定。"
+      "zh": "Charles 国王身为统治者，自有他的责任。我希望他能给巴西尔带来安全与稳定。"
      }
     },
     {
@@ -51014,7 +51001,7 @@
       "en": "The new market is a marking on Basile! It has opened many doors for me and Reginald. You can find me there by the morning.",
       "es": "¡El nuevo mercado es todo un hito para Basile! Nos ha abierto muchas puertas a Reginald y a mí. Puedes encontrarme allí por la mañana.",
       "pt": "O novo mercado é uma marca em Basile! Abriu muitas portas para mim e Reginald. Você pode me encontrar lá pela manhã.",
-      "zh": "新集市可是巴西尔的一大标志！它为我和雷金纳德打开了许多扇门。早上你可以在那里找到我。"
+      "zh": "新集市可是巴西尔的一大标志！它为我和 Reginald 打开了许多扇门。早上你可以在那里找到我。"
      }
     },
     {
@@ -51044,7 +51031,7 @@
       "en": "Oh, I am not a very good teacher... You should talk to Dewey, in the caravan. I've heard he is teaching a cooking course!",
       "es": "Oh, no soy muy buena maestra... Deberías hablar con Dewey, en la caravana. ¡He oído que está enseñando un curso de cocina!",
       "pt": "Ah, não sou uma boa professora... Você deveria falar com Dewey, na caravana. Ouvi dizer que ele está ensinando um curso de culinária!",
-      "zh": "哦，我可不是个好老师……你应该去找商队里的杜威谈谈。我听说他正在开烹饪课程呢！"
+      "zh": "哦，我可不是个好老师……你应该去找商队里的 Dewey 谈谈。我听说他正在开烹饪课程呢！"
      }
     },
     {
@@ -51319,7 +51306,7 @@
         "en": "King Charles, as the ruler, has his responsibilities. I hope he can bring safety and stability to Basile.",
         "es": "El Rey Charles, como gobernante, tiene sus responsabilidades. Espero que pueda traer seguridad y estabilidad a Basile.",
         "pt": "Rei Charles, como governante, tem suas responsabilidades. Espero que ele possa trazer segurança e estabilidade para Basile.",
-        "zh": "查尔斯国王身为统治者，自有他的责任。我希望他能给巴西尔带来安全与稳定。"
+        "zh": "Charles 国王身为统治者，自有他的责任。我希望他能给巴西尔带来安全与稳定。"
        }
       },
       {
@@ -51427,7 +51414,7 @@
         "en": "Oh... Cedric? He's an odd one, I have seen him around.",
         "es": "Oh... ¿Cedric? Es raro, lo he visto por ahí.",
         "pt": "Ah... Cedric? Ele é estranho, já o vi por aí.",
-        "zh": "哦……塞德里克？他是个怪人，我在附近见过他。"
+        "zh": "哦……Cedric？他是个怪人，我在附近见过他。"
        }
       },
       {
@@ -51481,7 +51468,7 @@
         "en": "Oh, I am not a very good teacher... You should talk to Dewey, in the caravan. I've heard he is teaching a cooking course!",
         "es": "Oh, no soy muy buena maestra... Deberías hablar con Dewey, en la caravana. ¡He oído que está enseñando un curso de cocina!",
         "pt": "Ah, não sou uma boa professora... Você deveria falar com Dewey, na caravana. Ouvi dizer que ele está ensinando um curso de culinária!",
-        "zh": "哦，我可不是个好老师……你应该去找商队里的杜威谈谈。我听说他正在开烹饪课程呢！"
+        "zh": "哦，我可不是个好老师……你应该去找商队里的 Dewey 谈谈。我听说他正在开烹饪课程呢！"
        }
       },
       {
@@ -51537,6 +51524,13 @@
        }
       },
       {
+       "item": "larder",
+       "price": 400,
+       "stock": {
+        "kind": "unlimited"
+       }
+      },
+      {
        "item": "meaty-dish",
        "price": 150,
        "stock": {
@@ -51566,6 +51560,13 @@
        "stock": {
         "kind": "limited",
         "n": 10
+       }
+      },
+      {
+       "item": "stove",
+       "price": 450,
+       "stock": {
+        "kind": "unlimited"
        }
       }
      ],
@@ -51630,11 +51631,25 @@
        }
       },
       {
+       "item": "cooking-pot",
+       "price": 40,
+       "stock": {
+        "kind": "unlimited"
+       }
+      },
+      {
        "item": "spicy-stew",
        "price": 50,
        "stock": {
         "kind": "limited",
         "n": 10
+       }
+      },
+      {
+       "item": "steel-pan",
+       "price": 600,
+       "stock": {
+        "kind": "unlimited"
        }
       }
      ],
@@ -51809,7 +51824,7 @@
       "en": "Eh, I am just Martem. Clothier. Not big man, not bad man. People like my cloth, maybe.",
       "es": "Eh, solo soy Martem. Sastre. No soy hombre importante, no soy hombre malo. A la gente le gusta mi tela, quizás.",
       "pt": "Eh, sou apenas Martem. Alfaiate. Não sou homem grande, não sou homem mau. As pessoas gostam do meu tecido, talvez.",
-      "zh": "Eh，我只是马尔特姆。裁缝。不是大人物，也不是坏人。人们喜欢我的布，也许吧。"
+      "zh": "Eh，我只是 Martem。裁缝。不是大人物，也不是坏人。人们喜欢我的布，也许吧。"
      }
     },
     {
@@ -52246,7 +52261,7 @@
       "en": "I'm a botanist, dear, same as Sal.",
       "es": "Soy botánica, querido, igual que Sal.",
       "pt": "Sou botânica, querido, assim como Sal.",
-      "zh": "我是个植物学家，亲爱的，和萨尔一样。"
+      "zh": "我是个植物学家，亲爱的，和 Sal 一样。"
      }
     },
     {
@@ -52305,7 +52320,7 @@
       "en": "Oh dear... I was never good around Dorosam, Sal is the one that knows how to navigate these parts!",
       "es": "Oh querido... Nunca fui buena en los alrededores de Dorosam, ¡Sal es quien sabe navegar por estas partes!",
       "pt": "Oh querido... Eu nunca fui boa nos arredores de Dorosam, Sal é quem sabe navegar por essas partes!",
-      "zh": "哎呀，亲爱的……我在多罗萨姆一带从来就不行，认路还得靠萨尔！"
+      "zh": "哎呀，亲爱的……我在多罗萨姆一带从来就不行，认路还得靠 Sal！"
      }
     },
     {
@@ -52323,7 +52338,7 @@
       "en": "I'm a decent forager and help Sal at home.",
       "es": "Soy una recolectora decente y ayudo a Sal en casa.",
       "pt": "Eu sou uma coletora decente e ajudo Sal em casa.",
-      "zh": "我采集还算在行，在家里帮萨尔打打下手。"
+      "zh": "我采集还算在行，在家里帮 Sal 打打下手。"
      }
     },
     {
@@ -52472,7 +52487,7 @@
       "en": "Violet's been good to us, Sal and me. Can't complain.",
       "es": "Violet ha sido buena con nosotros, Sal y yo. No me puedo quejar.",
       "pt": "Violet tem sido boa para nós, Sal e eu. Não posso reclamar.",
-      "zh": "薇尔莉特一直待我和萨尔不错。没什么可抱怨的。"
+      "zh": "Violet 一直待我和 Sal 不错。没什么可抱怨的。"
      }
     },
     {
@@ -52684,7 +52699,7 @@
     "en": "I'm a botanist, dear, same as Sal.",
     "es": "Soy botánica, querido, igual que Sal.",
     "pt": "Sou botânica, querido, assim como Sal.",
-    "zh": "我是个植物学家，亲爱的，和萨尔一样。"
+    "zh": "我是个植物学家，亲爱的，和 Sal 一样。"
    },
    "near": [],
    "quests": [
@@ -52971,7 +52986,7 @@
       "en": "If you're looking for a job, you should ask Baldwin, he might have some work that needs to be done.",
       "es": "Si estás buscando trabajo, deberías preguntarle a Baldwin, puede que tenga algo que necesite hacerse.",
       "pt": "Se você está procurando emprego, deveria perguntar a Baldwin, ele pode ter algum trabalho que precisa ser feito.",
-      "zh": "要是你在找活干，可以去问问鲍德温，他那儿说不定有活要人做。"
+      "zh": "要是你在找活干，可以去问问 Baldwin，他那儿说不定有活要人做。"
      }
     },
     {
@@ -53126,7 +53141,7 @@
       "en": "Merida is a fine woman, don't you think?",
       "es": "Merida es una mujer hermosa, ¿no crees?",
       "pt": "Merida é uma bela mulher, não acha?",
-      "zh": "梅里达是位很出色的女士，你说呢？"
+      "zh": "Merida 是位很出色的女士，你说呢？"
      }
     },
     {
@@ -53737,7 +53752,7 @@
       "en": "King Charles? He's a complicated man. Let's just say I have my own opinions about him.",
       "es": "¿Rey Charles? Es un hombre complicado. Digamos simplemente que tengo mis propias opiniones sobre él.",
       "pt": "Rei Charles? Ele é um homem complicado. Digamos apenas que tenho minhas próprias opiniões sobre ele.",
-      "zh": "查尔斯国王？他是个复杂的人。这么说吧，我对他有自己的看法。"
+      "zh": "Charles 国王？他是个复杂的人。这么说吧，我对他有自己的看法。"
      }
     },
     {
@@ -53881,7 +53896,7 @@
       "en": "I've heard whispers about them. Bresenham, Perlin, and Euler, right? They keep watch over Basile from the towers, or so they say.",
       "es": "He oído rumores sobre ellos. Bresenham, Perlin y Euler, ¿verdad? Vigilan Basile desde las torres, o eso dicen.",
       "pt": "Ouvi sussurros sobre eles. Bresenham, Perlin e Euler, certo? Eles vigiam Basile das torres, ou assim dizem.",
-      "zh": "我听到过一些关于他们的风声。布雷森汉姆、珀林和欧拉，对吧？听说他们在塔楼上守望着巴西尔。"
+      "zh": "我听到过一些关于他们的风声。Bresenham、Perlin 和 Euler，对吧？听说他们在塔楼上守望着巴西尔。"
      }
     },
     {
@@ -54352,7 +54367,7 @@
       "en": "Edmund is a wise and noble monk. I hold him in the highest regard and am grateful for his guidance and companionship.",
       "es": "Edmund es un monje sabio y noble. Lo tengo en la más alta estima y agradezco su guía y compañía.",
       "pt": "Edmund é um monge sábio e nobre. Tenho-o na mais alta estima e sou grato por sua orientação e companheirismo.",
-      "zh": "埃德蒙是一位睿智而高贵的僧侣。我对他万分敬重，也感激他的指引与陪伴。"
+      "zh": "Edmund 是一位睿智而高贵的僧侣。我对他万分敬重，也感激他的指引与陪伴。"
      }
     },
     {
@@ -54411,7 +54426,7 @@
       "en": "King Charles is a just ruler who cares deeply for his people. His leadership has been a guiding light in these trying times.",
       "es": "El Rey Charles es un gobernante justo que se preocupa profundamente por su pueblo. Su liderazgo ha sido una luz guía en estos tiempos difíciles.",
       "pt": "Rei Charles é um governante justo que se preocupa profundamente com seu povo. Sua liderança tem sido uma luz guia nestes tempos difíceis.",
-      "zh": "查尔斯国王是一位公正的统治者，深爱着他的子民。在这艰难的时期，他的领导就是一盏指路明灯。"
+      "zh": "Charles 国王是一位公正的统治者，深爱着他的子民。在这艰难的时期，他的领导就是一盏指路明灯。"
      }
     },
     {
@@ -54429,7 +54444,7 @@
       "en": "Queen Merida is a compassionate and wise woman. There are rumors about her, but I believe she has the best interests of Basile at heart.",
       "es": "La Reina Merida es una mujer compasiva y sabia. Hay rumores sobre ella, pero creo que tiene los mejores intereses de Basile en el corazón.",
       "pt": "Rainha Merida é uma mulher compassiva e sábia. Há rumores sobre ela, mas acredito que ela tem os melhores interesses de Basile no coração.",
-      "zh": "梅里达女王是一位富有同情心又睿智的女子。关于她有些传言，但我相信她心里装的是巴西尔的最大利益。"
+      "zh": "Merida 女王是一位富有同情心又睿智的女子。关于她有些传言，但我相信她心里装的是巴西尔的最大利益。"
      }
     },
     {
@@ -54513,7 +54528,7 @@
       "en": "Cedric is a mysterious and unsettling man. I do not trust him and believe it is wise to keep one's distance from him.",
       "es": "Cedric es un hombre misterioso e inquietante. No confío en él y creo que es prudente mantener la distancia de él.",
       "pt": "Cedric é um homem misterioso e perturbador. Não confio nele e acredito que é sábio manter distância dele.",
-      "zh": "塞德里克是个神秘又让人不安的人。我不信任他，我想与他保持距离才是明智之举。"
+      "zh": "Cedric 是个神秘又让人不安的人。我不信任他，我想与他保持距离才是明智之举。"
      }
     },
     {
@@ -54537,7 +54552,7 @@
       "en": "My brother Seymour is a dedicated caretaker of the mausoleum in the plains region. He is a kind and honorable man, and I am proud to call him my brother.",
       "es": "Mi hermano Seymour es un cuidador dedicado del mausoleo en la región de las llanuras. Es un hombre bondadoso y honorable, y estoy orgulloso de llamarlo mi hermano.",
       "pt": "Meu irmão Seymour é um zelador dedicado do mausoléu na região das planícies. Ele é um homem bondoso e honrado, e tenho orgulho de chamá-lo de meu irmão.",
-      "zh": "我的兄弟西摩是平原地区陵墓的尽职看守人。他善良又正直，我很自豪能称他为兄弟。"
+      "zh": "我的兄弟 Seymour 是平原地区陵墓的尽职看守人。他善良又正直，我很自豪能称他为兄弟。"
      }
     },
     {
@@ -54615,7 +54630,7 @@
       "en": "Oh, I remember Cain. We used to be friends back in monastery training.",
       "es": "Ah, recuerdo a Cain. Solíamos ser amigos durante el entrenamiento en el monasterio.",
       "pt": "Ah, me lembro de Cain. Costumávamos ser amigos durante o treinamento no mosteiro.",
-      "zh": "哦，我记得凯恩。我们以前在修道院受训时是朋友。"
+      "zh": "哦，我记得 Cain。我们以前在修道院受训时是朋友。"
      }
     },
     {
@@ -54847,7 +54862,7 @@
       "en": "Welcome, dear. I'm Meredith. Looking for something exquisite?",
       "es": "Bienvenido, querido. Soy Meredith. ¿Buscas algo exquisito?",
       "pt": "Bem-vinda, querida. Sou Meredith. Procurando algo requintado?",
-      "zh": "欢迎，亲爱的。我是梅雷迪思。想找点精美的东西吗？"
+      "zh": "欢迎，亲爱的。我是 Meredith。想找点精美的东西吗？"
      }
     },
     {
@@ -55074,7 +55089,7 @@
       "en": "Queen Merida, she's part of the royalty, I suppose. I don't concern myself with such matters.",
       "es": "La Reina Merida, es parte de la realeza, supongo. No me preocupo por tales asuntos.",
       "pt": "Rainha Merida, ela faz parte da realeza, suponho. Não me preocupo com tais assuntos.",
-      "zh": "梅里达女王啊，我想她是王室成员吧。这类事我不操心。"
+      "zh": "Merida 女王啊，我想她是王室成员吧。这类事我不操心。"
      }
     },
     {
@@ -55787,7 +55802,7 @@
       "en": "Right now Thibault is my right hand when overseeing the construction of the castle. Working with him has been a delight. He is not afraid of telling me no!",
       "es": "Ahora Thibault es mi mano derecha al supervisar la construcción del castillo. Trabajar con él ha sido un placer. ¡No tiene miedo de decirme que no!",
       "pt": "Agora Thibault é meu braço direito ao supervisionar a construção do castelo. Trabalhar com ele tem sido um prazer. Ele não tem medo de me dizer não!",
-      "zh": "眼下在监督城堡的建造时，蒂博是我的左膀右臂。和他共事是一种乐趣。他可不怕对我说不！"
+      "zh": "眼下在监督城堡的建造时，Thibault 是我的左膀右臂。和他共事是一种乐趣。他可不怕对我说不！"
      }
     },
     {
@@ -55823,7 +55838,7 @@
       "en": "The affairs of shippers are resolved with Yseult.",
       "es": "Los asuntos de los transportistas se resuelven con Yseult.",
       "pt": "Os assuntos dos armadores são resolvidos com Yseult.",
-      "zh": "运货鼠的事务，去找伊索尔特解决。"
+      "zh": "运货鼠的事务，去找 Yseult 解决。"
      }
     },
     {
@@ -56664,7 +56679,7 @@
       "en": "Fergus is a friend, I value him highly.",
       "es": "Fergus es un amigo, lo valoro mucho.",
       "pt": "Fergus é um amigo, eu o valorizo muito.",
-      "zh": "弗格斯是我的朋友，我很看重他。"
+      "zh": "Fergus 是我的朋友，我很看重他。"
      }
     },
     {
@@ -56745,10 +56760,6 @@
       "quest:q1216"
      ],
      "buys": [
-      {
-       "item": "blessed-amulet",
-       "price": 1500
-      },
       {
        "item": "stone-staff",
        "price": 1000
@@ -56971,7 +56982,7 @@
       "en": "I'm learning to be a botanist, under the guidance of Tansy and Jebediah.",
       "es": "Estoy aprendiendo a ser botánica, bajo la guía de Tansy y Jebediah.",
       "pt": "Estou aprendendo a ser botânica, sob a orientação de Tansy e Jebediah.",
-      "zh": "我在学做植物学家，由坦西和杰贝迪亚指导我。"
+      "zh": "我在学做植物学家，由 Tansy 和杰贝迪亚指导我。"
      }
     },
     {
@@ -56989,7 +57000,7 @@
       "en": "Violet is the one teaching me all about trade.",
       "es": "Violet es quien me está enseñando todo sobre el comercio.",
       "pt": "Violet é quem está me ensinando tudo sobre comércio.",
-      "zh": "薇尔莉特正在教我所有关于买卖的事。"
+      "zh": "Violet 正在教我所有关于买卖的事。"
      }
     },
     {
@@ -57043,7 +57054,7 @@
       "en": "Oh, I can help! Find a small little hut somewhere near Violet's house, that's a secret blue tunnel that can lead back to the west!",
       "es": "¡Oh, puedo ayudar! Encuentra una pequeña cabaña en algún lugar cerca de la casa de Violet: ¡ahí hay un túnel azul secreto que lleva de vuelta al oeste!",
       "pt": "Oh, posso ajudar! Encontre uma pequena cabana perto da casa de Violet, lá tem um túnel azul secreto que leva de volta ao oeste!",
-      "zh": "哦，这个我能帮上忙！在薇尔莉特家附近找一间小小的木屋，那里有一条隐秘的蓝色隧道，能通回西边！"
+      "zh": "哦，这个我能帮上忙！在 Violet 家附近找一间小小的木屋，那里有一条隐秘的蓝色隧道，能通回西边！"
      }
     },
     {
@@ -57210,7 +57221,7 @@
       "en": "Miss Violet's amazing! She's teaching me so much about Dorosam.",
       "es": "¡La señorita Violet es increíble! Me está enseñando mucho sobre Dorosam.",
       "pt": "Senhorita Violet é incrível! Ela está me ensinando tanto sobre Dorosam.",
-      "zh": "薇尔莉特小姐太棒了！她教了我好多关于多罗萨姆的事。"
+      "zh": "Violet 小姐太棒了！她教了我好多关于多罗萨姆的事。"
      }
     },
     {
@@ -57300,7 +57311,7 @@
       "en": "Cain is such a nice person! I visit him everytime I can, which isn't very often, sadly.",
       "es": "¡Cain es una persona tan agradable! Lo visito cada vez que puedo, lo cual tristemente no es muy a menudo.",
       "pt": "Cain é uma pessoa tão gentil! Eu o visito sempre que posso, o que infelizmente não é muito frequente.",
-      "zh": "凯恩人太好了！我一有空就去看他，可惜不怎么常有空。"
+      "zh": "Cain 人太好了！我一有空就去看他，可惜不怎么常有空。"
      }
     },
     {
@@ -57387,7 +57398,7 @@
     "en": "I'm learning to be a botanist, under the guidance of Tansy and Jebediah.",
     "es": "Estoy aprendiendo a ser botánica, bajo la guía de Tansy y Jebediah.",
     "pt": "Estou aprendendo a ser botânica, sob a orientação de Tansy e Jebediah.",
-    "zh": "我在学做植物学家，由坦西和杰贝迪亚指导我。"
+    "zh": "我在学做植物学家，由 Tansy 和杰贝迪亚指导我。"
    },
    "near": [
     "npc:jebidiah"
@@ -57616,7 +57627,7 @@
       "en": "Nebil. Remember it! Ye won't meet many like me.",
       "es": "Nebil. ¡Recuérdalo! No encontrarás muchos como yo.",
       "pt": "Nebil. Lembra desse nome! Não vais encontrar muitos como eu.",
-      "zh": "内比尔。记住了！像我这样的人，你可遇不到几个。"
+      "zh": "Nebil。记住了！像我这样的人，你可遇不到几个。"
      }
     },
     {
@@ -57675,7 +57686,7 @@
       "en": "Kazim supplies quartz. I supply patience for his prices.",
       "es": "Kazim suministra cuarzo. Yo suministro paciencia para sus precios.",
       "pt": "Kazim fornece quartzo. Eu forneço paciência para os preços dele.",
-      "zh": "卡齐姆供应石英。我供应的，是对付他那价格的耐心。"
+      "zh": "Kazim 供应石英。我供应的，是对付他那价格的耐心。"
      }
     },
     {
@@ -57693,7 +57704,7 @@
       "en": "Ismet sells steel. Reliable. Predictable. I sell what steel protects.",
       "es": "Ismet vende acero. Confiable. Predecible. Yo vendo lo que el acero protege.",
       "pt": "Ismet vende aço. Confiável. Previsível. Eu vendo o que o aço protege.",
-      "zh": "伊斯梅特卖钢。靠得住，一成不变。我卖的，是钢所守护的东西。"
+      "zh": "Ismet 卖钢。靠得住，一成不变。我卖的，是钢所守护的东西。"
      }
     },
     {
@@ -58091,7 +58102,7 @@
       "en": "Newell! That's my name, my friends used to give me some steam over it.",
       "es": "¡Newell! Ese es mi nombre, mis amigos solían burlarse de mí por eso.",
       "pt": "Newell! Esse é o meu nome, meus amigos costumavam me provocar por causa dele.",
-      "zh": "纽厄尔！这就是我的名字，朋友们以前老拿它拿我开涮。"
+      "zh": "Newell！这就是我的名字，朋友们以前老拿它拿我开涮。"
      }
     },
     {
@@ -58212,10 +58223,6 @@
        "price": 50
       },
       {
-       "item": "outfit-change",
-       "price": 25
-      },
-      {
        "item": "world-chat",
        "price": 25
       }
@@ -58263,14 +58270,6 @@
       {
        "item": "house-voucher",
        "price": 50,
-       "stock": {
-        "kind": "limited",
-        "n": 10
-       }
-      },
-      {
-       "item": "outfit-change",
-       "price": 25,
        "stock": {
         "kind": "limited",
         "n": 10
@@ -59171,7 +59170,7 @@
       "en": "No. Talk to Baldwin in Capital, he teach me.",
       "es": "No. Hablar con Baldwin en Capital, él enseñar yo.",
       "pt": "Não. Falar com Baldwin na Capital, ele ensinar eu.",
-      "zh": "不。去首都找鲍德温，他教我。"
+      "zh": "不。去首都找 Baldwin，他教我。"
      }
     },
     {
@@ -59404,7 +59403,7 @@
       "en": "Ropes, nets, maybe fish? That's the usual.",
       "es": "¿Cuerdas, redes, tal vez pescado? Eso es lo usual.",
       "pt": "Cordas, redes, talvez peixe? Isso é o normal.",
-      "zh": "绳子，渔网，也许鱼？一般就这些。"
+      "zh": "Rope，渔网，也许鱼？一般就这些。"
      }
     },
     {
@@ -59505,7 +59504,7 @@
       "en": "I'm Nunie. People know I work, keep to myself. Nothing more, nothing less.",
       "es": "Soy Nunie. La gente sabe que trabajo, me ocupo de lo mío. Nada más, nada menos.",
       "pt": "Sou Nunie. As pessoas sabem que trabalho, cuido da minha vida. Nada mais, nada menos.",
-      "zh": "我是努尼。大家都知道我干活，不惹事。没别的了。"
+      "zh": "我是 Nunie。大家都知道我干活，不惹事。没别的了。"
      }
     },
     {
@@ -60485,7 +60484,7 @@
       "en": "Greetings! I'm Opal, the equipment trader. Let's talk gear and gear only. What do you need for your next adventure?",
       "es": "¡Saludos! Soy Opal, la mercader de equipamiento. Hablemos de equipo y solo de equipo. ¿Qué necesitas para tu próxima aventura?",
       "pt": "Saudações! Sou Opal, a mercadora de equipamentos. Vamos falar de equipamento e só de equipamento. O que você precisa para sua próxima aventura?",
-      "zh": "你好！我是奥帕尔，装备商人。咱们只聊装备，别的不谈。你下一次冒险需要点什么？"
+      "zh": "你好！我是 Opal，装备商人。咱们只聊装备，别的不谈。你下一次冒险需要点什么？"
      }
     },
     {
@@ -60575,7 +60574,7 @@
       "en": "Well, see, my equipment stall is on the eastern side of the camp and... well you should probably ask Gavin.",
       "es": "Bueno, verás, mi puesto de equipamiento está en el lado este del campamento y... bueno, probablemente deberías preguntarle a Gavin.",
       "pt": "Bem, veja, minha barraca de equipamentos fica no lado leste do acampamento e... bem, você provavelmente deveria perguntar ao Gavin.",
-      "zh": "呃，是这样，我的装备摊在营地东边，而且……嗯，你还是去问问加文吧。"
+      "zh": "呃，是这样，我的装备摊在营地东边，而且……嗯，你还是去问问 Gavin 吧。"
      }
     },
     {
@@ -61386,7 +61385,7 @@
       "en": "Rasobar's not someone to trifle with, that's for sure.",
       "es": "Rasobar no es alguien con quien jugar, eso es seguro.",
       "pt": "Rasobar não é alguém com quem se deve brincar, isso é certo.",
-      "zh": "拉索巴可不是好惹的人，这一点没错。"
+      "zh": "Rasobar 可不是好惹的人，这一点没错。"
      }
     },
     {
@@ -61620,7 +61619,7 @@
       "en": "Directions around? Better find Gavin and ask him.",
       "es": "¿Buscas direcciones? Mejor encuentra a Gavin y pregúntale.",
       "pt": "Procurando direções? Melhor encontrar Gavin e perguntar a ele.",
-      "zh": "问路？你最好去找加文问问他。"
+      "zh": "问路？你最好去找 Gavin 问问他。"
      }
     },
     {
@@ -62069,7 +62068,7 @@
       "en": "Name's Ozrid. How can I help?",
       "es": "Me llamo Ozrid. ¿Cómo puedo ayudar?",
       "pt": "Meu nome é Ozrid. Como posso ajudar?",
-      "zh": "我叫奥兹里德。有什么能帮你的？"
+      "zh": "我叫 Ozrid。有什么能帮你的？"
      }
     },
     {
@@ -62087,7 +62086,7 @@
       "en": "I am Ozrid, I can fix things you screwed up, you see.",
       "es": "Soy Ozrid, puedo arreglar cosas que has estropeado, ¿ves?",
       "pt": "Eu sou Ozrid, posso consertar coisas que você estragou, entende.",
-      "zh": "我是奥兹里德，你搞砸的东西我都能修好，明白吧。"
+      "zh": "我是 Ozrid，你搞砸的东西我都能修好，明白吧。"
      }
     },
     {
@@ -62379,7 +62378,7 @@
       "en": "We had a little fight with him, Tim couldn't stand the guy.",
       "es": "Tuvimos una pequeña pelea con él, Tim no soportaba al tipo.",
       "pt": "Tivemos uma pequena briga com ele, Tim não aguentava o cara.",
-      "zh": "我们跟他起过一点冲突，蒂姆受不了那家伙。"
+      "zh": "我们跟他起过一点冲突，Tim 受不了那家伙。"
      }
     },
     {
@@ -62460,7 +62459,7 @@
     "en": "I am Ozrid, I can fix things you screwed up, you see.",
     "es": "Soy Ozrid, puedo arreglar cosas que has estropeado, ¿ves?",
     "pt": "Eu sou Ozrid, posso consertar coisas que você estragou, entende.",
-    "zh": "我是奥兹里德，你搞砸的东西我都能修好，明白吧。"
+    "zh": "我是 Ozrid，你搞砸的东西我都能修好，明白吧。"
    },
    "near": [
     "npc:a-hooded-figure",
@@ -63073,7 +63072,7 @@
       "en": "My reputation is great! I am known as Perlin the crazy! Perlin the fool! Exactly how I wanted! Hohoho!",
       "es": "¡Mi reputación es estupenda! ¡Me conocen como Perlin el loco! ¡Perlin el necio! ¡Exactamente como quería! ¡Jojojo!",
       "pt": "Minha reputação é ótima! Sou conhecido como Perlin, o louco! Perlin, o tolo! Exatamente como eu queria! Hohoho!",
-      "zh": "我的名声可大了！人称疯子珀林！傻瓜珀林！正合我意！呵呵呵！"
+      "zh": "我的名声可大了！人称疯子 Perlin！傻瓜 Perlin！正合我意！呵呵呵！"
      }
     },
     {
@@ -63121,7 +63120,7 @@
       "en": "Charles is a good man! Much admiration for him! He also pays my salary! Hohoho!",
       "es": "¡Charles es un buen hombre! ¡Mucha admiración por él! ¡También paga mi salario! ¡Jojojo!",
       "pt": "Charles é um bom homem! Muita admiração por ele! Ele também paga meu salário! Hohoho!",
-      "zh": "查尔斯是个好人！我很敬佩他！他还给我发薪水呢！呵呵呵！"
+      "zh": "Charles 是个好人！我很敬佩他！他还给我发薪水呢！呵呵呵！"
      }
     },
     {
@@ -63175,7 +63174,7 @@
       "en": "Apogea! Hohoho! The land of magic! Mystery! Goblins and Trolls!",
       "es": "¡Apogea! ¡Hohoho! ¡La tierra de la magia! ¡Misterio! ¡Goblins y Trolls!",
       "pt": "Apogea! Hohoho! A terra da magia! Mistério! Goblins e Trolls!",
-      "zh": "阿波吉亚！呵呵呵！魔法之地！神秘之地！还有哥布林和巨魔！"
+      "zh": "阿波吉亚！呵呵呵！魔法之地！神秘之地！还有 Goblin 和巨魔！"
      }
     },
     {
@@ -63497,7 +63496,7 @@
       "en": "We're in the rune school! From Miss Brigitte.",
       "es": "¡Estamos en la escuela de runas! De la Señorita Brigitte.",
       "pt": "Estamos na escola de runas! Da Senhorita Brigitte.",
-      "zh": "我们在符文学校！布丽吉特小姐的学校。"
+      "zh": "我们在符文学校！Brigitte 小姐的学校。"
      }
     },
     {
@@ -63567,7 +63566,7 @@
       "en": "I've heard that Dee and Vee are planning something special for Miss Brigitte too.",
       "es": "He oído que Dee y Vee están planeando algo especial para la Señorita Brigitte también.",
       "pt": "Ouvi dizer que Dee e Vee estão planejando algo especial para a Senhorita Brigitte também.",
-      "zh": "我听说迪和薇也在为布丽吉特小姐准备特别的东西。"
+      "zh": "我听说迪和薇也在为 Brigitte 小姐准备特别的东西。"
      }
     },
     {
@@ -63735,7 +63734,7 @@
       "en": "That's my name, Perry Otter.",
       "es": "Ese es mi nombre, Perry Otter.",
       "pt": "Esse é meu nome, Perry Otter.",
-      "zh": "那是我的名字，佩里·奥特。"
+      "zh": "那是我的名字，Perry·奥特。"
      }
     },
     {
@@ -64133,7 +64132,7 @@
       "en": "Fergus is a man of burdens. I respect his strength. He has done what must be done.",
       "es": "Fergus es un hombre de cargas. Respeto su fuerza. Ha hecho lo que debía hacerse.",
       "pt": "Fergus é um homem de fardos. Respeito sua força. Ele fez o que precisava ser feito.",
-      "zh": "弗格斯是个背负重担的人。我敬佩他的坚强。他做了必须去做的事。"
+      "zh": "Fergus 是个背负重担的人。我敬佩他的坚强。他做了必须去做的事。"
      }
     },
     {
@@ -65677,7 +65676,7 @@
       "en": "If you want to know your way around Basile, you should definitely talk to Sigurd at his pub.",
       "es": "Si quieres conocer los caminos de Basile, definitivamente deberías hablar con Sigurd en su taberna.",
       "pt": "Se você quer conhecer os caminhos de Basile, deveria definitivamente falar com Sigurd em seu bar.",
-      "zh": "你要是想摸清巴西尔的门道，一定得去他的酒馆找西古德聊聊。"
+      "zh": "你要是想摸清巴西尔的门道，一定得去他的酒馆找 Sigurd 聊聊。"
      }
     },
     {
@@ -65772,7 +65771,7 @@
       "en": "King Charles is a wise ruler, and he's been good to me over the years.",
       "es": "El Rey Charles es un gobernante sabio, y ha sido bueno conmigo a lo largo de los años.",
       "pt": "O Rei Charles é um governante sábio, e tem sido bom comigo ao longo dos anos.",
-      "zh": "查尔斯国王是位英明的统治者，这些年来他一直待我不薄。"
+      "zh": "Charles 国王是位英明的统治者，这些年来他一直待我不薄。"
      }
     },
     {
@@ -65985,7 +65984,7 @@
       "en": "Those tales are greatly exaggerated! But indeed many of them are real, I appreciate Thadeus for writing them and listening patiently to my stories.",
       "es": "¡Esos cuentos están muy exagerados! Pero en verdad muchos de ellos son reales, agradezco a Thadeus por escribirlos y escuchar pacientemente mis historias.",
       "pt": "Esses contos são muito exagerados! Mas de fato muitos deles são reais, agradeço a Thadeus por escrevê-los e ouvir pacientemente minhas histórias.",
-      "zh": "那些故事都夸大得很！不过确实有不少是真的，我感谢撒迪厄斯把它们写下来，还耐心地听我讲那些往事。"
+      "zh": "那些故事都夸大得很！不过确实有不少是真的，我感谢 Thadeus 把它们写下来，还耐心地听我讲那些往事。"
      }
     },
     {
@@ -66033,7 +66032,7 @@
       "en": "Aye. Shippers come in and out of the ship all the time, like Gil... who must be somewhere down the cargo.",
       "es": "Sí. Los transportistas entran y salen del barco todo el tiempo, como Gil... que debe estar en algún lugar entre la carga.",
       "pt": "Sim. Carregadores entram e saem do navio o tempo todo, como Gil... que deve estar em algum lugar na carga.",
-      "zh": "对。运货鼠总是在船上进进出出，比如吉尔……他应该就在货舱的某个地方。"
+      "zh": "对。运货鼠总是在船上进进出出，比如 Gil……他应该就在货舱的某个地方。"
      }
     },
     {
@@ -66129,10 +66128,6 @@
       "quest:q1008"
      ],
      "buys": [
-      {
-       "item": "blessed-amulet",
-       "price": 2500
-      },
       {
        "item": "royal-armor",
        "price": 2500
@@ -66436,7 +66431,7 @@
       "en": "Well, running Basile Inn is my trade, and my daughter Margery and I take great pride in it. We make sure our guests have a comfortable stay.",
       "es": "Bueno, dirigir la Posada de Basile es mi oficio, y mi hija Margery y yo nos enorgullecemos mucho de ello. Nos aseguramos de que nuestros huéspedes tengan una estancia cómoda.",
       "pt": "Bem, administrar a Estalagem de Basile é meu ofício, e minha filha Margery e eu temos grande orgulho disso. Garantimos que nossos hóspedes tenham uma estadia confortável.",
-      "zh": "嗯，经营巴西尔旅店就是我的营生，我和女儿玛杰莉对此都非常自豪。我们会让客人住得舒舒服服的。"
+      "zh": "嗯，经营巴西尔旅店就是我的营生，我和女儿 Margery 对此都非常自豪。我们会让客人住得舒舒服服的。"
      }
     },
     {
@@ -66490,7 +66485,7 @@
       "en": "Oh, how kind of you to offer assistance. If you'd be willing to help Margery in the kitchen, that would be greatly appreciated.",
       "es": "Oh, qué amable de tu parte ofrecer ayuda. Si estuvieras dispuesto a ayudar a Margery en la cocina, sería muy apreciado.",
       "pt": "Oh, que gentil da sua parte oferecer ajuda. Se você estiver disposto a ajudar Margery na cozinha, seria muito apreciado.",
-      "zh": "哦，你肯帮忙真是太好了。要是你愿意去厨房帮帮玛杰莉，那就太感谢了。"
+      "zh": "哦，你肯帮忙真是太好了。要是你愿意去厨房帮帮 Margery，那就太感谢了。"
      }
     },
     {
@@ -66603,7 +66598,7 @@
       "en": "King Charles, he's the ruler of our land, and we respect his authority. I hope he can protect Basile and its people.",
       "es": "El Rey Charles, es el gobernante de nuestra tierra, y respetamos su autoridad. Espero que pueda proteger Basile y a su gente.",
       "pt": "Rei Charles, ele é o governante de nossa terra, e respeitamos sua autoridade. Espero que ele possa proteger Basile e seu povo.",
-      "zh": "查尔斯国王是我们这片土地的统治者，我们尊重他的权威。我希望他能保护巴西尔和这里的人民。"
+      "zh": "Charles 国王是我们这片土地的统治者，我们尊重他的权威。我希望他能保护巴西尔和这里的人民。"
      }
     },
     {
@@ -66786,7 +66781,7 @@
     "en": "Well, running Basile Inn is my trade, and my daughter Margery and I take great pride in it. We make sure our guests have a comfortable stay.",
     "es": "Bueno, dirigir la Posada de Basile es mi oficio, y mi hija Margery y yo nos enorgullecemos mucho de ello. Nos aseguramos de que nuestros huéspedes tengan una estancia cómoda.",
     "pt": "Bem, administrar a Estalagem de Basile é meu ofício, e minha filha Margery e eu temos grande orgulho disso. Garantimos que nossos hóspedes tenham uma estadia confortável.",
-    "zh": "嗯，经营巴西尔旅店就是我的营生，我和女儿玛杰莉对此都非常自豪。我们会让客人住得舒舒服服的。"
+    "zh": "嗯，经营巴西尔旅店就是我的营生，我和女儿 Margery 对此都非常自豪。我们会让客人住得舒舒服服的。"
    },
    "near": [],
    "quests": [],
@@ -66969,7 +66964,7 @@
       "en": "I care for my little ones, and for Fergus, my husband. The home must be kept warm, even when the world outside is not.",
       "es": "Cuido de mis pequeños, y de Fergus, mi esposo. El hogar debe mantenerse cálido, incluso cuando el mundo exterior no lo está.",
       "pt": "Eu cuido dos meus pequenos, e de Fergus, meu marido. O lar deve ser mantido aquecido, mesmo quando o mundo lá fora não está.",
-      "zh": "我照顾我的孩子们，还有我的丈夫弗格斯。就算外面的世界冰冷，家里也得一直暖暖的。"
+      "zh": "我照顾我的孩子们，还有我的丈夫 Fergus。就算外面的世界冰冷，家里也得一直暖暖的。"
      }
     },
     {
@@ -67028,7 +67023,7 @@
       "en": "Oh, yes. If you leave the house you will be right by the town center! Right next to Fergus' Longhouse.",
       "es": "Oh, sí. ¡Si sales de la casa estarás justo en el centro del pueblo! Justo al lado de la Casa Comunal de Fergus.",
       "pt": "Ah, sim. Se você sair da casa, estará bem ao lado do centro da cidade! Logo ao lado da Casa Comunal de Fergus.",
-      "zh": "哦，是的。你一出门就在城镇中心旁边了！就在弗格斯的长屋隔壁。"
+      "zh": "哦，是的。你一出门就在城镇中心旁边了！就在 Fergus 的长屋隔壁。"
      }
     },
     {
@@ -67211,7 +67206,7 @@
       "en": "No... but Zori says she saw a pale woman outside her window last week. I told her it was just a dream. I hope I was right.",
       "es": "No... pero Zori dice que vio a una mujer pálida fuera de su ventana la semana pasada. Le dije que fue solo un sueño. Espero haber tenido razón.",
       "pt": "Não... mas Zori disse que viu uma mulher pálida do lado de fora da janela dela semana passada. Eu disse a ela que foi apenas um sonho. Espero estar certa.",
-      "zh": "没有……不过佐里说她上周在窗外看到一个面色苍白的女人。我告诉她那只是个梦。希望我没说错。"
+      "zh": "没有……不过 Zori 说她上周在窗外看到一个面色苍白的女人。我告诉她那只是个梦。希望我没说错。"
      }
     },
     {
@@ -67229,7 +67224,7 @@
       "en": "Fergus is a simple man and the father of my children. I love him for that.",
       "es": "Fergus es un hombre simple y el padre de mis hijos. Lo amo por eso.",
       "pt": "Fergus é um homem simples e o pai dos meus filhos. Eu o amo por isso.",
-      "zh": "弗格斯是个朴实的男人，也是我孩子们的父亲。我就爱他这一点。"
+      "zh": "Fergus 是个朴实的男人，也是我孩子们的父亲。我就爱他这一点。"
      }
     },
     {
@@ -67253,7 +67248,7 @@
       "en": "Guri's quill? It's in the bedroom, upstairs, I'm pretty sure.",
       "es": "¿La pluma de Guri? Está en el dormitorio, arriba, estoy bastante segura.",
       "pt": "A pena de Guri? Está no quarto, no andar de cima, tenho certeza.",
-      "zh": "古里的羽毛笔？在楼上的卧室里，我很确定。"
+      "zh": "Guri 的羽毛笔？在楼上的卧室里，我很确定。"
      }
     },
     {
@@ -67325,7 +67320,7 @@
       "en": "Loke makes the milk sour and the fire cold.",
       "es": "Loke agria la leche y enfría el fuego.",
       "pt": "Loke azeda o leite e esfria o fogo.",
-      "zh": "洛克能让牛奶变酸，让火焰变冷。"
+      "zh": "Loke 能让牛奶变酸，让火焰变冷。"
      }
     },
     {
@@ -67351,7 +67346,7 @@
     "en": "I care for my little ones, and for Fergus, my husband. The home must be kept warm, even when the world outside is not.",
     "es": "Cuido de mis pequeños, y de Fergus, mi esposo. El hogar debe mantenerse cálido, incluso cuando el mundo exterior no lo está.",
     "pt": "Eu cuido dos meus pequenos, e de Fergus, meu marido. O lar deve ser mantido aquecido, mesmo quando o mundo lá fora não está.",
-    "zh": "我照顾我的孩子们，还有我的丈夫弗格斯。就算外面的世界冰冷，家里也得一直暖暖的。"
+    "zh": "我照顾我的孩子们，还有我的丈夫 Fergus。就算外面的世界冰冷，家里也得一直暖暖的。"
    },
    "near": [
     "npc:tufi"
@@ -67615,7 +67610,7 @@
       "en": "Roland's the name, friend.",
       "es": "Roland es el nombre, amigo.",
       "pt": "Roland é o nome, amigo.",
-      "zh": "我叫罗兰，朋友。"
+      "zh": "我叫 Roland，朋友。"
      }
     },
     {
@@ -67800,7 +67795,7 @@
       "en": "King Charles is the one in charge, I respect that. He's got a lot on his plate.",
       "es": "El Rey Charles es quien está al mando, respeto eso. Tiene muchas cosas de qué ocuparse.",
       "pt": "O Rei Charles é quem está no comando, respeito isso. Ele tem muito no prato.",
-      "zh": "查尔斯国王是掌权的人，我敬重他。他要操心的事可多了。"
+      "zh": "Charles 国王是掌权的人，我敬重他。他要操心的事可多了。"
      }
     },
     {
@@ -67944,7 +67939,7 @@
       "en": "Oh aye, I know of them. Bresenham, Perlin, and Euler, they're called. Keep watch over Basile from the towers, they do.",
       "es": "Oh sí, los conozco. Bresenham, Perlin y Euler, se llaman. Vigilan Basile desde las torres, así es.",
       "pt": "Ah sim, conheço-os. Bresenham, Perlin e Euler, são chamados. Vigiam Basile das torres, eles vigiam.",
-      "zh": "哦，对，我知道他们。叫布雷森汉姆、珀林和欧拉。他们在塔楼上守望着巴西尔呢。"
+      "zh": "哦，对，我知道他们。叫 Bresenham、Perlin 和 Euler。他们在塔楼上守望着巴西尔呢。"
      }
     },
     {
@@ -68128,7 +68123,7 @@
       "en": "Mum says my job is helpin' with the littluns... but I'm trainin' to fight like Guri.",
       "es": "Mamá dice que mi trabajo es ayudar con los pequeños... pero estoy entrenando para pelear como Guri.",
       "pt": "Mamãe diz que meu trabalho é ajudar com os pequenos... mas estou treinando pra lutar como Guri.",
-      "zh": "妈妈说我的活儿是帮忙带小不点们……可我在练习像古里那样战斗。"
+      "zh": "妈妈说我的活儿是帮忙带小不点们……可我在练习像 Guri 那样战斗。"
      }
     },
     {
@@ -68182,7 +68177,7 @@
       "en": "Mum said I'm supposed to take care of Kari! I don't like it though, she's very sticky!",
       "es": "¡Mamá dijo que debo cuidar a Kari! ¡Pero no me gusta, es muy pegajosa!",
       "pt": "Mamãe disse que eu deveria cuidar de Kari! Mas eu não gosto, ela é muito grudenta!",
-      "zh": "妈妈说我该照看卡里！可我不喜欢，她可黏人了！"
+      "zh": "妈妈说我该照看 Kari！可我不喜欢，她可黏人了！"
      }
     },
     {
@@ -68200,7 +68195,7 @@
       "en": "Mmm... Frances' farm is to the west. Don't go east though. It's spooky.",
       "es": "Mmm... La granja de Frances está al oeste. Pero no vayas al este. Es espeluznante.",
       "pt": "Mmm... A fazenda de Frances fica a oeste. Mas não vá para o leste. É assustador.",
-      "zh": "嗯……弗朗西丝的农场在西边。不过别往东走。那边吓人。"
+      "zh": "嗯……Frances 的农场在西边。不过别往东走。那边吓人。"
      }
     },
     {
@@ -68229,7 +68224,7 @@
       "en": "Wanna see my rock? It's shaped like a face. Guri says it's just a lump but he's wrong.",
       "es": "¿Quieres ver mi piedra? Tiene forma de cara. Guri dice que es solo un bulto pero se equivoca.",
       "pt": "Quer ver minha pedra? Ela tem formato de rosto. Guri diz que é só um pedaço mas ele está errado.",
-      "zh": "想看看我的石头吗？它长得像一张脸。古里说那只是一块疙瘩，但他说错了。"
+      "zh": "想看看我的石头吗？它长得像一张脸。Guri 说那只是一块疙瘩，但他说错了。"
      }
     },
     {
@@ -68247,7 +68242,7 @@
       "en": "Guri says I cry too much but I don't! Not anymore. I'm brave now.",
       "es": "Guri dice que lloro demasiado, ¡pero no es cierto! Ya no. Ahora soy valiente.",
       "pt": "Guri diz que eu choro demais mas eu não choro! Não mais. Agora sou corajoso.",
-      "zh": "古里说我太爱哭了，可我才不哭！现在不会了。我现在很勇敢。"
+      "zh": "Guri 说我太爱哭了，可我才不哭！现在不会了。我现在很勇敢。"
      }
     },
     {
@@ -68307,7 +68302,7 @@
       "en": "Nordin's big. Sercha talks to him. I tried talking once... but I think he was sleeping.",
       "es": "Nordin es grande. Sercha habla con él. Intenté hablar una vez... pero creo que estaba durmiendo.",
       "pt": "Nordin é grande. Sercha fala com ele. Tentei falar uma vez... mas acho que ele estava dormindo.",
-      "zh": "诺丁好大。塞尔查会跟他说话。我有一次也试着跟他说……但我觉得他在睡觉。"
+      "zh": "诺丁好大。Sercha 会跟他说话。我有一次也试着跟他说……但我觉得他在睡觉。"
      }
     },
     {
@@ -68330,7 +68325,7 @@
       "en": "Tufi says a goblin tried to take her shoe. But she always makes stuff up.",
       "es": "Tufi dice que un goblin intentó quitarle el zapato. Pero siempre se inventa cosas.",
       "pt": "Tufi diz que um goblin tentou pegar o sapato dela. Mas ela sempre inventa coisas.",
-      "zh": "图菲说有只哥布林想抢她的鞋。不过她总是瞎编。"
+      "zh": "Tufi 说有只哥布林想抢她的鞋。不过她总是瞎编。"
      }
     },
     {
@@ -68414,7 +68409,7 @@
       "en": "Guri's quill is in the bedroom! He always keeps it there.",
       "es": "¡La pluma de Guri está en el dormitorio! Siempre la guarda allí.",
       "pt": "A pena de Guri está no quarto! Ele sempre a guarda lá.",
-      "zh": "古里的羽毛笔在卧室里！他总是放在那儿。"
+      "zh": "Guri 的羽毛笔在卧室里！他总是放在那儿。"
      }
     },
     {
@@ -68512,7 +68507,7 @@
     "en": "Mum says my job is helpin' with the littluns... but I'm trainin' to fight like Guri.",
     "es": "Mamá dice que mi trabajo es ayudar con los pequeños... pero estoy entrenando para pelear como Guri.",
     "pt": "Mamãe diz que meu trabalho é ajudar com os pequenos... mas estou treinando pra lutar como Guri.",
-    "zh": "妈妈说我的活儿是帮忙带小不点们……可我在练习像古里那样战斗。"
+    "zh": "妈妈说我的活儿是帮忙带小不点们……可我在练习像 Guri 那样战斗。"
    },
    "near": [
     "npc:kari",
@@ -68860,7 +68855,7 @@
       "en": "Ghosts see me. We nod.",
       "es": "Los fantasmas me ven. Asentimos.",
       "pt": "Fantasmas me veem. Acenamos.",
-      "zh": "幽灵看得见我。我们点点头。"
+      "zh": "Ghost 看得见我。我们点点头。"
      }
     },
     {
@@ -69377,7 +69372,7 @@
       "en": "Charles is the one that first called me here, to help in the battle. I took the job of tending the market now, which I am quite enjoying so far!",
       "es": "Charles fue quien me llamó primero aquí, para ayudar en la batalla. Ahora tomé el trabajo de atender el mercado, ¡lo cual estoy disfrutando bastante hasta ahora!",
       "pt": "Charles foi quem primeiro me chamou aqui, para ajudar na batalha. Agora assumi o trabalho de cuidar do mercado, o que estou gostando bastante até agora!",
-      "zh": "查尔斯是最先叫我来这儿帮忙打那场仗的人。现在我接手了照看市场的活儿，到目前为止我挺喜欢的！"
+      "zh": "Charles 是最先叫我来这儿帮忙打那场仗的人。现在我接手了照看市场的活儿，到目前为止我挺喜欢的！"
      }
     },
     {
@@ -69791,7 +69786,7 @@
       "en": "I work farm. Rice, soy... I plant, I grow, I take care. Travail est durr, eh?",
       "es": "Yo trabajo granja. Arroz, soja... Yo planto, yo cultivo, yo cuido. Travail est durr, ¿eh?",
       "pt": "Eu trabalho na fazenda. Arroz, soja... Eu planto, eu cultivo, eu cuido. Travail est durr, eh?",
-      "zh": "我种地。大米，大豆……我种，我养，我照看。Travail est durr，eh？"
+      "zh": "我种地。Rice，大豆……我种，我养，我照看。Travail est durr，eh？"
      }
     },
     {
@@ -70151,7 +70146,7 @@
     "en": "I work farm. Rice, soy... I plant, I grow, I take care. Travail est durr, eh?",
     "es": "Yo trabajo granja. Arroz, soja... Yo planto, yo cultivo, yo cuido. Travail est durr, ¿eh?",
     "pt": "Eu trabalho na fazenda. Arroz, soja... Eu planto, eu cultivo, eu cuido. Travail est durr, eh?",
-    "zh": "我种地。大米，大豆……我种，我养，我照看。Travail est durr，eh？"
+    "zh": "我种地。Rice，大豆……我种，我养，我照看。Travail est durr，eh？"
    },
    "near": [],
    "quests": [],
@@ -70233,7 +70228,7 @@
       "en": "I'm just followin' my family, really. But I spend a lot of time talkin' to Zebulon. He's somethin' else, you know?",
       "es": "Solo sigo a mi familia, en realidad. Pero paso mucho tiempo hablando con Zebulon. Es algo especial, ¿sabes?",
       "pt": "Só estou seguindo minha família, na verdade. Mas passo muito tempo conversando com Zebulon. Ele é algo especial, sabe?",
-      "zh": "其实我就是跟着家人走嘛。不过我老跟泽布伦聊天。他可不一般，你懂吧？"
+      "zh": "其实我就是跟着家人走嘛。不过我老跟 Zebulon 聊天。他可不一般，你懂吧？"
      }
     },
     {
@@ -70269,7 +70264,7 @@
       "en": "I can tell you all about Zebulon and the magical wonders he possesses. He's a fascinating fellow, you know.",
       "es": "Puedo contarte todo sobre Zebulon y las maravillas mágicas que posee. Es un tipo fascinante, ¿sabes?",
       "pt": "Posso te contar tudo sobre Zebulon e as maravilhas mágicas que ele possui. Ele é um sujeito fascinante, sabe.",
-      "zh": "关于泽布伦和他拥有的那些魔法奇物，我都能给你讲讲。他这人可迷人了，你知道的。"
+      "zh": "关于 Zebulon 和他拥有的那些魔法奇物，我都能给你讲讲。他这人可迷人了，你知道的。"
      }
     },
     {
@@ -70287,7 +70282,7 @@
       "en": "If you're lookin' for Zebulon, his wagon is right there! Just be careful around him, okay?",
       "es": "Si estás buscando a Zebulon, ¡su carromato está justo allí! Solo ten cuidado cerca de él, ¿de acuerdo?",
       "pt": "Se você está procurando Zebulon, a carroça dele está bem ali! Só tome cuidado perto dele, ok?",
-      "zh": "你要找泽布伦的话，他的马车就在那边！不过在他身边要小心点，好吗？"
+      "zh": "你要找 Zebulon 的话，他的马车就在那边！不过在他身边要小心点，好吗？"
      }
     },
     {
@@ -70305,7 +70300,7 @@
       "en": "Zebulon says I've got a knack for understandin' magic. I'm learnin' from the best, after all!",
       "es": "Zebulon dice que tengo talento para entender la magia. ¡Estoy aprendiendo del mejor, después de todo!",
       "pt": "Zebulon diz que tenho jeito para entender magia. Estou aprendendo com o melhor, afinal!",
-      "zh": "泽布伦说我挺有悟性，能搞懂魔法。毕竟我跟着最厉害的人学嘛！"
+      "zh": "Zebulon 说我挺有悟性，能搞懂魔法。毕竟我跟着最厉害的人学嘛！"
      }
     },
     {
@@ -70316,7 +70311,7 @@
       "en": "Magic, magic, magic! I'm always up for talking about magic and learning more from Zebulon.",
       "es": "¡Magia, magia, magia! Siempre estoy dispuesto a hablar sobre magia y aprender más de Zebulon.",
       "pt": "Magia, magia, magia! Estou sempre disposto a falar sobre magia e aprender mais com Zebulon.",
-      "zh": "魔法，魔法，魔法！我随时都愿意聊魔法，也愿意跟泽布伦多学点。"
+      "zh": "魔法，魔法，魔法！我随时都愿意聊魔法，也愿意跟 Zebulon 多学点。"
      }
     },
     {
@@ -70364,7 +70359,7 @@
       "en": "Basile is where Zebulon says all the magic happens. I can't wait to see what's so special about it.",
       "es": "Basile es donde Zebulon dice que ocurre toda la magia. No puedo esperar para ver qué tiene de especial.",
       "pt": "Basile é onde Zebulon diz que toda a mágica acontece. Mal posso esperar para ver o que há de tão especial nisso.",
-      "zh": "泽布伦说巴西尔是所有魔法发生的地方。我等不及想看看那儿到底有什么特别的。"
+      "zh": "Zebulon 说巴西尔是所有魔法发生的地方。我等不及想看看那儿到底有什么特别的。"
      }
     },
     {
@@ -70382,7 +70377,7 @@
       "en": "The caravan is interesting, but Zebulon is the most fascinating part of it. I just wish Thelma didn't worry so much about him.",
       "es": "La caravana es interesante, pero Zebulon es la parte más fascinante. Solo desearía que Thelma no se preocupara tanto por él.",
       "pt": "A caravana é interessante, mas Zebulon é a parte mais fascinante dela. Só queria que Thelma não se preocupasse tanto com ele.",
-      "zh": "商队挺有意思的，不过最吸引人的还是泽布伦。就是希望塞尔玛别那么担心他。"
+      "zh": "商队挺有意思的，不过最吸引人的还是 Zebulon。就是希望 Thelma 别那么担心他。"
      }
     },
     {
@@ -70405,7 +70400,7 @@
       "en": "Zebulon says there are secrets in Basile, magical secrets. I can't wait to find out more!",
       "es": "Zebulon dice que hay secretos en Basile, secretos mágicos. ¡No puedo esperar para descubrir más!",
       "pt": "Zebulon diz que há segredos em Basile, segredos mágicos. Mal posso esperar para descobrir mais!",
-      "zh": "泽布伦说巴西尔藏着秘密，魔法的秘密。我等不及想知道更多！"
+      "zh": "Zebulon 说巴西尔藏着秘密，魔法的秘密。我等不及想知道更多！"
      }
     },
     {
@@ -70435,7 +70430,7 @@
       "en": "The delay's been boring, but Zebulon keeps things interesting. The battle, though, that was exciting! I wish I could see a real battle someday.",
       "es": "El retraso ha sido aburrido, pero Zebulon mantiene las cosas interesantes. ¡La batalla, sin embargo, fue emocionante! Me gustaría poder ver una batalla de verdad algún día.",
       "pt": "O atraso tem sido entediante, mas Zebulon mantém as coisas interessantes. A batalha, no entanto, foi emocionante! Queria poder ver uma batalha de verdade algum dia.",
-      "zh": "耽搁这么久真无聊，不过有泽布伦在，事情总是挺有趣。那场战斗可太刺激了！真希望哪天能亲眼看一场真正的战斗。"
+      "zh": "耽搁这么久真无聊，不过有 Zebulon 在，事情总是挺有趣。那场战斗可太刺激了！真希望哪天能亲眼看一场真正的战斗。"
      }
     },
     {
@@ -70453,7 +70448,7 @@
       "en": "Apogea is a land of magic, and I'm learnin' all about it from Zebulon. It's the most exciting place in the world!",
       "es": "Apogea es una tierra de magia, y estoy aprendiendo todo sobre ella con Zebulon. ¡Es el lugar más emocionante del mundo!",
       "pt": "Apogea é uma terra de magia, e estou aprendendo tudo sobre isso com Zebulon. É o lugar mais emocionante do mundo!",
-      "zh": "阿波吉亚是一片魔法之地，我正跟泽布伦学它的一切呢。这是世上最刺激的地方！"
+      "zh": "阿波吉亚是一片魔法之地，我正跟 Zebulon 学它的一切呢。这是世上最刺激的地方！"
      }
     },
     {
@@ -70534,7 +70529,7 @@
     "en": "I'm just followin' my family, really. But I spend a lot of time talkin' to Zebulon. He's somethin' else, you know?",
     "es": "Solo sigo a mi familia, en realidad. Pero paso mucho tiempo hablando con Zebulon. Es algo especial, ¿sabes?",
     "pt": "Só estou seguindo minha família, na verdade. Mas passo muito tempo conversando com Zebulon. Ele é algo especial, sabe?",
-    "zh": "其实我就是跟着家人走嘛。不过我老跟泽布伦聊天。他可不一般，你懂吧？"
+    "zh": "其实我就是跟着家人走嘛。不过我老跟 Zebulon 聊天。他可不一般，你懂吧？"
    },
    "near": [
     "npc:gavin",
@@ -70641,7 +70636,7 @@
       "en": "Talk to my brother Yoz, he's down south at the new market.",
       "es": "Habla con mi hermano Yoz, está al sur en el nuevo mercado.",
       "pt": "Fale com meu irmão Yoz, ele está ao sul no novo mercado.",
-      "zh": "去找我哥哥约兹吧，他在南边的新集市。"
+      "zh": "去找我哥哥 Yoz 吧，他在南边的新集市。"
      }
     },
     {
@@ -70724,7 +70719,7 @@
       "en": "My reputation? Well, people know me as Yoz's sister... that's about it.",
       "es": "¿Mi reputación? Bueno, la gente me conoce como la hermana de Yoz... eso es todo.",
       "pt": "Minha reputação? Bem, as pessoas me conhecem como a irmã de Yoz... só isso.",
-      "zh": "我的名声？嗯，人们只知道我是约兹的妹妹……也就这样了。"
+      "zh": "我的名声？嗯，人们只知道我是 Yoz 的妹妹……也就这样了。"
      }
     },
     {
@@ -70807,7 +70802,7 @@
       "en": "I don't know much about it. My brother Yoz was there, if I remember correctly.",
       "es": "No sé mucho al respecto. Mi hermano Yoz estuvo allí, si mal no recuerdo.",
       "pt": "Não sei muito sobre isso. Meu irmão Yoz esteve lá, se não me falha a memória.",
-      "zh": "我不太清楚。我哥哥约兹去过那儿，如果我没记错的话。"
+      "zh": "我不太清楚。我哥哥 Yoz 去过那儿，如果我没记错的话。"
      }
     },
     {
@@ -70867,7 +70862,7 @@
       "en": "Eofor's book is my favorite! I love his writing style. I've heard he doesn't live very far, maybe I could pay him a visit when I got the time.",
       "es": "¡El libro de Eofor es mi favorito! Me encanta su estilo de escritura. He oído que no vive muy lejos, quizás podría visitarlo cuando tenga tiempo.",
       "pt": "O livro de Eofor é meu favorito! Adoro o estilo de escrita dele. Ouvi dizer que ele não mora muito longe, talvez eu possa visitá-lo quando tiver tempo.",
-      "zh": "埃奥福的书是我的最爱！我喜欢他的文风。听说他住得不太远，等我有空也许可以去拜访他。"
+      "zh": "Eofor 的书是我的最爱！我喜欢他的文风。听说他住得不太远，等我有空也许可以去拜访他。"
      }
     },
     {
@@ -71317,7 +71312,7 @@
       "en": "Violet's got her secrets, that's for sure. But there's more to her than meets the eye.",
       "es": "Violet tiene sus secretos, eso es seguro. Pero hay más en ella de lo que parece.",
       "pt": "Violet tem seus segredos, isso é certo. Mas há mais nela do que aparenta.",
-      "zh": "薇尔莉特有她的秘密，这是肯定的。不过她可不像看上去那么简单。"
+      "zh": "Violet 有她的秘密，这是肯定的。不过她可不像看上去那么简单。"
      }
     },
     {
@@ -71448,7 +71443,7 @@
       "en": "Ain't fond of the temple or Cain.",
       "es": "No me gusta el templo ni Cain.",
       "pt": "Não gosto do templo nem de Cain.",
-      "zh": "我不喜欢神殿，也不喜欢凯恩。"
+      "zh": "我不喜欢神殿，也不喜欢 Cain。"
      }
     },
     {
@@ -72296,7 +72291,7 @@
       "en": "I help my husband Branor with the wheat farm and take care of our home.",
       "es": "Ayudo a mi esposo Branor con la granja de trigo y cuido de nuestro hogar.",
       "pt": "Ajudo meu marido Branor com a fazenda de trigo e cuido da nossa casa.",
-      "zh": "我帮我丈夫布拉诺打理麦田，也照看我们的家。"
+      "zh": "我帮我丈夫 Branor 打理麦田，也照看我们的家。"
      }
     },
     {
@@ -72350,7 +72345,7 @@
       "en": "Oh dear, you should ask Branor, I'm not really good at giving those, sorry.",
       "es": "Oh, cielos, deberías preguntarle a Branor, no soy muy buena dando esas cosas, lo siento.",
       "pt": "Ah, querido, você deveria perguntar a Branor, não sou muito boa em dar essas coisas, desculpe.",
-      "zh": "哎呀，亲爱的，你该去问布拉诺，我不太会给这种东西，抱歉。"
+      "zh": "哎呀，亲爱的，你该去问 Branor，我不太会给这种东西，抱歉。"
      }
     },
     {
@@ -72463,7 +72458,7 @@
       "en": "I haven't interacted with Seymour much, but I'm sure he's a valuable member of the community.",
       "es": "No he interactuado mucho con Seymour, pero estoy segura de que es un miembro valioso de la comunidad.",
       "pt": "Não interagi muito com Seymour, mas tenho certeza de que ele é um membro valioso da comunidade.",
-      "zh": "我和西摩没怎么来往过，不过我相信他是这个社区里很有价值的一员。"
+      "zh": "我和 Seymour 没怎么来往过，不过我相信他是这个社区里很有价值的一员。"
      }
     },
     {
@@ -72517,7 +72512,7 @@
       "en": "I've heard that the mausoleum is where Aldric spends most of his time, managing the deceased. It must be quite solemn in there.",
       "es": "He oído que el mausoleo es donde Aldric pasa la mayor parte de su tiempo, gestionando a los difuntos. Debe ser bastante solemne allí dentro.",
       "pt": "Ouvi dizer que o mausoléu é onde Aldric passa a maior parte do tempo, cuidando dos falecidos. Deve ser bastante solene lá dentro.",
-      "zh": "听说奥尔德里克大部分时间都待在陵墓里，照料逝者。那里面想必十分肃穆。"
+      "zh": "听说 Aldric 大部分时间都待在陵墓里，照料逝者。那里面想必十分肃穆。"
      }
     },
     {
@@ -72571,7 +72566,7 @@
       "en": "The wheat farms are where my husband, Branor, works tirelessly to ensure we have enough grain for the community.",
       "es": "Las granjas de trigo son donde mi esposo, Branor, trabaja incansablemente para asegurar que tengamos suficiente grano para la comunidad.",
       "pt": "As fazendas de trigo são onde meu marido, Branor, trabalha incansavelmente para garantir que tenhamos grãos suficientes para a comunidade.",
-      "zh": "麦田就是我丈夫布拉诺辛勤劳作的地方，他不知疲倦，就是为了让大家有足够的粮食。"
+      "zh": "麦田就是我丈夫 Branor 辛勤劳作的地方，他不知疲倦，就是为了让大家有足够的粮食。"
      }
     },
     {
@@ -72607,7 +72602,7 @@
       "en": "Oh, I absolutely adore my books! They're my escape from the routine of farming. Right now, I'm reading a romance written by Sir Jonathan of the first age, a copy kindly given to me by Edmund from the church. It's a lovely story of love and chivalry. I often find myself discussing the stories I read with my friends and even Branor, who finds my enthusiasm quite amusing. Books have this magical way of taking you to different worlds and times, don't you think?",
       "es": "¡Oh, adoro absolutamente mis libros! Son mi escape de la rutina de la granja. Ahora mismo, estoy leyendo un romance escrito por Sir Jonathan de la primera era, una copia amablemente dada a mí por Edmund de la iglesia. Es una historia encantadora de amor y caballerosidad. A menudo me encuentro discutiendo las historias que leo con mis amigos e incluso con Branor, quien encuentra mi entusiasmo bastante divertido. Los libros tienen esta manera mágica de llevarte a mundos y tiempos diferentes, ¿no crees?",
       "pt": "Oh, eu absolutamente adoro meus livros! Eles são minha fuga da rotina da fazenda. No momento, estou lendo um romance escrito por Sir Jonathan da primeira era, uma cópia gentilmente dada a mim por Edmund da igreja. É uma história encantadora de amor e cavalaria. Frequentemente me pego discutindo as histórias que leio com meus amigos e até com Branor, que acha meu entusiasmo bastante divertido. Livros têm essa maneira mágica de te levar a mundos e tempos diferentes, não acha?",
-      "zh": "哦，我可太爱我的书了！它们能让我逃离农活的日常。我现在正在读一本浪漫故事，作者是第一纪元的乔纳森爵士，是教堂的埃德蒙好心送给我的抄本。那是个关于爱情与骑士精神的动人故事。我常常和朋友们聊起读过的故事，连布拉诺也聊，他觉得我这股热情挺有趣的。书就是有这种魔法般的力量，能带你去往不同的世界和时代，你说是不是？"
+      "zh": "哦，我可太爱我的书了！它们能让我逃离农活的日常。我现在正在读一本浪漫故事，作者是第一纪元的乔纳森爵士，是教堂的 Edmund 好心送给我的抄本。那是个关于爱情与骑士精神的动人故事。我常常和朋友们聊起读过的故事，连 Branor 也聊，他觉得我这股热情挺有趣的。书就是有这种魔法般的力量，能带你去往不同的世界和时代，你说是不是？"
      }
     },
     {
@@ -72646,7 +72641,7 @@
     "en": "I help my husband Branor with the wheat farm and take care of our home.",
     "es": "Ayudo a mi esposo Branor con la granja de trigo y cuido de nuestro hogar.",
     "pt": "Ajudo meu marido Branor com a fazenda de trigo e cuido da nossa casa.",
-    "zh": "我帮我丈夫布拉诺打理麦田，也照看我们的家。"
+    "zh": "我帮我丈夫 Branor 打理麦田，也照看我们的家。"
    },
    "near": [
     "npc:burl",
@@ -73045,7 +73040,7 @@
       "en": "Last time I checked it is Yseult that manages the shippers that come in and out of the city.",
       "es": "La última vez que lo comprobé, es Yseult quien gestiona a los transportistas que entran y salen de la ciudad.",
       "pt": "Da última vez que verifiquei, é Yseult quem gerencia os navios que entram e saem da cidade.",
-      "zh": "据我上次了解，负责管理进出城的运货鼠的是伊索尔特。"
+      "zh": "据我上次了解，负责管理进出城的运货鼠的是 Yseult。"
      }
     },
     {
@@ -73655,7 +73650,7 @@
         "en": "You can always ask Frances, he might help.",
         "es": "Siempre puedes preguntarle a Frances, él podría ayudar.",
         "pt": "Você sempre pode perguntar a Frances, ele pode ajudar.",
-        "zh": "你随时可以问问弗朗西丝，他或许能帮忙。"
+        "zh": "你随时可以问问 Frances，他或许能帮忙。"
        }
       },
       {
@@ -73691,7 +73686,7 @@
         "en": "We're at Frances farm, in his steamy bath!",
         "es": "¡Estamos en la granja de Frances, en su baño de vapor!",
         "pt": "Estamos na fazenda de Frances, em seu banho quente!",
-        "zh": "我们在弗朗西丝的农场，泡在他热气腾腾的浴池里！"
+        "zh": "我们在 Frances 的农场，泡在他热气腾腾的浴池里！"
        }
       },
       {
@@ -74194,7 +74189,7 @@
       "en": "I've met Edmund briefly. He's the priest here, and he'll be conducting my late husband's funeral.",
       "es": "He conocido brevemente a Edmund. Es el sacerdote de aquí, y conducirá el funeral de mi difunto esposo.",
       "pt": "Conheci Edmund brevemente. Ele é o sacerdote daqui, e irá conduzir o funeral do meu falecido marido.",
-      "zh": "我跟埃德蒙见过一面。他是这里的牧师，会主持我已故丈夫的葬礼。"
+      "zh": "我跟 Edmund 见过一面。他是这里的牧师，会主持我已故丈夫的葬礼。"
      }
     },
     {
@@ -74532,7 +74527,7 @@
       "en": "The cathedral is just east of here, and you'll find the wheat fields to the north-west, right next to Branor's.",
       "es": "La catedral está justo al este de aquí, y encontrarás los campos de trigo al noroeste, justo al lado del de Branor.",
       "pt": "A catedral fica ao leste daqui, e você encontrará os campos de trigo a noroeste, bem ao lado do de Branor.",
-      "zh": "大教堂就在这儿的正东边，麦田在西北方向，紧挨着布拉诺家的田。"
+      "zh": "大教堂就在这儿的正东边，麦田在西北方向，紧挨着 Branor 家的田。"
      }
     },
     {
@@ -74639,7 +74634,7 @@
       "en": "Seymour, my name, is a simple yet dignified moniker. It carries no elaborate backstory or hidden meaning. It is merely the name I was given, and it serves its purpose.",
       "es": "Seymour, mi nombre, es un apelativo simple pero digno. No lleva ninguna historia elaborada ni significado oculto. Es simplemente el nombre que me dieron, y cumple su propósito.",
       "pt": "Seymour, meu nome, é um epíteto simples mas digno. Não carrega nenhuma história elaborada ou significado oculto. É meramente o nome que me foi dado, e serve ao seu propósito.",
-      "zh": "西摩，这就是我的名字，一个简单却不失庄重的称呼。它没有什么复杂的来历，也没有隐藏的含义。这只是别人给我起的名字，够用就行。"
+      "zh": "Seymour，这就是我的名字，一个简单却不失庄重的称呼。它没有什么复杂的来历，也没有隐藏的含义。这只是别人给我起的名字，够用就行。"
      }
     },
     {
@@ -74758,7 +74753,7 @@
       "en": "Aldric is my dedicated apprentice, and he does a fine job managing the mausoleum's daily affairs. He's a serious young man with a good talent for magic.",
       "es": "Aldric es mi dedicado aprendiz, y hace un buen trabajo gestionando los asuntos diarios del mausoleo. Es un joven serio con un buen talento para la magia.",
       "pt": "Aldric é meu dedicado aprendiz, e faz um bom trabalho gerenciando os assuntos diários do mausoléu. É um jovem sério com um bom talento para magia.",
-      "zh": "奥尔德里克是我勤勉的学徒，他把陵墓的日常事务打理得很好。他是个严肃的年轻人，在魔法方面颇有天赋。"
+      "zh": "Aldric 是我勤勉的学徒，他把陵墓的日常事务打理得很好。他是个严肃的年轻人，在魔法方面颇有天赋。"
      }
     },
     {
@@ -74782,7 +74777,7 @@
       "en": "Edmund, the priest, is a respected figure in the community. He and I both deal with matters of life and death, but we have our own domains, and we respect each other's work.",
       "es": "Edmund, el sacerdote, es una figura respetada en la comunidad. Él y yo tratamos con asuntos de vida y muerte, pero tenemos nuestros propios dominios, y respetamos el trabajo del otro.",
       "pt": "Edmund, o sacerdote, é uma figura respeitada na comunidade. Ele e eu lidamos com assuntos de vida e morte, mas temos nossos próprios domínios, e respeitamos o trabalho um do outro.",
-      "zh": "埃德蒙牧师是社区里备受尊敬的人物。我和他都要处理生死之事，但各有各的领域，彼此尊重对方的工作。"
+      "zh": "Edmund 牧师是社区里备受尊敬的人物。我和他都要处理生死之事，但各有各的领域，彼此尊重对方的工作。"
      }
     },
     {
@@ -74818,7 +74813,7 @@
       "en": "My brother, Maxwell, he takes care of the temple up north in Basile.",
       "es": "Mi hermano, Maxwell, cuida del templo al norte en Basile.",
       "pt": "Meu irmão, Maxwell, cuida do templo ao norte em Basile.",
-      "zh": "我的兄弟麦克斯韦，负责照看北边巴西尔的神殿。"
+      "zh": "我的兄弟 Maxwell，负责照看北边巴西尔的神殿。"
      }
     },
     {
@@ -75022,7 +75017,7 @@
       "en": "I own this fine establishment, Sigurd's Pub. I serve drinks and offer a bit of friendly conversation.",
       "es": "Soy dueño de este fino establecimiento, la Taberna de Sigurd. Sirvo bebidas y ofrezco algo de conversación amistosa.",
       "pt": "Sou dono deste fino estabelecimento, o Pub do Sigurd. Sirvo bebidas e ofereço um pouco de conversa amigável.",
-      "zh": "这家体面的店是我开的，西古德的酒馆。我卖酒，也陪客人聊聊天。"
+      "zh": "这家体面的店是我开的，Sigurd 的酒馆。我卖酒，也陪客人聊聊天。"
      }
     },
     {
@@ -75290,7 +75285,7 @@
       "en": "Rasobar's a good customer and a decent fellow, from what I can tell.",
       "es": "Rasobar es un buen cliente y un tipo decente, por lo que puedo decir.",
       "pt": "Rasobar é um bom cliente e um sujeito decente, pelo que posso dizer.",
-      "zh": "拉索巴是个好主顾，据我看也是个正派人。"
+      "zh": "Rasobar 是个好主顾，据我看也是个正派人。"
      }
     },
     {
@@ -75494,7 +75489,7 @@
     "en": "I own this fine establishment, Sigurd's Pub. I serve drinks and offer a bit of friendly conversation.",
     "es": "Soy dueño de este fino establecimiento, la Taberna de Sigurd. Sirvo bebidas y ofrezco algo de conversación amistosa.",
     "pt": "Sou dono deste fino estabelecimento, o Pub do Sigurd. Sirvo bebidas e ofereço um pouco de conversa amigável.",
-    "zh": "这家体面的店是我开的，西古德的酒馆。我卖酒，也陪客人聊聊天。"
+    "zh": "这家体面的店是我开的，Sigurd 的酒馆。我卖酒，也陪客人聊聊天。"
    },
    "near": [
     "npc:osbert",
@@ -76116,7 +76111,7 @@
       "en": "I oversee the botanists here and manage the trading affairs for Violet.",
       "es": "Superviso a los botánicos aquí y gestiono los asuntos comerciales para Violet.",
       "pt": "Supervisiono os botânicos aqui e administro os assuntos comerciais para Violet.",
-      "zh": "我在这里负责管理植物学家，并替薇尔莉特打理贸易事务。"
+      "zh": "我在这里负责管理植物学家，并替 Violet 打理贸易事务。"
      }
     },
     {
@@ -76134,7 +76129,7 @@
       "en": "At the moment I'm not trading, sorry. You can try your luck with Violet though, or maybe some other botanist.",
       "es": "Por el momento no estoy comerciando, lo siento. Puedes probar suerte con Violet, o quizás con algún otro botánico.",
       "pt": "No momento não estou comercializando, desculpe. Você pode tentar a sorte com Violet, ou talvez algum outro botânico.",
-      "zh": "抱歉，我现在不做买卖。不过你可以去找薇尔莉特碰碰运气，或者找别的植物学家。"
+      "zh": "抱歉，我现在不做买卖。不过你可以去找 Violet 碰碰运气，或者找别的植物学家。"
      }
     },
     {
@@ -76355,7 +76350,7 @@
       "en": "Violet's a shrewd leader. She's made Dorosam thrive. I respect her greatly.",
       "es": "Violet es una líder astuta. Ha hecho prosperar Dorosam. La respeto mucho.",
       "pt": "Violet é uma líder astuta. Ela fez Dorosam prosperar. Eu a respeito muito.",
-      "zh": "薇尔莉特是位精明的领袖。是她让多罗萨姆兴旺起来的。我非常敬重她。"
+      "zh": "Violet 是位精明的领袖。是她让多罗萨姆兴旺起来的。我非常敬重她。"
      }
     },
     {
@@ -76408,7 +76403,7 @@
       "en": "Foraging for the stomatch was a pleasure to write. I write all of Violet books. But, Apogeans much prefer thinking it was Violet who wrote them, so, I don't mind.",
       "es": "Escribir «Recolección para el estómago» fue un placer. Yo escribo todos los libros de Violet. Pero los apogeanos prefieren pensar que fue Violet quien los escribió, así que no me importa.",
       "pt": "Forragear para o estômago foi um prazer escrever. Eu escrevo todos os livros de Violet. Mas os apogeanos preferem pensar que foi Violet quem os escreveu, então não me importo.",
-      "zh": "《为果腹而采集》写起来真是享受。薇尔莉特的书都是我写的。不过阿波吉亚人更愿意相信是薇尔莉特写的，所以，我不介意。"
+      "zh": "《为果腹而采集》写起来真是享受。Violet 的书都是我写的。不过阿波吉亚人更愿意相信是 Violet 写的，所以，我不介意。"
      }
     },
     {
@@ -76516,7 +76511,7 @@
       "en": "The temple is a place I helped build alongside Cain. But, truth be told, it has no place in Dorosam and it has not been well received.",
       "es": "El templo es un lugar que ayudé a construir junto a Cain. Pero, a decir verdad, no tiene lugar en Dorosam y no ha sido bien recibido.",
       "pt": "O templo é um lugar que ajudei a construir ao lado de Cain. Mas, para ser honesta, ele não tem lugar em Dorosam e não foi bem recebido.",
-      "zh": "那座神殿是我和凯恩一起帮忙建的。不过说实话，它在多罗萨姆根本不合适，也没受到欢迎。"
+      "zh": "那座神殿是我和 Cain 一起帮忙建的。不过说实话，它在多罗萨姆根本不合适，也没受到欢迎。"
      }
     },
     {
@@ -76615,7 +76610,7 @@
     "en": "I oversee the botanists here and manage the trading affairs for Violet.",
     "es": "Superviso a los botánicos aquí y gestiono los asuntos comerciales para Violet.",
     "pt": "Supervisiono os botânicos aqui e administro os assuntos comerciais para Violet.",
-    "zh": "我在这里负责管理植物学家，并替薇尔莉特打理贸易事务。"
+    "zh": "我在这里负责管理植物学家，并替 Violet 打理贸易事务。"
    },
    "near": [],
    "quests": [
@@ -76699,7 +76694,7 @@
       "en": "I'm an apprentice monk, learning from Edmund here at the cathedral.",
       "es": "Soy un monje aprendiz, aprendiendo de Edmund aquí en la catedral.",
       "pt": "Sou um monge aprendiz, estudando com Edmund aqui na catedral.",
-      "zh": "我是个见习僧侣，在这座大教堂跟着埃德蒙学习。"
+      "zh": "我是个见习僧侣，在这座大教堂跟着 Edmund 学习。"
      }
     },
     {
@@ -76781,7 +76776,7 @@
       "en": "I'm not very good at giving directions, however, I do know that Eofor knows his way around these lands. He has a camp set right next to us, here.",
       "es": "No soy muy bueno dando direcciones, sin embargo, sé que Eofor conoce bien estas tierras. Tiene un campamento justo al lado nuestro, aquí.",
       "pt": "Não sou muito bom em dar direções, porém, sei que Eofor conhece bem estas terras. Ele tem um acampamento bem ao nosso lado, aqui.",
-      "zh": "我不太擅长指路，不过我知道埃奥福对这一带了如指掌。他的营地就扎在我们旁边，这里。"
+      "zh": "我不太擅长指路，不过我知道 Eofor 对这一带了如指掌。他的营地就扎在我们旁边，这里。"
      }
     },
     {
@@ -76858,7 +76853,7 @@
       "en": "The plains hold the cathedral where I serve, and I've learned much about this region's history from Edmund.",
       "es": "Las llanuras albergan la catedral donde sirvo, y he aprendido mucho de Edmund sobre la historia de esta región.",
       "pt": "As planícies abrigam a catedral onde sirvo, e aprendi muito sobre a história desta região com Edmund.",
-      "zh": "平原上有我侍奉的大教堂，我从埃德蒙那里学到了不少这片地区的历史。"
+      "zh": "平原上有我侍奉的大教堂，我从 Edmund 那里学到了不少这片地区的历史。"
      }
     },
     {
@@ -76922,7 +76917,7 @@
       "en": "Seymour is a wise man, and I've learned a lot from him about the region and its customs.",
       "es": "Seymour es un hombre sabio, y he aprendido mucho de él sobre la región y sus costumbres.",
       "pt": "Seymour é um homem sábio, e aprendi muito com ele sobre a região e seus costumes.",
-      "zh": "西摩是个智者，我从他那里学到了很多关于这片地区和它风俗的事。"
+      "zh": "Seymour 是个智者，我从他那里学到了很多关于这片地区和它风俗的事。"
      }
     },
     {
@@ -76970,7 +76965,7 @@
       "en": "The mausoleum is an important part of the church, where the deceased are prepared for their final rest. I've spent some time there assisting Aldric.",
       "es": "El mausoleo es una parte importante de la iglesia, donde los difuntos son preparados para su descanso final. He pasado algo de tiempo allí ayudando a Aldric.",
       "pt": "O mausoléu é uma parte importante da igreja, onde os falecidos são preparados para seu descanso final. Passei algum tempo lá ajudando Aldric.",
-      "zh": "陵墓是教堂的重要一部分，逝者在那里为最后的安息做准备。我曾在那里待过一阵，协助奥尔德里克。"
+      "zh": "陵墓是教堂的重要一部分，逝者在那里为最后的安息做准备。我曾在那里待过一阵，协助 Aldric。"
      }
     },
     {
@@ -77036,7 +77031,7 @@
       "en": "The wheat farms are essential for providing sustenance to the people of Apogea. Branor and his wife, Selene, do an excellent job managing them.",
       "es": "Las granjas de trigo son esenciales para proporcionar sustento a la gente de Apogea. Branor y su esposa, Selene, hacen un excelente trabajo administrándolas.",
       "pt": "As fazendas de trigo são essenciais para fornecer sustento ao povo de Apogea. Branor e sua esposa, Selene, fazem um excelente trabalho administrando-as.",
-      "zh": "麦田对阿波吉亚的人们来说是不可或缺的口粮来源。布拉诺和他的妻子塞勒涅把它们打理得非常出色。"
+      "zh": "麦田对阿波吉亚的人们来说是不可或缺的口粮来源。Branor 和他的妻子 Selene 把它们打理得非常出色。"
      }
     },
     {
@@ -77054,7 +77049,7 @@
       "en": "Edmund is the priest I serve under at the cathedral. He's a mentor to me, and I've learned a great deal from him about the region and its history.",
       "es": "Edmund es el sacerdote al que sirvo en la catedral. Es un mentor para mí, y he aprendido mucho de él sobre la región y su historia.",
       "pt": "Edmund é o sacerdote a quem sirvo na catedral. Ele é um mentor para mim, e aprendi muito com ele sobre a região e sua história.",
-      "zh": "埃德蒙是我在大教堂侍奉的牧师。他是我的导师，我从他那里学到了很多关于这片地区和它历史的事。"
+      "zh": "Edmund 是我在大教堂侍奉的牧师。他是我的导师，我从他那里学到了很多关于这片地区和它历史的事。"
      }
     },
     {
@@ -77084,7 +77079,7 @@
       "en": "The cathedral has a rich history in Apogea. It was constructed centuries ago as a place of worship and reflection for the community. Many important events in our region's history have been marked within its sacred walls. It has weathered wars, changes, and the passage of time, always standing as a symbol of faith and stability. Edmund, our current priest, has been its guardian for many years, ensuring its traditions and teachings continue to guide our people. If you're interested in more detailed historical accounts, I can provide them in the cathedral's archives.",
       "es": "La catedral tiene una rica historia en Apogea. Fue construida hace siglos como un lugar de adoración y reflexión para la comunidad. Muchos eventos importantes en la historia de nuestra región han sido marcados dentro de sus paredes sagradas. Ha resistido guerras, cambios y el paso del tiempo, siempre permaneciendo como un símbolo de fe y estabilidad. Edmund, nuestro actual sacerdote, ha sido su guardián durante muchos años, asegurando que sus tradiciones y enseñanzas continúen guiando a nuestro pueblo. Si estás interesado en relatos históricos más detallados, puedo proporcionarlos en los archivos de la catedral.",
       "pt": "A catedral tem uma história rica em Apogea. Foi construída há séculos como um lugar de adoração e reflexão para a comunidade. Muitos eventos importantes na história de nossa região foram marcados dentro de suas paredes sagradas. Ela resistiu a guerras, mudanças e à passagem do tempo, sempre permanecendo como um símbolo de fé e estabilidade. Edmund, nosso atual sacerdote, tem sido seu guardião por muitos anos, garantindo que suas tradições e ensinamentos continuem a guiar nosso povo. Se você estiver interessado em relatos históricos mais detalhados, posso fornecê-los nos arquivos da catedral.",
-      "zh": "大教堂在阿波吉亚有着悠久的历史。它建于数百年前，是社群礼拜与沉思的场所。我们地区历史上的许多大事都在它神圣的墙内留下印记。它经历过战争、变迁与岁月流逝，始终是信仰与安定的象征。我们现任的牧师埃德蒙守护它已有多年，确保它的传统与教诲继续指引我们的人民。如果你想了解更详细的历史记载，我可以在大教堂的档案室里为你提供。"
+      "zh": "大教堂在阿波吉亚有着悠久的历史。它建于数百年前，是社群礼拜与沉思的场所。我们地区历史上的许多大事都在它神圣的墙内留下印记。它经历过战争、变迁与岁月流逝，始终是信仰与安定的象征。我们现任的牧师 Edmund 守护它已有多年，确保它的传统与教诲继续指引我们的人民。如果你想了解更详细的历史记载，我可以在大教堂的档案室里为你提供。"
      }
     },
     {
@@ -77137,7 +77132,7 @@
       "en": "Ah, yes! I love books! Rasobar Adventures is one of my latest publishings. His stories were deep and vast, it was very hard to choose which ones to write about. I am writing more about Edmund now, much harder though... Since he is a quiet man.",
       "es": "¡Ah, sí! ¡Me encantan los libros! Aventuras de Rasobar es una de mis publicaciones más recientes. Sus historias eran profundas y vastas, fue muy difícil elegir sobre cuáles escribir. Estoy escribiendo más sobre Edmund ahora, mucho más difícil... ya que es un hombre callado.",
       "pt": "Ah, sim! Eu amo livros! Aventuras de Rasobar é uma das minhas publicações mais recentes. Suas histórias eram profundas e vastas, foi muito difícil escolher sobre quais escrever. Estou escrevendo mais sobre Edmund agora, muito mais difícil... já que ele é um homem quieto.",
-      "zh": "啊，是的！我爱书！《拉索巴冒险记》是我最近出版的作品之一。他的故事深邃而广博，要选写哪些真是太难了。我现在正在写更多关于埃德蒙的内容，不过难多了……因为他是个沉默寡言的人。"
+      "zh": "啊，是的！我爱书！《Rasobar 冒险记》是我最近出版的作品之一。他的故事深邃而广博，要选写哪些真是太难了。我现在正在写更多关于 Edmund 的内容，不过难多了……因为他是个沉默寡言的人。"
      }
     },
     {
@@ -77384,7 +77379,7 @@
     "en": "I'm an apprentice monk, learning from Edmund here at the cathedral.",
     "es": "Soy un monje aprendiz, aprendiendo de Edmund aquí en la catedral.",
     "pt": "Sou um monge aprendiz, estudando com Edmund aqui na catedral.",
-    "zh": "我是个见习僧侣，在这座大教堂跟着埃德蒙学习。"
+    "zh": "我是个见习僧侣，在这座大教堂跟着 Edmund 学习。"
    },
    "near": [
     "npc:edmund"
@@ -77468,7 +77463,7 @@
         "en": "I'm an apprentice monk, learning from Edmund here at the cathedral.",
         "es": "Soy un monje aprendiz, aprendiendo de Edmund aquí en la catedral.",
         "pt": "Sou um monge aprendiz, estudando com Edmund aqui na catedral.",
-        "zh": "我是个见习僧侣，在这座大教堂跟着埃德蒙学习。"
+        "zh": "我是个见习僧侣，在这座大教堂跟着 Edmund 学习。"
        }
       },
       {
@@ -77550,7 +77545,7 @@
         "en": "I'm not very good at giving directions, however, I do know that Eofor knows his way around these lands. He has a camp set right next to us, here.",
         "es": "No soy muy bueno dando direcciones, sin embargo, sé que Eofor conoce bien estas tierras. Tiene un campamento justo al lado nuestro, aquí.",
         "pt": "Não sou muito bom em dar direções, porém, sei que Eofor conhece bem estas terras. Ele tem um acampamento bem ao nosso lado, aqui.",
-        "zh": "我不太擅长指路，不过我知道埃奥福对这一带了如指掌。他的营地就扎在我们旁边，这里。"
+        "zh": "我不太擅长指路，不过我知道 Eofor 对这一带了如指掌。他的营地就扎在我们旁边，这里。"
        }
       },
       {
@@ -77627,7 +77622,7 @@
         "en": "The plains hold the cathedral where I serve, and I've learned much about this region's history from Edmund.",
         "es": "Las llanuras albergan la catedral donde sirvo, y he aprendido mucho de Edmund sobre la historia de esta región.",
         "pt": "As planícies abrigam a catedral onde sirvo, e aprendi muito sobre a história desta região com Edmund.",
-        "zh": "平原上有我侍奉的大教堂，我从埃德蒙那里学到了不少这片地区的历史。"
+        "zh": "平原上有我侍奉的大教堂，我从 Edmund 那里学到了不少这片地区的历史。"
        }
       },
       {
@@ -77691,7 +77686,7 @@
         "en": "Seymour is a wise man, and I've learned a lot from him about the region and its customs.",
         "es": "Seymour es un hombre sabio, y he aprendido mucho de él sobre la región y sus costumbres.",
         "pt": "Seymour é um homem sábio, e aprendi muito com ele sobre a região e seus costumes.",
-        "zh": "西摩是个智者，我从他那里学到了很多关于这片地区和它风俗的事。"
+        "zh": "Seymour 是个智者，我从他那里学到了很多关于这片地区和它风俗的事。"
        }
       },
       {
@@ -77739,7 +77734,7 @@
         "en": "The mausoleum is an important part of the church, where the deceased are prepared for their final rest. I've spent some time there assisting Aldric.",
         "es": "El mausoleo es una parte importante de la iglesia, donde los difuntos son preparados para su descanso final. He pasado algo de tiempo allí ayudando a Aldric.",
         "pt": "O mausoléu é uma parte importante da igreja, onde os falecidos são preparados para seu descanso final. Passei algum tempo lá ajudando Aldric.",
-        "zh": "陵墓是教堂的重要一部分，逝者在那里为最后的安息做准备。我曾在那里待过一阵，协助奥尔德里克。"
+        "zh": "陵墓是教堂的重要一部分，逝者在那里为最后的安息做准备。我曾在那里待过一阵，协助 Aldric。"
        }
       },
       {
@@ -77805,7 +77800,7 @@
         "en": "The wheat farms are essential for providing sustenance to the people of Apogea. Branor and his wife, Selene, do an excellent job managing them.",
         "es": "Las granjas de trigo son esenciales para proporcionar sustento a la gente de Apogea. Branor y su esposa, Selene, hacen un excelente trabajo administrándolas.",
         "pt": "As fazendas de trigo são essenciais para fornecer sustento ao povo de Apogea. Branor e sua esposa, Selene, fazem um excelente trabalho administrando-as.",
-        "zh": "麦田对阿波吉亚的人们来说是不可或缺的口粮来源。布拉诺和他的妻子塞勒涅把它们打理得非常出色。"
+        "zh": "麦田对阿波吉亚的人们来说是不可或缺的口粮来源。Branor 和他的妻子 Selene 把它们打理得非常出色。"
        }
       },
       {
@@ -77823,7 +77818,7 @@
         "en": "Edmund is the priest I serve under at the cathedral. He's a mentor to me, and I've learned a great deal from him about the region and its history.",
         "es": "Edmund es el sacerdote al que sirvo en la catedral. Es un mentor para mí, y he aprendido mucho de él sobre la región y su historia.",
         "pt": "Edmund é o sacerdote a quem sirvo na catedral. Ele é um mentor para mim, e aprendi muito com ele sobre a região e sua história.",
-        "zh": "埃德蒙是我在大教堂侍奉的牧师。他是我的导师，我从他那里学到了很多关于这片地区和它历史的事。"
+        "zh": "Edmund 是我在大教堂侍奉的牧师。他是我的导师，我从他那里学到了很多关于这片地区和它历史的事。"
        }
       },
       {
@@ -77853,7 +77848,7 @@
         "en": "The cathedral has a rich history in Apogea. It was constructed centuries ago as a place of worship and reflection for the community. Many important events in our region's history have been marked within its sacred walls. It has weathered wars, changes, and the passage of time, always standing as a symbol of faith and stability. Edmund, our current priest, has been its guardian for many years, ensuring its traditions and teachings continue to guide our people. If you're interested in more detailed historical accounts, I can provide them in the cathedral's archives.",
         "es": "La catedral tiene una rica historia en Apogea. Fue construida hace siglos como un lugar de adoración y reflexión para la comunidad. Muchos eventos importantes en la historia de nuestra región han sido marcados dentro de sus paredes sagradas. Ha resistido guerras, cambios y el paso del tiempo, siempre permaneciendo como un símbolo de fe y estabilidad. Edmund, nuestro actual sacerdote, ha sido su guardián durante muchos años, asegurando que sus tradiciones y enseñanzas continúen guiando a nuestro pueblo. Si estás interesado en relatos históricos más detallados, puedo proporcionarlos en los archivos de la catedral.",
         "pt": "A catedral tem uma história rica em Apogea. Foi construída há séculos como um lugar de adoração e reflexão para a comunidade. Muitos eventos importantes na história de nossa região foram marcados dentro de suas paredes sagradas. Ela resistiu a guerras, mudanças e à passagem do tempo, sempre permanecendo como um símbolo de fé e estabilidade. Edmund, nosso atual sacerdote, tem sido seu guardião por muitos anos, garantindo que suas tradições e ensinamentos continuem a guiar nosso povo. Se você estiver interessado em relatos históricos mais detalhados, posso fornecê-los nos arquivos da catedral.",
-        "zh": "大教堂在阿波吉亚有着悠久的历史。它建于数百年前，是社群礼拜与沉思的场所。我们地区历史上的许多大事都在它神圣的墙内留下印记。它经历过战争、变迁与岁月流逝，始终是信仰与安定的象征。我们现任的牧师埃德蒙守护它已有多年，确保它的传统与教诲继续指引我们的人民。如果你想了解更详细的历史记载，我可以在大教堂的档案室里为你提供。"
+        "zh": "大教堂在阿波吉亚有着悠久的历史。它建于数百年前，是社群礼拜与沉思的场所。我们地区历史上的许多大事都在它神圣的墙内留下印记。它经历过战争、变迁与岁月流逝，始终是信仰与安定的象征。我们现任的牧师 Edmund 守护它已有多年，确保它的传统与教诲继续指引我们的人民。如果你想了解更详细的历史记载，我可以在大教堂的档案室里为你提供。"
        }
       },
       {
@@ -77989,7 +77984,7 @@
         "en": "Ah, yes! I love books! Rasobar Adventures is one of my latest publishings. His stories were deep and vast, it was very hard to choose which ones to write about. I am writing more about Edmund now, much harder though.. Since he is a quiet man.",
         "es": "¡Ah, sí! ¡Amo los libros! Rasobar Adventures es una de mis publicaciones más recientes. Sus historias eran profundas y vastas, fue muy difícil elegir sobre cuáles escribir. Ahora estoy escribiendo más sobre Edmund, aunque es mucho más difícil... Ya que es un hombre callado.",
         "pt": "Ah, sim! Adoro livros! Rasobar Adventures é uma das minhas publicações mais recentes. As histórias dele eram profundas e vastas, foi muito difícil escolher sobre quais escrever. Agora estou escrevendo mais sobre Edmund, mas é bem mais difícil... já que ele é um homem quieto.",
-        "zh": "啊，是的！我爱书！《拉索巴冒险记》是我最近出版的作品之一。他的故事深邃而宏大，要挑选写哪些真是太难了。我现在正在写更多关于埃德蒙的内容，不过难多了……因为他是个沉默寡言的人。"
+        "zh": "啊，是的！我爱书！《Rasobar 冒险记》是我最近出版的作品之一。他的故事深邃而宏大，要挑选写哪些真是太难了。我现在正在写更多关于 Edmund 的内容，不过难多了……因为他是个沉默寡言的人。"
        }
       },
       {
@@ -78217,7 +78212,7 @@
       "en": "I take care of the rat shippers, hon. I am also here with my husband Dewey and our son Rufus.",
       "es": "Me encargo de los transportistas de ratas, cariño. También estoy aquí con mi esposo Dewey y nuestro hijo Rufus.",
       "pt": "Cuido dos carregadores de ratos, querido. Também estou aqui com meu marido Dewey e nosso filho Rufus.",
-      "zh": "我负责照看运货鼠，亲爱的。我和我丈夫杜威，还有我们的儿子鲁弗斯一起待在这儿。"
+      "zh": "我负责照看 Rat Shipper，亲爱的。我和我丈夫 Dewey，还有我们的儿子 Rufus 一起待在这儿。"
      }
     },
     {
@@ -78271,7 +78266,7 @@
       "en": "You are at the caravan, dearie! Gavin could show you around more if you'd like.",
       "es": "¡Estás en la caravana, querido! Gavin podría mostrarte más si quisieras.",
       "pt": "Você está na caravana, querido! Gavin pode te mostrar mais por aqui se você quiser.",
-      "zh": "你就在商队里呢，亲爱的！你要是愿意，加文可以带你多转转。"
+      "zh": "你就在商队里呢，亲爱的！你要是愿意，Gavin 可以带你多转转。"
      }
     },
     {
@@ -78289,7 +78284,7 @@
       "en": "I have a knack on dealing with rat shippers, dearie, but I also do my best to help out where I can.",
       "es": "Tengo habilidad para tratar con transportistas de ratas, querido, pero también hago lo mejor para ayudar donde puedo.",
       "pt": "Tenho jeito para lidar com carregadores de ratos, querido, mas também faço o melhor para ajudar onde posso.",
-      "zh": "我很会跟运货鼠打交道，亲爱的，不过我也会尽力在力所能及的地方帮帮忙。"
+      "zh": "我很会跟 Rat Shipper 打交道，亲爱的，不过我也会尽力在力所能及的地方帮帮忙。"
      }
     },
     {
@@ -78348,7 +78343,7 @@
       "en": "Basile, well, it's a growing city. Dewey thinks he'll find new ingredients there for his cooking. I hope it's a good place for our family.",
       "es": "Basile, bueno, es una ciudad en crecimiento. Dewey cree que encontrará nuevos ingredientes allí para su cocina. Espero que sea un buen lugar para nuestra familia.",
       "pt": "Basile, bem, é uma cidade em crescimento. Dewey acha que vai encontrar novos ingredientes lá para sua culinária. Espero que seja um bom lugar para nossa família.",
-      "zh": "巴西尔嘛，那是个正在发展的城市。杜威觉得他能在那儿找到做菜用的新食材。我希望那里对我们一家是个好地方。"
+      "zh": "巴西尔嘛，那是个正在发展的城市。Dewey 觉得他能在那儿找到做菜用的新食材。我希望那里对我们一家是个好地方。"
      }
     },
     {
@@ -78497,7 +78492,7 @@
       "en": "Oh that shipper over there? I take care of it! Gavin has been generous with my contribution.",
       "es": "¿Ah, ese transportista de ahí? ¡Yo me encargo de eso! Gavin ha sido generoso con mi contribución.",
       "pt": "Ah, aquele transportador ali? Eu cuido dele! Gavin tem sido generoso com a minha contribuição.",
-      "zh": "哦，那边那只运货鼠？是我在照看它！加文对我的贡献很大方呢。"
+      "zh": "哦，那边那只运货鼠？是我在照看它！Gavin 对我的贡献很大方呢。"
      }
     },
     {
@@ -78515,7 +78510,7 @@
       "en": "Shhh! Don't say that name out loud, Rufus has been having bad dreams about him lately.",
       "es": "¡Shhh! No digas ese nombre en voz alta, Rufus ha estado teniendo pesadillas sobre él últimamente.",
       "pt": "Shhh! Não diga esse nome em voz alta, Rufus tem tido pesadelos com ele ultimamente.",
-      "zh": "嘘！别大声说那个名字，鲁弗斯最近老是梦见他，做噩梦呢。"
+      "zh": "嘘！别大声说那个名字，Rufus 最近老是梦见他，做噩梦呢。"
      }
     },
     {
@@ -78559,7 +78554,7 @@
     "en": "I take care of the rat shippers, hon. I am also here with my husband Dewey and our son Rufus.",
     "es": "Me encargo de los transportistas de ratas, cariño. También estoy aquí con mi esposo Dewey y nuestro hijo Rufus.",
     "pt": "Cuido dos carregadores de ratos, querido. Também estou aqui com meu marido Dewey e nosso filho Rufus.",
-    "zh": "我负责照看运货鼠，亲爱的。我和我丈夫杜威，还有我们的儿子鲁弗斯一起待在这儿。"
+    "zh": "我负责照看 Rat Shipper，亲爱的。我和我丈夫 Dewey，还有我们的儿子 Rufus 一起待在这儿。"
    },
    "near": [
     "npc:a-stressed-chef"
@@ -79004,7 +78999,7 @@
       "en": "Thomas, at your service.",
       "es": "Thomas, a tu servicio.",
       "pt": "Thomas, ao seu dispor.",
-      "zh": "托马斯为您效劳。"
+      "zh": "Thomas 为您效劳。"
      }
     },
     {
@@ -79094,7 +79089,7 @@
       "en": "Look, all I know is that we're at trader's square, and that Sigurd's is just around the corner.",
       "es": "Mira, todo lo que sé es que estamos en la plaza de los mercaderes, y que la tienda de Sigurd está a la vuelta de la esquina.",
       "pt": "Olha, tudo que sei é que estamos na praça dos mercadores, e que a loja de Sigurd fica logo ali na esquina.",
-      "zh": "听着，我只知道我们在商贩广场，而西古德的店就在拐角那边。"
+      "zh": "听着，我只知道我们在商贩广场，而 Sigurd 的店就在拐角那边。"
      }
     },
     {
@@ -79189,7 +79184,7 @@
       "en": "King Charles has a tough job, especially with the orcs and all. He's doing what he can, I reckon.",
       "es": "El Rey Charles tiene un trabajo difícil, especialmente con los orcos y todo. Está haciendo lo que puede, supongo.",
       "pt": "Rei Charles tem um trabalho difícil, especialmente com os orcs e tudo mais. Ele está fazendo o que pode, eu acho.",
-      "zh": "查尔斯国王的差事不好干，尤其还有兽人这档子事。我看他已经尽力了。"
+      "zh": "Charles 国王的差事不好干，尤其还有兽人这档子事。我看他已经尽力了。"
      }
     },
     {
@@ -79231,7 +79226,7 @@
       "en": "Queen Merida, I haven't seen her in years. Can't say I have much of an opinion.",
       "es": "La Reina Merida, no la he visto en años. No puedo decir que tenga mucha opinión.",
       "pt": "Rainha Merida, não a vejo há anos. Não posso dizer que tenho muita opinião.",
-      "zh": "梅里达女王嘛，我已经好几年没见过她了。也谈不上有什么看法。"
+      "zh": "Merida 女王嘛，我已经好几年没见过她了。也谈不上有什么看法。"
      }
     },
     {
@@ -79585,7 +79580,7 @@
       "en": "Gavin kicked us out, that's all you need to know.",
       "es": "Gavin nos echó, eso es todo lo que necesitas saber.",
       "pt": "Gavin nos expulsou, é tudo o que você precisa saber.",
-      "zh": "加文把我们赶出来了，你只需要知道这些。"
+      "zh": "Gavin 把我们赶出来了，你只需要知道这些。"
      }
     },
     {
@@ -79716,7 +79711,7 @@
       "en": "Please don't talk about Gavin here, we are not fond of him.",
       "es": "Por favor, no hables de Gavin aquí, no nos gusta.",
       "pt": "Por favor, não fale sobre Gavin aqui, não gostamos dele.",
-      "zh": "请别在这儿提加文，我们不喜欢他。"
+      "zh": "请别在这儿提 Gavin，我们不喜欢他。"
      }
     },
     {
@@ -80115,7 +80110,7 @@
       "en": "Not rumors. Truth. Ghosts. Ghouls.",
       "es": "No son rumores. Verdad. Fantasmas. Necrófagos.",
       "pt": "Não são rumores. Verdade. Fantasmas. Carniçais.",
-      "zh": "不是谣言。是真的。幽灵。食尸鬼。"
+      "zh": "不是谣言。是真的。Ghost。Ghoul。"
      }
     },
     {
@@ -80211,7 +80206,7 @@
       "en": "Faysal doesn't understand fear...",
       "es": "Faysal no entiende el miedo...",
       "pt": "Faysal não entende o medo...",
-      "zh": "法伊萨尔不懂什么是害怕……"
+      "zh": "Faysal 不懂什么是害怕……"
      }
     },
     {
@@ -80229,7 +80224,7 @@
       "en": "Me talk to Doruk... No real solution.",
       "es": "Yo hablar con Doruk... Sin solución real.",
       "pt": "Eu falar com Doruk... Sem solução de verdade.",
-      "zh": "我跟多鲁克谈过……没有真正的办法。"
+      "zh": "我跟 Doruk 谈过……没有真正的办法。"
      }
     },
     {
@@ -80480,7 +80475,7 @@
       "en": "Tink. Short name. Easy to remember. I chose it.",
       "es": "Tink. Nombre corto. Fácil de recordar. Yo lo elegí.",
       "pt": "Tink. Nome curto. Fácil de lembrar. Eu escolhi.",
-      "zh": "叮叮。名字短。好记。我选的。"
+      "zh": "Tink。名字短。好记。我选的。"
      }
     },
     {
@@ -80551,7 +80546,7 @@
       "en": "Yep. Cat. We like Garadum. Skals do not chase. Rats do not stay.",
       "es": "Sí. Gato. Nos gusta Garadum. Skals no persiguen. Ratas no se quedan.",
       "pt": "Sim. Gato. Gostamos de Garadum. Skals não perseguem. Ratos não ficam.",
-      "zh": "对。猫。我们喜欢加拉杜姆。斯卡尔人不追。老鼠不留。"
+      "zh": "对。猫。我们喜欢加拉杜姆。斯卡尔人不追。Rat 不留。"
      }
     },
     {
@@ -81465,7 +81460,7 @@
       "en": "I'm the Boatswain for Captain Rasobar's ship. I keep the crew in line and make sure our lady runs smooth.",
       "es": "Soy el contramaestre del barco del Capitán Rasobar. Mantengo a la tripulación en orden y me aseguro de que nuestra dama navegue sin problemas.",
       "pt": "Sou o contramestre do navio do Capitão Rasobar. Mantenho a tripulação na linha e garanto que nossa dama navegue tranquilamente.",
-      "zh": "我是拉索巴船长那艘船的水手长。我管着船员们守规矩，也保证咱这位“姑娘”航行平稳。"
+      "zh": "我是 Rasobar 船长那艘船的水手长。我管着船员们守规矩，也保证咱这位“姑娘”航行平稳。"
      }
     },
     {
@@ -81834,7 +81829,7 @@
       "en": "I often care for shippers around the docks, Gil is my favorite one.",
       "es": "Suelo cuidar de los transportistas en los muelles, Gil es mi favorito.",
       "pt": "Costumo cuidar dos navios ao redor das docas, Gil é o meu favorito.",
-      "zh": "我常照看码头一带的运货鼠，吉尔是我最喜欢的一只。"
+      "zh": "我常照看码头一带的运货鼠，Gil 是我最喜欢的一只。"
      }
     },
     {
@@ -81855,7 +81850,7 @@
     "en": "I'm the Boatswain for Captain Rasobar's ship. I keep the crew in line and make sure our lady runs smooth.",
     "es": "Soy el contramaestre del barco del Capitán Rasobar. Mantengo a la tripulación en orden y me aseguro de que nuestra dama navegue sin problemas.",
     "pt": "Sou o contramestre do navio do Capitão Rasobar. Mantenho a tripulação na linha e garanto que nossa dama navegue tranquilamente.",
-    "zh": "我是拉索巴船长那艘船的水手长。我管着船员们守规矩，也保证咱这位“姑娘”航行平稳。"
+    "zh": "我是 Rasobar 船长那艘船的水手长。我管着船员们守规矩，也保证咱这位“姑娘”航行平稳。"
    },
    "near": [
     "npc:alan",
@@ -82186,7 +82181,7 @@
       "en": "Queen Merida, I haven't seen her in years. Can't say I have much of an opinion.",
       "es": "Reina Merida, no la he visto en años. No puedo decir que tenga mucha opinión.",
       "pt": "Rainha Merida, não a vejo há anos. Não posso dizer que tenho muita opinião.",
-      "zh": "梅里达女王啊，我已经好多年没见过她了。要说有什么看法，还真谈不上。"
+      "zh": "Merida 女王啊，我已经好多年没见过她了。要说有什么看法，还真谈不上。"
      }
     },
     {
@@ -82306,7 +82301,7 @@
       "en": "Aye, I've heard tales of them. Bresenham, Perlin, and Euler, they're called. They watch over Basile from the towers, keeping us safe from harm.",
       "es": "Sí, he oído relatos sobre ellos. Bresenham, Perlin y Euler, los llaman. Vigilan Basile desde las torres, manteniéndonos a salvo del peligro.",
       "pt": "Sim, ouvi histórias sobre eles. Bresenham, Perlin e Euler, são chamados. Eles vigiam Basile das torres, nos mantendo a salvo.",
-      "zh": "嗯，我听过关于他们的传说。叫布雷森汉姆、珀林和欧拉。他们在塔楼上守望巴西尔，保我们平安。"
+      "zh": "嗯，我听过关于他们的传说。叫 Bresenham、Perlin 和 Euler。他们在塔楼上守望巴西尔，保我们平安。"
      }
     },
     {
@@ -82414,7 +82409,7 @@
       "en": "Mum says it's to not bother Roni, but I say it's... bein' brilliant.",
       "es": "Mamá dice que es para no molestar a Roni, pero yo digo que es... ser brillante.",
       "pt": "Mãe diz que é pra não incomodar Roni, mas eu digo que é... ser brilhante.",
-      "zh": "妈妈说是为了不打扰罗尼，可我说是……因为我太棒了。"
+      "zh": "妈妈说是为了不打扰 Roni，可我说是……因为我太棒了。"
      }
     },
     {
@@ -82586,7 +82581,7 @@
       "en": "They say I'm trouble. But the fun kind. Not like Kari.",
       "es": "Dicen que soy problemático. Pero del tipo divertido. No como Kari.",
       "pt": "Dizem que sou problema. Mas do tipo divertido. Não como Kari.",
-      "zh": "他们说我是个麻烦精。不过是好玩的那种。不像卡里。"
+      "zh": "他们说我是个麻烦精。不过是好玩的那种。不像 Kari。"
      }
     },
     {
@@ -82718,7 +82713,7 @@
       "en": "Maybe. Or maybe it was Guri in a blanket. Not sure.",
       "es": "Tal vez. O tal vez era Guri en una manta. No estoy seguro.",
       "pt": "Talvez. Ou talvez era Guri num cobertor. Não sei.",
-      "zh": "也许吧。也可能是裹着毯子的古里。不确定。"
+      "zh": "也许吧。也可能是裹着毯子的 Guri。不确定。"
      }
     },
     {
@@ -82754,7 +82749,7 @@
       "en": "Loke? He eats the stars. That's what Rosel said.",
       "es": "¿Loke? Se come las estrellas. Eso dijo Rosel.",
       "pt": "Loke? Ele come as estrelas. Foi isso que Rosel disse.",
-      "zh": "洛克？他吃星星。罗塞尔是这么说的。"
+      "zh": "Loke？他吃星星。Rosel 是这么说的。"
      }
     },
     {
@@ -82775,7 +82770,7 @@
     "en": "Mum says it's to not bother Roni, but I say it's... bein' brilliant.",
     "es": "Mamá dice que es para no molestar a Roni, pero yo digo que es... ser brillante.",
     "pt": "Mãe diz que é pra não incomodar Roni, mas eu digo que é... ser brilhante.",
-    "zh": "妈妈说是为了不打扰罗尼，可我说是……因为我太棒了。"
+    "zh": "妈妈说是为了不打扰 Roni，可我说是……因为我太棒了。"
    },
    "near": [
     "npc:reika"
@@ -83357,7 +83352,7 @@
       "en": "Ahm... This sounds like a subject you should deal with Yseult.",
       "es": "Ahm... Esto suena como un asunto que deberías tratar con Yseult.",
       "pt": "Ahm... Isso parece um assunto que você deveria tratar com Yseult.",
-      "zh": "呃……这听起来是该找伊索尔特的事。"
+      "zh": "呃……这听起来是该找 Yseult 的事。"
      }
     },
     {
@@ -83375,7 +83370,7 @@
       "en": "One thing I like a lot about watching the bridge is not having to deal with rat shippers.",
       "es": "Una cosa que me gusta mucho de vigilar el puente es no tener que lidiar con los transportistas de ratas.",
       "pt": "Uma coisa que eu gosto muito em vigiar a ponte é não ter que lidar com os despachantes de ratos.",
-      "zh": "守桥有件事我特别喜欢，就是不用跟那些运货鼠打交道。"
+      "zh": "守桥有件事我特别喜欢，就是不用跟那些 Rat Shipper 打交道。"
      }
     },
     {
@@ -83908,7 +83903,7 @@
       "en": "Boletus pieces! Vials of blood! Eyes of webcap! We shall look for a deal of stars! Yeeeheheh!",
       "es": "¡Boletus Pieces! ¡Viales de sangre! ¡Ojos de webcap! ¡Buscaremos un trato de estrellas! ¡Yeeeheheh!",
       "pt": "Boletus Pieces! Frascos de sangue! Olhos de webcap! Procuraremos um acordo de estrelas! Yeeeheheh!",
-      "zh": "牛肝菌碎块！血之小瓶！网帽菇之眼！我们要寻找一桩星星之成交！咿——嘿嘿嘿！"
+      "zh": "Boletus Piece！血之小瓶！网帽菇之眼！我们要寻找一桩星星之成交！咿——嘿嘿嘿！"
      }
     },
     {
@@ -84182,7 +84177,7 @@
       "en": "Herb box is for botanists... Hobart has the enlighment!",
       "es": "¡La caja de hierbas es para botánicos... Hobart tiene la iluminación!",
       "pt": "Caixa de ervas é para botânicos... Hobart tem a iluminação!",
-      "zh": "草药箱是给植物学家的……霍巴特有启示！"
+      "zh": "草药箱是给植物学家的……Hobart 有启示！"
      }
     },
     {
@@ -84242,7 +84237,7 @@
       "en": "Monk-men build here! Actionless! Swim back to Basile!",
       "es": "¡Los hombres-monjes construyen aquí! ¡Sin acción! ¡Vuelve nadando a Basile!",
       "pt": "Homens-monges constroem aqui! Sem ação! Nadai de volta a Basile!",
-      "zh": "僧侣们在这里建造！毫无行动！游回巴西尔去！"
+      "zh": "Monk 们在这里建造！毫无行动！游回巴西尔去！"
      }
     },
     {
@@ -84349,7 +84344,7 @@
       "en": "Myrtle! <shrieks> Wish not to drown in memories of woods.",
       "es": "¡Myrtle! <chilla> No desees ahogarte en recuerdos de los bosques.",
       "pt": "Myrtle! <grita> Não desejes afogar em memórias dos bosques.",
-      "zh": "默特尔！<尖叫>莫愿溺毙于林木的记忆之中。"
+      "zh": "Myrtle！<尖叫>莫愿溺毙于林木的记忆之中。"
      }
     },
     {
@@ -84564,7 +84559,7 @@
       "en": "I'm a laborer, but I dream of something more. I help out where I can, including near the docks with Elsie.",
       "es": "Soy un trabajador, pero sueño con algo más. Ayudo donde puedo, incluso cerca de los muelles con Elsie.",
       "pt": "Sou um trabalhador braçal, mas sonho com algo maior. Ajudo onde posso, inclusive perto das docas com Elsie.",
-      "zh": "我是个劳工，不过我心里想着更大的事。能帮的地方我都帮，在码头附近也会和埃尔西一起干活。"
+      "zh": "我是个劳工，不过我心里想着更大的事。能帮的地方我都帮，在码头附近也会和 Elsie 一起干活。"
      }
     },
     {
@@ -84636,7 +84631,7 @@
       "en": "Sure thing. To get to the docks, just follow that path to the east. Elsie's usually around there.",
       "es": "Por supuesto. Para llegar a los muelles, solo sigue ese camino al este. Elsie suele estar por allí.",
       "pt": "Claro. Para chegar às docas, é só seguir aquele caminho a leste. Elsie costuma estar por lá.",
-      "zh": "没问题。去码头的话，沿着那条小路一直往东走就到了。埃尔西通常就在那一带。"
+      "zh": "没问题。去码头的话，沿着那条小路一直往东走就到了。Elsie 通常就在那一带。"
      }
     },
     {
@@ -84683,7 +84678,7 @@
       "en": "I'm not quite there yet, but someday, I hope to be known as a rising star among folks, specially Elsie.",
       "es": "Aún no he llegado, pero algún día espero ser conocido como una estrella en ascenso entre la gente, especialmente Elsie.",
       "pt": "Ainda não cheguei lá, mas um dia espero ser conhecido como uma estrela em ascensão entre as pessoas, especialmente Elsie.",
-      "zh": "我还差得远，但总有一天，我希望能成为大家口中的新星，尤其是在埃尔西眼里。"
+      "zh": "我还差得远，但总有一天，我希望能成为大家口中的新星，尤其是在 Elsie 眼里。"
      }
     },
     {
@@ -84731,7 +84726,7 @@
       "en": "King Charles, well, he's got power, wealth and love. I wouldn't mind being in his shoes someday.",
       "es": "El Rey Charles, bueno, tiene poder, riqueza y amor. No me importaría estar en su lugar algún día.",
       "pt": "Rei Charles, bem, ele tem poder, riqueza e amor. Eu não me importaria de estar no lugar dele um dia.",
-      "zh": "查尔斯国王嘛，他有权力、财富，还有爱情。我倒不介意哪天站在他的位置上。"
+      "zh": "Charles 国王嘛，他有权力、财富，还有爱情。我倒不介意哪天站在他的位置上。"
      }
     },
     {
@@ -84896,7 +84891,7 @@
     "en": "I'm a laborer, but I dream of something more. I help out where I can, including near the docks with Elsie.",
     "es": "Soy un trabajador, pero sueño con algo más. Ayudo donde puedo, incluso cerca de los muelles con Elsie.",
     "pt": "Sou um trabalhador braçal, mas sonho com algo maior. Ajudo onde posso, inclusive perto das docas com Elsie.",
-    "zh": "我是个劳工，不过我心里想着更大的事。能帮的地方我都帮，在码头附近也会和埃尔西一起干活。"
+    "zh": "我是个劳工，不过我心里想着更大的事。能帮的地方我都帮，在码头附近也会和 Elsie 一起干活。"
    },
    "near": [],
    "quests": [
@@ -85053,7 +85048,7 @@
       "en": "I'm a fisherman. I receive and distribute shipments from Captain Rasobar's ship.",
       "es": "Soy pescador. Recibo y distribuyo cargamentos del barco del Capitán Rasobar.",
       "pt": "Sou pescador. Recebo e distribuo carregamentos do navio do Capitão Rasobar.",
-      "zh": "我是个渔夫。我负责接收和分发拉索巴船长的船运来的货物。"
+      "zh": "我是个渔夫。我负责接收和分发 Rasobar 船长的船运来的货物。"
      }
     },
     {
@@ -85350,7 +85345,7 @@
       "en": "Captain Rasobar keeps the shipments coming, so I've got no complaints.",
       "es": "El Capitán Rasobar mantiene los envíos llegando, así que no tengo quejas.",
       "pt": "O Capitão Rasobar mantém as remessas chegando, então não tenho queixas.",
-      "zh": "拉索巴船长一直把货运来，所以我没什么可抱怨的。"
+      "zh": "Rasobar 船长一直把货运来，所以我没什么可抱怨的。"
      }
     },
     {
@@ -85389,7 +85384,7 @@
     "en": "I'm a fisherman. I receive and distribute shipments from Captain Rasobar's ship.",
     "es": "Soy pescador. Recibo y distribuyo cargamentos del barco del Capitán Rasobar.",
     "pt": "Sou pescador. Recebo e distribuo carregamentos do navio do Capitão Rasobar.",
-    "zh": "我是个渔夫。我负责接收和分发拉索巴船长的船运来的货物。"
+    "zh": "我是个渔夫。我负责接收和分发 Rasobar 船长的船运来的货物。"
    },
    "near": [
     "npc:tristan"
@@ -85880,7 +85875,7 @@
       "en": "Yes, yes, Yacht. A name that carries weight... And coin!",
       "es": "Sí, sí, Yacht. Un nombre que tiene peso... ¡Y monedas!",
       "pt": "Sim, sim, Yacht. Um nome que carrega peso... E moedas!",
-      "zh": "对，对，亚特。这个名字分量十足……而且值钱！"
+      "zh": "对，对，Yacht。这个名字分量十足……而且值钱！"
      }
     },
     {
@@ -85898,7 +85893,7 @@
       "en": "Rats are power. Those who control rodents, control the market.",
       "es": "Las ratas son poder. Quien controla a los roedores, controla el mercado.",
       "pt": "Ratos são poder. Quem controla os roedores, controla o mercado.",
-      "zh": "老鼠就是权力。谁掌控了啮齿动物，谁就掌控了市场。"
+      "zh": "Rat 就是权力。谁掌控了啮齿动物，谁就掌控了市场。"
      }
     },
     {
@@ -86028,10 +86023,6 @@
        "price": 50
       },
       {
-       "item": "outfit-change",
-       "price": 25
-      },
-      {
        "item": "world-chat",
        "price": 25
       }
@@ -86079,14 +86070,6 @@
       {
        "item": "house-voucher",
        "price": 50,
-       "stock": {
-        "kind": "limited",
-        "n": 10
-       }
-      },
-      {
-       "item": "outfit-change",
-       "price": 25,
        "stock": {
         "kind": "limited",
         "n": 10
@@ -86389,7 +86372,7 @@
       "en": "Seymour's a bit peculiar, but he knows his work when it comes to the dead.",
       "es": "Seymour es un poco peculiar, pero conoce su trabajo cuando se trata de los muertos.",
       "pt": "Seymour é um pouco peculiar, mas ele conhece seu trabalho quando se trata dos mortos.",
-      "zh": "西摩这人有点古怪，不过说到死人的事，他的活儿可是内行。"
+      "zh": "Seymour 这人有点古怪，不过说到死人的事，他的活儿可是内行。"
      }
     },
     {
@@ -87089,7 +87072,7 @@
       "en": "That would be my sister Sabrina. We live up north near the monastery, in a small hut.",
       "es": "Esa sería mi hermana Sabrina. Vivimos al norte cerca del monasterio, en una pequeña cabaña.",
       "pt": "Essa seria minha irmã Sabrina. Nós vivemos no norte perto do mosteiro, em uma pequena cabana.",
-      "zh": "那就是我妹妹萨布丽娜了。我们住在北边修道院附近的一间小屋里。"
+      "zh": "那就是我妹妹 Sabrina 了。我们住在北边修道院附近的一间小屋里。"
      }
     },
     {
@@ -87299,8 +87282,7 @@
        "item": "arrow",
        "price": 1,
        "stock": {
-        "kind": "limited",
-        "n": 100
+        "kind": "unlimited"
        }
       },
       {
@@ -87590,7 +87572,7 @@
       "en": "At the moment there is a lot of pressure on King Charles, he is very busy. So I'm afraid visits are not permitted.",
       "es": "En este momento hay mucha presión sobre el Rey Charles, está muy ocupado. Así que me temo que no se permiten visitas.",
       "pt": "No momento há muita pressão sobre o Rei Charles, ele está muito ocupado. Portanto, receio que visitas não sejam permitidas.",
-      "zh": "眼下查尔斯国王压力很大，忙得不可开交。恐怕不能接受拜访。"
+      "zh": "眼下 Charles 国王压力很大，忙得不可开交。恐怕不能接受拜访。"
      }
     },
     {
@@ -87692,7 +87674,7 @@
       "en": "Cedric's the one in charge of the monastery up north. Odd man, pays his taxes on time.",
       "es": "Cedric es quien está a cargo del monasterio al norte. Hombre extraño, paga sus impuestos a tiempo.",
       "pt": "Cedric é quem está no comando do mosteiro ao norte. Homem estranho, paga seus impostos em dia.",
-      "zh": "塞德里克是北边修道院的负责人。怪人一个，不过税倒是按时交。"
+      "zh": "Cedric 是北边修道院的负责人。怪人一个，不过税倒是按时交。"
      }
     },
     {
@@ -88344,7 +88326,7 @@
       "en": "I am actually not sure if you're talking about Rufus or my pet mushrooms, Hoho! Eitherway, I love them almost the same! Magical creatures indeed! The boletus too.",
       "es": "En realidad no estoy seguro si estás hablando de Rufus o de mis hongos mascota, ¡Hoho! De cualquier manera, ¡los amo casi por igual! ¡Criaturas mágicas sin duda! El boletus también.",
       "pt": "Na verdade, não tenho certeza se você está falando sobre Rufus ou meus cogumelos de estimação, Hoho! De qualquer forma, eu os amo quase igualmente! Criaturas mágicas de fato! O boletus também.",
-      "zh": "我其实不确定你说的是鲁弗斯，还是我养的宠物蘑菇，呵呵！不管怎样，我对它们的喜爱都差不多！确实都是魔法生物！牛肝菌也是。"
+      "zh": "我其实不确定你说的是 Rufus，还是我养的宠物蘑菇，呵呵！不管怎样，我对它们的喜爱都差不多！确实都是魔法生物！牛肝菌也是。"
      }
     },
     {
@@ -88404,7 +88386,7 @@
       "en": "That's what I am! There are others like me, I heard Amlon is currently travelling down south, near Vecan city.",
       "es": "¡Eso es lo que soy! Hay otros como yo, escuché que Amlon está viajando por el sur actualmente, cerca de la ciudad de Vecan.",
       "pt": "É isso que sou! Há outros como eu, ouvi dizer que Amlon está viajando para o sul atualmente, perto da cidade de Vecan.",
-      "zh": "我就是法师！还有和我一样的人，听说阿姆隆眼下正在往南旅行，就在维坎城附近。"
+      "zh": "我就是法师！还有和我一样的人，听说 Amlon 眼下正在往南旅行，就在维坎城附近。"
      }
     },
     {
@@ -88464,7 +88446,7 @@
       "en": "Oh my realm of expertise has been and always will be mushrooms! I am not that too keen on our estimate rat shippers, sadly.",
       "es": "¡Oh, mi reino de especialización ha sido y siempre serán los hongos! Lamentablemente, no me interesan mucho nuestros estimados transportistas de ratas.",
       "pt": "Oh, meu reino de especialização tem sido e sempre será cogumelos! Infelizmente, não sou muito entusiasmado com nossos estimados despachantes de ratos.",
-      "zh": "哦，我的专长过去是、将来也永远是蘑菇！可惜，我对我们那些可敬的运货鼠不太感兴趣。"
+      "zh": "哦，我的专长过去是、将来也永远是蘑菇！可惜，我对我们那些可敬的 Rat Shipper 不太感兴趣。"
      }
     },
     {
@@ -88672,7 +88654,7 @@
       "en": "Enchantment of items is a peculiar art, indeed. With no doubt, I shall recommend you to Brigitte, near the floating castle. She will teach you how to properly do it!",
       "es": "¡El encantamiento de objetos es un arte peculiar, en verdad! Sin duda, te recomendaré a Brigitte, cerca del castillo flotante. ¡Ella te enseñará cómo hacerlo correctamente!",
       "pt": "O encantamento de itens é uma arte peculiar, de fato. Sem dúvida, recomendarei Brigitte, perto do castelo flutuante. Ela te ensinará como fazê-lo adequadamente!",
-      "zh": "物品附魔确实是一门奇特的技艺。毫无疑问，我要把你推荐给浮空城堡附近的布丽吉特。她会教你如何正确地附魔！"
+      "zh": "物品附魔确实是一门奇特的技艺。毫无疑问，我要把你推荐给浮空城堡附近的 Brigitte。她会教你如何正确地附魔！"
      }
     },
     {
@@ -89328,7 +89310,7 @@
       "en": "Ghouls are granted long life and stolen joy. Me? I have found my ways.",
       "es": "Los Ghouls reciben vida larga y alegría robada. ¿Yo? He encontrado mis propios caminos.",
       "pt": "Ghouls recebem vida longa e alegria roubada. Eu? Encontrei meus próprios caminhos.",
-      "zh": "食尸鬼被赐予漫长的生命和被窃取的欢愉。我呢？我自有办法。"
+      "zh": "Ghoul 被赐予漫长的生命和被窃取的欢愉。我呢？我自有办法。"
      }
     },
     {
@@ -89814,7 +89796,7 @@
       "en": "Guri says the well has a fish that grants wishes. I wished for a banana. Nothing happened. Yet.",
       "es": "Guri dice que el pozo tiene un pez que concede deseos. Pedí un plátano. No pasó nada. Todavía.",
       "pt": "Guri diz que o poço tem um peixe que realiza desejos. Eu desejei uma banana. Nada aconteceu. Ainda.",
-      "zh": "古里说井里有一条能实现愿望的鱼。我许愿要一根香蕉。什么也没发生。暂时还没。"
+      "zh": "Guri 说井里有一条能实现愿望的鱼。我许愿要一根香蕉。什么也没发生。暂时还没。"
      }
     },
     {

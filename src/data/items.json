@@ -1895,6 +1895,7 @@
      "aureous-legs",
      "brass-legs",
      "brigandine-legs",
+     "bronze-boots",
      "burlap-skirt",
      "cloth-pants",
      "dark-legs",
@@ -1983,7 +1984,7 @@
       "en": "Expands Thrash grid range by 1.",
       "es": "Expande el rango de la cuadrícula Thrash en 1.",
       "pt": "Expande o alcance da grade Thrash em 1.",
-      "zh": "使跃击的范围格数+1。"
+      "zh": "使 Thrash 的范围格数+1。"
      },
      "type": 418,
      "weight": 5.0
@@ -2681,16 +2682,24 @@
     {
      "classes": {
       "knight": {
-       "mana": 10
+       "attackSpeed": 2,
+       "mana": 10,
+       "mpRegen": 3
       },
       "mage": {
-       "mana": 40
+       "attackSpeed": 2,
+       "mana": 40,
+       "mpRegen": 12
       },
       "rogue": {
-       "mana": 25
+       "attackSpeed": 3,
+       "mana": 25,
+       "mpRegen": 8
       },
       "squire": {
-       "mana": 20
+       "attackSpeed": 2,
+       "mana": 20,
+       "mpRegen": 6
       }
      },
      "icon": "/icons/items/353.png",
@@ -2702,23 +2711,33 @@
       {
        "classes": {
         "knight": {
-         "mana": 10
+         "attackSpeed": 2,
+         "mana": 10,
+         "mpRegen": 3
         },
         "mage": {
-         "mana": 40
+         "attackSpeed": 2,
+         "mana": 40,
+         "mpRegen": 12
         },
         "rogue": {
-         "mana": 25
+         "attackSpeed": 3,
+         "mana": 25,
+         "mpRegen": 8
         },
         "squire": {
-         "mana": 20
+         "attackSpeed": 2,
+         "mana": 20,
+         "mpRegen": 6
         }
        },
        "rarity": 0,
        "stats": {
+        "attackSpeed": 2,
         "damage": 12,
         "magic": 2,
         "mana": 20,
+        "mpRegen": 6,
         "range": 60,
         "skill": -2
        },
@@ -2727,23 +2746,33 @@
       {
        "classes": {
         "knight": {
-         "mana": 12
+         "attackSpeed": 2,
+         "mana": 12,
+         "mpRegen": 3
         },
         "mage": {
-         "mana": 48
+         "attackSpeed": 2,
+         "mana": 48,
+         "mpRegen": 12
         },
         "rogue": {
-         "mana": 30
+         "attackSpeed": 3,
+         "mana": 30,
+         "mpRegen": 8
         },
         "squire": {
-         "mana": 24
+         "attackSpeed": 2,
+         "mana": 24,
+         "mpRegen": 6
         }
        },
        "rarity": 1,
        "stats": {
+        "attackSpeed": 2,
         "damage": 14,
         "magic": 2,
         "mana": 24,
+        "mpRegen": 6,
         "range": 66,
         "skill": -2
        },
@@ -2752,23 +2781,33 @@
       {
        "classes": {
         "knight": {
-         "mana": 13
+         "attackSpeed": 3,
+         "mana": 13,
+         "mpRegen": 4
         },
         "mage": {
-         "mana": 52
+         "attackSpeed": 3,
+         "mana": 52,
+         "mpRegen": 14
         },
         "rogue": {
-         "mana": 33
+         "attackSpeed": 4,
+         "mana": 33,
+         "mpRegen": 9
         },
         "squire": {
-         "mana": 26
+         "attackSpeed": 3,
+         "mana": 26,
+         "mpRegen": 7
         }
        },
        "rarity": 2,
        "stats": {
+        "attackSpeed": 3,
         "damage": 15,
         "magic": 3,
         "mana": 26,
+        "mpRegen": 7,
         "range": 69,
         "skill": -1
        },
@@ -2777,23 +2816,33 @@
       {
        "classes": {
         "knight": {
-         "mana": 14
+         "attackSpeed": 4,
+         "mana": 14,
+         "mpRegen": 4
         },
         "mage": {
-         "mana": 56
+         "attackSpeed": 4,
+         "mana": 56,
+         "mpRegen": 16
         },
         "rogue": {
-         "mana": 35
+         "attackSpeed": 5,
+         "mana": 35,
+         "mpRegen": 10
         },
         "squire": {
-         "mana": 28
+         "attackSpeed": 4,
+         "mana": 28,
+         "mpRegen": 8
         }
        },
        "rarity": 3,
        "stats": {
+        "attackSpeed": 4,
         "damage": 16,
         "magic": 4,
         "mana": 28,
+        "mpRegen": 8,
         "range": 72
        },
        "weight": 18.0
@@ -2801,23 +2850,33 @@
       {
        "classes": {
         "knight": {
-         "mana": 15
+         "attackSpeed": 5,
+         "mana": 15,
+         "mpRegen": 5
         },
         "mage": {
-         "mana": 60
+         "attackSpeed": 5,
+         "mana": 60,
+         "mpRegen": 18
         },
         "rogue": {
-         "mana": 38
+         "attackSpeed": 7,
+         "mana": 38,
+         "mpRegen": 12
         },
         "squire": {
-         "mana": 30
+         "attackSpeed": 5,
+         "mana": 30,
+         "mpRegen": 9
         }
        },
        "rarity": 4,
        "stats": {
+        "attackSpeed": 5,
         "damage": 18,
         "magic": 5,
         "mana": 30,
+        "mpRegen": 9,
         "range": 75,
         "skill": 1
        },
@@ -2826,9 +2885,11 @@
      ],
      "stack": 1,
      "stats": {
+      "attackSpeed": 2,
       "damage": 12,
       "magic": 2,
       "mana": 20,
+      "mpRegen": 6,
       "range": 60,
       "skill": -2
      },
@@ -4492,8 +4553,7 @@
       "price": 1,
       "spoiler": false,
       "stock": {
-       "kind": "limited",
-       "n": 100
+       "kind": "unlimited"
       },
       "where": {
        "link": "https://map.opengea.tech/#2.AgDnAYoBBgEAAQEBAADQCX0eoBgQcFAkFzZHVzcH",
@@ -4522,8 +4582,7 @@
       "price": 1,
       "spoiler": false,
       "stock": {
-       "kind": "limited",
-       "n": 100
+       "kind": "unlimited"
       },
       "where": {
        "link": "https://map.opengea.tech/#2.AgD1A-gBBgEAAQEBAADQCVU_gB4QMJD1pgc",
@@ -5440,16 +5499,20 @@
     {
      "classes": {
       "knight": {
-       "attackSpeed": 3
+       "attackSpeed": 3,
+       "mpRegen": 2
       },
       "mage": {
-       "attackSpeed": 3
+       "attackSpeed": 3,
+       "mpRegen": 8
       },
       "rogue": {
-       "attackSpeed": 4
+       "attackSpeed": 4,
+       "mpRegen": 5
       },
       "squire": {
-       "attackSpeed": 3
+       "attackSpeed": 3,
+       "mpRegen": 4
       }
      },
      "icon": "/icons/items/461.png",
@@ -5461,22 +5524,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 2
         },
         "mage": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 8
         },
         "rogue": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 5
         },
         "squire": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 4
         }
        },
        "rarity": 0,
        "stats": {
         "attackSpeed": 3,
         "damage": 7,
+        "mpRegen": 4,
         "range": 50
        },
        "weight": 22.0
@@ -5484,22 +5552,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 2
         },
         "mage": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 8
         },
         "rogue": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 5
         },
         "squire": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 4
         }
        },
        "rarity": 1,
        "stats": {
         "attackSpeed": 3,
         "damage": 7,
+        "mpRegen": 4,
         "range": 55
        },
        "weight": 17.6
@@ -5507,22 +5580,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 3
         },
         "mage": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 10
         },
         "rogue": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 7
         },
         "squire": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 5
         }
        },
        "rarity": 2,
        "stats": {
         "attackSpeed": 4,
         "damage": 8,
+        "mpRegen": 5,
         "range": 57
        },
        "weight": 15.4
@@ -5530,22 +5608,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 3
         },
         "mage": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 12
         },
         "rogue": {
-         "attackSpeed": 7
+         "attackSpeed": 7,
+         "mpRegen": 8
         },
         "squire": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 6
         }
        },
        "rarity": 3,
        "stats": {
         "attackSpeed": 5,
         "damage": 9,
+        "mpRegen": 6,
         "range": 60
        },
        "weight": 13.2
@@ -5553,22 +5636,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 6
+         "attackSpeed": 6,
+         "mpRegen": 4
         },
         "mage": {
-         "attackSpeed": 6
+         "attackSpeed": 6,
+         "mpRegen": 14
         },
         "rogue": {
-         "attackSpeed": 8
+         "attackSpeed": 8,
+         "mpRegen": 9
         },
         "squire": {
-         "attackSpeed": 6
+         "attackSpeed": 6,
+         "mpRegen": 7
         }
        },
        "rarity": 4,
        "stats": {
         "attackSpeed": 6,
         "damage": 10,
+        "mpRegen": 7,
         "range": 62
        },
        "weight": 11.0
@@ -5578,6 +5666,7 @@
      "stats": {
       "attackSpeed": 3,
       "damage": 7,
+      "mpRegen": 4,
       "range": 50
      },
      "text": {
@@ -11208,90 +11297,7 @@
     "zh": "blessed-amulet"
    },
    "sources": {
-    "buyers": [
-     {
-      "afterQuests": [],
-      "npc": "npc:benedict",
-      "price": 1500,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCBA_4CBgEOAQEBAADQQccHDvgLBCAIlbmVkaWN0QE",
-       "place": {
-        "near": {
-         "en": "The Docks",
-         "es": "Los Muelles",
-         "pt": "As Docas",
-         "zh": "码头"
-        },
-        "ref": "place:the-docks",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1216"
-      ],
-      "npc": "npc:morrigan",
-      "price": 1500,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgAOoAMGAQQBAQEAANCh0A6gAwEITW9ycmlnYW4",
-       "place": {
-        "near": {
-         "en": "Morrigan's Boutique",
-         "es": "Boutique de Morrigan",
-         "pt": "Boutique de Morrigan",
-         "zh": "莫里甘的精品店"
-        },
-        "ref": "place:morrigan-s-boutique",
-        "town": {
-         "en": "Nordha",
-         "es": "Nordha",
-         "pt": "Nordha",
-         "zh": "诺尔达"
-        },
-        "townRef": "place:nordha",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [
-       "quest:q1008"
-      ],
-      "npc": "npc:rasobar",
-      "price": 2500,
-      "spoiler": true,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDrAs4DBgEBAQEBAADQEfS6gPNAwIFU2NybWJgc",
-       "place": {
-        "near": {
-         "en": "Rasobar's Ship",
-         "es": "Barco de Rasobar",
-         "pt": "Navio de Rasobar",
-         "zh": "拉索巴的船"
-        },
-        "ref": "place:rasobar-s-ship",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     }
-    ],
+    "buyers": [],
     "conjured": [],
     "drops": [],
     "leftover": [],
@@ -11393,7 +11399,7 @@
     "recipes": []
    },
    "value": {
-    "npcPays": 1500,
+    "npcPays": null,
     "npcSells": 5000
    },
    "versions": [
@@ -13180,7 +13186,7 @@
       "en": "The words: \"Belongs to Seymour\" are written on it.",
       "es": "Las palabras: \"Pertenece a Seymour\" están escritas en él.",
       "pt": "As palavras: \"Pertence a Seymour\" estão escritas nele.",
-      "zh": "上面写着：“属于西摩”。"
+      "zh": "上面写着：“属于 Seymour”。"
      },
      "type": 195,
      "weight": 4.5
@@ -14895,7 +14901,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Adjure Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Adjure.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre feitiços, principalmente o Feitiço Adjure.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是祈愈。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Adjure。"
      },
      "type": 320,
      "weight": 19.0
@@ -15022,7 +15028,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Cleanse Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Cleanse.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre feitiços, principalmente o Feitiço Cleanse.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是净化。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Cleanse。"
      },
      "type": 494,
      "weight": 19.0
@@ -15728,7 +15734,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Ice Berserk spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Furia Helada.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Fúria Gélida.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是冰霜狂暴。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Ice Berserk。"
      },
      "type": 291,
      "weight": 19.0
@@ -16368,7 +16374,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Light Missile Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Misil de Luz.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Míssil de Luz.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是光之飞弹。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Light Missile。"
      },
      "type": 172,
      "weight": 19.0
@@ -16557,7 +16563,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Magic Wall.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Muro Mágico.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Muralha Mágica.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是魔法墙。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Magic Wall。"
      },
      "type": 117,
      "weight": 19.0
@@ -16807,7 +16813,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Mana Shield spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Escudo de Maná.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Escudo de Mana.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是法力护盾。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Mana Shield。"
      },
      "type": 298,
      "weight": 19.0
@@ -16944,7 +16950,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Water Wave Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Ola de Agua.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Onda de Água.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是水浪。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Water Wave。"
      },
      "type": 491,
      "weight": 19.0
@@ -17086,7 +17092,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Windfall Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Vendaval.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Ventania.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是福泽。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Windfall。"
      },
      "type": 446,
      "weight": 19.0
@@ -25939,7 +25945,7 @@
       "en": "A letter for Seraphina, from Branigan.",
       "es": "Una carta para Seraphina, de Branigan.",
       "pt": "Uma carta para Seraphina, de Branigan.",
-      "zh": "布拉尼根写给塞拉菲娜的信。"
+      "zh": "Branigan 写给 Seraphina 的信。"
      },
      "type": 198,
      "weight": 0.5
@@ -26088,7 +26094,7 @@
       "en": "A letter for Dewey, from Branor.",
       "es": "Una carta para Dewey, de Branor.",
       "pt": "Uma carta para Dewey, de Branor.",
-      "zh": "布拉诺写给杜威的信。"
+      "zh": "Branor 写给 Dewey 的信。"
      },
      "type": 204,
      "weight": 0.5
@@ -27758,7 +27764,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -34796,7 +34802,7 @@
       "en": "Using this item will grant you a Char Slot.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará una Ranura de Personaje.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder um Slot de Personagem.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一个角色栏位。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一个 Char Slot。\n更多信息请查看商店。"
      },
      "type": 304,
      "weight": 1.0
@@ -37109,7 +37115,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -37395,7 +37401,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -37731,7 +37737,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -38103,7 +38109,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -39078,7 +39084,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -39645,7 +39651,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -39809,7 +39815,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -39953,7 +39959,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -40344,7 +40350,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -40741,7 +40747,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -41057,6 +41063,103 @@
      },
      "type": 66,
      "weight": 5.0
+    }
+   ]
+  },
+  {
+   "category": "tool",
+   "icon": "/icons/items/61591.png",
+   "id": "cooking-pot",
+   "name": {
+    "en": "Cooking Pot",
+    "es": "Olla de Cocina",
+    "pt": "Caldeirão",
+    "zh": "Cooking Pot"
+   },
+   "primary": 61591,
+   "slots": [],
+   "slug": {
+    "en": "cooking-pot",
+    "es": "olla-de-cocina",
+    "pt": "caldeirao",
+    "zh": "cooking-pot"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:margery",
+      "price": 40,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgDZBIQCBgEIAQEBAADQQUFnExAKBBw0hcmdlcnlAQ",
+       "place": {
+        "near": {
+         "en": "Basile Inn",
+         "es": "Posada de Basile",
+         "pt": "Estalagem de Basile",
+         "zh": "巴西尔旅店"
+        },
+        "ref": "place:basile-inn",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Cooking Items",
+    "es": "Objetos de Cocina",
+    "key": "CookingItems",
+    "pt": "Itens de Culinária",
+    "zh": "烹饪用品"
+   },
+   "types": [
+    61591
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": 40
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61591.png",
+     "iconSize": [
+      16,
+      16
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "A deep iron pot. Anything that boils needs one away from a kitchen.",
+      "es": "Una olla honda de hierro. Todo lo que hierve necesita una lejos de una cocina.",
+      "pt": "Um caldeirão fundo de ferro. Tudo o que ferve precisa de um longe da cozinha.",
+      "zh": "一口深铁锅。离开厨房时，凡是要煮的东西都得用它。"
+     },
+     "type": 61591,
+     "weight": 30.0
     }
    ]
   },
@@ -43622,10 +43725,22 @@
    "versions": [
     {
      "classes": {
-      "knight": {},
-      "mage": {},
-      "rogue": {},
-      "squire": {}
+      "knight": {
+       "attackSpeed": 1,
+       "mpRegen": 2
+      },
+      "mage": {
+       "attackSpeed": 1,
+       "mpRegen": 8
+      },
+      "rogue": {
+       "attackSpeed": 2,
+       "mpRegen": 5
+      },
+      "squire": {
+       "attackSpeed": 1,
+       "mpRegen": 4
+      }
      },
      "icon": "/icons/items/39.png",
      "iconSize": [
@@ -43635,70 +43750,140 @@
      "qualities": [
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 1,
+         "mpRegen": 2
+        },
+        "mage": {
+         "attackSpeed": 1,
+         "mpRegen": 8
+        },
+        "rogue": {
+         "attackSpeed": 2,
+         "mpRegen": 5
+        },
+        "squire": {
+         "attackSpeed": 1,
+         "mpRegen": 4
+        }
        },
        "rarity": 0,
        "stats": {
+        "attackSpeed": 1,
         "damage": 10,
+        "mpRegen": 4,
         "range": 50
        },
        "weight": 20.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 1,
+         "mpRegen": 2
+        },
+        "mage": {
+         "attackSpeed": 1,
+         "mpRegen": 8
+        },
+        "rogue": {
+         "attackSpeed": 2,
+         "mpRegen": 5
+        },
+        "squire": {
+         "attackSpeed": 1,
+         "mpRegen": 4
+        }
        },
        "rarity": 1,
        "stats": {
+        "attackSpeed": 1,
         "damage": 12,
+        "mpRegen": 4,
         "range": 55
        },
        "weight": 16.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 2,
+         "mpRegen": 3
+        },
+        "mage": {
+         "attackSpeed": 2,
+         "mpRegen": 10
+        },
+        "rogue": {
+         "attackSpeed": 3,
+         "mpRegen": 7
+        },
+        "squire": {
+         "attackSpeed": 2,
+         "mpRegen": 5
+        }
        },
        "rarity": 2,
        "stats": {
+        "attackSpeed": 2,
         "damage": 13,
+        "mpRegen": 5,
         "range": 57
        },
        "weight": 14.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 3,
+         "mpRegen": 3
+        },
+        "mage": {
+         "attackSpeed": 3,
+         "mpRegen": 12
+        },
+        "rogue": {
+         "attackSpeed": 4,
+         "mpRegen": 8
+        },
+        "squire": {
+         "attackSpeed": 3,
+         "mpRegen": 6
+        }
        },
        "rarity": 3,
        "stats": {
+        "attackSpeed": 3,
         "damage": 14,
+        "mpRegen": 6,
         "range": 60
        },
        "weight": 12.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 4,
+         "mpRegen": 4
+        },
+        "mage": {
+         "attackSpeed": 4,
+         "mpRegen": 14
+        },
+        "rogue": {
+         "attackSpeed": 5,
+         "mpRegen": 9
+        },
+        "squire": {
+         "attackSpeed": 4,
+         "mpRegen": 7
+        }
        },
        "rarity": 4,
        "stats": {
+        "attackSpeed": 4,
         "damage": 15,
+        "mpRegen": 7,
         "range": 62
        },
        "weight": 10.0
@@ -43706,7 +43891,9 @@
      ],
      "stack": 1,
      "stats": {
+      "attackSpeed": 1,
       "damage": 10,
+      "mpRegen": 4,
       "range": 50
      },
      "text": {
@@ -46711,7 +46898,7 @@
       "en": "Increases area of effect for Vampiric Bite.",
       "es": "Aumenta el área de efecto de Vampiric Bite.",
       "pt": "Aumenta a área de efeito de Vampiric Bite.",
-      "zh": "扩大吸血撕咬的作用范围。"
+      "zh": "扩大 Vampiric Bite 的作用范围。"
      },
      "type": 394,
      "weight": 5.0
@@ -47830,7 +48017,7 @@
       "en": "Using this item will grant you Depot Space.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará Espacio de Depósito.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder Espaço de Depósito.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加仓库空间。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加 Depot Space。\n更多信息请查看商店。"
      },
      "type": 302,
      "weight": 1.0
@@ -50193,7 +50380,7 @@
       "en": "A letter for the King, from Drystan.",
       "es": "Una carta para el Rey, de Drystan.",
       "pt": "Uma carta para o Rei, de Drystan.",
-      "zh": "德里斯坦写给国王的信。"
+      "zh": "Drystan 写给国王的信。"
      },
      "type": 212,
      "weight": 0.5
@@ -51244,7 +51431,7 @@
       "en": "A bunch of flasks tied up together. It belongs to Jebidiah.",
       "es": "Un montón de frascos atados juntos. Pertenece a Jebidiah.",
       "pt": "Um monte de frascos amarrados juntos. Pertence a Jebidiah.",
-      "zh": "一串绑在一起的烧瓶。它属于杰比迪亚。"
+      "zh": "一串绑在一起的烧瓶。它属于 Jebidiah。"
      },
      "type": 200,
      "weight": 28.0
@@ -52872,7 +53059,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Conjure Death spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Invocar Muerte.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Invocar Morte.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是凝聚死气。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Conjure Death。"
      },
      "type": 441,
      "weight": 20.0
@@ -53076,7 +53263,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Summon Death spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Convocar Muerte.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Convocar Morte.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是召唤死亡。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Summon Death。"
      },
      "type": 488,
      "weight": 20.0
@@ -53182,7 +53369,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Vampiric Bite spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Mordisco Vampírico.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Mordida Vampírica.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是吸血撕咬。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Vampiric Bite。"
      },
      "type": 442,
      "weight": 20.0
@@ -57165,15 +57352,6 @@
      },
      {
       "amount": [
-       4,
-       13
-      ],
-      "monster": "monster:conquest-crow",
-      "quality": false,
-      "tier": "sempre"
-     },
-     {
-      "amount": [
        1,
        6
       ],
@@ -57642,6 +57820,15 @@
      },
      {
       "amount": [
+       4,
+       13
+      ],
+      "monster": "monster:conquest-crow",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
        7,
        14
       ],
@@ -57705,28 +57892,10 @@
      },
      {
       "amount": [
-       6,
-       30
-      ],
-      "monster": "monster:necromancer",
-      "quality": false,
-      "tier": "comum"
-     },
-     {
-      "amount": [
        4,
        13
       ],
       "monster": "monster:occultist-enforcer",
-      "quality": false,
-      "tier": "comum"
-     },
-     {
-      "amount": [
-       3,
-       16
-      ],
-      "monster": "monster:occultist-scholar",
       "quality": false,
       "tier": "comum"
      },
@@ -57804,21 +57973,39 @@
      },
      {
       "amount": [
-       10,
-       25
-      ],
-      "monster": "monster:tomb-guardian",
-      "quality": false,
-      "tier": "comum"
-     },
-     {
-      "amount": [
        3,
        10
       ],
       "monster": "monster:wisp",
       "quality": false,
       "tier": "comum"
+     },
+     {
+      "amount": [
+       6,
+       30
+      ],
+      "monster": "monster:necromancer",
+      "quality": false,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       3,
+       16
+      ],
+      "monster": "monster:occultist-scholar",
+      "quality": false,
+      "tier": "incomum"
+     },
+     {
+      "amount": [
+       10,
+       25
+      ],
+      "monster": "monster:tomb-guardian",
+      "quality": false,
+      "tier": "incomum"
      }
     ],
     "leftover": [],
@@ -62671,7 +62858,7 @@
       "en": "Reduces cooldown of Arrow spells by 5%.",
       "es": "Reduce el enfriamiento de los hechizos de Flecha en 5%.",
       "pt": "Reduz o tempo de recarga dos feitiços de Flecha em 5%.",
-      "zh": "箭矢法术的冷却时间缩短5%。"
+      "zh": "Arrow 法术的冷却时间缩短5%。"
      },
      "type": 367,
      "weight": 5.0
@@ -62886,7 +63073,7 @@
       "en": "Arrow spells costs 5% less mana.",
       "es": "Los hechizos de Flecha cuestan 5% menos maná.",
       "pt": "Feitiços de Flecha custam 5% menos mana.",
-      "zh": "箭矢法术少消耗5%法力。"
+      "zh": "Arrow 法术少消耗5%法力。"
      },
      "type": 366,
      "weight": 5.0
@@ -63075,7 +63262,7 @@
       "en": "Increases area of effect for Magic Growth.",
       "es": "Aumenta el área de efecto de Magic Growth.",
       "pt": "Aumenta a área de efeito de Magic Growth.",
-      "zh": "扩大魔法成长的作用范围。"
+      "zh": "扩大 Magic Growth 的作用范围。"
      },
      "type": 370,
      "weight": 5.0
@@ -63273,7 +63460,7 @@
       "en": "Arrow spells have +3% physical and +2% magic multiplier.",
       "es": "Los hechizos de Flecha tienen +3% de multiplicador físico y +2% de multiplicador mágico.",
       "pt": "Feitiços de Flecha têm +3% de multiplicador físico e +2% de multiplicador mágico.",
-      "zh": "箭矢法术拥有+3%物理系数和+2%法术强度系数。"
+      "zh": "Arrow 法术拥有+3%物理系数和+2%法术强度系数。"
      },
      "type": 363,
      "weight": 5.0
@@ -63464,7 +63651,7 @@
       "en": "Arrow spells have +5 base damage.",
       "es": "Los hechizos de flecha tienen +5 de daño base.",
       "pt": "Magias de flecha têm +5 de dano base.",
-      "zh": "箭矢法术拥有+5基础伤害。"
+      "zh": "Arrow 法术拥有+5基础伤害。"
      },
      "type": 364,
      "weight": 5.0
@@ -63684,7 +63871,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Conjure Arrow Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Invocar Flecha.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Invocar Flecha.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是凝聚箭矢。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Conjure Arrow。"
      },
      "type": 285,
      "weight": 13.0
@@ -63986,7 +64173,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Dash Maneuver.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente la Maniobra Embestida.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Manobra Investida.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是冲刺。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Dash。"
      },
      "type": 114,
      "weight": 13.0
@@ -64309,7 +64496,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Haste Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Prisa.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Pressa.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是加速。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Haste。"
      },
      "type": 173,
      "weight": 13.0
@@ -64406,7 +64593,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Summon Nature spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Convocar Naturaleza.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Convocar Natureza.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是召唤自然。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Summon Nature。"
      },
      "type": 489,
      "weight": 13.0
@@ -64561,7 +64748,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Summon Rat spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Convocar Rata.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Convocar Rato.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是召唤老鼠。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Summon Rat。"
      },
      "type": 583,
      "weight": 13.0
@@ -64994,7 +65181,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Taunt Move.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Movimiento Provocar.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente o Movimento Provocar.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是嘲讽。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Taunt。"
      },
      "type": 115,
      "weight": 13.0
@@ -68961,7 +69148,7 @@
       "en": "Using this item will grant you a House Voucher.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará un Vale de Casa.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder um Voucher de Casa.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一张房屋租券。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一张 House Voucher。\n更多信息请查看商店。"
      },
      "type": 299,
      "weight": 1.0
@@ -69558,7 +69745,7 @@
       "en": "A heavy piece of metal. It belonged to Baldwin.",
       "es": "Un pesado pedazo de metal. Pertenecía a Baldwin.",
       "pt": "Um pedaço pesado de metal. Pertencia a Baldwin.",
-      "zh": "一块沉重的金属。它曾属于鲍德温。"
+      "zh": "一块沉重的金属。它曾属于 Baldwin。"
      },
      "type": 205,
      "weight": 85.0
@@ -74235,7 +74422,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -74803,7 +74990,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -75732,6 +75919,104 @@
      },
      "type": 165,
      "weight": 13.0
+    }
+   ]
+  },
+  {
+   "category": "house",
+   "icon": "/icons/items/61654.png",
+   "id": "larder",
+   "name": {
+    "en": "Larder",
+    "es": "Despensa",
+    "pt": "Despensa",
+    "zh": "食物储藏柜"
+   },
+   "primary": 61654,
+   "slots": [],
+   "slug": {
+    "en": "larder",
+    "es": "despensa",
+    "pt": "despensa",
+    "zh": "larder"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:margery",
+      "price": 400,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCLBOgBBgEAAQEBAADQCb1IgB4QcNAUJndWJpcH",
+       "place": {
+        "near": {
+         "en": "Basile's Market",
+         "es": "Mercado de Basile",
+         "pt": "Mercado de Basile",
+         "zh": "巴西尔集市"
+        },
+        "ref": "place:basile-s-market",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "House Items",
+    "es": "Objetos de Casa",
+    "key": "HouseItems",
+    "pt": "Itens de Casa",
+    "zh": "房屋物品"
+   },
+   "types": [
+    61654
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": 400
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61654.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "slots": 48,
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "A cool cupboard for a house. It keeps food and ingredients, and a Stove in the same house cooks straight from it.",
+      "es": "Un armario fresco para la casa. Guarda comida e ingredientes, y un Fogón en la misma casa cocina directamente de él.",
+      "pt": "Um armário fresco para a casa. Guarda comida e ingredientes, e um Fogão na mesma casa cozinha direto dele.",
+      "zh": "一个阴凉的家用橱柜。可存放食物和食材，同一屋里的炉灶能直接取用其中的食材。"
+     },
+     "type": 61654,
+     "weight": 15.0
     }
    ]
   },
@@ -88485,7 +88770,7 @@
       "en": "The words \"For Mary\" and written on it.",
       "es": "Las palabras \"Para Mary\" están escritas en él.",
       "pt": "As palavras \"Para Mary\" estão escritas nele.",
-      "zh": "上面刻着“献给玛丽”。"
+      "zh": "上面刻着“献给 Mary”。"
      },
      "type": 207,
      "weight": 1.0
@@ -92762,7 +93047,7 @@
       "en": "On the inner pages it says: Property of Selene.",
       "es": "En las páginas interiores dice: Propiedad de Selene.",
       "pt": "Nas páginas internas está escrito: Propriedade de Selene.",
-      "zh": "内页上写着：塞勒涅的财物。"
+      "zh": "内页上写着：Selene 的财物。"
      },
      "type": 197,
      "weight": 3.5
@@ -97866,299 +98151,6 @@
      },
      "type": 191,
      "weight": 19.0
-    }
-   ]
-  },
-  {
-   "category": "other",
-   "icon": "/icons/items/301.png",
-   "id": "outfit-change",
-   "name": {
-    "en": "Outfit Change",
-    "es": "Cambio de Atuendo",
-    "pt": "Mudança de Roupa",
-    "zh": "外观更换"
-   },
-   "primary": 301,
-   "slots": [],
-   "slug": {
-    "en": "outfit-change",
-    "es": "cambio-de-atuendo",
-    "pt": "mudanca-de-roupa",
-    "zh": "outfit-change"
-   },
-   "sources": {
-    "buyers": [
-     {
-      "afterQuests": [],
-      "npc": "npc:gabe",
-      "price": 25,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgAhQwYBAAEBAQAA0AkTMhRAcBQmVgY",
-       "place": {
-        "near": {
-         "en": "Passage to the East",
-         "es": "Pasaje al Este",
-         "pt": "Passagem para o Leste",
-         "zh": "通往东方的通道"
-        },
-        "ref": "place:passage-to-the-east",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:logan",
-      "price": 25,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCqA5wCBgEAAQEBAADQCak6wCkQUMD0dhbmBg",
-       "place": {
-        "near": {
-         "en": "East Nordha Port",
-         "es": "Puerto de Nordha Este",
-         "pt": "Porto de Nordha Oriental",
-         "zh": "东诺尔达港"
-        },
-        "ref": "place:east-nordha-port",
-        "town": {
-         "en": "East Nordha",
-         "es": "Nordha Este",
-         "pt": "Nordha Oriental",
-         "zh": "东诺尔达"
-        },
-        "townRef": "place:east-nordha",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:newell",
-      "price": 25,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDzBMoDBgEAAQEBAADQCTtPoDwQYOBUdlfGxgY",
-       "place": {
-        "near": {
-         "en": "Residency Square",
-         "es": "Plaza de la Residencia",
-         "pt": "Praça da Residência",
-         "zh": "住宅广场"
-        },
-        "ref": "place:residency-square",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:yacht",
-      "price": 25,
-      "spoiler": false,
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgAF1wIGAQgBAQEAANBBwRVcCwQUZIWNodEB",
-       "place": {
-        "near": {
-         "en": "Royal Road",
-         "es": "Camino Real",
-         "pt": "Estrada Real",
-         "zh": "王室大道"
-        },
-        "ref": "place:royal-road",
-        "town": {
-         "en": "Garadum",
-         "es": "Garadum",
-         "pt": "Garadum",
-         "zh": "加拉杜姆"
-        },
-        "townRef": "place:garadum",
-        "underground": false
-       }
-      }
-     }
-    ],
-    "conjured": [],
-    "drops": [],
-    "leftover": [],
-    "map": [],
-    "quests": [],
-    "recipes": [],
-    "shops": [
-     {
-      "afterQuests": [],
-      "npc": "npc:gabe",
-      "price": 25,
-      "spoiler": false,
-      "stock": {
-       "kind": "limited",
-       "n": 10
-      },
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgAhQwYBAAEBAQAA0AkTMhRAcBQmVgY",
-       "place": {
-        "near": {
-         "en": "Passage to the East",
-         "es": "Pasaje al Este",
-         "pt": "Passagem para o Leste",
-         "zh": "通往东方的通道"
-        },
-        "ref": "place:passage-to-the-east",
-        "town": {
-         "en": "Plains Cathedral",
-         "es": "Catedral de la Llanura",
-         "pt": "Catedral da Planície",
-         "zh": "平原大教堂"
-        },
-        "townRef": "place:plains-cathedral",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:logan",
-      "price": 25,
-      "spoiler": false,
-      "stock": {
-       "kind": "limited",
-       "n": 10
-      },
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgCqA5wCBgEAAQEBAADQCak6wCkQUMD0dhbmBg",
-       "place": {
-        "near": {
-         "en": "East Nordha Port",
-         "es": "Puerto de Nordha Este",
-         "pt": "Porto de Nordha Oriental",
-         "zh": "东诺尔达港"
-        },
-        "ref": "place:east-nordha-port",
-        "town": {
-         "en": "East Nordha",
-         "es": "Nordha Este",
-         "pt": "Nordha Oriental",
-         "zh": "东诺尔达"
-        },
-        "townRef": "place:east-nordha",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:newell",
-      "price": 25,
-      "spoiler": false,
-      "stock": {
-       "kind": "limited",
-       "n": 10
-      },
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgDzBMoDBgEAAQEBAADQCTtPoDwQYOBUdlfGxgY",
-       "place": {
-        "near": {
-         "en": "Residency Square",
-         "es": "Plaza de la Residencia",
-         "pt": "Praça da Residência",
-         "zh": "住宅广场"
-        },
-        "ref": "place:residency-square",
-        "town": {
-         "en": "Basile",
-         "es": "Basile",
-         "pt": "Basile",
-         "zh": "巴西尔"
-        },
-        "townRef": "place:basile",
-        "underground": false
-       }
-      }
-     },
-     {
-      "afterQuests": [],
-      "npc": "npc:yacht",
-      "price": 25,
-      "spoiler": false,
-      "stock": {
-       "kind": "limited",
-       "n": 10
-      },
-      "where": {
-       "link": "https://map.opengea.tech/#2.AgAF1wIGAQgBAQEAANBBwRVcCwQUZIWNodEB",
-       "place": {
-        "near": {
-         "en": "Royal Road",
-         "es": "Camino Real",
-         "pt": "Estrada Real",
-         "zh": "王室大道"
-        },
-        "ref": "place:royal-road",
-        "town": {
-         "en": "Garadum",
-         "es": "Garadum",
-         "pt": "Garadum",
-         "zh": "加拉杜姆"
-        },
-        "townRef": "place:garadum",
-        "underground": false
-       }
-      }
-     }
-    ]
-   },
-   "subtype": {
-    "en": "Store Items",
-    "es": "Objetos de Tienda",
-    "key": "StoreItems",
-    "pt": "Itens de Loja",
-    "zh": "商店物品"
-   },
-   "types": [
-    301
-   ],
-   "uses": {
-    "leavesEmpty": [],
-    "questsRequire": [],
-    "recipes": []
-   },
-   "value": {
-    "npcPays": 25,
-    "npcSells": 25
-   },
-   "versions": [
-    {
-     "icon": "/icons/items/301.png",
-     "iconSize": [
-      21,
-      21
-     ],
-     "stack": 100,
-     "stats": {},
-     "text": {
-      "en": "Using this item will grant you an Outfit Change charge.\nCheck the Store for more information.",
-      "es": "Usar este objeto te otorgará una carga de Cambio de Atuendo.\nRevisa la Tienda para más información.",
-      "pt": "Usar este item irá conceder uma carga de Mudança de Roupa.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一次外观更换次数。\n更多信息请查看商店。"
-     },
-     "type": 301,
-     "weight": 1.0
     }
    ]
   },
@@ -104710,7 +104702,7 @@
       "en": "Used for potion making. It belongs to Jebidiah.",
       "es": "Usada para hacer pociones. Pertenece a Jebidiah.",
       "pt": "Usada para fazer poções. Pertence a Jebidiah.",
-      "zh": "用于制作药水。它属于杰比迪亚。"
+      "zh": "用于制作药水。它属于 Jebidiah。"
      },
      "type": 202,
      "weight": 3.5
@@ -104832,7 +104824,7 @@
       "en": "A potion supply, surprisingly light. Adressed to Rasobar.",
       "es": "Un suministro de pociones, sorprendentemente ligero. Dirigido a Rasobar.",
       "pt": "Um suprimento de poções, surpreendentemente leve. Endereçado a Rasobar.",
-      "zh": "一批药水补给，轻得出奇。收件人是拉索巴。"
+      "zh": "一批药水补给，轻得出奇。收件人是 Rasobar。"
      },
      "type": 211,
      "weight": 50.0
@@ -108866,7 +108858,7 @@
       "en": "Using this item will grant you a Pvp Swap charge.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará una carga de Cambio de Pvp.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder uma carga de Troca de Pvp.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一次PvP切换次数。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一次 Pvp Swap 次数。\n更多信息请查看商店。"
      },
      "type": 300,
      "weight": 1.0
@@ -113255,7 +113247,7 @@
       "en": "Increases area of effect for Rock Throw.",
       "es": "Aumenta el área de efecto de Lanzamiento de Roca.",
       "pt": "Aumenta a área de efeito de Arremesso de Pedra.",
-      "zh": "扩大投石的作用范围。"
+      "zh": "扩大 Rock Throw 的作用范围。"
      },
      "type": 408,
      "weight": 5.0
@@ -113824,6 +113816,7 @@
      "aureous-legs",
      "brass-legs",
      "brigandine-legs",
+     "bronze-boots",
      "burlap-skirt",
      "cloth-pants",
      "dark-legs",
@@ -113996,7 +113989,7 @@
       "en": "Increases area of effect for Taunt.",
       "es": "Aumenta el área de efecto de Provocar.",
       "pt": "Aumenta a área de efeito de Provocar.",
-      "zh": "扩大嘲讽的作用范围。"
+      "zh": "扩大 Taunt 的作用范围。"
      },
      "type": 410,
      "weight": 5.0
@@ -115140,7 +115133,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Charge Attack.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Ataque Carga.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente o Ataque Investida.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是冲锋。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Charge。"
      },
      "type": 140,
      "weight": 15.0
@@ -115811,7 +115804,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Crying Arrow Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Flecha Llorosa.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Flecha Cortante.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是哭泣箭矢。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Crying Arrow。"
      },
      "type": 137,
      "weight": 15.0
@@ -116153,7 +116146,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Energy Bolt Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Rayo de Energía.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Raio de Energia.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是能量弹。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Energy Bolt。"
      },
      "type": 110,
      "weight": 15.0
@@ -116344,7 +116337,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Energy Hull Spell.",
       "es": "Su contenido puede darte información\nsobre hechizos, principalmente el Hechizo Coraza de Energía.",
       "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a Magia Invólucro de Energia.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是能量巨壳。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Energy Hull。"
      },
      "type": 135,
      "weight": 15.0
@@ -116598,7 +116591,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Fierce Thrust Attack.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Ataque Embestida Feroz.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente o Ataque Investida Feroz.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是凶猛突刺。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Fierce Thrust。"
      },
      "type": 109,
      "weight": 15.0
@@ -116725,7 +116718,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Fire Gale spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el hechizo Vendaval de Fuego.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a magia Vendaval de Fogo.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是火焰飓风。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Fire Gale。"
      },
      "type": 490,
      "weight": 15.0
@@ -117035,7 +117028,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Fireball Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Bola de Fuego.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Bola de Fogo.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是火球。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Fireball。"
      },
      "type": 111,
      "weight": 15.0
@@ -117226,7 +117219,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Lightning Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Relámpago.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Relâmpago.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是闪电。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Lightning。"
      },
      "type": 139,
      "weight": 15.0
@@ -117480,7 +117473,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Precise Shot Attack.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Ataque Tiro Preciso.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente o Ataque Tiro Preciso.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是精准射击。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Precise Shot。"
      },
      "type": 108,
      "weight": 15.0
@@ -117753,7 +117746,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Quick Attack.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Ataque Rápido.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente o Ataque Rápido.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是快速攻击。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Quick Attack。"
      },
      "type": 138,
      "weight": 15.0
@@ -118007,7 +118000,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Rock Throw Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Lanzamiento de Roca.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Arremesso de Pedra.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是投石。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Rock Throw。"
      },
      "type": 175,
      "weight": 15.0
@@ -118270,7 +118263,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Slow Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Lentitud.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Lentidão.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是缓速。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Slow。"
      },
      "type": 174,
      "weight": 15.0
@@ -118661,7 +118654,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Thrash Attack.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Ataque Azotar.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente o Ataque Debulhar.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是跃击。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Thrash。"
      },
      "type": 329,
      "weight": 15.0
@@ -118854,7 +118847,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Water Pillar Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Pilar de Agua.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Pilar de Água.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是水柱。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Water Pillar。"
      },
      "type": 152,
      "weight": 15.0
@@ -120637,7 +120630,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -130448,7 +130441,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -130813,7 +130806,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -131877,7 +131870,7 @@
       "en": "Belongs to Berk.",
       "es": "Pertenece a Berk.",
       "pt": "Pertence a Berk.",
-      "zh": "属于伯克。"
+      "zh": "属于 Berk。"
      },
      "type": 586,
      "weight": 0.5
@@ -132521,7 +132514,7 @@
       "en": "Made with Faun horns.",
       "es": "Hecho con cuernos de Fauno.",
       "pt": "Feito com chifres de Fauno.",
-      "zh": "用羊人的角制成。"
+      "zh": "用 Faun 的角制成。"
      },
      "type": 528,
      "weight": 59.0
@@ -134512,7 +134505,7 @@
         "en": "Sunskin Mountain",
         "es": "Montaña Sunskin",
         "pt": "Montanha Sunskin",
-        "zh": "日肤山"
+        "zh": "灼皮山"
        },
        "ref": "place:sunskin-mountain",
        "town": {
@@ -134575,7 +134568,7 @@
         "en": "Sunskin Mountain",
         "es": "Montaña Sunskin",
         "pt": "Montanha Sunskin",
-        "zh": "日肤山"
+        "zh": "灼皮山"
        },
        "ref": "place:sunskin-mountain",
        "town": {
@@ -134941,7 +134934,7 @@
         "en": "Sunskin Mountain",
         "es": "Montaña Sunskin",
         "pt": "Montanha Sunskin",
-        "zh": "日肤山"
+        "zh": "灼皮山"
        },
        "ref": "place:sunskin-mountain",
        "town": {
@@ -134964,7 +134957,7 @@
         "en": "Sunskin Mountain",
         "es": "Montaña Sunskin",
         "pt": "Montanha Sunskin",
-        "zh": "日肤山"
+        "zh": "灼皮山"
        },
        "ref": "place:sunskin-mountain",
        "town": {
@@ -140995,7 +140988,7 @@
         "en": "Sunskin Mountain",
         "es": "Montaña Sunskin",
         "pt": "Montanha Sunskin",
-        "zh": "日肤山"
+        "zh": "灼皮山"
        },
        "ref": "place:sunskin-mountain",
        "town": {
@@ -147420,7 +147413,7 @@
       "en": "Using this item will grant you a Stat Reset.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará un Reinicio de Estadísticas.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder uma Restauração de Atributos.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一次属性重置。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一次 Stat Reset。\n更多信息请查看商店。"
      },
      "type": 305,
      "weight": 1.0
@@ -148288,6 +148281,103 @@
    ]
   },
   {
+   "category": "tool",
+   "icon": "/icons/items/61592.png",
+   "id": "steel-pan",
+   "name": {
+    "en": "Steel Pan",
+    "es": "Sartén de Acero",
+    "pt": "Panela de Aço",
+    "zh": "Steel Pan"
+   },
+   "primary": 61592,
+   "slots": [],
+   "slug": {
+    "en": "steel-pan",
+    "es": "sarten-de-acero",
+    "pt": "panela-de-aco",
+    "zh": "steel-pan"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:margery",
+      "price": 600,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgDZBIQCBgEIAQEBAADQQUFnExAKBBw0hcmdlcnlAQ",
+       "place": {
+        "near": {
+         "en": "Basile Inn",
+         "es": "Posada de Basile",
+         "pt": "Estalagem de Basile",
+         "zh": "巴西尔旅店"
+        },
+        "ref": "place:basile-inn",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "Cooking Items",
+    "es": "Objetos de Cocina",
+    "key": "CookingItems",
+    "pt": "Itens de Culinária",
+    "zh": "烹饪用品"
+   },
+   "types": [
+    61592
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": 600
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61592.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "A heavy pan that holds its heat: the best fry needs it.",
+      "es": "Una sartén pesada que guarda el calor: la mejor fritura la necesita.",
+      "pt": "Uma panela pesada que guarda o calor: a melhor fritura pede uma.",
+      "zh": "一口能保温的厚重平底锅：最好的煎炸料理都离不开它。"
+     },
+     "type": 61592,
+     "weight": 20.0
+    }
+   ]
+  },
+  {
    "category": "weapon",
    "forgeable": true,
    "icon": "/icons/items/123.png",
@@ -148964,16 +149054,20 @@
     {
      "classes": {
       "knight": {
-       "attackSpeed": 2
+       "attackSpeed": 2,
+       "mpRegen": 5
       },
       "mage": {
-       "attackSpeed": 2
+       "attackSpeed": 2,
+       "mpRegen": 20
       },
       "rogue": {
-       "attackSpeed": 3
+       "attackSpeed": 3,
+       "mpRegen": 13
       },
       "squire": {
-       "attackSpeed": 2
+       "attackSpeed": 2,
+       "mpRegen": 10
       }
      },
      "icon": "/icons/items/253.png",
@@ -148985,22 +149079,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 5
         },
         "mage": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 20
         },
         "rogue": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 13
         },
         "squire": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 10
         }
        },
        "rarity": 0,
        "stats": {
         "attackSpeed": 2,
         "damage": 15,
+        "mpRegen": 10,
         "range": 40
        },
        "weight": 50.0
@@ -149008,22 +149107,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 6
         },
         "mage": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 24
         },
         "rogue": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 15
         },
         "squire": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 12
         }
        },
        "rarity": 1,
        "stats": {
         "attackSpeed": 2,
         "damage": 18,
+        "mpRegen": 12,
         "range": 44
        },
        "weight": 40.0
@@ -149031,22 +149135,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 7
         },
         "mage": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 26
         },
         "rogue": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 17
         },
         "squire": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 13
         }
        },
        "rarity": 2,
        "stats": {
         "attackSpeed": 3,
         "damage": 19,
+        "mpRegen": 13,
         "range": 46
        },
        "weight": 35.0
@@ -149054,22 +149163,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 7
         },
         "mage": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 28
         },
         "rogue": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 18
         },
         "squire": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 14
         }
        },
        "rarity": 3,
        "stats": {
         "attackSpeed": 4,
         "damage": 21,
+        "mpRegen": 14,
         "range": 48
        },
        "weight": 30.0
@@ -149077,22 +149191,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 8
         },
         "mage": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 30
         },
         "rogue": {
-         "attackSpeed": 7
+         "attackSpeed": 7,
+         "mpRegen": 19
         },
         "squire": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 15
         }
        },
        "rarity": 4,
        "stats": {
         "attackSpeed": 5,
         "damage": 22,
+        "mpRegen": 15,
         "range": 50
        },
        "weight": 25.0
@@ -149102,6 +149221,7 @@
      "stats": {
       "attackSpeed": 2,
       "damage": 15,
+      "mpRegen": 10,
       "range": 40
      },
      "text": {
@@ -149112,6 +149232,103 @@
      },
      "type": 253,
      "weight": 50.0
+    }
+   ]
+  },
+  {
+   "category": "house",
+   "icon": "/icons/items/61653.png",
+   "id": "stove",
+   "name": {
+    "en": "Stove",
+    "es": "Fogón",
+    "pt": "Fogão",
+    "zh": "炉灶"
+   },
+   "primary": 61653,
+   "slots": [],
+   "slug": {
+    "en": "stove",
+    "es": "fogon",
+    "pt": "fogao",
+    "zh": "stove"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:margery",
+      "price": 450,
+      "spoiler": false,
+      "stock": {
+       "kind": "unlimited"
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCLBOgBBgEAAQEBAADQCb1IgB4QcNAUJndWJpcH",
+       "place": {
+        "near": {
+         "en": "Basile's Market",
+         "es": "Mercado de Basile",
+         "pt": "Mercado de Basile",
+         "zh": "巴西尔集市"
+        },
+        "ref": "place:basile-s-market",
+        "town": {
+         "en": "Basile",
+         "es": "Basile",
+         "pt": "Basile",
+         "zh": "巴西尔"
+        },
+        "townRef": "place:basile",
+        "underground": false
+       }
+      }
+     }
+    ]
+   },
+   "subtype": {
+    "en": "House Items",
+    "es": "Objetos de Casa",
+    "key": "HouseItems",
+    "pt": "Itens de Casa",
+    "zh": "房屋物品"
+   },
+   "types": [
+    61653
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": 450
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/61653.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "A cast-iron stove for a home kitchen. With a pan on it there is little it cannot cook, and it takes its ingredients straight from every Larder in the house.",
+      "es": "Un fogón de hierro fundido para la cocina de casa. Con una sartén encima, poco se le resiste, y toma los ingredientes directamente de cada Despensa de la casa.",
+      "pt": "Um fogão de ferro fundido para a cozinha de casa. Com uma panela em cima, quase nada fica de fora, e ele pega os ingredientes direto de toda Despensa da casa.",
+      "zh": "一座家用铸铁炉灶。架上一口锅，几乎没有做不出的菜，还能直接取用屋里每个储藏柜中的食材。"
+     },
+     "type": 61653,
+     "weight": 15.0
     }
    ]
   },
@@ -153033,7 +153250,7 @@
       "en": "Using this item will grant you a Trait Reset.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará un Reinicio de Rasgos.\nRevisa la Tienda para más información.",
       "pt": "Usar este item irá conceder uma Restauração de Traços.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一次天赋重置。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一次 Trait Reset。\n更多信息请查看商店。"
      },
      "type": 306,
      "weight": 1.0
@@ -154371,10 +154588,22 @@
    "versions": [
     {
      "classes": {
-      "knight": {},
-      "mage": {},
-      "rogue": {},
-      "squire": {}
+      "knight": {
+       "attackSpeed": 3,
+       "mpRegen": 4
+      },
+      "mage": {
+       "attackSpeed": 3,
+       "mpRegen": 16
+      },
+      "rogue": {
+       "attackSpeed": 4,
+       "mpRegen": 10
+      },
+      "squire": {
+       "attackSpeed": 3,
+       "mpRegen": 8
+      }
      },
      "icon": "/icons/items/132.png",
      "iconSize": [
@@ -154384,70 +154613,140 @@
      "qualities": [
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 3,
+         "mpRegen": 4
+        },
+        "mage": {
+         "attackSpeed": 3,
+         "mpRegen": 16
+        },
+        "rogue": {
+         "attackSpeed": 4,
+         "mpRegen": 10
+        },
+        "squire": {
+         "attackSpeed": 3,
+         "mpRegen": 8
+        }
        },
        "rarity": 0,
        "stats": {
+        "attackSpeed": 3,
         "damage": 15,
+        "mpRegen": 8,
         "range": 55
        },
        "weight": 45.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 3,
+         "mpRegen": 4
+        },
+        "mage": {
+         "attackSpeed": 3,
+         "mpRegen": 16
+        },
+        "rogue": {
+         "attackSpeed": 4,
+         "mpRegen": 10
+        },
+        "squire": {
+         "attackSpeed": 3,
+         "mpRegen": 8
+        }
        },
        "rarity": 1,
        "stats": {
+        "attackSpeed": 3,
         "damage": 18,
+        "mpRegen": 8,
         "range": 60
        },
        "weight": 36.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 4,
+         "mpRegen": 5
+        },
+        "mage": {
+         "attackSpeed": 4,
+         "mpRegen": 18
+        },
+        "rogue": {
+         "attackSpeed": 5,
+         "mpRegen": 12
+        },
+        "squire": {
+         "attackSpeed": 4,
+         "mpRegen": 9
+        }
        },
        "rarity": 2,
        "stats": {
+        "attackSpeed": 4,
         "damage": 19,
+        "mpRegen": 9,
         "range": 63
        },
        "weight": 31.5
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 5,
+         "mpRegen": 5
+        },
+        "mage": {
+         "attackSpeed": 5,
+         "mpRegen": 20
+        },
+        "rogue": {
+         "attackSpeed": 7,
+         "mpRegen": 13
+        },
+        "squire": {
+         "attackSpeed": 5,
+         "mpRegen": 10
+        }
        },
        "rarity": 3,
        "stats": {
+        "attackSpeed": 5,
         "damage": 21,
+        "mpRegen": 10,
         "range": 66
        },
        "weight": 27.0
       },
       {
        "classes": {
-        "knight": {},
-        "mage": {},
-        "rogue": {},
-        "squire": {}
+        "knight": {
+         "attackSpeed": 6,
+         "mpRegen": 6
+        },
+        "mage": {
+         "attackSpeed": 6,
+         "mpRegen": 22
+        },
+        "rogue": {
+         "attackSpeed": 8,
+         "mpRegen": 14
+        },
+        "squire": {
+         "attackSpeed": 6,
+         "mpRegen": 11
+        }
        },
        "rarity": 4,
        "stats": {
+        "attackSpeed": 6,
         "damage": 22,
+        "mpRegen": 11,
         "range": 68
        },
        "weight": 22.5
@@ -154455,7 +154754,9 @@
      ],
      "stack": 1,
      "stats": {
+      "attackSpeed": 3,
       "damage": 15,
+      "mpRegen": 8,
       "range": 55
      },
      "text": {
@@ -157933,6 +158234,7 @@
      "aureous-gauntlet",
      "bone-knife",
      "brass-knuckles",
+     "bronze-boots",
      "dark-dagger",
      "dark-orb",
      "fur-boots",
@@ -158590,6 +158892,7 @@
      "aureous-legs",
      "brass-legs",
      "brigandine-legs",
+     "bronze-boots",
      "burlap-skirt",
      "cloth-pants",
      "dark-legs",
@@ -158684,7 +158987,7 @@
       "en": "Expands Charge grid range by 1.",
       "es": "Expande el alcance de la cuadrícula de Carga en 1.",
       "pt": "Expande o alcance da grade de Investida em 1.",
-      "zh": "使冲锋的范围格数+1。"
+      "zh": "使 Charge 的范围格数+1。"
      },
      "type": 402,
      "weight": 5.0
@@ -159295,7 +159598,7 @@
       "en": "It used to belong to Tock.",
       "es": "Solía pertenecer a Tock.",
       "pt": "Costumava pertencer a Tock.",
-      "zh": "它曾属于托克。"
+      "zh": "它曾属于 Tock。"
      },
      "type": 474,
      "weight": 0.5
@@ -159422,7 +159725,7 @@
       "en": "A package for Wilfred, from Wilfred, to be delivered by Elsie.",
       "es": "Un paquete para Wilfred, de Wilfred, para ser entregado por Elsie.",
       "pt": "Um pacote para Wilfred, de Wilfred, para ser entregue por Elsie.",
-      "zh": "威尔弗雷德寄给威尔弗雷德的包裹，由埃尔西负责递送。"
+      "zh": "Wilfred 寄给 Wilfred 的包裹，由 Elsie 负责递送。"
      },
      "type": 210,
      "weight": 12.0
@@ -166011,16 +166314,20 @@
     {
      "classes": {
       "knight": {
-       "attackSpeed": 1
+       "attackSpeed": 1,
+       "mpRegen": 1
       },
       "mage": {
-       "attackSpeed": 1
+       "attackSpeed": 1,
+       "mpRegen": 4
       },
       "rogue": {
-       "attackSpeed": 2
+       "attackSpeed": 2,
+       "mpRegen": 3
       },
       "squire": {
-       "attackSpeed": 1
+       "attackSpeed": 1,
+       "mpRegen": 2
       }
      },
      "icon": "/icons/items/89.png",
@@ -166032,22 +166339,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 1
         },
         "mage": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 4
         },
         "rogue": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 3
         },
         "squire": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 2
         }
        },
        "rarity": 0,
        "stats": {
         "attackSpeed": 1,
         "damage": 5,
+        "mpRegen": 2,
         "range": 45
        },
        "weight": 30.0
@@ -166055,22 +166367,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 1
         },
         "mage": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 4
         },
         "rogue": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 3
         },
         "squire": {
-         "attackSpeed": 1
+         "attackSpeed": 1,
+         "mpRegen": 2
         }
        },
        "rarity": 1,
        "stats": {
         "attackSpeed": 1,
         "damage": 5,
+        "mpRegen": 2,
         "range": 49
        },
        "weight": 24.0
@@ -166078,22 +166395,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 2
         },
         "mage": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 6
         },
         "rogue": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 4
         },
         "squire": {
-         "attackSpeed": 2
+         "attackSpeed": 2,
+         "mpRegen": 3
         }
        },
        "rarity": 2,
        "stats": {
         "attackSpeed": 2,
         "damage": 6,
+        "mpRegen": 3,
         "range": 51
        },
        "weight": 21.0
@@ -166101,22 +166423,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 2
         },
         "mage": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 8
         },
         "rogue": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 5
         },
         "squire": {
-         "attackSpeed": 3
+         "attackSpeed": 3,
+         "mpRegen": 4
         }
        },
        "rarity": 3,
        "stats": {
         "attackSpeed": 3,
         "damage": 7,
+        "mpRegen": 4,
         "range": 54
        },
        "weight": 18.0
@@ -166124,22 +166451,27 @@
       {
        "classes": {
         "knight": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 3
         },
         "mage": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 10
         },
         "rogue": {
-         "attackSpeed": 5
+         "attackSpeed": 5,
+         "mpRegen": 7
         },
         "squire": {
-         "attackSpeed": 4
+         "attackSpeed": 4,
+         "mpRegen": 5
         }
        },
        "rarity": 4,
        "stats": {
         "attackSpeed": 4,
         "damage": 8,
+        "mpRegen": 5,
         "range": 56
        },
        "weight": 15.0
@@ -166149,6 +166481,7 @@
      "stats": {
       "attackSpeed": 1,
       "damage": 5,
+      "mpRegen": 2,
       "range": 45
      },
      "text": {
@@ -166220,7 +166553,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -166391,7 +166724,7 @@
          "en": "Sunskin Mountain",
          "es": "Montaña Sunskin",
          "pt": "Montanha Sunskin",
-         "zh": "日肤山"
+         "zh": "灼皮山"
         },
         "ref": "place:sunskin-mountain",
         "town": {
@@ -166736,7 +167069,7 @@
       "en": "Using this item will grant you a World Chat charge.\nCheck the Store for more information.",
       "es": "Usar este objeto te otorgará una carga de Chat Mundial.\nConsulta la Tienda para más información.",
       "pt": "Usar este item concederá uma carga de Chat Mundial.\nConfira a Loja para mais informações.",
-      "zh": "使用这件物品将为你增加一次全服聊天次数。\n更多信息请查看商店。"
+      "zh": "使用这件物品将为你增加一次 World Chat 次数。\n更多信息请查看商店。"
      },
      "type": 303,
      "weight": 1.0
@@ -169661,7 +169994,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Blink Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Parpadeo.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Piscar.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是闪烁。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Blink。"
      },
      "type": 492,
      "weight": 16.0
@@ -169951,7 +170284,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Find Person Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Encontrar Persona.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Encontrar Pessoa.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是寻人。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Find Person。"
      },
      "type": 258,
      "weight": 16.0
@@ -170349,7 +170682,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Magic Growth Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Crecimiento Mágico.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Crescimento Mágico.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n\n尤其是魔法成长。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n\n尤其是 Magic Growth。"
      },
      "type": 153,
      "weight": 16.0
@@ -170594,7 +170927,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Shield Block Defense.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente la Defensa Bloqueo con Escudo.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Defesa Bloqueio com Escudo.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是盾牌格挡（防御法术）。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Shield Block（防御法术）。"
      },
      "type": 112,
      "weight": 16.0
@@ -170869,7 +171202,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Starlight Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Luz Estelar.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Luz Estelar.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是星光。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Starlight。"
      },
      "type": 319,
      "weight": 16.0
@@ -171212,7 +171545,7 @@
       "en": "Its contents might give you insight\non spells, mainly the Surge Spell.",
       "es": "Su contenido puede darte conocimiento\nsobre hechizos, principalmente el Hechizo Oleada.",
       "pt": "Seu conteúdo pode lhe dar conhecimento\nsobre magias, principalmente a Magia Surto.",
-      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是涌动。"
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Surge。"
      },
      "type": 493,
      "weight": 16.0

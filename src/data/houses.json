@@ -2617,7 +2617,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "-3",
@@ -2801,7 +2801,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -2993,7 +2993,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -3177,7 +3177,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -3373,7 +3373,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -3557,7 +3557,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -3741,7 +3741,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "s",
@@ -3926,7 +3926,7 @@
     "en": "A house in the village of El Chad.",
     "es": "Una casa en la aldea de El Chad.",
     "pt": "Uma casa na vila de El Chad.",
-    "zh": "埃尔查德村里的一座房屋。"
+    "zh": "El Chad 村里的一座房屋。"
    },
    "door": {
     "f": "-3",
@@ -18792,18 +18792,19 @@
      "z": 6
     },
     {
+     "kind": "cook",
+     "ref": "place:plains-cathedral",
+     "steps": 16,
+     "up": -1,
+     "x": -128,
+     "z": 5
+    },
+    {
      "kind": "dock",
      "ref": "place:wheat-fields",
      "steps": 20,
      "x": -121,
      "z": 8
-    },
-    {
-     "kind": "cook",
-     "ref": "place:branor-s-farm",
-     "steps": 31,
-     "x": -144,
-     "z": 17
     },
     {
      "kind": "temple",
@@ -19263,18 +19264,19 @@
      "z": 6
     },
     {
+     "kind": "cook",
+     "ref": "place:plains-cathedral",
+     "steps": 16,
+     "up": -1,
+     "x": -128,
+     "z": 5
+    },
+    {
      "kind": "dock",
      "ref": "place:wheat-fields",
      "steps": 20,
      "x": -121,
      "z": 8
-    },
-    {
-     "kind": "cook",
-     "ref": "place:branor-s-farm",
-     "steps": 31,
-     "x": -144,
-     "z": 17
     },
     {
      "kind": "temple",
@@ -19462,18 +19464,19 @@
      "z": 6
     },
     {
+     "kind": "cook",
+     "ref": "place:plains-cathedral",
+     "steps": 16,
+     "up": -1,
+     "x": -128,
+     "z": 5
+    },
+    {
      "kind": "dock",
      "ref": "place:wheat-fields",
      "steps": 20,
      "x": -121,
      "z": 8
-    },
-    {
-     "kind": "cook",
-     "ref": "place:branor-s-farm",
-     "steps": 31,
-     "x": -144,
-     "z": 17
     },
     {
      "kind": "temple",
@@ -19689,18 +19692,19 @@
      "z": 6
     },
     {
+     "kind": "cook",
+     "ref": "place:plains-cathedral",
+     "steps": 16,
+     "up": -1,
+     "x": -128,
+     "z": 5
+    },
+    {
      "kind": "dock",
      "ref": "place:wheat-fields",
      "steps": 20,
      "x": -121,
      "z": 8
-    },
-    {
-     "kind": "cook",
-     "ref": "place:branor-s-farm",
-     "steps": 31,
-     "x": -144,
-     "z": 17
     },
     {
      "kind": "temple",

@@ -487,6 +487,14 @@
 "w32": 34,
 "w64": 61
 },
+"monster:pestilence-imp": {
+"f": "monsters/pestilence-imp",
+"ms": 84,
+"n": 11,
+"p": 3,
+"w32": 45,
+"w64": 84
+},
 "monster:pestilence-knight": {
 "f": "monsters/pestilence-knight",
 "ms": 124,

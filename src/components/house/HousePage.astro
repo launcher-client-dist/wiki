@@ -308,9 +308,12 @@ void primaryVersion;
   .dkey { display: inline-flex; align-items: center; gap: 6px; color: var(--text-muted); }
   .dsw { width: 14px; height: 14px; border-radius: 3px; background: var(--accent); border: 1px solid var(--hard); }
 
-  /* the furniture (10) and its sellers (6): two even columns, one on a phone (no lone last link) */
+  /* the furniture (12) and its sellers (7): two columns, one on a phone; an odd last link takes the whole line */
   .cols { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px 26px; grid-template-columns: minmax(0, 1fr); }
-  @container main (min-width: 520px) { .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @container main (min-width: 520px) {
+    .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cols > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
   .cols li { display: flex; align-items: center; gap: 8px; min-width: 0; }
   .similar { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
   @container main (min-width: 520px) {

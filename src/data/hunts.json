@@ -181,9 +181,9 @@
    "ranks": {
     "45+": {
      "all": [
-      2,
+      1,
       4,
-      4
+      3
      ],
      "c:knight": [
       1,
@@ -198,7 +198,7 @@
      "solo": [
       1,
       4,
-      4
+      3
      ]
     }
    },
@@ -1133,6 +1133,90 @@
   },
   {
    "area": {
+    "-2": [
+     [
+      185,
+      291
+     ],
+     [
+      190,
+      289
+     ],
+     [
+      192,
+      286
+     ],
+     [
+      194,
+      292
+     ],
+     [
+      211,
+      290
+     ],
+     [
+      211,
+      292
+     ],
+     [
+      212,
+      293
+     ]
+    ]
+   },
+   "classes": [
+    "mage",
+    "rogue",
+    "knight"
+   ],
+   "entrances": [],
+   "floors": [
+    "-2"
+   ],
+   "id": "ancient-tombs-ghoul-and-skeleton",
+   "level": {
+    "max": 10,
+    "min": 8
+   },
+   "link": "https://map.opengea.tech/#2.AgCEA8gEBgEEAQEBAAAUKiJTdMxLzkzNK1EIyc9NKrZScM_IL81RSMxLUQjOTs1JLcnPAwA",
+   "measured": true,
+   "mix": 2,
+   "monsters": [
+    {
+     "count": 5,
+     "ref": "monster:skeleton"
+    },
+    {
+     "count": 1,
+     "ref": "monster:ghoul"
+    },
+    {
+     "count": 1,
+     "ref": "monster:thug"
+    }
+   ],
+   "place": "place:ancient-tombs",
+   "ranks": {
+    "1-14": {
+     "all": [
+      3,
+      3,
+      3
+     ],
+     "solo": [
+      3,
+      3,
+      4
+     ]
+    }
+   },
+   "ref": "hunt:ancient-tombs-ghoul-and-skeleton",
+   "region": "place:east-nordha",
+   "spawns": 7,
+   "underground": true
+  },
+  {
+   "area": {
     "-9": [
      [
       178,
@@ -1178,90 +1262,6 @@
    "ref": "hunt:ancient-tombs-pestilence-stinger",
    "region": "place:east-nordha",
    "spawns": 5,
-   "underground": true
-  },
-  {
-   "area": {
-    "-2": [
-     [
-      185,
-      291
-     ],
-     [
-      190,
-      289
-     ],
-     [
-      192,
-      286
-     ],
-     [
-      194,
-      292
-     ],
-     [
-      211,
-      290
-     ],
-     [
-      211,
-      292
-     ],
-     [
-      212,
-      293
-     ]
-    ]
-   },
-   "classes": [
-    "mage",
-    "rogue",
-    "knight"
-   ],
-   "entrances": [],
-   "floors": [
-    "-2"
-   ],
-   "id": "ancient-tombs-skeleton-and-thug",
-   "level": {
-    "max": 10,
-    "min": 8
-   },
-   "link": "https://map.opengea.tech/#2.AgCEA8gEBgEEAQEBAAAUKiJTcMxLzkzNK1EIyc9NKrZSCM5OzUktyc9TSMxLUQjJKE0HAA",
-   "measured": true,
-   "mix": 2,
-   "monsters": [
-    {
-     "count": 5,
-     "ref": "monster:skeleton"
-    },
-    {
-     "count": 1,
-     "ref": "monster:ghoul"
-    },
-    {
-     "count": 1,
-     "ref": "monster:thug"
-    }
-   ],
-   "place": "place:ancient-tombs",
-   "ranks": {
-    "1-14": {
-     "all": [
-      3,
-      3,
-      3
-     ],
-     "solo": [
-      3,
-      3,
-      4
-     ]
-    }
-   },
-   "ref": "hunt:ancient-tombs-skeleton-and-thug",
-   "region": "place:east-nordha",
-   "spawns": 7,
    "underground": true
   },
   {
@@ -4580,6 +4580,13 @@
    },
    "entrances": [
     {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgA0lwIGAQABAQEAAJQiAlN1yilNVfBNTE9V8MjPTbVScEsszVNIzEtRcC5NSlXwT1Nwyc_PBQA",
+     "n": 1,
+     "other": "place:imp-hill"
+    },
+    {
      "dir": "in",
      "gated": true,
      "kind": "rope",
@@ -4587,6 +4594,13 @@
      "n": 1,
      "oneWay": true,
      "other": "place:blue-mage-home"
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgA0lQIGAQABAQEAAJQiAlN1yilNVfBNTE9V8MjPTbVScEsszVNIzEtRcC5NSlXwT1Nwyc_PBQA",
+     "n": 1,
+     "other": "place:imp-hill"
     }
    ],
    "floors": [
@@ -8303,12 +8317,12 @@
      ],
      "c:knight": [
       2,
-      4,
+      5,
       1
      ],
      "c:knight:solo": [
       2,
-      4,
+      5,
       1
      ],
      "solo": [
@@ -8537,7 +8551,7 @@
    "ranks": {
     "45+": {
      "all": [
-      4,
+      3,
       5,
       1
      ],
@@ -8771,9 +8785,9 @@
    "ranks": {
     "45+": {
      "all": [
-      3,
       2,
-      3
+      2,
+      2
      ],
      "c:knight": [
       2,
@@ -9039,35 +9053,9 @@
    "area": {
     "s": [
      [
-      330,
-      -223
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "s"
-   ],
-   "id": "dorosam-terror-spider",
-   "level": null,
-   "link": "https://map.opengea.tech/#2.AgCUBb0DBgEAAQEBAACUIgITc8kvyi9OzLVSCEktKsovUgguyExJLQIA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 1,
-     "ref": "monster:terror-spider"
-    }
-   ],
-   "place": "place:dorosam",
-   "ranks": {},
-   "ref": "hunt:dorosam-terror-spider",
-   "region": "place:dorosam",
-   "spawns": 1,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
+      349,
+      -241
+     ],
      [
       353,
       -235
@@ -9081,12 +9069,16 @@
    "floors": [
     "s"
    ],
-   "id": "dorosam-terror-spider-2",
+   "id": "dorosam-terror-spider",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgDCBdUDBgEAAQEBAACUIgKTcMkvyi9OzLVSCEktKsovUgguyExJLVIwAgA",
+   "link": "https://map.opengea.tech/#2.AgDCBdUDBgEAAQEBAACUIgITc8kvyi9OzLVSCEktKsovUgguyExJLQIA",
    "measured": true,
    "mix": 2,
    "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:mireling-noble"
+    },
     {
      "count": 1,
      "ref": "monster:terror-spider"
@@ -9096,27 +9088,57 @@
    "ranks": {
     "45+": {
      "all": [
-      5,
+      4,
       3,
-      4
+      3
      ],
      "c:knight": [
       4,
-      3,
-      4
+      4,
+      3
      ],
      "c:knight:solo": [
       4,
       3,
-      4
+      3
      ],
      "solo": [
       4,
       2,
-      4
+      3
      ]
     }
    },
+   "ref": "hunt:dorosam-terror-spider",
+   "region": "place:dorosam",
+   "spawns": 2,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      330,
+      -223
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "dorosam-terror-spider-2",
+   "level": null,
+   "link": "https://map.opengea.tech/#2.AgCUBb0DBgEAAQEBAACUIgKTcMkvyi9OzLVSCEktKsovUgguyExJLVIwAgA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:terror-spider"
+    }
+   ],
+   "place": "place:dorosam",
+   "ranks": {},
    "ref": "hunt:dorosam-terror-spider-2",
    "region": "place:dorosam",
    "spawns": 1,
@@ -9442,12 +9464,12 @@
    "floors": [
     "s"
    ],
-   "id": "draughtwood-banshee",
+   "id": "draughtwood-banshee-and-ghoul",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgD-BEMGAQABAQEAAJQiAhNxKUosTc8oKc_PT7FScErMK85ITQUA",
+   "link": "https://map.opengea.tech/#2.AgD-BEMGAQABAQEAAJQiApNzKUosTc8oKc_PT7FScErMK85ITVVIzEtRcM_IL80BAA",
    "measured": false,
    "monsters": [
     {
@@ -9469,7 +9491,7 @@
    ],
    "place": "place:draughtwood",
    "ranks": {},
-   "ref": "hunt:draughtwood-banshee",
+   "ref": "hunt:draughtwood-banshee-and-ghoul",
    "region": "place:dorosam",
    "spawns": 23,
    "underground": false
@@ -10554,7 +10576,7 @@
      "all": [
       3,
       1,
-      5
+      4
      ],
      "c:knight": [
       1,
@@ -10569,7 +10591,7 @@
      "solo": [
       2,
       1,
-      5
+      4
      ]
     }
    },
@@ -10685,19 +10707,19 @@
      "dir": "out",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgCfAVgGAR4BAQEAABToIwIzck3JLc1LUS9WcM4vKUlMT1XQAHJTi9KL8oG0ppVCcHZqTmpJfp5CYl6KgntGfmkOAA",
+     "link": "https://map.opengea.tech/#2.AgCfAVgGAR4BAQEAABToIwIzck3JLc1LUS9WcM4vKUlMT1XQAHJTi9KL8oG0ppWCe0Z-aY5CYl6KQnB2ak5qSX4eAA",
      "n": 1
     }
    ],
    "floors": [
     "-15"
    ],
-   "id": "edmund-s-cottage-underground-skeleton-and-ghoul",
+   "id": "edmund-s-cottage-underground-ghoul-and-skeleton",
    "level": {
     "max": 10,
     "min": 8
    },
-   "link": "https://map.opengea.tech/#2.AgC7AT4GAR4BAQEAABToIwIzck3JLc1LUS9WcM4vKUlMT1XQAHJTi9KL8oG0ppVCcHZqTmpJfp5CYl6KgntGfmkOAA",
+   "link": "https://map.opengea.tech/#2.AgC7AT4GAR4BAQEAABToIwIzck3JLc1LUS9WcM4vKUlMT1XQAHJTi9KL8oG0ppWCe0Z-aY5CYl6KQnB2ak5qSX4eAA",
    "measured": false,
    "monsters": [
     {
@@ -10715,7 +10737,7 @@
    ],
    "place": "place:edmund-s-cottage",
    "ranks": {},
-   "ref": "hunt:edmund-s-cottage-underground-skeleton-and-ghoul",
+   "ref": "hunt:edmund-s-cottage-underground-ghoul-and-skeleton",
    "region": "place:plains-cathedral",
    "spawns": 11,
    "underground": true
@@ -13394,12 +13416,12 @@
    "floors": [
     "3"
    ],
-   "id": "ice-spiral-frozen-chest",
+   "id": "ice-spiral-frozen-chest-and-ghoul-floor-3",
    "level": {
     "max": 19,
     "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgAo0AUGAQcBAQEAABSEiJPwTE5VCC7ILErMsVJwK8qvSs1TcM5ILS4BAA",
+   "link": "https://map.opengea.tech/#2.AgAo0AUGAQcBAQEAABSEiNPxTE5VCC7ILErMsVJwK8qvSs1TcM5ILS5RSMxLUXDPyC_NUdBIy8nPL1Iw1gQA",
    "measured": false,
    "monsters": [
     {
@@ -13417,7 +13439,7 @@
    ],
    "place": "place:ice-spiral",
    "ranks": {},
-   "ref": "hunt:ice-spiral-frozen-chest",
+   "ref": "hunt:ice-spiral-frozen-chest-and-ghoul-floor-3",
    "region": "place:nordha",
    "spawns": 7,
    "underground": false
@@ -13471,12 +13493,12 @@
    "floors": [
     "-6"
    ],
-   "id": "ice-spiral-frozen-chest-and-ghost",
+   "id": "ice-spiral-frozen-chest-and-ghoul-floor-6",
    "level": {
     "max": 19,
     "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgAqygUGAQwBAQEAABTUiFPyTE5VCC7ILErMsVJwK8qvSs1TcM5ILS5RSMxLUXDPyC8uAQA",
+   "link": "https://map.opengea.tech/#2.AgAqygUGAQwBAQEAABTUiNP1TE5VCC7ILErMsVJwK8qvSs1TcM5ILS5RSMxLUXDPyC_NUdBIy8nPL1LQNdMEAA",
    "measured": false,
    "monsters": [
     {
@@ -13494,9 +13516,171 @@
    ],
    "place": "place:ice-spiral",
    "ranks": {},
-   "ref": "hunt:ice-spiral-frozen-chest-and-ghost",
+   "ref": "hunt:ice-spiral-frozen-chest-and-ghoul-floor-6",
    "region": "place:nordha",
    "spawns": 10,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      41,
+      -162
+     ],
+     [
+      41,
+      -147
+     ],
+     [
+      44,
+      -170
+     ],
+     [
+      44,
+      -141
+     ],
+     [
+      46,
+      -163
+     ],
+     [
+      49,
+      -184
+     ],
+     [
+      49,
+      -149
+     ],
+     [
+      50,
+      -179
+     ],
+     [
+      50,
+      -176
+     ],
+     [
+      50,
+      -152
+     ],
+     [
+      53,
+      -172
+     ],
+     [
+      55,
+      -158
+     ],
+     [
+      56,
+      -177
+     ],
+     [
+      56,
+      -153
+     ],
+     [
+      60,
+      -173
+     ],
+     [
+      60,
+      -161
+     ],
+     [
+      61,
+      -167
+     ],
+     [
+      63,
+      -157
+     ],
+     [
+      66,
+      -146
+     ]
+    ]
+   },
+   "entrances": [
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgBUlQIGAQABAQEAAJQiApPwzC1Q8MjMybFSCEgtLsnMSc1LTlXwzC0AAA",
+     "n": 1,
+     "other": "place:royal-road"
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgBUlwIGAQABAQEAAJQiApPwzC1Q8MjMybFSCEgtLsnMSc1LTlXwzC0AAA",
+     "n": 1,
+     "other": "place:royal-road"
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "imp-hill-pestilence-imp",
+   "level": {
+    "max": 24,
+    "min": 19
+   },
+   "link": "https://map.opengea.tech/#2.AgBuuwIGAQABAQEAAJQiApPwzC1Q8MjMybFSCEgtLsnMSc1LTlXwzC0AAA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 14,
+     "ref": "monster:pestilence-imp"
+    },
+    {
+     "count": 5,
+     "ref": "monster:pestilence-stinger"
+    }
+   ],
+   "place": "place:imp-hill",
+   "ranks": {},
+   "ref": "hunt:imp-hill-pestilence-imp",
+   "region": "place:garadum",
+   "spawns": 19,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      317,
+      -196
+     ],
+     [
+      320,
+      -187
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "jebidiah-s-hut-deadly-webcap-and-swamp-troll",
+   "level": null,
+   "link": "https://map.opengea.tech/#2.AgCABfUCBgEAAQEBAACUIgLT9UpNykzJTMxQL1bwKC2xUnBJTUzJqVQIT01KTixQSMxLUQguT8wtUAgpys_JAQA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:deadly-webcap"
+    },
+    {
+     "count": 1,
+     "ref": "monster:swamp-troll"
+    }
+   ],
+   "place": "place:jebidiah-s-hut",
+   "ranks": {},
+   "ref": "hunt:jebidiah-s-hut-deadly-webcap-and-swamp-troll",
+   "region": "place:dorosam",
+   "spawns": 2,
    "underground": false
   },
   {
@@ -13617,8 +13801,8 @@
    "area": {
     "s": [
      [
-      296,
-      -154
+      283,
+      -145
      ]
     ]
    },
@@ -13628,7 +13812,7 @@
    ],
    "id": "jebidiah-s-hut-swamp-troll",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgDQBLMCBgEAAQEBAACUIgKT9kpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JAQA",
+   "link": "https://map.opengea.tech/#2.AgC2BKECBgEAAQEBAACUIgKT9kpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JAQA",
    "measured": false,
    "monsters": [
     {
@@ -13647,8 +13831,8 @@
    "area": {
     "s": [
      [
-      311,
-      -173
+      296,
+      -154
      ]
     ]
    },
@@ -13658,7 +13842,7 @@
    ],
    "id": "jebidiah-s-hut-swamp-troll-2",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgDuBNkCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTACAA",
+   "link": "https://map.opengea.tech/#2.AgDQBLMCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTACAA",
    "measured": false,
    "monsters": [
     {
@@ -13669,6 +13853,36 @@
    "place": "place:jebidiah-s-hut",
    "ranks": {},
    "ref": "hunt:jebidiah-s-hut-swamp-troll-2",
+   "region": "place:dorosam",
+   "spawns": 1,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      311,
+      -173
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "jebidiah-s-hut-swamp-troll-3",
+   "level": null,
+   "link": "https://map.opengea.tech/#2.AgDuBNkCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTAGAA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:swamp-troll"
+    }
+   ],
+   "place": "place:jebidiah-s-hut",
+   "ranks": {},
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-3",
    "region": "place:dorosam",
    "spawns": 1,
    "underground": false
@@ -13690,9 +13904,9 @@
    "floors": [
     "s"
    ],
-   "id": "jebidiah-s-hut-swamp-troll-3",
+   "id": "jebidiah-s-hut-swamp-troll-4",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgDyBLsCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTAGAA",
+   "link": "https://map.opengea.tech/#2.AgDyBLsCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTABAA",
    "measured": true,
    "mix": 3,
    "monsters": [
@@ -13711,7 +13925,7 @@
      ]
     }
    },
-   "ref": "hunt:jebidiah-s-hut-swamp-troll-3",
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-4",
    "region": "place:dorosam",
    "spawns": 1,
    "underground": false
@@ -13729,9 +13943,9 @@
    "floors": [
     "s"
    ],
-   "id": "jebidiah-s-hut-swamp-troll-4",
+   "id": "jebidiah-s-hut-swamp-troll-5",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgCMBcsCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTABAA",
+   "link": "https://map.opengea.tech/#2.AgCMBcsCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUgguT8wtUAgpys_JUTAFAA",
    "measured": false,
    "monsters": [
     {
@@ -13741,133 +13955,9 @@
    ],
    "place": "place:jebidiah-s-hut",
    "ranks": {},
-   "ref": "hunt:jebidiah-s-hut-swamp-troll-4",
+   "ref": "hunt:jebidiah-s-hut-swamp-troll-5",
    "region": "place:dorosam",
    "spawns": 1,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
-     [
-      262,
-      -146
-     ],
-     [
-      265,
-      -167
-     ],
-     [
-      267,
-      -156
-     ],
-     [
-      271,
-      -172
-     ],
-     [
-      272,
-      -148
-     ],
-     [
-      277,
-      -162
-     ],
-     [
-      279,
-      -174
-     ],
-     [
-      283,
-      -145
-     ],
-     [
-      284,
-      -167
-     ],
-     [
-      288,
-      -178
-     ],
-     [
-      289,
-      -187
-     ]
-    ]
-   },
-   "classes": [
-    "knight"
-   ],
-   "entrances": [
-    {
-     "dir": "in",
-     "kind": "portal",
-     "link": "https://map.opengea.tech/#2.AgCEBN8CBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS0CAA",
-     "n": 1
-    }
-   ],
-   "floors": [
-    "s"
-   ],
-   "id": "jebidiah-s-hut-terror-spider",
-   "level": {
-    "max": 33,
-    "min": 23
-   },
-   "link": "https://map.opengea.tech/#2.AgCqBMMCBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS0CAA",
-   "measured": true,
-   "mix": 2,
-   "monsters": [
-    {
-     "count": 5,
-     "ref": "monster:pestilence-spawn"
-    },
-    {
-     "count": 3,
-     "ref": "monster:devil-spider"
-    },
-    {
-     "count": 2,
-     "ref": "monster:terror-spider"
-    },
-    {
-     "count": 1,
-     "ref": "monster:swamp-troll"
-    }
-   ],
-   "place": "place:jebidiah-s-hut",
-   "ranks": {
-    "45+": {
-     "all": [
-      5,
-      4,
-      2
-     ],
-     "c:knight": [
-      4,
-      4,
-      2
-     ],
-     "c:knight:solo": [
-      5,
-      4,
-      2
-     ],
-     "group": [
-      2,
-      4,
-      1
-     ],
-     "solo": [
-      5,
-      3,
-      2
-     ]
-    }
-   },
-   "ref": "hunt:jebidiah-s-hut-terror-spider",
-   "region": "place:dorosam",
-   "spawns": 11,
    "underground": false
   },
   {
@@ -13878,14 +13968,6 @@
       -216
      ],
      [
-      293,
-      -208
-     ],
-     [
-      296,
-      -201
-     ],
-     [
       301,
       -215
      ],
@@ -13894,23 +13976,83 @@
       -232
      ],
      [
-      307,
-      -202
-     ],
-     [
       311,
       -220
      ],
      [
-      317,
-      -196
-     ],
-     [
       318,
       -228
+     ]
+    ]
+   },
+   "classes": [
+    "knight"
+   ],
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "jebidiah-s-hut-terror-spider",
+   "level": {
+    "max": 70,
+    "min": 49
+   },
+   "link": "https://map.opengea.tech/#2.AgDuBLcDBgEAAQEBAACUIgKT9UpNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS0CAA",
+   "measured": true,
+   "mix": 2,
+   "monsters": [
+    {
+     "count": 5,
+     "ref": "monster:terror-spider"
+    }
+   ],
+   "place": "place:jebidiah-s-hut",
+   "ranks": {
+    "45+": {
+     "all": [
+      5,
+      3,
+      4
+     ],
+     "c:knight": [
+      5,
+      3,
+      4
+     ],
+     "c:knight:solo": [
+      5,
+      3,
+      4
+     ],
+     "solo": [
+      5,
+      3,
+      4
+     ]
+    }
+   },
+   "ref": "hunt:jebidiah-s-hut-terror-spider",
+   "region": "place:dorosam",
+   "spawns": 5,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      273,
+      -173
      ],
      [
-      320,
+      277,
+      -178
+     ],
+     [
+      279,
+      -174
+     ],
+     [
+      289,
       -187
      ]
     ]
@@ -13924,32 +14066,20 @@
    ],
    "id": "jebidiah-s-hut-terror-spider-2",
    "level": {
-    "max": 70,
-    "min": 49
+    "max": 28,
+    "min": 20
    },
-   "link": "https://map.opengea.tech/#2.AgDaBK0DBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAIA",
+   "link": "https://map.opengea.tech/#2.AgCqBOMCBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAIA",
    "measured": true,
    "mix": 2,
    "monsters": [
     {
-     "count": 6,
+     "count": 3,
+     "ref": "monster:mireling-noble"
+    },
+    {
+     "count": 1,
      "ref": "monster:terror-spider"
-    },
-    {
-     "count": 1,
-     "ref": "monster:deadly-webcap"
-    },
-    {
-     "count": 1,
-     "ref": "monster:devil-spider"
-    },
-    {
-     "count": 1,
-     "ref": "monster:pestilence-spawn"
-    },
-    {
-     "count": 1,
-     "ref": "monster:swamp-troll"
     }
    ],
    "place": "place:jebidiah-s-hut",
@@ -13958,33 +14088,153 @@
      "all": [
       5,
       3,
-      3
+      5
      ],
      "c:knight": [
-      5,
+      4,
       3,
-      3
+      5
      ],
      "c:knight:solo": [
       5,
-      3,
-      3
-     ],
-     "group": [
       4,
-      2,
-      4
+      5
      ],
      "solo": [
       5,
       3,
-      3
+      5
      ]
     }
    },
    "ref": "hunt:jebidiah-s-hut-terror-spider-2",
    "region": "place:dorosam",
-   "spawns": 10,
+   "spawns": 4,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      262,
+      -146
+     ],
+     [
+      263,
+      -166
+     ],
+     [
+      267,
+      -156
+     ]
+    ]
+   },
+   "classes": [
+    "knight"
+   ],
+   "entrances": [
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgCEBN8CBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAYA",
+     "n": 1
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "jebidiah-s-hut-terror-spider-3",
+   "level": {
+    "max": 33,
+    "min": 23
+   },
+   "link": "https://map.opengea.tech/#2.AgCWBLcCBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAYA",
+   "measured": true,
+   "mix": 2,
+   "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:devil-spider"
+    },
+    {
+     "count": 1,
+     "ref": "monster:mireling-noble"
+    },
+    {
+     "count": 1,
+     "ref": "monster:terror-spider"
+    }
+   ],
+   "place": "place:jebidiah-s-hut",
+   "ranks": {
+    "45+": {
+     "all": [
+      5,
+      4,
+      2
+     ],
+     "c:knight": [
+      5,
+      4,
+      2
+     ],
+     "c:knight:solo": [
+      5,
+      4,
+      2
+     ],
+     "solo": [
+      5,
+      3,
+      2
+     ]
+    }
+   },
+   "ref": "hunt:jebidiah-s-hut-terror-spider-3",
+   "region": "place:dorosam",
+   "spawns": 3,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      296,
+      -201
+     ],
+     [
+      305,
+      -202
+     ]
+    ]
+   },
+   "classes": [
+    "knight"
+   ],
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "jebidiah-s-hut-terror-spider-4",
+   "level": null,
+   "link": "https://map.opengea.tech/#2.AgDQBJEDBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAEA",
+   "measured": false,
+   "mix": 2,
+   "monsters": [
+    {
+     "count": 1,
+     "ref": "monster:mireling-noble"
+    },
+    {
+     "count": 1,
+     "ref": "monster:terror-spider"
+    }
+   ],
+   "place": "place:jebidiah-s-hut",
+   "ranks": {},
+   "ref": "hunt:jebidiah-s-hut-terror-spider-4",
+   "region": "place:dorosam",
+   "spawns": 2,
    "underground": false
   },
   {
@@ -14003,22 +14253,22 @@
     {
      "dir": "out",
      "kind": "portal",
-     "link": "https://map.opengea.tech/#2.AgCMBI8DBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAYA",
+     "link": "https://map.opengea.tech/#2.AgCMBI8DBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAUA",
      "n": 2
     },
     {
      "dir": "in",
      "kind": "portal",
-     "link": "https://map.opengea.tech/#2.AgCMBI0DBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAYA",
+     "link": "https://map.opengea.tech/#2.AgCMBI0DBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAUA",
      "n": 2
     }
    ],
    "floors": [
     "s"
    ],
-   "id": "jebidiah-s-hut-terror-spider-3",
+   "id": "jebidiah-s-hut-terror-spider-5",
    "level": null,
-   "link": "https://map.opengea.tech/#2.AgCKBP0CBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAYA",
+   "link": "https://map.opengea.tech/#2.AgCKBP0CBgEAAQEBAACUIgKT90pNykzJTMxQL1bwKC2xUghJLSrKL1IILshMSS1SMAUA",
    "measured": true,
    "mix": 2,
    "monsters": [
@@ -14032,8 +14282,8 @@
     "45+": {
      "all": [
       5,
-      3,
-      5
+      2,
+      4
      ],
      "c:knight": [
       5,
@@ -14043,16 +14293,16 @@
      "c:knight:solo": [
       4,
       3,
-      5
+      4
      ],
      "solo": [
-      5,
+      4,
       2,
       4
      ]
     }
    },
-   "ref": "hunt:jebidiah-s-hut-terror-spider-3",
+   "ref": "hunt:jebidiah-s-hut-terror-spider-5",
    "region": "place:dorosam",
    "spawns": 1,
    "underground": false
@@ -14326,25 +14576,25 @@
     {
      "dir": "out",
      "kind": "ladder",
-     "link": "https://map.opengea.tech/#2.AgAVlAQGAQABAQEAAJQiAlPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzVFIzEtR8MwtAAA",
+     "link": "https://map.opengea.tech/#2.AgAVlAQGAQABAQEAAJQiApPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzQEA",
      "n": 1
     },
     {
      "dir": "in",
      "kind": "ladder",
-     "link": "https://map.opengea.tech/#2.AgATlAQGAQABAQEAAJQiAlPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzVFIzEtR8MwtAAA",
+     "link": "https://map.opengea.tech/#2.AgATlAQGAQABAQEAAJQiApPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzQEA",
      "n": 1
     }
    ],
    "floors": [
     "s"
    ],
-   "id": "morrigan-s-boutique-ghoul-and-imp",
+   "id": "morrigan-s-boutique-ghoul",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgAa6AMGAQABAQEAAJQiAlPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzVFIzEtR8MwtAAA",
+   "link": "https://map.opengea.tech/#2.AgAa6AMGAQABAQEAAJQiApPyzS8qykxPzFMvVnDKLy3JLCxNtVJwz8gvzQEA",
    "measured": false,
    "mix": 2,
    "monsters": [
@@ -14379,7 +14629,7 @@
    ],
    "place": "place:morrigan-s-boutique",
    "ranks": {},
-   "ref": "hunt:morrigan-s-boutique-ghoul-and-imp",
+   "ref": "hunt:morrigan-s-boutique-ghoul",
    "region": "place:nordha",
    "spawns": 28,
    "underground": false
@@ -15016,7 +15266,27 @@
      ]
     ]
    },
-   "entrances": [],
+   "entrances": [
+    {
+     "dir": "out",
+     "gated": true,
+     "kind": "rope",
+     "link": "https://map.opengea.tech/#2.AgCKBWQGAQABAQEAAJQiAlP0rSwqyUlVL1bwyC8tTrVSCEgtLsnMSc1LTlXwzstMzygBAA",
+     "n": 1
+    },
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgDuBD4GAQABAQEAAJQiAlP0rSwqyUlVL1bwyC8tTrVSCEgtLsnMSc1LTlXwzstMzygBAA",
+     "n": 1
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgCABTIGAQABAQEAAJQiAlP0rSwqyUlVL1bwyC8tTrVSCEgtLsnMSc1LTlXwzstMzygBAA",
+     "n": 1
+    }
+   ],
    "floors": [
     "s"
    ],
@@ -15085,10 +15355,16 @@
    },
    "entrances": [
     {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgDuBDwGARABAQEAABQoIgJT960sKslJVS9W8MgvLU5V0CjNS0ktSi_KB9KaVgqOuQUZmSWpRakA",
+     "n": 1
+    },
+    {
      "dir": "in",
      "gated": true,
      "kind": "rope",
-     "link": "https://map.opengea.tech/#2.AgCABU4GARABAQEAABQoIgJT960sKslJVS9W8MgvLU5V0CjNS0ktSi_KB9KaVgqOuQUZmSWpRakA",
+     "link": "https://map.opengea.tech/#2.AgDmBEIGARABAQEAABQoIgJT960sKslJVS9W8MgvLU5V0CjNS0ktSi_KB9KaVgqOuQUZmSWpRakA",
      "n": 1
     }
    ],
@@ -15856,11 +16132,6 @@
      "c:knight:solo": [
       1,
       2,
-      2
-     ],
-     "group": [
-      1,
-      1,
       2
      ],
      "solo": [
@@ -16654,8 +16925,8 @@
     "45+": {
      "all": [
       1,
-      2,
-      2
+      1,
+      1
      ]
     }
    },
@@ -17310,7 +17581,7 @@
      "all": [
       4,
       1,
-      4
+      5
      ],
      "c:knight": [
       3,
@@ -17320,10 +17591,10 @@
      "c:knight:solo": [
       3,
       1,
-      4
+      5
      ],
      "solo": [
-      4,
+      3,
       1,
       5
      ]
@@ -17947,8 +18218,8 @@
    ],
    "id": "pirate-ship-ghoul-floor-2",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgCYBe4CBgEFAQEBAAAUMiKTCcgsSixJVQjOyCywUnDPyC_NUdBIy8nPL1Iw0gQA",
    "measured": false,
@@ -18021,8 +18292,8 @@
    ],
    "id": "pirate-ship-ghoul-floor-6",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgCMBeoCBgEMAQEBAAAU1IiTDcgsSixJVQjOyCywUnDPyC_NUdBIy8nPL1LQNdMEAA",
    "measured": false,
@@ -18081,8 +18352,8 @@
    ],
    "id": "pirate-ship-underground-profaner",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgCEBfACBgEUAQEBAAAUqCICUw7ILEosSVUIzsgsUNAozUtJLUovygfSmlYKAUX5aYl5qUUA",
    "measured": false,
@@ -21462,21 +21733,21 @@
      "dir": "out",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgB9VwYBHgEBAQAAFOgjAjMKTs0rycxLzVEvVnAvzcxJUdAozUtJLUovygfSmlYKwdmpOakl-XkKiXkpCu4Z-aU5AA",
+     "link": "https://map.opengea.tech/#2.AgB9VwYBHgEBAQAAFOgjAjMKTs0rycxLzVEvVnAvzcxJUdAozUtJLUovygfSmlYK7hn5pTkKiXkpCsHZqTmpJfl5AA",
      "n": 1
     },
     {
      "dir": "in",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgCdAWcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCsHZqTmpJfl5Col5KQruGfmlOQA",
+     "link": "https://map.opengea.tech/#2.AgCdAWcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCu4Z-aU5Col5KQrB2ak5qSX5eQA",
      "n": 1
     },
     {
      "dir": "in",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgCBAVcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCsHZqTmpJfl5Col5KQruGfmlOQA",
+     "link": "https://map.opengea.tech/#2.AgCBAVcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCu4Z-aU5Col5KQrB2ak5qSX5eQA",
      "n": 1,
      "other": "place:sentinel-s-guild"
     }
@@ -21484,12 +21755,12 @@
    "floors": [
     "-15"
    ],
-   "id": "sentinel-s-guild-underground-skeleton-and-ghoul",
+   "id": "sentinel-s-guild-underground-ghoul-and-skeleton",
    "level": {
     "max": 10,
     "min": 8
    },
-   "link": "https://map.opengea.tech/#2.AgCTAVcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCsHZqTmpJfl5Col5KQruGfmlOQA",
+   "link": "https://map.opengea.tech/#2.AgCTAVcGAR4BAQEAABToIwIzCk7NK8nMS81RL1ZwL83MSVHQKM1LSS1KL8oH0ppWCu4Z-aU5Col5KQrB2ak5qSX5eQA",
    "measured": false,
    "monsters": [
     {
@@ -21507,7 +21778,7 @@
    ],
    "place": "place:sentinel-s-guild",
    "ranks": {},
-   "ref": "hunt:sentinel-s-guild-underground-skeleton-and-ghoul",
+   "ref": "hunt:sentinel-s-guild-underground-ghoul-and-skeleton",
    "region": "place:plains-cathedral",
    "spawns": 8,
    "underground": true
@@ -21571,71 +21842,6 @@
    "ref": "hunt:seymour-s-mausoleum-rat-shipper-and-sheep",
    "region": "place:plains-cathedral",
    "spawns": 6,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
-     [
-      74,
-      241
-     ],
-     [
-      78,
-      245
-     ],
-     [
-      79,
-      250
-     ],
-     [
-      82,
-      251
-     ],
-     [
-      87,
-      267
-     ],
-     [
-      93,
-      253
-     ],
-     [
-      94,
-      256
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "s"
-   ],
-   "id": "snowy-mountains-wolf",
-   "level": {
-    "max": 13,
-    "min": 10
-   },
-   "link": "https://map.opengea.tech/#2.AgCkAfYDBgEAAQEBAACUIgITDc7LL69U8M0vzStJzMwrtlIIz89JAwA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 4,
-     "ref": "monster:wolf"
-    },
-    {
-     "count": 2,
-     "ref": "monster:deer"
-    },
-    {
-     "count": 1,
-     "ref": "monster:ghoul"
-    }
-   ],
-   "place": "place:snowy-mountains",
-   "ranks": {},
-   "ref": "hunt:snowy-mountains-wolf",
-   "region": "place:nordha",
-   "spawns": 7,
    "underground": false
   },
   {
@@ -21740,6 +21946,71 @@
    "ref": "hunt:snowy-mountains-wolf-and-crazed-occultist",
    "region": "place:nordha",
    "spawns": 12,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      74,
+      241
+     ],
+     [
+      78,
+      245
+     ],
+     [
+      79,
+      250
+     ],
+     [
+      82,
+      251
+     ],
+     [
+      87,
+      267
+     ],
+     [
+      93,
+      253
+     ],
+     [
+      94,
+      256
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "snowy-mountains-wolf-and-ghoul",
+   "level": {
+    "max": 13,
+    "min": 10
+   },
+   "link": "https://map.opengea.tech/#2.AgCkAfYDBgEAAQEBAACUIgKTD87LL69U8M0vzStJzMwrtlIIz89JU0jMS1Fwz8gvzQEA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 4,
+     "ref": "monster:wolf"
+    },
+    {
+     "count": 2,
+     "ref": "monster:deer"
+    },
+    {
+     "count": 1,
+     "ref": "monster:ghoul"
+    }
+   ],
+   "place": "place:snowy-mountains",
+   "ranks": {},
+   "ref": "hunt:snowy-mountains-wolf-and-ghoul",
+   "region": "place:nordha",
+   "spawns": 7,
    "underground": false
   },
   {
@@ -23819,6 +24090,51 @@
   },
   {
    "area": {
+    "5": [
+     [
+      26,
+      284
+     ],
+     [
+      26,
+      293
+     ],
+     [
+      37,
+      284
+     ],
+     [
+      37,
+      293
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "5"
+   ],
+   "id": "the-citadel-ghost",
+   "level": {
+    "max": 19,
+    "min": 14
+   },
+   "link": "https://map.opengea.tech/#2.AgA0uAQGAQsBAQEAABTEiBMKyUhVcM4sSUxJzbFScM_ILy4BAA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 4,
+     "ref": "monster:ghost"
+    }
+   ],
+   "place": "place:the-citadel",
+   "ranks": {},
+   "ref": "hunt:the-citadel-ghost",
+   "region": "place:nordha",
+   "spawns": 4,
+   "underground": false
+  },
+  {
+   "area": {
     "1": [
      [
       28,
@@ -23854,12 +24170,12 @@
    "floors": [
     "1"
    ],
-   "id": "the-citadel-ghost-floor-1",
+   "id": "the-citadel-ghost-and-ghoul",
    "level": {
     "max": 19,
     "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgBEwgQGAQMBAQEAABQiIpMJyUhVcM4sSUxJzbFScM_ILy5R0EjLyc8vUjDUBAA",
+   "link": "https://map.opengea.tech/#2.AgBEwgQGAQMBAQEAABQiIpMJyUhVcM4sSUxJzbFScM_ILy5RSMxLAbFKcwA",
    "measured": false,
    "monsters": [
     {
@@ -23873,54 +24189,9 @@
    ],
    "place": "place:the-citadel",
    "ranks": {},
-   "ref": "hunt:the-citadel-ghost-floor-1",
+   "ref": "hunt:the-citadel-ghost-and-ghoul",
    "region": "place:nordha",
    "spawns": 7,
-   "underground": false
-  },
-  {
-   "area": {
-    "5": [
-     [
-      26,
-      284
-     ],
-     [
-      26,
-      293
-     ],
-     [
-      37,
-      284
-     ],
-     [
-      37,
-      293
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "5"
-   ],
-   "id": "the-citadel-ghost-floor-5",
-   "level": {
-    "max": 19,
-    "min": 14
-   },
-   "link": "https://map.opengea.tech/#2.AgA0uAQGAQsBAQEAABTEiJMJyUhVcM4sSUxJzbFScM_ILy5R0EjLyc8vUjDVBAA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 4,
-     "ref": "monster:ghost"
-    }
-   ],
-   "place": "place:the-citadel",
-   "ranks": {},
-   "ref": "hunt:the-citadel-ghost-floor-5",
-   "region": "place:nordha",
-   "spawns": 4,
    "underground": false
   },
   {
@@ -23972,12 +24243,12 @@
    "floors": [
     "5"
    ],
-   "id": "the-citadel-ghoul-and-ghost",
+   "id": "the-citadel-ghoul",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgB-5AQGAQsBAQEAABTEiJMJyUhVcM4sSUxJzbFScM_IL81RSMxLAbGKSwA",
+   "link": "https://map.opengea.tech/#2.AgB-5AQGAQsBAQEAABTEiBMKyUhVcM4sSUxJzbFScM_IL80BAA",
    "measured": false,
    "monsters": [
     {
@@ -23991,9 +24262,82 @@
    ],
    "place": "place:the-citadel",
    "ranks": {},
-   "ref": "hunt:the-citadel-ghoul-and-ghost",
+   "ref": "hunt:the-citadel-ghoul",
    "region": "place:nordha",
    "spawns": 10,
+   "underground": false
+  },
+  {
+   "area": {
+    "3": [
+     [
+      -5,
+      258
+     ],
+     [
+      -3,
+      257
+     ],
+     [
+      2,
+      245
+     ],
+     [
+      4,
+      243
+     ],
+     [
+      6,
+      267
+     ],
+     [
+      15,
+      253
+     ],
+     [
+      16,
+      255
+     ],
+     [
+      16,
+      267
+     ],
+     [
+      34,
+      274
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "3"
+   ],
+   "id": "the-citadel-ghoul-and-tundra-rat",
+   "level": {
+    "max": 19,
+    "min": 14
+   },
+   "link": "https://map.opengea.tech/#2.AgAg_gMGAQcBAQEAABSEiFMMyUhVcM4sSUxJzbFScM_IL81RSMxLUQgpzUspSlQISiwBAA",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 5,
+     "ref": "monster:ghoul"
+    },
+    {
+     "count": 2,
+     "ref": "monster:frozen-chest"
+    },
+    {
+     "count": 2,
+     "ref": "monster:tundra-rat"
+    }
+   ],
+   "place": "place:the-citadel",
+   "ranks": {},
+   "ref": "hunt:the-citadel-ghoul-and-tundra-rat",
+   "region": "place:nordha",
+   "spawns": 9,
    "underground": false
   },
   {
@@ -24115,79 +24459,6 @@
    "ref": "hunt:the-citadel-imp-and-tundra-rat",
    "region": "place:nordha",
    "spawns": 18,
-   "underground": false
-  },
-  {
-   "area": {
-    "3": [
-     [
-      -5,
-      258
-     ],
-     [
-      -3,
-      257
-     ],
-     [
-      2,
-      245
-     ],
-     [
-      4,
-      243
-     ],
-     [
-      6,
-      267
-     ],
-     [
-      15,
-      253
-     ],
-     [
-      16,
-      255
-     ],
-     [
-      16,
-      267
-     ],
-     [
-      34,
-      274
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "3"
-   ],
-   "id": "the-citadel-tundra-rat-and-frozen-chest",
-   "level": {
-    "max": 15,
-    "min": 11
-   },
-   "link": "https://map.opengea.tech/#2.AgAg_gMGAQcBAQEAABSEiNMIyUhVcM4sSUxJzbFSCCnNSylKVAhKLFFIzEtRcCvKr0rNU3DOSC0uAQA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 5,
-     "ref": "monster:ghoul"
-    },
-    {
-     "count": 2,
-     "ref": "monster:frozen-chest"
-    },
-    {
-     "count": 2,
-     "ref": "monster:tundra-rat"
-    }
-   ],
-   "place": "place:the-citadel",
-   "ranks": {},
-   "ref": "hunt:the-citadel-tundra-rat-and-frozen-chest",
-   "region": "place:nordha",
-   "spawns": 9,
    "underground": false
   },
   {
@@ -25308,91 +25579,6 @@
   },
   {
    "area": {
-    "-8": [
-     [
-      39,
-      -188
-     ],
-     [
-      41,
-      -190
-     ],
-     [
-      44,
-      -199
-     ],
-     [
-      50,
-      -197
-     ],
-     [
-      53,
-      -200
-     ],
-     [
-      54,
-      -198
-     ],
-     [
-      57,
-      -198
-     ],
-     [
-      57,
-      -196
-     ],
-     [
-      57,
-      -194
-     ],
-     [
-      57,
-      -193
-     ],
-     [
-      63,
-      -187
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "-8"
-   ],
-   "id": "tourmaline-shafts-ghost-and-ghoul",
-   "level": {
-    "max": 10,
-    "min": 8
-   },
-   "link": "https://map.opengea.tech/#2.AgBkiQMGARABAQEAABQoIgJTCskvLcpNzMnMS1UIzkhMKym2UnDPyC8uUUjMSwGxSnMA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 5,
-     "ref": "monster:skeleton"
-    },
-    {
-     "count": 2,
-     "ref": "monster:ghost"
-    },
-    {
-     "count": 2,
-     "ref": "monster:ghoul"
-    },
-    {
-     "count": 2,
-     "ref": "monster:rat"
-    }
-   ],
-   "place": "place:tourmaline-shafts",
-   "ranks": {},
-   "ref": "hunt:tourmaline-shafts-ghost-and-ghoul",
-   "region": "place:garadum",
-   "spawns": 11,
-   "underground": true
-  },
-  {
-   "area": {
     "-13": [
      [
       47,
@@ -25528,12 +25714,12 @@
    "floors": [
     "-13"
    ],
-   "id": "tourmaline-shafts-ghost-floor-13",
+   "id": "tourmaline-shafts-ghost",
    "level": {
     "max": 19,
     "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgB4lwMGARoBAQEAABRoIwJTCckvLcpNzMnMS1UIzkhMKym2UnDPyC8uUdBIy8nPL1LQNTTWBAA",
+   "link": "https://map.opengea.tech/#2.AgB4lwMGARoBAQEAABRoIwKTCMkvLcpNzMnMS1UIzkhMKym2UnDPyC8uAQA",
    "measured": false,
    "monsters": [
     {
@@ -25551,7 +25737,7 @@
    ],
    "place": "place:tourmaline-shafts",
    "ranks": {},
-   "ref": "hunt:tourmaline-shafts-ghost-floor-13",
+   "ref": "hunt:tourmaline-shafts-ghost",
    "region": "place:garadum",
    "spawns": 32,
    "underground": true
@@ -25637,12 +25823,12 @@
    "floors": [
     "-6"
    ],
-   "id": "tourmaline-shafts-ghost-floor-6",
+   "id": "tourmaline-shafts-ghost-and-ghoul-floor-6",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
-   "link": "https://map.opengea.tech/#2.AgCKAZkDBgEMAQEBAAAU1IhTDskvLcpNzMnMS1UIzkhMKym2UnDPyC8uUdBIy8nPL1LQNdMEAA",
+   "link": "https://map.opengea.tech/#2.AgCKAZkDBgEMAQEBAAAU1IjTDckvLcpNzMnMS1UIzkhMKym2UnDPyC8uUUjMSwGxSnMUNNJy8vOLFHTNNAE",
    "measured": false,
    "monsters": [
     {
@@ -25660,9 +25846,94 @@
    ],
    "place": "place:tourmaline-shafts",
    "ranks": {},
-   "ref": "hunt:tourmaline-shafts-ghost-floor-6",
+   "ref": "hunt:tourmaline-shafts-ghost-and-ghoul-floor-6",
    "region": "place:garadum",
    "spawns": 18,
+   "underground": true
+  },
+  {
+   "area": {
+    "-8": [
+     [
+      39,
+      -188
+     ],
+     [
+      41,
+      -190
+     ],
+     [
+      44,
+      -199
+     ],
+     [
+      50,
+      -197
+     ],
+     [
+      53,
+      -200
+     ],
+     [
+      54,
+      -198
+     ],
+     [
+      57,
+      -198
+     ],
+     [
+      57,
+      -196
+     ],
+     [
+      57,
+      -194
+     ],
+     [
+      57,
+      -193
+     ],
+     [
+      63,
+      -187
+     ]
+    ]
+   },
+   "entrances": [],
+   "floors": [
+    "-8"
+   ],
+   "id": "tourmaline-shafts-ghost-and-ghoul-floor-8",
+   "level": {
+    "max": 10,
+    "min": 8
+   },
+   "link": "https://map.opengea.tech/#2.AgBkiQMGARABAQEAABQoIgLTDckvLcpNzMnMS1UIzkhMKym2UnDPyC8uUUjMSwGxSnMUNNJy8vOLFHQtNAE",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 5,
+     "ref": "monster:skeleton"
+    },
+    {
+     "count": 2,
+     "ref": "monster:ghost"
+    },
+    {
+     "count": 2,
+     "ref": "monster:ghoul"
+    },
+    {
+     "count": 2,
+     "ref": "monster:rat"
+    }
+   ],
+   "place": "place:tourmaline-shafts",
+   "ranks": {},
+   "ref": "hunt:tourmaline-shafts-ghost-and-ghoul-floor-8",
+   "region": "place:garadum",
+   "spawns": 11,
    "underground": true
   },
   {
@@ -27306,14 +27577,14 @@
      "dir": "in",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgDZASMGARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYKwdmpOakl-XkKiXkpCu4Z-aU5AA",
+     "link": "https://map.opengea.tech/#2.AgDZASMGARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYK7hn5pTkKiXkpCsHZqTmpJfl5AA",
      "n": 1,
      "other": "place:yordin-s-cemetery"
     },
     {
      "dir": "in",
      "kind": "manhole",
-     "link": "https://map.opengea.tech/#2.AgDbASUGARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYKwdmpOakl-XkKiXkpCu4Z-aU5AA",
+     "link": "https://map.opengea.tech/#2.AgCTAg4GARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYK7hn5pTkKiXkpCsHZqTmpJfl5AA",
      "n": 1,
      "other": "place:branor-s-farm"
     }
@@ -27321,12 +27592,12 @@
    "floors": [
     "-9"
    ],
-   "id": "wheat-fields-underground-skeleton-and-ghoul",
+   "id": "wheat-fields-underground-ghoul-and-skeleton",
    "level": {
     "max": 10,
     "min": 8
    },
-   "link": "https://map.opengea.tech/#2.AgDtAQUGARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYKwdmpOakl-XkKiXkpCu4Z-aU5AA",
+   "link": "https://map.opengea.tech/#2.AgDtAQUGARIBAQEAABRoIgLTC89ITSxRcMtMzUkpVtAozUtJLUovygfSmlYK7hn5pTkKiXkpCsHZqTmpJfl5AA",
    "measured": false,
    "monsters": [
     {
@@ -27344,7 +27615,7 @@
    ],
    "place": "place:wheat-fields",
    "ranks": {},
-   "ref": "hunt:wheat-fields-underground-skeleton-and-ghoul",
+   "ref": "hunt:wheat-fields-underground-ghoul-and-skeleton",
    "region": "place:plains-cathedral",
    "spawns": 15,
    "underground": true

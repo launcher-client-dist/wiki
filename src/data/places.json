@@ -4004,8 +4004,8 @@
    ],
    "kind": "place",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgCaBD0GAQABAQEAAJQiAuN2KUosTc8oKc_PTwEA",
    "monsters": [
@@ -4767,7 +4767,7 @@
    "id": "el-chad-village",
    "inner": {
     "hole": 1,
-    "ladder": 3,
+    "ladder": 4,
     "rope": 3
    },
    "items": [
@@ -6052,6 +6052,7 @@
     "place:yacht-s-portfall",
     "place:skalsgreet",
     "place:egemen-s-forge",
+    "place:imp-hill",
     "place:garadum-city-of-gems",
     "place:south-temple",
     "place:royal-bridge"
@@ -6100,6 +6101,16 @@
      "count": 4,
      "link": "https://map.opengea.tech/#2.AgC8Aa0CBgEAAQEBAACUIgJjCc_PSQMA",
      "ref": "monster:wolf"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgBG3QIGAQABAQEAAJQiAuMLSC0uycxJzUtOVfDMLQAA",
+     "ref": "monster:pestilence-imp"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAw5QIGAQABAQEAAJQiAhMKSC0uycxJzUtOVQguycxLTy0CAA",
+     "ref": "monster:pestilence-stinger"
     }
    ],
    "name": {
@@ -6109,12 +6120,12 @@
     "zh": "宝石之城加拉杜姆"
    },
    "near": [
+    "place:imp-hill",
     "place:tourmaline-shafts",
     "place:royal-bridge",
     "place:skalsgreet",
     "place:trader-square",
-    "place:elvenhall",
-    "place:egemen-s-forge"
+    "place:elvenhall"
    ],
    "npcs": [],
    "ref": "place:garadum-city-of-gems",
@@ -6673,6 +6684,67 @@
    "underground": false
   },
   {
+   "bosses": [],
+   "entrances": [
+    {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgBUlQIGAQABAQEAAJQiAuPwzC1Q8MjMyQEA",
+     "n": 1,
+     "other": "place:royal-road"
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgBUlwIGAQABAQEAAJQiAuPwzC1Q8MjMyQEA",
+     "n": 1,
+     "other": "place:royal-road"
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "imp-hill",
+   "items": [],
+   "kind": "place",
+   "level": {
+    "max": 24,
+    "min": 19
+   },
+   "link": "https://map.opengea.tech/#2.AgBavwIGAQABAQEAAJQiAuPwzC1Q8MjMyQEA",
+   "monsters": [
+    {
+     "count": 14,
+     "link": "https://map.opengea.tech/#2.AgBSpQIGAQABAQEAAJQiAuMLSC0uycxJzUtOVfDMLQAA",
+     "ref": "monster:pestilence-imp"
+    },
+    {
+     "count": 5,
+     "link": "https://map.opengea.tech/#2.AgBuuwIGAQABAQEAAJQiAhMKSC0uycxJzUtOVQguycxLTy0CAA",
+     "ref": "monster:pestilence-stinger"
+    }
+   ],
+   "name": {
+    "en": "Imp Hill",
+    "es": "Colina de los Imps",
+    "pt": "Colina dos Imps",
+    "zh": "小鬼山丘"
+   },
+   "near": [
+    "place:garadum-city-of-gems",
+    "place:tourmaline-shafts",
+    "place:yacht-s-portfall",
+    "place:trader-square",
+    "place:royal-bridge",
+    "place:skalsgreet"
+   ],
+   "npcs": [],
+   "ref": "place:imp-hill",
+   "services": [],
+   "town": "place:garadum",
+   "underground": false
+  },
+  {
    "bosses": [
     {
      "hours": [
@@ -6735,14 +6807,14 @@
      "ref": "monster:rubellus"
     },
     {
-     "count": 6,
+     "count": 3,
      "link": "https://map.opengea.tech/#2.AgDWA-0BBgEAAQEBAACUIgITCEgtLsnMSc1LTlUILkgszwMA",
      "ref": "monster:pestilence-spawn"
     },
     {
      "count": 3,
-     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
-     "ref": "monster:devil-spider"
+     "link": "https://map.opengea.tech/#2.AgC4A7UCBgEAAQEBAACUIgLj880sSs3JzEtX8MtPykkFAA",
+     "ref": "monster:mireling-noble"
     },
     {
      "count": 2,
@@ -6753,6 +6825,11 @@
      "count": 2,
      "link": "https://map.opengea.tech/#2.AgC6AtsBBgEAAQEBAACUIgJjDc5ITS0AAA",
      "ref": "monster:sheep"
+    },
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgCOA5sCBgEAAQEBAACUIgLjcUkty8xRCC7ITEktAgA",
+     "ref": "monster:devil-spider"
     },
     {
      "count": 2,
@@ -7533,8 +7610,8 @@
    ],
    "kind": "place",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgAaoAMGAQABAQEAAJQiAhP2zS8qykxPzFMvVnDKLy3JLCxNBQA",
    "monsters": [
@@ -8059,7 +8136,8 @@
    ],
    "id": "myrtle-s-house",
    "inner": {
-    "portal": 2
+    "portal": 2,
+    "rope": 2
    },
    "items": [
     {
@@ -8682,8 +8760,8 @@
    ],
    "kind": "place",
    "level": {
-    "max": 17,
-    "min": 13
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgBmrAMGAQABAQEAAJQiAhPxyy9KyUhU8M0vzStJzMxTCEgsyQAA",
    "monsters": [
@@ -9923,8 +10001,8 @@
    "items": [],
    "kind": "place",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgCABeoCBgEAAQEBAACUIgLjDsgsSixJVQjOyCwAAA",
    "monsters": [
@@ -10250,7 +10328,7 @@
     "place:nebil-s-gems-shinies",
     "place:old-mines",
     "place:boiler-room",
-    "place:crater-waypath"
+    "place:imp-hill"
    ],
    "npcs": [
     {
@@ -11080,10 +11158,10 @@
    "near": [
     "place:runic-school",
     "place:garadum-city-of-gems",
+    "place:imp-hill",
     "place:blue-mage-home",
     "place:floating-castle",
-    "place:mary-and-sal-s",
-    "place:tourmaline-shafts"
+    "place:mary-and-sal-s"
    ],
    "npcs": [
     {
@@ -11121,11 +11199,25 @@
    "bosses": [],
    "entrances": [
     {
+     "dir": "out",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgA0lwIGAQABAQEAAJQiAuMKyq9MzFEIyk9MAQA",
+     "n": 1,
+     "other": "place:imp-hill"
+    },
+    {
      "dir": "in",
      "gated": true,
      "kind": "rope",
      "link": "https://map.opengea.tech/#2.AgBfowEGARoBAQEAABRoIwLjCsqvTMxRCMpPTAEA",
      "n": 1
+    },
+    {
+     "dir": "in",
+     "kind": "portal",
+     "link": "https://map.opengea.tech/#2.AgA0lQIGAQABAQEAAJQiAuMKyq9MzFEIyk9MAQA",
+     "n": 1,
+     "other": "place:imp-hill"
     },
     {
      "dir": "in",
@@ -11214,7 +11306,7 @@
     "place:yacht-s-portfall",
     "place:blue-mage-home",
     "place:quartz-mines",
-    "place:sentinel-s-guild"
+    "place:imp-hill"
    ],
    "npcs": [
     {
@@ -12608,7 +12700,7 @@
     "en": "Sunskin Mountain",
     "es": "Montaña Sunskin",
     "pt": "Montanha Sunskin",
-    "zh": "日肤山"
+    "zh": "灼皮山"
    },
    "near": [
     "place:west-exit",
@@ -13927,8 +14019,8 @@
    "items": [],
    "kind": "place",
    "level": {
-    "max": 15,
-    "min": 11
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgB8nwMGAQ4BAQEAABT0iBMMyS8tyk3MycxLVQjOSEwrKQYA",
    "monsters": [
@@ -14255,8 +14347,8 @@
    ],
    "kind": "place",
    "level": {
-    "max": 16,
-    "min": 12
+    "max": 19,
+    "min": 14
    },
    "link": "https://map.opengea.tech/#2.AgAqoQMGAQ4BAQEAABT0iOMNKUpMSS1SCC4sTSxKBQA",
    "monsters": [
@@ -14372,7 +14464,7 @@
    ],
    "id": "trident-passage",
    "inner": {
-    "rope": 2
+    "rope": 3
    },
    "items": [],
    "kind": "place",
@@ -15533,10 +15625,10 @@
    "near": [
     "place:quartz-mines",
     "place:trader-square",
+    "place:imp-hill",
     "place:nebil-s-gems-shinies",
     "place:royal-road",
-    "place:old-mines",
-    "place:boiler-room"
+    "place:old-mines"
    ],
    "npcs": [
     {
