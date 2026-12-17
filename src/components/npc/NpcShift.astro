@@ -54,7 +54,7 @@ const ownTitle = st && st.text !== mainTitle ? st : null;
 ) : (
 <article class="shift" id={nestedIn ? undefined : id} {...(win ? { "data-win-start": String(win.start), "data-win-end": String(win.end) } : {})}>
   <header class="shead">
-    {many && <h3 class="sname">{head}{ownTitle && <span class="stitle" lang={ownTitle.en ? "en" : undefined}> · {ownTitle.text}</span>}</h3>}
+    {many && <h3 class="sname">{head}{(sh.place.near ?? sh.place.town) && <span class="spost"> · {(sh.place.near ?? sh.place.town)[lang]}</span>}{ownTitle && <span class="stitle" lang={ownTitle.en ? "en" : undefined}> · {ownTitle.text}</span>}</h3>}
     <p class="splace" data-flow><span class="wicon"><GameIcon name="src-map" fit={22} /></span><span><PlaceLine place={sh.place} /></span><MapLink variant="inline" href={sh.link} entity={entity} label={ti.mapLink} /></p>
   </header>
   {sh.hours ? (
@@ -89,6 +89,7 @@ const ownTitle = st && st.text !== mainTitle ? st : null;
   .shead { display: grid; gap: 6px; }
   .sname { margin: 0; font-size: var(--fs-md); }
   .stitle { font-weight: 500; color: var(--text-muted); }
+  .spost { font-weight: 700; }
   .hidden-shift { border-left-color: var(--border-strong); }
   .hidden-shift :global(.shift) { border: 0; padding: 0; background: none; }
   .splace { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; color: var(--text); }

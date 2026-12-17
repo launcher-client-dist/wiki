@@ -20,6 +20,7 @@ import Value from "../../components/ui/Value.astro";
 import { statRank } from "../../lib/items/rank.ts";
 import Ingredient from "../../components/entity/Ingredient.astro";
 import { ui, fill } from "../../i18n/index.ts";
+import { gameHour, realOffset } from "../../lib/monsters/data.ts";
 import { HREFLANG, LANGS, type Lang } from "../../lib/i18n.ts";
 import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../lib/routes.ts";
 import { ITEMS, STUB_BY_REF, siteData } from "../../lib/site-registry.ts";
@@ -269,8 +270,8 @@ const jsonLd = [{
                 <ListPanel title={ti.shopsTitle} count={shopsOpen.length} gicon="src-shop" id="shops">
                   {shopsOpen.map((s) => (
                     <ListRow>
-                      <EntityLink to={s.npc} iconSize={40} />
-                      {s.where && <Fragment slot="sub"><span>{placeText(s.where.place)}</span><MapLink variant="inline" href={s.where.link} entity={s.npc} label={ti.mapLink} /></Fragment>}
+                      <EntityLink to={s.npc} iconSize={40} />{s.multi && (s.where?.place.near ?? s.where?.place.town) && <span class="post"> ({(s.where!.place.near ?? s.where!.place.town)[lang]})</span>}
+                      {s.where && <Fragment slot="sub"><span>{placeText(s.where.place)}</span><MapLink variant="inline" href={s.where.link} entity={s.npc} label={ti.mapLink} />{s.hours && <span class="shop-hours"><b class="num">{fill(ti.shopHours, { a: gameHour(s.hours[0]), b: gameHour(s.hours[1]) })}</b> · {t.npc.outReal} {fill(t.npc.outRealText, { a: realOffset(s.hours[0]).slice(0, 2), b: realOffset(s.hours[1]).slice(0, 2) })}</span>}</Fragment>}
                       <Fragment slot="end">
                         {s.price !== null && <Value kind="gold" n={s.price} lang={lang} best={s.price === Math.min(...shopPrices) && shopPrices.some((x) => x !== s.price)} />}
                         {s.stock.kind === "unlimited" ? <Value kind="stockUnlimited" lang={lang} /> : s.stock.kind === "limited" ? <Value kind="stock" n={s.stock.n ?? 0} lang={lang} /> : <Value kind="blackMarket" n={s.stock.n ?? 0} lang={lang} />}
@@ -804,4 +805,6 @@ const jsonLd = [{
   .facts b { color: var(--heading); font-size: 1.0625rem; white-space: nowrap; }
   .facts .nil { color: var(--text-faint); }
   .world { display: flex; align-items: center; gap: 10px; margin: 0 0 var(--s-4); padding: 12px 16px; border-radius: var(--r-l); background: var(--card-bg); border: var(--bw) solid var(--border); color: var(--text); }
+  .post { font-weight: 600; color: var(--text-muted); }
+  .shop-hours { display: block; color: var(--accent-text); font-weight: 600; }
 </style>

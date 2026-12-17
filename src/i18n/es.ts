@@ -443,6 +443,7 @@ export const es: UiStrings = {
     whereTitle: "Dónde conseguirlo",
     worldLine: "Se puede encontrar por el mundo.",
     fishedLine: "Se pesca con una caña de pescar: mira la guía",
+    shopHours: "solo {a}–{b}, hora del juego",
     dropsTitle: "Lo sueltan",
     shopsTitle: "Lo venden",
     buyersTitle: "Lo compran",

@@ -439,6 +439,7 @@ export const en: UiStrings = {
     whereTitle: "Where to get it",
     worldLine: "Can be found in the world.",
     fishedLine: "Caught with a fishing rod: see the guide",
+    shopHours: "only {a}–{b}, game time",
     dropsTitle: "Dropped by",
     shopsTitle: "Sold by",
     buyersTitle: "Bought by",

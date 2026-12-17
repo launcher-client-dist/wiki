@@ -439,6 +439,7 @@ export const zh: UiStrings = {
     whereTitle: "获取方式",
     worldLine: "可以在世界中找到。",
     fishedLine: "用鱼竿钓上来：见指南",
+    shopHours: "仅 {a}–{b}（游戏时间）",
     dropsTitle: "掉落自",
     shopsTitle: "出售者",
     buyersTitle: "收购者",

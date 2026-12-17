@@ -437,6 +437,7 @@ export const pt = {
     whereTitle: "Onde conseguir",
     worldLine: "Pode ser encontrada pelo mundo.",
     fishedLine: "Pescado com uma vara de pesca: veja o guia",
+    shopHours: "só {a}–{b}, horário do jogo",
     dropsTitle: "Dropado por",
     shopsTitle: "Vendido por",
     buyersTitle: "Comprado por",

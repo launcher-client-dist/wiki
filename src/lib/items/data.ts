@@ -115,7 +115,7 @@ export interface ItemData {
     drops: { monster: EntityRef; tier: TierKey; amount: [number, number]; quality: boolean }[];
     /** `spoiler`: the NPC appears (or trades) only after a quest; `afterQuests` names it where it is known. */
     /** `price` null: the seller is listed without its price (a fishing item). */
-    shops: { npc: EntityRef; price: number | null; stock: { kind: "unlimited" | "limited" | "blackMarket"; n?: number }; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null }[];
+    shops: { npc: EntityRef; price: number | null; stock: { kind: "unlimited" | "limited" | "blackMarket"; n?: number }; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null; multi?: boolean; hours?: [number, number] }[];
     buyers: { npc: EntityRef; price: number; spoiler: boolean; afterQuests: EntityRef[]; where: Where | null }[];
     quests: { quest: EntityRef; amount: number }[];
     map: { x: number; y: number; z: number; place: Place; link: string }[];
