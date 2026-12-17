@@ -5316,6 +5316,11 @@
      "value": "1"
     }
    ],
+   "icon": "/icons/monsters/chicken.png",
+   "iconSize": [
+    64,
+    64
+   ],
    "name": {
     "_fb": [
      "es",

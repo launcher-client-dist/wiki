@@ -5556,6 +5556,7 @@
     }
    ],
    "family": null,
+   "grid": "/icons/monsters128/chicken.png",
    "how": "spawn",
    "id": "chicken",
    "level": {
@@ -5841,6 +5842,13 @@
      }
     }
    ],
+   "render": {
+    "size": [
+     385,
+     512
+    ],
+    "src": "/renders/monsters/chicken.webp"
+   },
    "respawn": [
     170
    ],

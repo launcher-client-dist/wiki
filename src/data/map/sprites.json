@@ -111,6 +111,14 @@
 "w32": 38,
 "w64": 69
 },
+"monster:chicken": {
+"f": "monsters/chicken",
+"ms": 100,
+"n": 1,
+"p": 3,
+"w32": 27,
+"w64": 51
+},
 "monster:cold-baron": {
 "f": "monsters/cold-baron",
 "ms": 85,
