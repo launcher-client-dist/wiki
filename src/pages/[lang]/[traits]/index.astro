@@ -1,6 +1,8 @@
 ---
 /**
- * The trait tree and the trait builder: /pt/talentos/, /en/traits/, /es/talentos/, /zh/traits/. The page renders what a
+ * The build builder (it replaced the trait builder at the same address; every old trait link opens in it): class and level,
+ * stat points, the equipment with its rarity, the stats panel, the trait tree and one link for all of it. Below, the
+ * tree and the trait builder's old list. The trait tree and the trait builder: /pt/talentos/, /en/traits/, /es/talentos/, /zh/traits/. The page renders what a
  * reader without JavaScript (or a search engine) needs: the title, the points rule and every trait by branch, each with
  * its icon, its text at every rank and a link to its page. The builder itself is src/lib/traits/app.ts; the build is
  * shared in the query string (?lv=40&b=<trait id>*3.<trait id>…), the canonical URL stays the bare page. Data:
@@ -13,6 +15,10 @@ import { LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
 import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
 import { siteData } from "../../../lib/site-registry.ts";
 import { displayName } from "../../../lib/names.ts";
+import iconSizes from "../../../data/ui-icons.json";
+import { ITEMS } from "../../../lib/site-registry.ts";
+import { statLabel } from "../../../lib/items/data.ts";
+import { slimItems } from "../../../lib/build/items.ts";
 import { allRanksText, BRANCHES, gameText, TRAITS, TRAITS_FILE, TRAIT_ICONS, traitPoints, traitRef } from "../../../lib/traits/data.ts";
 
 export function getStaticPaths() {
@@ -44,7 +50,20 @@ const bounds = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - 
 const P = TRAITS_FILE.points;
 const listFmt = new Intl.ListFormat(LOCALE[lang], { type: "conjunction" });
 const rule = fill(tt.rule, { per: P.perLevels, bonus: listFmt.format(P.bonusLevels.map(String)), lv: 30, n: traitPoints(30) });
+const slotNames = { ...t.item.slot, hand1: tt.hand1, hand2: tt.hand2 };
+const STATK = ["health", "mana", "armor", "defense", "attackSpeed", "hpRegen", "mpRegen", "skill", "magic"] as const;
+const buildCfg = {
+  items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
+  stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
+  icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality|stat)-/.test(k))),
+  s: { emptySlot: tt.emptySlot, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
+    statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
+    noTraits: tt.noTraits, capacity: tt.capacity },
+  lang: LOCALE[lang],
+};
+const items = slimItems(ITEMS.items, lang);
 const config = {
+  b: buildCfg,
   version: TRAITS_FILE.client, per: P.perLevels, bonus: P.bonusLevels, branches, traits: traits.map((x, i) => ({ ...x, ranks: ranks[i] })),
   icons: TRAIT_ICONS, sheet: SHEET, bounds, classes: CLASSES,
   s: {
@@ -62,9 +81,13 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
 ---
 <PageShell lang={lang} title={title} description={tt.description} alternates={sectionAlternates("trait")} current="trait" mainClass="tb-main"
   jsonLd={jsonLd} crumbs={[{ label: t.home, href: homePath(lang) }, { label: tt.title, href: sectionPath("trait", lang) }]}>
-  <div class="tbapp" data-traitapp data-config={JSON.stringify(config)}>
+  <div class="tbapp" data-traitapp data-layout="a" data-tab="equip" data-config={JSON.stringify(config)}>
+    <script type="application/json" data-items set:html={JSON.stringify(items)}></script>
     <div class="tbbar">
       <h1 class="tbtitle"><span class="ti"><GameIcon name="class" fit={24} /></span><span>{title}<span class="tbname" data-build-title hidden></span></span></h1>
+      <div class="tbgrp bb-classes" role="group" aria-label={tt.classPick}>
+        {CLASSES.map((c) => <button type="button" class="bb-cls" data-class={c.key} aria-pressed="false"><GameIcon name={`class-${c.key}`} fit={30} /><span>{c.name}</span></button>)}
+      </div>
       <div class="tbgrp">
         <span class="tb-small" id="tb-level-label">{tt.level}</span>
         <div class="tblvl">
@@ -73,18 +96,34 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
           <button type="button" data-level-up aria-label="+1">+</button>
         </div>
       </div>
-      <div class="tbgrp">
-        <select class="tbbtn" data-class aria-label={tt.cls}>
-          <option value="">{tt.anyClass}</option>
-          {CLASSES.map((c) => <option value={c.key}>{c.name}</option>)}
-        </select>
-      </div>
-      <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / {traitPoints(30)}</span><span class="tb-small">{tt.points}</span></div>
+      <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / {traitPoints(30)}</span><span class="tb-small">{tt.title}</span></div>
       <div class="tbgrp tbtools">
         <button type="button" class="tbbtn" data-reset>{tt.reset}</button>
         <button type="button" class="tbbtn primary" data-share>{tt.share}</button>
       </div>
     </div>
+    <div class="bb-tabs" role="tablist">
+      <button type="button" role="tab" data-tab="equip" aria-selected="true">{tt.tabEquip}</button>
+      <button type="button" role="tab" data-tab="traits" aria-selected="false">{tt.tabTraits}</button>
+    </div>
+    <div class="bb-grid">
+      <section class="bb-equip" aria-label={tt.equipTitle}>
+        <h2>{tt.equipTitle}</h2>
+        <div class="bb-fig">
+          {["ammo", "head", "neck", "hand1", "body", "hand2", "ring", "legs", "back", "", "feet", ""].map((sl) => sl ? <button type="button" class={`bb-slot s-${sl}`} data-slot={sl}></button> : <span></span>)}
+        </div>
+        <p class="tb-small">{tt.itemNote}</p>
+      </section>
+      <section class="bb-stats" aria-label={tt.statsTitle}>
+        <h2>{tt.statsTitle}</h2>
+        <div class="bb-sp"><span>{tt.statPointsTitle}</span><span data-spleft></span></div>
+        <ul class="bb-list" data-stats></ul>
+        <p class="tb-small">{tt.statsHint}</p>
+        <h3>{tt.traitsTextTitle}</h3>
+        <p class="tb-small">{tt.traitsTextNote}</p>
+        <ul class="bb-tt" data-trait-text></ul>
+      </section>
+      <div class="bb-tree">
     <div class="tbbody">
       <div class="tbstage">
         <svg data-svg viewBox={bounds.join(" ")} role="img" aria-label={tt.treeLabel}></svg>
@@ -113,6 +152,14 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
         <section><h3>{tt.plan}</h3><ol class="tbplan" data-plan></ol></section>
       </aside>
     </div>
+      </div>
+    </div>
+    <dialog class="bb-dlg" data-dlg aria-labelledby="bb-dlg-title">
+      <div class="bb-dh"><h2 id="bb-dlg-title" data-dlg-title></h2><button type="button" class="tbbtn" data-dlg-close>{tt.close}</button></div>
+      <input type="search" class="bb-search" data-dlg-search placeholder={tt.search} aria-label={tt.search} autocomplete="off" />
+      <div data-dlg-pick></div>
+      <ul class="bb-items" data-dlg-list></ul>
+    </dialog>
     <div class="tbtoast" data-toast role="status"></div>
   </div>
   <section class="container tblist" aria-labelledby="tb-all">
@@ -144,8 +191,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
 
 <style is:global>
   .tb-main > .container:first-child { display: none; } /* the breadcrumbs: the bar names the page */
-  .tbapp { position: relative; display: grid; grid-template-rows: auto 1fr; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h));
-    min-height: 560px; border-bottom: var(--bw) solid var(--border); background: var(--bg-deep); }
+  .tbapp { position: relative; border-bottom: var(--bw) solid var(--border); background: var(--bg-deep); }
   .tbbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 16px; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
   .tbtitle { display: flex; align-items: center; gap: 10px; margin: 0 auto 0 0; font: var(--display-weight) 1.5rem / 1 var(--font-display); color: var(--heading); white-space: nowrap; }
   .tbtitle .ti { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: var(--well); color: var(--accent-text); }
@@ -164,7 +210,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tbbtn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
   .tbbtn.primary:hover { background: var(--accent-hover); }
   .tbapp :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-  .tbbody { display: grid; grid-template-columns: minmax(0, 1fr) 360px; min-height: 0; }
+  .tbbody { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: clamp(560px, 82vh, 860px); min-height: 0; border-top: var(--bw) solid var(--border); }
   .tbstage { position: relative; overflow: hidden; touch-action: none; background: radial-gradient(circle at 50% 50%, var(--surface-2) 0, var(--bg-deep) 75%); color: var(--text); }
   .tbstage svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; user-select: none; font-family: var(--font-body); }
   .tbstage svg.drag { cursor: grabbing; }
@@ -261,14 +307,98 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tblist .tbico { flex: none; width: 44px; height: 46px; background-image: url(/icons/traits.png); background-repeat: no-repeat; image-rendering: pixelated; border-radius: 6px; background-color: var(--well); }
   .tbapp.ready ~ .tblist .tbnojs { display: none; }
   @media (max-width: 900px) {
-    .tbapp { height: auto; min-height: 0; }
-    .tbbody { grid-template-columns: minmax(0, 1fr); }
+    .tbbody { grid-template-columns: minmax(0, 1fr); height: auto; }
     .tbstage { height: 68vh; height: 68dvh; }
     .tbside { border-left: 0; border-top: var(--bw) solid var(--border); }
     .tbtitle { flex: 1 1 100%; font-size: 1.25rem; }
     .tbtools { flex: 1 1 100%; flex-wrap: wrap; }
     .tbchips { right: 10px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
     .tbchips button { flex: none; }
+  }
+
+  /* the build builder: class, equipment figure, stats, then the tree */
+  .bb-classes { gap: 6px; }
+  .bb-cls { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+  .bb-cls:hover { border-color: var(--border-strong); background: var(--hover); }
+  .bb-cls[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--heading); font-weight: 700; }
+  .bb-tabs { display: none; gap: 6px; padding: 8px 16px 0; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
+  .bb-tabs button { min-height: 44px; padding: 0 18px; border: var(--bw) solid var(--border); border-bottom: 0; border-radius: var(--r-m) var(--r-m) 0 0; background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
+  .bb-tabs button[aria-selected="true"] { background: var(--bg-deep); color: var(--heading); font-weight: 700; border-color: var(--accent); }
+  .bb-grid { display: grid; grid-template-columns: minmax(340px, 500px) minmax(0, 1fr); grid-template-areas: "equip stats" "tree tree"; }
+  .bb-equip { grid-area: equip; padding: 16px; background: var(--bg-deep); }
+  .bb-stats { grid-area: stats; padding: 16px; background: var(--surface); border-left: var(--bw) solid var(--border); min-width: 0; }
+  .bb-tree { grid-area: tree; min-width: 0; }
+  .bb-equip h2, .bb-stats h2 { margin: 0 0 10px; font: var(--display-weight) 1.25rem / 1.2 var(--font-display); color: var(--heading); }
+  .bb-stats h3 { margin: 18px 0 4px; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); color: var(--heading); }
+  .bb-fig { display: grid; grid-template-columns: repeat(3, 84px); grid-auto-rows: 84px; gap: 8px; justify-content: center; padding: 16px; margin: 0 auto 10px; width: max-content; max-width: 100%;
+    border: var(--bw) solid var(--border-strong); border-radius: var(--r-m); background: var(--well); box-shadow: inset 0 0 0 3px var(--surface); }
+  .bb-slot { position: relative; display: grid; place-items: center; width: 84px; height: 84px; padding: 0; border-radius: 8px; border: 3px solid var(--q, var(--border)); background: var(--surface-2); cursor: pointer; color: var(--text-muted); }
+  .bb-slot:hover { background: var(--hover); border-color: var(--heading); }
+  .bb-slot:not(.on) .bb-gi { opacity: .55; }
+  .bb-gi, .bb-ii { image-rendering: pixelated; flex: none; vertical-align: middle; }
+  .bb-q { position: absolute; right: 3px; bottom: 2px; line-height: 0; }
+  .bb-sp { display: flex; justify-content: space-between; align-items: center; margin: 0 0 6px; padding: 8px 12px; border-radius: var(--r-m); background: var(--well); font-weight: 600; }
+  .bb-sp b { font: var(--display-weight) 1.3rem / 1 var(--font-display); color: var(--accent-text); } .bb-sp b.over { color: var(--danger); }
+  .bb-list { list-style: none; margin: 0; padding: 0; }
+  .bb-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-bottom: 1px dashed var(--border); }
+  .bb-main { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 6px; cursor: pointer; border-radius: var(--r-s); }
+  .bb-main:hover, .bb-row.open .bb-main { background: var(--hover); }
+  .bb-nm { flex: 1; min-width: 0; }
+  .bb-val { font: var(--display-weight) 1.2rem / 1 var(--font-display); color: var(--heading); font-variant-numeric: tabular-nums; }
+  .bb-ctl { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; min-width: 120px; justify-content: flex-end; }
+  .bb-ctl output { min-width: 34px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bb-ctl button { width: 40px; height: 40px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 1.15rem; font-weight: 700; }
+  .bb-ctl button[data-plus] { border-color: var(--accent); color: var(--accent-text); }
+  .bb-ctl button:disabled { opacity: .35; cursor: not-allowed; }
+  .bb-parts { display: none; grid-column: 1 / -1; padding: 8px 12px; margin: 2px 0 8px; border-radius: var(--r-m); background: var(--popover-bg, var(--surface-2)); border: var(--bw) solid var(--border); font-size: var(--fs-sm); }
+  .bb-row.open .bb-parts { display: block; }
+  @media (hover: hover) { .bb-row:not(.open):hover .bb-parts { display: block; position: absolute; left: 24px; right: 24px; top: 100%; margin: 0; z-index: 8; box-shadow: var(--shadow-2); } }
+  .bb-parts ul { list-style: none; margin: 0; padding: 0; }
+  .bb-parts li { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+  .bb-parts i { font-style: normal; color: var(--text-muted); font-size: var(--fs-xs); }
+  .bb-sum { display: flex; justify-content: space-between; margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--border); font-weight: 700; }
+  .bb-note { margin: 6px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+  .bb-tt { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+  .bb-tt li { display: flex; gap: 10px; align-items: flex-start; padding: 8px; border-radius: var(--r-m); background: var(--well); }
+  .bb-tt p { margin: 2px 0 0; font-size: var(--fs-sm); white-space: pre-line; }
+  .bb-tt a { color: var(--heading); text-decoration: none; }
+  .bb-tt .tbico { flex: none; width: 44px; height: 46px; background-image: url(/icons/traits.png); background-repeat: no-repeat; image-rendering: pixelated; border-radius: 6px; background-color: var(--surface-2); }
+  .bb-dlg { width: min(580px, 94vw); max-height: 88vh; padding: 14px; border: var(--bw) solid var(--border-strong); border-radius: var(--r-m); background: var(--surface); color: var(--text); box-shadow: var(--shadow-2); }
+  .bb-dlg[open] { display: flex; flex-direction: column; gap: 10px; }
+  .bb-dlg::backdrop { background: rgb(0 0 0 / .6); }
+  .bb-dh { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .bb-dh h2 { margin: 0; font: var(--display-weight) 1.2rem / 1.2 var(--font-display); color: var(--heading); }
+  .bb-search { height: 44px; padding: 0 12px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; }
+  .bb-sel { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 1.05rem; }
+  .bb-rar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; margin-bottom: 8px; }
+  .bb-rar button { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: center; text-align: left; min-height: 56px; padding: 6px 10px; border-radius: var(--r-m); border: 2px solid var(--q); background: var(--surface-2); color: var(--q); font: inherit; font-weight: 700; cursor: pointer; }
+  .bb-rar button:hover { background: var(--hover); } .bb-rar button.cur { background: color-mix(in srgb, var(--q) 18%, var(--surface-2)); }
+  .bb-rar .bb-chips { grid-column: 1 / -1; color: var(--text); font-weight: 500; }
+  .bb-items { list-style: none; margin: 0; padding: 0; overflow: auto; min-height: 120px; flex: 1; }
+  .bb-items button { display: grid; grid-template-columns: 56px minmax(0, 1fr); grid-template-areas: "ic nm" "ic st"; gap: 0 10px; align-items: center; width: 100%; min-height: 56px; padding: 4px 6px; border: 0; border-bottom: 1px solid var(--row-border, var(--border)); background: transparent; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+  .bb-items button:hover, .bb-items button.cur { background: var(--hover); }
+  .bb-ib { grid-area: ic; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 6px; background: var(--well); }
+  .bb-in { grid-area: nm; font-weight: 600; color: var(--heading); }
+  .bb-items .bb-chips { grid-area: st; }
+  .bb-chips { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
+  .bb-chip { display: inline-flex; align-items: center; gap: 3px; }
+  @media (min-width: 901px) {
+    .tbapp[data-layout="b"] .bb-tabs { display: flex; }
+    .tbapp[data-layout="b"] .bb-grid { grid-template-columns: minmax(0, 1fr) minmax(360px, 440px); grid-template-areas: "main stats"; align-items: start; }
+    .tbapp[data-layout="b"] .bb-equip, .tbapp[data-layout="b"] .bb-tree { grid-area: main; }
+    .tbapp[data-layout="b"] .bb-stats { position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow: auto; }
+  }
+  .tbapp[data-layout="b"][data-tab="equip"] .bb-tree, .tbapp[data-layout="b"][data-tab="traits"] .bb-equip { display: none; }
+  .tbapp[data-layout="b"] .bb-equip { min-height: 420px; }
+  @media (max-width: 900px) {
+    .tbapp[data-layout="b"] .bb-tabs { display: flex; }
+    .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "equip" "stats" "tree"; }
+    .tbapp[data-layout="b"] .bb-grid { grid-template-areas: "stats" "main"; }
+    .tbapp[data-layout="b"] .bb-equip, .tbapp[data-layout="b"] .bb-tree { grid-area: main; }
+    .bb-stats { border-left: 0; border-top: var(--bw) solid var(--border); }
+    .bb-classes { flex: 1 1 100%; flex-wrap: wrap; }
+    .bb-cls { flex: 1 1 calc(50% - 6px); justify-content: center; }
+    .bb-ctl { min-width: 0; }
   }
   @media (prefers-reduced-motion: reduce) { .tbtoast { transition: none; } }
 </style>

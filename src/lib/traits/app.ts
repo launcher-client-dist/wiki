@@ -7,9 +7,13 @@
  *     b = the points in the order they were spent, by the trait's own id (the game's name for it, which never changes),
  *         "*N" for N points in a row, "." between. The order is the leveling plan. An id the tree doesn't have is skipped.
  *   ?sel=<id> opens with that trait picked; ?br=<branch id> with that branch in view.
+ *     p = the stat points ("health*10.magic*4"), i = the worn items ("head_1042*2.hand1_353"): src/lib/build/link.ts.
+ *   ?ly=b the second layout (tabs) and ?tab=traits its traits tab: for the mock only.
  * The rules are the server's: a rank needs every slot of its needs filled (any one trait of a slot is enough), and
  * can't be taken while a trait it excludes (or that excludes it) is held. Data: src/data/traits.json.
  */
+import { buildQuery, decodeTraits, encodeTraits, parseQuery, type ClassKey } from "../build/link.ts";
+import { startBuild, type PanelConfig } from "../build/panel.ts";
 
 interface Rank { v: number | null; req: [number, number][][]; ex: [number, number][] }
 interface Trait { id: string; name: string; text: string; href: string; max: number; ranks: Rank[]; branch: number; root: boolean; seasonal: boolean; x: number; y: number; icon: number }
@@ -24,10 +28,11 @@ interface Config {
   bounds: [number, number, number, number];
   classes: { key: string; name: string }[];
   s: Record<string, string>;
+  b: PanelConfig;
 }
 
 const ICON = 64;
-const MAX_LEVEL = 200;
+const MAX_LEVEL = 200; // the server has no cap; the same as the trait builder always had
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const fill = (tpl: string, v: Record<string, string | number>) => tpl.replace(/\{(\w+)\}/g, (m, k: string) => (k in v ? String(v[k]) : m));
 
@@ -45,30 +50,23 @@ export function startTraits(root: HTMLElement): void {
   let order: number[] = [];
   let level = 30;
   let sel: number | null = null;
-  let cls = "";
+  let cls = "knight";
   const nameIn = $<HTMLInputElement>("[data-build-name]");
   const titleEl = $<HTMLElement>("[data-build-title]");
   const bname = () => nameIn.value.trim().slice(0, 60);
   let tipFor = -1;
-  const clsIn = $<HTMLSelectElement>("[data-class]");
+  const clsBtns = root.querySelectorAll<HTMLButtonElement>("[data-class]");
   const clsName = (k: string) => C.classes.find((c) => c.key === k)?.name ?? "";
   const colour = (b: number) => `var(--branch-${b})`;
+  let layout = "a", tab = "equip";
+  C.b.items = JSON.parse($<HTMLElement>("[data-items]").textContent || "[]");
+  const BLD = startBuild(root, { cls: () => cls as ClassKey, level: () => level, toast: (s) => toast(s), changed: () => render() }, C.b);
 
   const pointsAt = (l: number) => Math.floor(Math.max(0, l) / C.per) + C.bonus.filter((b) => l >= b).length;
   const levelFor = (n: number) => { let l = 1; while (pointsAt(l) < n && l < 10 * MAX_LEVEL) l++; return l; };
   /** The order as the link writes it: ids, a run of the same as id*N. */
-  const enc = () => {
-    const out: string[] = [];
-    for (let k = 0; k < order.length;) {
-      let n = 1; while (order[k + n] === order[k]) n++;
-      out.push(n > 1 ? `${T[order[k]!]!.id}*${n}` : T[order[k]!]!.id); k += n;
-    }
-    return out.join(".");
-  };
-  const dec = (b: string) => b.split(".").flatMap((part) => {
-    const [id, n] = part.split("*"); const i = byId.get((id ?? "").toLowerCase());
-    return i == null ? [] : new Array<number>(Math.min(Math.max(Number(n) || 1, 1), 20)).fill(i);
-  });
+  const enc = () => encodeTraits(order.map((i) => T[i]!.id));
+  const dec = (b: string) => decodeTraits(b).flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []));
   const pts = () => { const p = new Array<number>(N).fill(0); for (const i of order) p[i]++; return p; };
   const budget = () => pointsAt(level);
   /** Every slot of the rank's needs has a held trait at its rank. */
@@ -147,7 +145,7 @@ export function startTraits(root: HTMLElement): void {
       g += "</g>";
     }
     svg.innerHTML = `<g>${g}</g>`;
-    tipFor = -1; titleEl.textContent = bname(); titleEl.hidden = !bname(); renderCard(p); renderSum(p); renderPlan(); save();
+    tipFor = -1; titleEl.textContent = bname(); titleEl.hidden = !bname(); renderCard(p); renderSum(p); renderPlan(); renderTraitText(p); BLD.render(); renderChrome(); save();
   }
 
   /** A rank's needs as the card lists them: each slot a line, "one of" when it has several. */
@@ -194,6 +192,22 @@ export function startTraits(root: HTMLElement): void {
     el.innerHTML = own.map((i) => `<button type="button" data-i="${i}" style="--c:${colour(T[i]!.branch)}">${nameOf(i, p[i]!)}</button>`).join("")
       + `<p class="tb-small tb-full">${order.length} ${esc(S.points)} · ${esc(fill(S.minLevel, { n: levelFor(order.length) }))}</p>`;
     el.querySelectorAll<HTMLButtonElement>("button").forEach((b) => (b.onclick = () => { sel = +b.dataset.i!; focusNode(sel); render(); }));
+  }
+
+  function renderChrome() {
+    clsBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.class === cls)));
+    root.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
+    root.dataset.tab = tab; root.dataset.layout = layout;
+  }
+  root.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((b) => (b.onclick = () => { tab = b.dataset.tab!; renderChrome(); save(); if (tab === "traits") setVB(); }));
+
+  /** The picked traits' game text beside the numbers (text only: the numbers never add them). */
+  function renderTraitText(p: number[]) {
+    const sx = (t: Trait) => `background-position:-${(t.icon % C.sheet.cols) * C.sheet.w * 2}px -${Math.floor(t.icon / C.sheet.cols) * C.sheet.h * 2}px;background-size:${C.sheet.width * 2}px ${C.sheet.height * 2}px`;
+    BLD.renderTraitText([...Array(N).keys()].filter((i) => p[i]).map((i) => {
+      const t = T[i]!, own = p[i]!;
+      return { name: t.name, href: t.href, own, max: t.max, icon: sx(t), text: (t.text || S.noText).replaceAll("{0}", num(t.ranks[own - 1]!.v)) };
+    }));
   }
 
   function renderPlan() {
@@ -272,21 +286,27 @@ export function startTraits(root: HTMLElement): void {
   lv.onchange = () => setLevel(+lv.value);
   $<HTMLButtonElement>("[data-level-down]").onclick = () => setLevel(level - 1);
   $<HTMLButtonElement>("[data-level-up]").onclick = () => setLevel(level + 1);
-  clsIn.onchange = () => { cls = clsIn.value; render(); };
-  $<HTMLButtonElement>("[data-reset]").onclick = () => { order = []; sel = null; render(); };
+  clsBtns.forEach((b) => (b.onclick = () => { cls = b.dataset.class!; render(); }));
+  $<HTMLButtonElement>("[data-reset]").onclick = () => { order = []; sel = null; BLD.reset(); render(); };
 
   // the build in the query string
-  const code = () => { const q = new URLSearchParams({ lv: String(level) }); if (bname()) q.set("n", bname()); if (cls) q.set("c", cls); if (order.length) q.set("b", enc()); return q.toString(); };
-  const link = () => `${location.origin}${location.pathname}?${code()}`;
-  const savedQuery = (x: Saved) => { const q = new URLSearchParams({ lv: String(x.lv) }); q.set("n", x.name); if (x.c) q.set("c", x.c); q.set("b", x.b); return q.toString(); };
+  const shown = () => ({ level, name: bname(), cls: cls as ClassKey, traits: order.map((i) => T[i]!.id), points: BLD.points, items: BLD.items });
+  const extra = () => (layout === "b" ? `&ly=b${tab === "traits" ? "&tab=traits" : ""}` : "");
+  const code = () => buildQuery(shown()) + extra();
+  const link = () => `${location.origin}${location.pathname}?${buildQuery(shown())}`;
+  const savedQuery = (x: Saved) => buildQuery({ level: x.lv, name: x.name, cls: (x.c ?? "") as ClassKey | "", traits: decodeTraits(x.b), points: x.p ?? {}, items: x.i ?? {} });
   function save() { try { const q = code(); if (q !== location.search.slice(1)) history.replaceState(history.state, "", `${location.pathname}?${q}${location.hash}`); } catch { /* sandboxed */ } }
   function load() {
     const q = new URLSearchParams(location.search);
-    const l = Number(q.get("lv")); if (l) setLevel(l, false);
-    const c = q.get("c") ?? ""; cls = C.classes.some((x) => x.key === c) ? c : ""; clsIn.value = cls;
-    nameIn.value = (q.get("n") ?? "").slice(0, 60);
+    const L = parseQuery(q, MAX_LEVEL);
+    if (q.get("lv")) setLevel(L.level, false);
+    cls = L.cls || "knight";
+    nameIn.value = L.name;
+    layout = q.get("ly") === "b" ? "b" : "a"; tab = q.get("tab") === "traits" ? "traits" : "equip";
+    root.dataset.layout = layout; root.dataset.tab = tab;
+    BLD.set(L.points, L.items);
     order = [];
-    for (const i of dec(q.get("b") ?? "")) if (!canAdd(i)) order.push(i); // a step that breaks a rule now is left out
+    for (const i of L.traits.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []))) if (!canAdd(i)) order.push(i); // a step that breaks a rule now is left out
     const s = byId.get(q.get("sel") ?? ""); if (s != null) { sel = s; focusNode(s); }
     const br = C.branches.findIndex((b) => b.id === q.get("br")); if (br >= 0) focusBranch(br);
   }
@@ -298,7 +318,7 @@ export function startTraits(root: HTMLElement): void {
 
   // my builds: saved by name in this browser (localStorage); sharing one is its link
   const KEY = "opengea-trait-builds-v2";
-  interface Saved { name: string; lv: number; b: string; c?: string; at: number }
+  interface Saved { name: string; lv: number; b: string; c?: string; p?: Record<string, number>; i?: Record<string, { item: string; rarity: number }>; at: number }
   const readSaved = (): Saved[] | null => { try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return null; } };
   const writeSaved = (v: Saved[]) => { try { localStorage.setItem(KEY, JSON.stringify(v)); return true; } catch { return false; } };
   let armed = -1;
@@ -326,7 +346,7 @@ export function startTraits(root: HTMLElement): void {
     const name = bname(); if (!name) { toast(S.needName); nameIn.focus(); return; }
     const list = readSaved(); if (list == null) { toast(S.storageOff); return; }
     const k = list.findIndex((x) => x.name.toLowerCase() === name.toLowerCase());
-    const item: Saved = { name, lv: level, b: enc(), c: cls || undefined, at: Date.now() };
+    const item: Saved = { name, lv: level, b: enc(), c: cls || undefined, p: { ...BLD.points }, i: { ...BLD.items }, at: Date.now() };
     if (k >= 0) list[k] = item; else list.unshift(item);
     if (!writeSaved(list)) { toast(S.storageOff); return; }
     armed = -1; toast(k >= 0 ? S.updated : S.saved); renderSaved();
