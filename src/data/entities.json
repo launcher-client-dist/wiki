@@ -8591,20 +8591,19 @@
   {
    "name": {
     "_fb": [
-     "pt",
      "es",
      "zh"
     ],
     "en": "Baker",
     "es": "Baker",
-    "pt": "Baker",
+    "pt": "Padeira",
     "zh": "Baker"
    },
    "ref": "npc:baker",
    "slug": {
     "en": "baker",
     "es": "baker",
-    "pt": "baker",
+    "pt": "padeira",
     "zh": "baker"
    }
   },
@@ -10591,7 +10590,6 @@
   {
    "name": {
     "_fb": [
-     "pt",
      "es",
      "zh"
     ],

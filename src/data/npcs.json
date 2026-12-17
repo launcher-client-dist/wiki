@@ -7666,12 +7666,6 @@
   {
    "conversation": [],
    "id": "baker",
-   "job": {
-    "en": "Bakes in Basile at dawn, every day.",
-    "es": "Hornea en Basile al amanecer, todos los días.",
-    "pt": "Assa pão em Basile ao amanhecer, todos os dias.",
-    "zh": "每天黎明时分在巴西尔烤面包。"
-   },
    "near": [],
    "quests": [],
    "ref": "npc:baker",
@@ -7699,20 +7693,20 @@
      },
      "spoiler": false,
      "title": {
-      "en": "",
-      "es": "",
-      "pt": "",
-      "zh": ""
+      "en": "Bakes in Basile at dawn, every day.",
+      "es": "Hornea en Basile al amanecer, todos los días.",
+      "pt": "Assa pão em Basile ao amanhecer, todos os dias.",
+      "zh": "每天黎明时分在巴西尔烤面包。"
      },
      "visits": true
     }
    ],
    "spoiler": false,
    "title": {
-    "en": "",
-    "es": "",
-    "pt": "",
-    "zh": ""
+    "en": "Bakes in Basile at dawn, every day.",
+    "es": "Hornea en Basile al amanecer, todos los días.",
+    "pt": "Assa pão em Basile ao amanhecer, todos os dias.",
+    "zh": "每天黎明时分在巴西尔烤面包。"
    }
   },
   {
@@ -61574,12 +61568,6 @@
   {
    "conversation": [],
    "id": "oswin",
-   "job": {
-    "en": "A travelling merchant who visits Basile every day and sells a changing selection of goods.",
-    "es": "Un mercader viajero que visita Basile todos los días y vende una selección cambiante de mercancías.",
-    "pt": "Um mercador viajante que visita Basile todos os dias e vende uma seleção variável de mercadorias.",
-    "zh": "一位旅行商人，每天都会来巴西尔，出售不断变化的各式货品。"
-   },
    "near": [],
    "quests": [],
    "ref": "npc:oswin",
@@ -61607,20 +61595,20 @@
      },
      "spoiler": false,
      "title": {
-      "en": "",
-      "es": "",
-      "pt": "",
-      "zh": ""
+      "en": "A travelling merchant who visits Basile every day and sells a changing selection of goods.",
+      "es": "Un mercader viajero que visita Basile todos los días y vende una selección cambiante de mercancías.",
+      "pt": "Um mercador viajante que visita Basile todos os dias e vende uma seleção variável de mercadorias.",
+      "zh": "一位旅行商人，每天都会来巴西尔，出售不断变化的各式货品。"
      },
      "visits": true
     }
    ],
    "spoiler": false,
    "title": {
-    "en": "",
-    "es": "",
-    "pt": "",
-    "zh": ""
+    "en": "A travelling merchant who visits Basile every day and sells a changing selection of goods.",
+    "es": "Un mercader viajero que visita Basile todos los días y vende una selección cambiante de mercancías.",
+    "pt": "Um mercador viajante que visita Basile todos os dias e vende uma seleção variável de mercadorias.",
+    "zh": "一位旅行商人，每天都会来巴西尔，出售不断变化的各式货品。"
    }
   },
   {
