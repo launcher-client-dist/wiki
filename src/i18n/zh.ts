@@ -925,7 +925,7 @@ export const zh: UiStrings = {
   traits: {
     title: "天赋",
     builderTitle: "构建模拟器",
-    description: "Opengea 构建模拟器：选择职业与等级，分配属性点，为每个栏位选择物品与稀有度，并在游戏的天赋树上分配天赋点。一个链接即可分享整套构建。",
+    description: "选择职业与等级，分配属性点，为每个栏位选择物品与稀有度，并使用游戏的天赋树。一个链接即可分享整套构建。",
     intro: "设定等级并在天赋树上分配点数。",
     level: "等级",
     points: "点",

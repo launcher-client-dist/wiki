@@ -925,7 +925,7 @@ export const en: UiStrings = {
   traits: {
     title: "Traits",
     builderTitle: "Build builder",
-    description: "Opengea's build builder: pick a class and level, spend the stat points, dress every slot with items and a rarity, and spend the trait points on the game's own tree. One link shares the whole build.",
+    description: "Pick a class and level, spend stat points, dress every slot with an item and rarity, and use the game's trait tree. One link shares the whole build.",
     intro: "Set your level and spend the points on the tree.",
     level: "Level",
     points: "points",

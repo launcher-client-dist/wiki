@@ -929,7 +929,7 @@ export const es: UiStrings = {
   traits: {
     title: "Talentos",
     builderTitle: "Creador de builds",
-    description: "El creador de builds de Opengea: elige clase y nivel, reparte los puntos de atributo, equipa cada espacio con objetos y rareza y reparte los puntos de talento en el árbol del juego. Un enlace comparte toda la build.",
+    description: "Elige clase y nivel, reparte los puntos de atributo, equipa cada espacio con objeto y rareza y usa el árbol de talentos del juego. Un enlace comparte la build.",
     intro: "Elige el nivel y reparte los puntos en el árbol.",
     level: "Nivel",
     points: "puntos",
