@@ -15,7 +15,7 @@ import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
 import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
 import { siteData } from "../../../lib/site-registry.ts";
 import { gameHour } from "../../../lib/monsters/data.ts";
-import { hasHours, openShifts, serviceKeys, tradeKinds, type NpcData } from "../../../lib/npcs/data.ts";
+import { hasHours, isVisitor, openShifts, serviceKeys, tradeKinds, type NpcData } from "../../../lib/npcs/data.ts";
 import { displayName } from "../../../lib/names.ts";
 import uiSizes from "../../../data/ui-icons.json";
 const UI = uiSizes as Record<string, number[]>;
@@ -103,7 +103,7 @@ const icon = (name: string, scale = 2) => { const sz = UI[name] ?? [9, 9]; retur
             <DataCell label={tn.colPlace} hideOnPhone>{towns.length ? <span class="where"><span class="v v-map"></span><span class="wt">{TOWN.get(towns[0]!)!.label}</span>{towns.length > 1 && <span class="more">+{towns.length - 1}</span>}</span> : <span class="nil">—</span>}</DataCell>
             <DataCell label={tn.colSells} align="end">{sellN ? <span class="num v v-shop">{num(sellN)}</span> : <span class="nil">—</span>}</DataCell>
             <DataCell label={tn.colBuys} align="end">{buyN ? <span class="num v v-gold">{num(buyN)}</span> : <span class="nil">—</span>}</DataCell>
-            <DataCell label={tn.colHours} hideOnPhone>{n.spoiler ? <span class="nil">—</span> : hours!.length ? <span class="num v v-time">{hours!.join(" · ")}</span> : <span class="v v-time always">{tn.hoursAlways}</span>}</DataCell>
+            <DataCell label={tn.colHours} hideOnPhone>{n.spoiler ? <span class="nil">—</span> : hours!.length ? <span class="num v v-time">{hours!.join(" · ")}</span> : <span class="v v-time always">{isVisitor(n) ? tn.hoursVisits : tn.hoursAlways}</span>}</DataCell>
           </DataRow>
         );
       })}

@@ -531,6 +531,8 @@ export const pt = {
     filterServices: "Serviços",
     filterHours: "Tem horário",
     hoursAlways: "Sempre lá",
+    hoursVisits: "Visita todos os dias",
+    visitsTip: "Não fica lá o tempo todo: aparece todos os dias.",
     hoursTag: "Tem horário",
     kicker: "NPC",
     questOnlyKicker: "NPC de missão",

@@ -533,6 +533,8 @@ export const en: UiStrings = {
     filterServices: "Services",
     filterHours: "Has hours",
     hoursAlways: "Always there",
+    hoursVisits: "Visits every day",
+    visitsTip: "Not there all the time: comes by every day.",
     hoursTag: "Has hours",
     kicker: "NPC",
     questOnlyKicker: "Quest NPC",

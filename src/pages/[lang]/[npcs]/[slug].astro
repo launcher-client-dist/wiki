@@ -26,7 +26,7 @@ import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
 import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
 import { siteData, STUB_BY_REF } from "../../../lib/site-registry.ts";
 import { gameHour, placeLine } from "../../../lib/monsters/data.ts";
-import { hasHours, openShifts, serviceKeys, takesTurns, type NpcData } from "../../../lib/npcs/data.ts";
+import { hasHours, isVisitor, openShifts, serviceKeys, takesTurns, type NpcData } from "../../../lib/npcs/data.ts";
 import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
 import InGameName from "../../../components/entity/InGameName.astro";
 import GuidesFor from "../../../components/entity/GuidesFor.astro";
@@ -109,7 +109,7 @@ const jsonLd = [{
             </p>
           )}
           <div class="tags" slot="foot" data-pagefind-ignore>
-            {!n.spoiler && (hasHours(n) ? <TipTag icon="time" tip={tn.shiftsIntro}>{tn.hoursTag}</TipTag> : <TipTag icon="time" tip={tn.always}>{tn.hoursAlways}</TipTag>)}
+            {!n.spoiler && (hasHours(n) ? <TipTag icon="time" tip={tn.shiftsIntro}>{tn.hoursTag}</TipTag> : <TipTag icon="time" tip={isVisitor(n) ? tn.visitsTip : tn.always}>{isVisitor(n) ? tn.hoursVisits : tn.hoursAlways}</TipTag>)}
             {!n.spoiler && sellsN > 0 && <TipTag icon="src-shop" tip={tn.shopIntro}>{fill(tn.sellsN, { n: num(sellsN) })}</TipTag>}
             {!n.spoiler && buysN > 0 && <TipTag icon="gold" tip={tn.buysIntro}>{fill(tn.buysN, { n: num(buysN) })}</TipTag>}
             {!n.spoiler && services.includes("travel") && <TipTag icon="src-map" tip={tn.servicesTitle}>{tn.travel}</TipTag>}
@@ -188,7 +188,7 @@ const jsonLd = [{
           <InfoBox title={tn.kicker}>
             <ul class="facts">
               <li><span class="sicon"><GameIcon name="src-map" fit={28} /></span><span>{tn.colPlace}</span><b>{first.place.town[lang]}</b></li>
-              <li class="top"><span class="sicon"><GameIcon name="time" fit={28} /></span><span>{tn.colHours}</span><b class="num hrs">{hasHours(n) ? open.filter((s) => s.hours).map((s) => <span>{`${gameHour(s.hours![0])}–${gameHour(s.hours![1])}`}</span>) : tn.hoursAlways}</b></li>
+              <li class="top"><span class="sicon"><GameIcon name="time" fit={28} /></span><span>{tn.colHours}</span><b class="num hrs">{hasHours(n) ? open.filter((s) => s.hours).map((s) => <span>{`${gameHour(s.hours![0])}–${gameHour(s.hours![1])}`}</span>) : isVisitor(n) ? tn.hoursVisits : tn.hoursAlways}</b></li>
               {sellsN > 0 && <li><span class="sicon"><GameIcon name="src-shop" fit={28} /></span><span>{tn.colSells}</span><b class="num">{num(sellsN)}</b></li>}
               {buysN > 0 && <li><span class="sicon"><GameIcon name="gold" fit={28} /></span><span>{tn.colBuys}</span><b class="num">{num(buysN)}</b></li>}
               {services.includes("travel") && <li><span class="sicon"><GameIcon name="src-map" fit={28} /></span><span>{tn.servicesTitle}</span><b>{tn.travel}</b></li>}

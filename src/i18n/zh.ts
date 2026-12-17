@@ -533,6 +533,8 @@ export const zh: UiStrings = {
     filterServices: "服务",
     filterHours: "有固定时间",
     hoursAlways: "一直都在",
+    hoursVisits: "每天来访",
+    visitsTip: "并非一直都在：每天都会来。",
     hoursTag: "有固定时间",
     kicker: "NPC",
     questOnlyKicker: "任务 NPC",

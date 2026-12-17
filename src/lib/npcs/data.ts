@@ -58,6 +58,8 @@ export interface NpcShift {
   link: string;
   /** [out, back) in game hours; null: always there. */
   hours: [number, number] | null;
+  /** A visitor (an event character: Oswin, the baker): comes by every day, so "always there" would be wrong. */
+  visits?: boolean;
   /** The game hour the shop refills (once a real hour). */
   restock?: number;
   sells?: NpcSell[];
@@ -119,6 +121,10 @@ export function serviceKeys(n: NpcData): ("travel" | "trainer" | "heal")[] {
   const out = new Set<"travel" | "trainer" | "heal">();
   for (const sh of openShifts(n)) for (const k of Object.keys(sh.services ?? {}) as ("travel" | "trainer" | "heal")[]) out.add(k);
   return [...out];
+}
+
+export function isVisitor(n: NpcData): boolean {
+  return n.shifts.length > 0 && n.shifts.every((s) => s.visits);
 }
 
 export function hasHours(n: NpcData): boolean {
