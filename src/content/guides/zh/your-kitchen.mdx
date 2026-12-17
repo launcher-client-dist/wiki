@@ -1,0 +1,54 @@
+---
+key: cooking-kitchen
+hub: cooking
+icon: "item:stove"
+title: "你的厨房"
+description: "放在你家里的炉灶和储藏柜、直接用储藏柜里的食材做饭、在炉灶上连续做好几道菜，以及烹饪工具。每一部分先给简短的答案。"
+updated: 2026-12-17
+checked: "0.3.22"
+order: 43
+related: ["guide:cooking", "guide:cooking-how", "guide:houses"]
+---
+
+<Answer>
+在巴西尔集市向 <EntityLink to="npc:margery" /> 买一座炉灶和一个储藏柜，放进你的房子。炉灶会用你背包里的食材，以及同一座房子里每个储藏柜中的食材来做饭。
+</Answer>
+
+<Facts>
+  <Fact icon="item:stove" title="炉灶">你自己的厨房，就在家里</Fact>
+  <Fact icon="item:larder" title="储藏柜">存放食物、食材、炊具和食谱</Fact>
+  <Fact icon="time" title="连续做">炉灶能一道接一道地做好几道菜</Fact>
+  <Fact icon="item:cooking-pot" title="工具">煮东西用的锅，更好的平底锅</Fact>
+</Facts>
+
+<EntityList refs={["item:stove", "item:larder", "item:cooking-pot", "item:steel-pan"]} />
+
+## 炉灶
+
+把炉灶放进你的房子，右键点击它打开烹饪窗口。它能烘焙，有平底锅时几乎所有做法都行。它自带一口锅，而且在上面做菜比露天的火更少烧焦。只有住在这座房子里的人才能用它做饭。
+
+## 储藏柜
+
+储藏柜是厨房里的柜子：只存放食物、食材、炊具和食谱。先把它放进你的房子再往里装东西；里面有存货时它太重搬不动，要搬的话先清空。
+
+炉灶会直接取用同一座房子里每个储藏柜中的食材，背包里的也会用。炉灶窗口底部的一条提示栏会显示储藏柜是否已连接。
+
+<Figure src="/renders/guides/cooking-larder-en.webp" alt="炉灶烹饪窗口底部的储藏柜提示栏" width={853} height={64} pixel>
+  炉灶窗口底部的提示栏：这里储藏柜还在背包里。
+</Figure>
+
+## 连续做好几道菜
+
+在炉灶上，你可以选择一道菜要做几份，它们会一道接一道地做好。保持在线并待在附近：如果你走开，锅会等你一会儿（"你的锅没人照看了：回到炉灶旁才能继续烹饪。"）。食材是一道一道地用掉的，所以中途停下不会浪费还没做的那部分。做完时游戏会告诉你（"你的烹饪完成了。"）。
+
+## 烹饪工具
+
+有些食谱需要工具，更好的工具能让菜做得更好。
+
+| 工具 | 用途 |
+|---|---|
+| <EntityLink to="item:cooking-pot" /> | 不在厨房时用来水煮（炉灶自带一口锅） |
+| <EntityLink to="item:steel-pan" /> | 比 <EntityLink to="item:iron-pan" /> 和 <EntityLink to="item:copper-pan" /> 更好的平底锅 |
+| <EntityLink to="item:knife" />、<EntityLink to="item:bone-knife" /> | 切东西；有些食谱需要更好的刀 |
+
+<EntityLink to="npc:margery" /> 在巴西尔集市出售炉灶和储藏柜，在巴西尔旅店出售 Cooking Pot 和 Steel Pan。每件物品的页面都会显示价格。

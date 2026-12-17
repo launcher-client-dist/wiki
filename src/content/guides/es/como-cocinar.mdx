@@ -1,0 +1,73 @@
+---
+key: cooking-how
+hub: cooking
+icon: "src-cook"
+title: "Cómo cocinar"
+description: "Dónde cocinar, la ventana de cocina y sus pestañas, tu nivel de Cocina, por qué se quema la comida, qué hace mejor un plato y un bonus de comida a la vez."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 41
+related: ["guide:cooking", "guide:cooking-recipes", "guide:cooking-kitchen"]
+---
+
+<Answer>
+Haz clic derecho en una fogata, una sartén o el Fogón de tu casa: se abre la ventana de cocina. Elige un plato de la lista, mira que tengas sus ingredientes y pulsa Cook (cocinar). Cada plato que cocinas sube tu nivel de Cocina.
+</Answer>
+
+<Facts>
+  <Fact icon="src-cook" title="Dónde">una fogata, una sartén, el Fogón de tu casa</Fact>
+  <Fact icon="xp" title="Nivel de Cocina">cada plato que cocinas lo sube</Fact>
+  <Fact icon="minus" title="Quemar">menos al subir de nivel, menos en el Fogón</Fact>
+  <Fact icon="quality-4" title="Calidad">un plato mejor dura más y cura más</Fact>
+  <Fact icon="food" title="Bonus de comida">solo uno actúa a la vez</Fact>
+</Facts>
+
+## Dónde cocinar
+
+| Clic derecho en | Qué cocina |
+|---|---|
+| <GameIcon name="src-cook" /> Una fogata o un fuego del mundo | asa, prepara y ahúma; con una sartén en la bolsa también fríe y hierve |
+| <GameIcon name="tool" /> Una sartén, en el suelo o en la bolsa | asa |
+| <GameIcon name="house" /> El Fogón de tu casa | hornea; con una sartén, casi todas las formas de cocinar |
+
+El Fogón es un mueble que compras y colocas en tu propia casa: mira <EntityLink to="guide:cooking-kitchen" />.
+
+<EntityList refs={["item:iron-pan", "item:copper-pan", "item:steel-pan", "item:cooking-pot"]} />
+
+## La ventana de cocina
+
+<Figure src="/renders/guides/cooking-window-en.webp" alt="La parte de arriba de la ventana de cocina en una fogata con sartén: una pestaña por cada forma de cocinar y Try a la derecha" width={878} height={100} pixel>
+  En una fogata con una sartén en la bolsa: una pestaña por cada forma de cocinar que permite, y la olla de pruebas (Try) a la derecha.
+</Figure>
+
+Cada pestaña de la izquierda es una forma de cocinar (asar, preparar, freír, hervir, ahumar, hornear) y muestra los platos que sabes hacer de esa forma. Elige uno para ver sus ingredientes: "have" muestra cuántos llevas. Una fila en rojo dice qué falta: un ingrediente, un utensilio o un nivel de Cocina mayor. Las filas con **???** son recetas que aún no descubriste.
+
+Pulsa **Cook** (cocinar) y una barra se llena mientras el plato se hace. Si te alejas, se detiene. La última pestaña, a la derecha, es la olla de pruebas, donde pruebas tus propias mezclas: mira <EntityLink to="guide:cooking-recipes" />.
+
+## Tu nivel de Cocina
+
+Cada plato que cocinas da experiencia de Cocina, y la ventana muestra tu nivel arriba. Algunas recetas piden un nivel de Cocina mayor: la ventana lo avisa.
+
+## Quemar
+
+Un plato hecho en el fuego o en el Fogón se puede quemar, y sus ingredientes principales se pierden. Cuanto más pasa tu nivel de Cocina del nivel de la receta, menos quemas, y el Fogón de tu casa quema menos que un fuego abierto. Los platos que solo se preparan, sin fuego, nunca se queman.
+
+## Calidad
+
+Un plato sale con una de las rarezas del juego, de Común a Legendaria. Un plato mejor dura más y cura más; su bonus sigue igual. Mejores ingredientes, un nivel de Cocina mayor y mejores utensilios ayudan a que el plato salga mejor.
+
+## Un bonus de comida a la vez
+
+Solo un bonus de comida actúa a la vez: si comes varios platos, solo cuenta el bonus del más fuerte.
+
+## Preguntas frecuentes
+
+<Question id="no-window" q="Hice clic en el fuego y no se abrió nada.">
+  Acércate: la ventana solo se abre al alcance del fuego, la sartén o el Fogón, y se cierra cuando te alejas.
+</Question>
+<Question id="red-row" q="Un plato está en rojo en la lista.">
+  Falta algo, y la fila dice qué: un ingrediente que no llevas, un utensilio como una sartén o una olla, o un nivel de Cocina mayor.
+</Question>
+<Question id="burned" q="Mi comida se quema todo el tiempo.">
+  Cocina platos más cerca de tu nivel, o cocina en el Fogón de tu casa. Quemar es más raro a medida que sube tu nivel de Cocina.
+</Question>

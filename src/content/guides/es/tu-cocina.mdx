@@ -1,0 +1,54 @@
+---
+key: cooking-kitchen
+hub: cooking
+icon: "item:stove"
+title: "Tu cocina"
+description: "El Fogón y la Despensa para tu casa, cocinar directo de la Despensa, varios platos seguidos en el Fogón y los utensilios de cocina."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 43
+related: ["guide:cooking", "guide:cooking-how", "guide:houses"]
+---
+
+<Answer>
+Compra un Fogón y una Despensa a <EntityLink to="npc:margery" /> en el mercado de Basile y colócalos en tu casa. El Fogón cocina con lo que llevas en la bolsa y con cada Despensa de la misma casa.
+</Answer>
+
+<Facts>
+  <Fact icon="item:stove" title="El Fogón">tu propia cocina, en casa</Fact>
+  <Fact icon="item:larder" title="La Despensa">guarda comida, ingredientes, utensilios y recetas</Fact>
+  <Fact icon="time" title="Seguidos">el Fogón hace varios platos, uno tras otro</Fact>
+  <Fact icon="item:cooking-pot" title="Los utensilios">una olla para hervir, una sartén mejor</Fact>
+</Facts>
+
+<EntityList refs={["item:stove", "item:larder", "item:cooking-pot", "item:steel-pan"]} />
+
+## El Fogón
+
+Coloca el Fogón en tu casa y haz clic derecho en él para abrir la ventana de cocina. Hornea, y con una sartén hace casi todas las formas de cocinar. Tiene su propia olla, y la comida se quema menos en él que en un fuego abierto. Solo quienes viven en la casa cocinan en él.
+
+## La Despensa
+
+La Despensa es un armario para tu cocina: solo guarda comida, ingredientes, utensilios de cocina y recetas. Colócala en tu casa antes de llenarla; mientras tiene provisiones pesa demasiado para cargarla, así que vacíala antes de moverla.
+
+El Fogón cocina directamente de cada Despensa de la misma casa, además de tu bolsa. Una barra abajo de la ventana del Fogón muestra si hay una Despensa conectada.
+
+<Figure src="/renders/guides/cooking-larder-en.webp" alt="La barra de la Despensa abajo de la ventana de cocina del Fogón" width={853} height={64} pixel>
+  La barra abajo de la ventana del Fogón: aquí la Despensa todavía está en la bolsa.
+</Figure>
+
+## Varios platos seguidos
+
+En el Fogón eliges cuántos platos de una receta quieres hacer, y se cocinan uno tras otro. Quédate conectado y cerca: si te alejas, la olla te espera un rato. Los ingredientes se usan un plato a la vez, así que parar nunca gasta lo que aún no se cocinó. El juego te avisa cuando termina.
+
+## Los utensilios de cocina
+
+Algunas recetas piden un utensilio, y un utensilio mejor ayuda a que el plato salga mejor.
+
+| Utensilio | Para qué sirve |
+|---|---|
+| <EntityLink to="item:cooking-pot" /> | hervir lejos de una cocina (el Fogón tiene su propia olla) |
+| <EntityLink to="item:steel-pan" /> | una sartén mejor que la <EntityLink to="item:iron-pan" /> y la <EntityLink to="item:copper-pan" /> |
+| <EntityLink to="item:knife" />, <EntityLink to="item:bone-knife" /> | cortar; algunas recetas piden un cuchillo mejor |
+
+<EntityLink to="npc:margery" /> vende el Fogón y la Despensa en el mercado de Basile, y la Olla de Cocina y la Sartén de Acero en la Posada de Basile. La página de cada objeto muestra el precio.

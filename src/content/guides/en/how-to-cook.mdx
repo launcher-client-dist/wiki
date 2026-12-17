@@ -1,0 +1,73 @@
+---
+key: cooking-how
+hub: cooking
+icon: "src-cook"
+title: "How to cook"
+description: "Where to cook, the Cooking window and its tabs, your Cooking level, why food burns, what makes a better dish and the one food bonus at a time."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 41
+related: ["guide:cooking", "guide:cooking-recipes", "guide:cooking-kitchen"]
+---
+
+<Answer>
+Right-click a campfire, a pan or the Stove in your house: the Cooking window opens. Pick a dish from the list, check that you have its ingredients and press Cook. Every dish you cook raises your Cooking level.
+</Answer>
+
+<Facts>
+  <Fact icon="src-cook" title="Where">a campfire, a pan, your house's Stove</Fact>
+  <Fact icon="xp" title="Cooking level">each dish you cook raises it</Fact>
+  <Fact icon="minus" title="Burning">less as your level goes up, less at a Stove</Fact>
+  <Fact icon="quality-4" title="Quality">a better dish lasts longer and heals more</Fact>
+  <Fact icon="food" title="Food bonus">only one acts at a time</Fact>
+</Facts>
+
+## Where to cook
+
+| Right-click | What it cooks |
+|---|---|
+| <GameIcon name="src-cook" /> A campfire or a fire in the world | grills, prepares and smokes; with a pan in your bag it also fries and boils |
+| <GameIcon name="tool" /> A pan, on the ground or in your bag | grills |
+| <GameIcon name="house" /> The Stove in your house | bakes; with a pan, almost every way of cooking |
+
+The Stove is furniture you buy and set down in your own house: see <EntityLink to="guide:cooking-kitchen" />.
+
+<EntityList refs={["item:iron-pan", "item:copper-pan", "item:steel-pan", "item:cooking-pot"]} />
+
+## The Cooking window
+
+<Figure src="/renders/guides/cooking-window-en.webp" alt="The top of the Cooking window at a campfire with a pan: one tab for each way of cooking, and Try on the right" width={878} height={100} pixel>
+  At a campfire with a pan in your bag: one tab for each way of cooking it can do, and the pot (Try) on the right.
+</Figure>
+
+Each tab on the left is one way of cooking (grill, prepare, fry, boil, smoke, bake) and lists the dishes you know that are made that way. Pick one to see its ingredients: "have" shows how many you carry. A row in red tells you what is missing: an ingredient, a tool or a higher Cooking level. The rows marked **???** are recipes you haven't found yet.
+
+Press **Cook** and a bar fills while the dish cooks. Walking away stops it ("You stepped away from the cooking"). The last tab, on the right, is the pot, where you try your own mixes: see <EntityLink to="guide:cooking-recipes" />.
+
+## Your Cooking level
+
+Every dish you cook gives Cooking experience, and the window shows your level at the top. Some recipes need a higher Cooking level: the window says so ("Needs Cooking level").
+
+## Burning
+
+A dish cooked on a fire or at the Stove can burn ("Your food has burned"), and its main ingredients are lost. The further your Cooking level is above the recipe's, the less you burn, and the Stove in your house burns less than an open fire. Dishes that are only prepared, with no fire, never burn.
+
+## Quality
+
+A dish comes out with one of the game's rarities, from Common to Legendary. A better dish lasts longer and heals more; its bonus stays the same. Better ingredients, a higher Cooking level and better cooking tools all help a dish come out better.
+
+## One food bonus at a time
+
+Only one food bonus acts at a time: when you eat several dishes, only the strongest one's bonus counts.
+
+## Common questions
+
+<Question id="no-window" q="I right-clicked a fire and nothing opened.">
+  Get close to it: the window opens only within reach of the fire, the pan or the Stove, and closes when you walk away.
+</Question>
+<Question id="red-row" q="A dish is in red in the list.">
+  Something is missing: the row says what. It can be an ingredient you don't carry, a tool like a pan or a pot, or a higher Cooking level.
+</Question>
+<Question id="burned" q="My food keeps burning.">
+  Cook dishes closer to your level, or cook at the Stove in your house. Burning gets rarer as your Cooking level goes up.
+</Question>

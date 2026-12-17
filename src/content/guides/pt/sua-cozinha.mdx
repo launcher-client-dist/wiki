@@ -1,0 +1,54 @@
+---
+key: cooking-kitchen
+hub: cooking
+icon: "item:stove"
+title: "Sua cozinha"
+description: "O Fogão e a Despensa para a sua casa, cozinhar direto da Despensa, vários pratos em seguida no Fogão e os utensílios de cozinha."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 43
+related: ["guide:cooking", "guide:cooking-how", "guide:houses"]
+---
+
+<Answer>
+Compre um Fogão e uma Despensa da <EntityLink to="npc:margery" /> no mercado de Basile e coloque na sua casa. O Fogão cozinha com o que está na sua bolsa e em toda Despensa da mesma casa.
+</Answer>
+
+<Facts>
+  <Fact icon="item:stove" title="O Fogão">a sua própria cozinha, em casa</Fact>
+  <Fact icon="item:larder" title="A Despensa">guarda comida, ingredientes, utensílios e receitas</Fact>
+  <Fact icon="time" title="Em seguida">o Fogão faz vários pratos, um depois do outro</Fact>
+  <Fact icon="item:cooking-pot" title="Os utensílios">um caldeirão para cozinhar, uma panela melhor</Fact>
+</Facts>
+
+<EntityList refs={["item:stove", "item:larder", "item:cooking-pot", "item:steel-pan"]} />
+
+## O Fogão
+
+Coloque o Fogão na sua casa e clique com o botão direito nele para abrir a janela Cozinhar. Ele assa, e com uma panela faz quase todo jeito de cozinhar. Ele tem um caldeirão próprio, e a comida queima menos nele que num fogo aberto. Só quem mora na casa cozinha nele ("Esta não é a sua cozinha").
+
+## A Despensa
+
+A Despensa é um armário para a sua cozinha: guarda só comida, ingredientes, utensílios de cozinha e receitas. Coloque-a na sua casa antes de encher; enquanto tem mantimentos ela fica pesada demais para carregar, então esvazie antes de mudar de lugar.
+
+O Fogão cozinha direto de toda Despensa da mesma casa, além da sua bolsa. Uma barra embaixo da janela do Fogão mostra se há uma Despensa conectada.
+
+<Figure src="/renders/guides/cooking-larder-pt.webp" alt="A barra da Despensa embaixo da janela Cozinhar do Fogão" width={853} height={64} pixel>
+  A barra embaixo da janela do Fogão: aqui a casa ainda não tem Despensa.
+</Figure>
+
+## Vários pratos em seguida
+
+No Fogão você escolhe quantos de um prato quer fazer, e eles ficam prontos um depois do outro. Fique online e por perto: se você se afastar, a panela espera um tempo ("Sua panela ficou sem ninguém: volte ao fogão para continuar"). Os ingredientes são usados um prato por vez, então parar nunca gasta o que ainda não foi cozido. O jogo avisa quando termina ("Sua cozinha terminou").
+
+## Os utensílios de cozinha
+
+Algumas receitas pedem um utensílio, e um utensílio melhor ajuda o prato a sair melhor.
+
+| Utensílio | Para que serve |
+|---|---|
+| <EntityLink to="item:cooking-pot" /> | cozinhar longe de uma cozinha (o Fogão tem o próprio caldeirão) |
+| <EntityLink to="item:steel-pan" /> | uma panela melhor que a <EntityLink to="item:iron-pan" /> e a <EntityLink to="item:copper-pan" /> |
+| <EntityLink to="item:knife" />, <EntityLink to="item:bone-knife" /> | cortar; algumas receitas pedem uma faca melhor |
+
+A <EntityLink to="npc:margery" /> vende o Fogão e a Despensa no mercado de Basile, e o Caldeirão e a Panela de Aço na Estalagem de Basile. A página de cada item mostra o preço.

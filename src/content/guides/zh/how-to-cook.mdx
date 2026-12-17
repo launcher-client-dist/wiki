@@ -1,0 +1,73 @@
+---
+key: cooking-how
+hub: cooking
+icon: "src-cook"
+title: "怎么做饭"
+description: "在哪里做饭、烹饪窗口和它的标签页、烹饪等级、食物为什么会烧焦、什么让菜更好，以及同一时间只有一个食物加成。"
+updated: 2026-12-17
+checked: "0.3.22"
+order: 41
+related: ["guide:cooking", "guide:cooking-recipes", "guide:cooking-kitchen"]
+---
+
+<Answer>
+右键点击篝火、平底锅或你家里的炉灶：烹饪窗口就会打开。从列表里选一道菜，看看食材够不够，然后按 Cook（烹饪）。每做一道菜都会提升你的烹饪等级。
+</Answer>
+
+<Facts>
+  <Fact icon="src-cook" title="在哪里">篝火、平底锅、你家的炉灶</Fact>
+  <Fact icon="xp" title="烹饪等级">每做一道菜都会提升</Fact>
+  <Fact icon="minus" title="烧焦">等级越高越少，在炉灶上更少</Fact>
+  <Fact icon="quality-4" title="品质">更好的菜持续更久、回复更多</Fact>
+  <Fact icon="food" title="食物加成">同一时间只有一个生效</Fact>
+</Facts>
+
+## 在哪里做饭
+
+| 右键点击 | 能做什么 |
+|---|---|
+| <GameIcon name="src-cook" /> 篝火或野外的火 | 烧烤、切配和烟熏；背包里有平底锅时还能煎炸和水煮 |
+| <GameIcon name="tool" /> 平底锅，放在地上或背包里 | 烧烤 |
+| <GameIcon name="house" /> 你家里的炉灶 | 烘焙；有平底锅时几乎所有做法都行 |
+
+炉灶是一件家具，买来放在你自己的房子里：见 <EntityLink to="guide:cooking-kitchen" />。
+
+<EntityList refs={["item:iron-pan", "item:copper-pan", "item:steel-pan", "item:cooking-pot"]} />
+
+## 烹饪窗口
+
+<Figure src="/renders/guides/cooking-window-en.webp" alt="篝火加平底锅时烹饪窗口的顶部：每种做法一个标签页，右边是 Try" width={878} height={100} pixel>
+  背包里有平底锅、在篝火旁：它能用的每种做法各一个标签页，右边是试做锅（Try）。
+</Figure>
+
+左边每个标签页是一种做法（烧烤、切配、煎炸、水煮、烟熏、烘焙），列出你会用这种做法做的菜。选一道就能看到食材："have" 表示你身上有多少。红色的行会写明缺什么：某种食材、某件工具，或更高的烹饪等级。标着 **???** 的行是你还没发现的食谱。
+
+按 **Cook**，进度条会在做菜时填满。走开就会中断。最后一个标签页在右边，是试做锅，你可以在那里尝试自己的搭配：见 <EntityLink to="guide:cooking-recipes" />。
+
+## 烹饪等级
+
+每做一道菜都会获得烹饪经验，窗口顶部会显示你的等级。有些食谱需要更高的烹饪等级，窗口会提示。
+
+## 烧焦
+
+在火上或炉灶上做的菜可能会烧焦（"你的食物烧焦了"），主要食材会损失掉。你的烹饪等级比食谱等级高得越多，越不容易烧焦；你家里的炉灶也比露天的火更少烧焦。只需切配、不用火的菜永远不会烧焦。
+
+## 品质
+
+做出的菜会带有游戏里的一种稀有度，从普通到传说。更好的菜持续时间更长、回复更多；它的加成不变。更好的食材、更高的烹饪等级和更好的烹饪工具，都能让菜做得更好。
+
+## 同一时间只有一个食物加成
+
+同一时间只有一个食物加成生效：吃了好几道菜时，只算最强那道的加成。
+
+## 常见问题
+
+<Question id="no-window" q="我右键点了火，什么都没打开。">
+  再走近一点：只有在火、平底锅或炉灶的范围内窗口才会打开，走开就会关闭。
+</Question>
+<Question id="red-row" q="列表里有一道菜是红色的。">
+  缺了什么东西，那一行会写明：你身上没有的食材、平底锅或锅这样的工具，或者更高的烹饪等级。
+</Question>
+<Question id="burned" q="我的菜老是烧焦。">
+  做和你等级更接近的菜，或者用你家里的炉灶做。烹饪等级越高，烧焦就越少见。
+</Question>

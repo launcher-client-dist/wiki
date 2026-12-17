@@ -1,0 +1,54 @@
+---
+key: cooking-kitchen
+hub: cooking
+icon: "item:stove"
+title: "Your kitchen"
+description: "The Stove and the Larder for your house, cooking straight from the Larder, several dishes in a row at the Stove, and the cooking tools."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 43
+related: ["guide:cooking", "guide:cooking-how", "guide:houses"]
+---
+
+<Answer>
+Buy a Stove and a Larder from <EntityLink to="npc:margery" /> at Basile's market and set them down in your house. The Stove cooks from your bag and from every Larder in the same house.
+</Answer>
+
+<Facts>
+  <Fact icon="item:stove" title="The Stove">your own kitchen, at home</Fact>
+  <Fact icon="item:larder" title="The Larder">keeps food, ingredients, cookware and recipes</Fact>
+  <Fact icon="time" title="In a row">the Stove cooks several dishes, one after another</Fact>
+  <Fact icon="item:cooking-pot" title="The tools">a pot to boil, a better pan</Fact>
+</Facts>
+
+<EntityList refs={["item:stove", "item:larder", "item:cooking-pot", "item:steel-pan"]} />
+
+## The Stove
+
+Set the Stove down in your house and right-click it to open the Cooking window. It bakes, and with a pan it does almost every way of cooking. It has a pot of its own, and food burns less on it than over an open fire. Only the people who live in the house can cook at it ("This is not your kitchen").
+
+## The Larder
+
+The Larder is a shelf for your kitchen: it keeps only food, ingredients, cookware and recipes. Set it down in your house before you stock it; while it holds provisions it is too heavy to carry, so empty it first to move it.
+
+The Stove cooks straight from every Larder in the same house, as well as from your bag. A bar at the bottom of the Stove's window shows whether a Larder is connected.
+
+<Figure src="/renders/guides/cooking-larder-en.webp" alt="The Larder bar at the bottom of the Stove's Cooking window" width={853} height={64} pixel>
+  The bar at the bottom of the Stove's window: here the Larder is still in the bag.
+</Figure>
+
+## Several dishes in a row
+
+At the Stove you can pick how many of a dish to cook, and they cook one after another. Stay online and close by: if you walk away, the pot waits for you for a while ("Your pot sits unattended: return to the stove to keep cooking"). The ingredients are taken one dish at a time, so stopping never loses what wasn't cooked yet. The game tells you when it's done ("Your cooking is done").
+
+## The cooking tools
+
+Some recipes ask for a tool, and a better tool helps a dish come out better.
+
+| Tool | What it's for |
+|---|---|
+| <EntityLink to="item:cooking-pot" /> | boiling away from a kitchen (the Stove has a pot of its own) |
+| <EntityLink to="item:steel-pan" /> | a better pan than the <EntityLink to="item:iron-pan" /> and the <EntityLink to="item:copper-pan" /> |
+| <EntityLink to="item:knife" />, <EntityLink to="item:bone-knife" /> | cutting; some recipes need a better knife |
+
+<EntityLink to="npc:margery" /> sells the Stove and the Larder at Basile's market, and the Cooking Pot and the Steel Pan at the Basile Inn. Each item's page shows the price.

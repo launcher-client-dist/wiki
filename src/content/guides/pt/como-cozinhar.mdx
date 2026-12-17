@@ -1,0 +1,73 @@
+---
+key: cooking-how
+hub: cooking
+icon: "src-cook"
+title: "Como cozinhar"
+description: "Onde cozinhar, a janela Cozinhar e suas abas, seu nível de Culinária, por que a comida queima, o que faz um prato melhor e um bônus de comida por vez."
+updated: 2026-12-17
+checked: "0.3.22"
+order: 41
+related: ["guide:cooking", "guide:cooking-recipes", "guide:cooking-kitchen"]
+---
+
+<Answer>
+Clique com o botão direito numa fogueira, numa panela ou no Fogão da sua casa: a janela Cozinhar abre. Escolha um prato da lista, veja se você tem os ingredientes e aperte Cozinhar. Cada prato que você faz sobe o seu nível de Culinária.
+</Answer>
+
+<Facts>
+  <Fact icon="src-cook" title="Onde">uma fogueira, uma panela, o Fogão da sua casa</Fact>
+  <Fact icon="xp" title="Nível de Culinária">cada prato que você faz sobe</Fact>
+  <Fact icon="minus" title="Queimar">menos conforme o nível sobe, menos no Fogão</Fact>
+  <Fact icon="quality-4" title="Qualidade">um prato melhor dura mais e cura mais</Fact>
+  <Fact icon="food" title="Bônus de comida">só um vale por vez</Fact>
+</Facts>
+
+## Onde cozinhar
+
+| Botão direito em | O que cozinha |
+|---|---|
+| <GameIcon name="src-cook" /> Uma fogueira ou um fogo no mundo | grelha, prepara e defuma; com uma panela na bolsa também frita e cozinha |
+| <GameIcon name="tool" /> Uma panela, no chão ou na bolsa | grelha |
+| <GameIcon name="house" /> O Fogão da sua casa | assa; com uma panela, quase todo jeito de cozinhar |
+
+O Fogão é um móvel que você compra e coloca na sua própria casa: veja <EntityLink to="guide:cooking-kitchen" />.
+
+<EntityList refs={["item:iron-pan", "item:copper-pan", "item:steel-pan", "item:cooking-pot"]} />
+
+## A janela Cozinhar
+
+<Figure src="/renders/guides/cooking-window-pt.webp" alt="O alto da janela Cozinhar numa fogueira com panela: uma aba para cada jeito de cozinhar, e Experimentar à direita" width={843} height={93} pixel>
+  Numa fogueira com uma panela na bolsa: uma aba para cada jeito de cozinhar que ela faz, e a panela de testes (Experimentar) à direita.
+</Figure>
+
+Cada aba da esquerda é um jeito de cozinhar (grelhar, preparar, fritar, cozinhar, defumar, assar) e lista os pratos que você sabe fazer desse jeito. Escolha um para ver os ingredientes: "tem" mostra quantos você carrega. Uma linha em vermelho diz o que falta: um ingrediente, um utensílio ou um nível de Culinária maior. As linhas com **???** são receitas que você ainda não descobriu.
+
+Aperte **Cozinhar** e uma barra enche enquanto o prato fica pronto. Se você se afastar, para ("Você se afastou da cozinha"). A última aba, à direita, é **Experimentar**, onde você testa as suas misturas: veja <EntityLink to="guide:cooking-recipes" />.
+
+## Seu nível de Culinária
+
+Cada prato que você faz dá experiência de Culinária, e a janela mostra o seu nível no alto. Algumas receitas pedem um nível de Culinária maior: a janela avisa ("Precisa de Culinária nível...").
+
+## Queimar
+
+Um prato feito no fogo ou no Fogão pode queimar ("Sua comida queimou"), e os ingredientes principais se perdem. Quanto mais o seu nível de Culinária passa do nível da receita, menos você queima, e o Fogão da sua casa queima menos que um fogo aberto. Pratos só preparados, sem fogo, nunca queimam.
+
+## Qualidade
+
+Um prato sai com uma das raridades do jogo, de Comum a Lendária. Um prato melhor dura mais e cura mais; o bônus dele continua o mesmo. Ingredientes melhores, um nível de Culinária maior e utensílios melhores ajudam o prato a sair melhor.
+
+## Um bônus de comida por vez
+
+Só um bônus de comida vale por vez: se você comer vários pratos, conta só o bônus do mais forte.
+
+## Perguntas comuns
+
+<Question id="no-window" q="Cliquei no fogo e nada abriu.">
+  Chegue mais perto: a janela só abre ao alcance do fogo, da panela ou do Fogão, e fecha quando você se afasta.
+</Question>
+<Question id="red-row" q="Um prato está em vermelho na lista.">
+  Falta alguma coisa, e a linha diz o quê: um ingrediente que você não carrega, um utensílio como uma panela ou um caldeirão, ou um nível de Culinária maior.
+</Question>
+<Question id="burned" q="Minha comida vive queimando.">
+  Faça pratos mais perto do seu nível, ou cozinhe no Fogão da sua casa. Queimar fica mais raro conforme o seu nível de Culinária sobe.
+</Question>
