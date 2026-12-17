@@ -50408,7 +50408,17 @@
    "sources": {
     "buyers": [],
     "conjured": [],
-    "drops": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:chicken",
+      "quality": false,
+      "tier": "comum"
+     }
+    ],
     "leftover": [],
     "map": [
      {
@@ -54257,6 +54267,246 @@
      },
      "type": 67,
      "weight": 1.0
+    }
+   ]
+  },
+  {
+   "category": "container",
+   "forgeable": true,
+   "icon": "/icons/items/61161.png",
+   "id": "fishing-bag",
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Fishing Bag",
+    "es": "Fishing Bag",
+    "pt": "Fishing Bag",
+    "zh": "Fishing Bag"
+   },
+   "primary": 61161,
+   "slots": [
+    "back"
+   ],
+   "slug": {
+    "en": "fishing-bag",
+    "es": "fishing-bag",
+    "pt": "fishing-bag",
+    "zh": "fishing-bag"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": [],
+    "skillReward": {
+     "en": "A reward for raising your Fishing skill",
+     "es": "Una recompensa por subir tu habilidad de Pesca",
+     "pt": "Uma recompensa por subir a sua habilidade de Pesca",
+     "zh": "提升你的钓鱼技能的奖励"
+    }
+   },
+   "subtype": {
+    "en": "Backpacks",
+    "es": "Mochilas",
+    "key": "Backpacks",
+    "pt": "Mochilas",
+    "zh": "背包"
+   },
+   "types": [
+    61161
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "classes": {
+      "knight": {
+       "armor": 2,
+       "hpRegen": 3
+      },
+      "mage": {
+       "armor": 1,
+       "hpRegen": 2
+      },
+      "rogue": {
+       "armor": 1,
+       "hpRegen": 2
+      },
+      "squire": {
+       "armor": 1,
+       "hpRegen": 2
+      }
+     },
+     "icon": "/icons/items/61161.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "qualities": [
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "hpRegen": 3
+        },
+        "mage": {
+         "armor": 1,
+         "hpRegen": 2
+        },
+        "rogue": {
+         "armor": 1,
+         "hpRegen": 2
+        },
+        "squire": {
+         "armor": 1,
+         "hpRegen": 2
+        }
+       },
+       "rarity": 0,
+       "stats": {
+        "armor": 1,
+        "hpRegen": 2
+       },
+       "weight": 5.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "hpRegen": 3
+        },
+        "mage": {
+         "armor": 1,
+         "hpRegen": 2
+        },
+        "rogue": {
+         "armor": 1,
+         "hpRegen": 2
+        },
+        "squire": {
+         "armor": 1,
+         "hpRegen": 2
+        }
+       },
+       "rarity": 1,
+       "stats": {
+        "armor": 1,
+        "hpRegen": 2
+       },
+       "weight": 4.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "hpRegen": 4
+        },
+        "mage": {
+         "armor": 1,
+         "hpRegen": 3
+        },
+        "rogue": {
+         "armor": 1,
+         "hpRegen": 3
+        },
+        "squire": {
+         "armor": 1,
+         "hpRegen": 3
+        }
+       },
+       "rarity": 2,
+       "stats": {
+        "armor": 1,
+        "hpRegen": 3
+       },
+       "weight": 3.5
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "hpRegen": 5
+        },
+        "mage": {
+         "armor": 1,
+         "hpRegen": 3
+        },
+        "rogue": {
+         "armor": 1,
+         "hpRegen": 4
+        },
+        "squire": {
+         "armor": 1,
+         "hpRegen": 4
+        }
+       },
+       "rarity": 3,
+       "stats": {
+        "armor": 1,
+        "hpRegen": 4
+       },
+       "weight": 3.0
+      },
+      {
+       "classes": {
+        "knight": {
+         "armor": 2,
+         "hpRegen": 7
+        },
+        "mage": {
+         "armor": 1,
+         "hpRegen": 4
+        },
+        "rogue": {
+         "armor": 1,
+         "hpRegen": 5
+        },
+        "squire": {
+         "armor": 1,
+         "hpRegen": 5
+        }
+       },
+       "rarity": 4,
+       "stats": {
+        "armor": 1,
+        "hpRegen": 5
+       },
+       "weight": 2.5
+      }
+     ],
+     "slots": 24,
+     "stack": 1,
+     "stats": {
+      "armor": 1,
+      "hpRegen": 2
+     },
+     "text": {
+      "_fb": [
+       "pt",
+       "es",
+       "zh"
+      ],
+      "en": "A bag with a hook-and-line stitched on it: it keeps fish and bait only.",
+      "es": "A bag with a hook-and-line stitched on it: it keeps fish and bait only.",
+      "pt": "A bag with a hook-and-line stitched on it: it keeps fish and bait only.",
+      "zh": "A bag with a hook-and-line stitched on it: it keeps fish and bait only."
+     },
+     "type": 61161,
+     "weight": 5.0
     }
    ]
   },
@@ -134114,6 +134364,15 @@
      {
       "amount": [
        1,
+       1
+      ],
+      "monster": "monster:chicken",
+      "quality": false,
+      "tier": "comum"
+     },
+     {
+      "amount": [
+       1,
        2
       ],
       "monster": "monster:conquest-fowler",
@@ -149319,6 +149578,7 @@
       32,
       32
      ],
+     "slots": 1,
      "stack": 1,
      "stats": {},
      "text": {

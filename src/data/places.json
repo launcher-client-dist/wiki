@@ -192,6 +192,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgAeSAYBGAEBAQAAFCgjAmPxScxNAgA",
      "ref": "monster:lamb"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAcSAYBGAEBAQAAFCgjAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -378,6 +383,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgAdkgEGAQUBAQEAABQyIuMIzk7NSS3JzwMA",
      "ref": "monster:skeleton"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAfrAEGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -1401,6 +1411,10 @@
     {
      "ref": "npc:yoz",
      "shift": 0
+    },
+    {
+     "ref": "npc:baker",
+     "shift": 0
     }
    ],
    "ref": "place:basile-s-market",
@@ -2404,6 +2418,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgCXAh0GAQABAQEAAJQiAmPxScxNAgA",
      "ref": "monster:lamb"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCZAh0GAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -5010,6 +5029,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgBjdAYBAAEBAQAAlCICYw3OSE0tAAA",
      "ref": "monster:sheep"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgBncAYBAAEBAQAAlCICY3fOyEzOTs0DAA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -6480,6 +6504,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgA3VgYBAAEBAQAAlCIC43bKSUzOVgjOSE0tAAA",
      "ref": "monster:black-sheep"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAzWAYBAAEBAQAAlCICY3fOyEzOTs0DAA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -6840,6 +6869,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgDsA_cBBgEKAQEBAAAUtIgTDEgtLsnMSc1LTlUIyElML00FAA",
      "ref": "monster:pestilence-plague"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDAAuMBBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -7440,8 +7474,8 @@
    ],
    "kind": "place",
    "level": {
-    "max": 12,
-    "min": 9
+    "max": 10,
+    "min": 8
    },
    "link": "https://map.opengea.tech/#2.AgCRBOcDBgEAAQEBAACUIgLj900tSs5IzCtRCC4sTSxKBQA",
    "monsters": [
@@ -7484,6 +7518,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgDVA_cDBgEAAQEBAACUIgJj8UnMTQIA",
      "ref": "monster:lamb"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDlA-sDBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -7780,6 +7819,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgAahQEGAQABAQEAAJQiAmPxScxNAgA",
      "ref": "monster:lamb"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAYhQEGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -10676,6 +10720,11 @@
      "ref": "monster:sheep"
     },
     {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgCNA5ABBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "ref": "monster:chicken"
+    },
+    {
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgCfA5wBBgEAAQEBAACUIgLjdM9MzCtRCEosAQA",
      "ref": "monster:giant-rat"
@@ -11846,6 +11895,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgCdAV8GAQABAQEAAJQiAmN1z8gvLgEA",
      "ref": "monster:ghost"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCdAQMGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -11965,6 +12019,10 @@
     },
     {
      "ref": "npc:tristan",
+     "shift": 0
+    },
+    {
+     "ref": "npc:oswin",
      "shift": 0
     }
    ],
@@ -12694,6 +12752,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgDDBHMGAQABAQEAAJQiAuNyTixLVQgpys_JAQA",
      "ref": "monster:cave-troll"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCbA3cGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {
@@ -13111,6 +13174,11 @@
      "count": 1,
      "link": "https://map.opengea.tech/#2.AgDjAWoGAQABAQEAAJQiAuMOSixRCM7ILChILQIA",
      "ref": "monster:rat-shipper"
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDnAdwBBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "ref": "monster:chicken"
     }
    ],
    "name": {

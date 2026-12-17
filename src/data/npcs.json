@@ -7664,6 +7664,57 @@
    }
   },
   {
+   "conversation": [],
+   "id": "baker",
+   "job": {
+    "en": "Bakes in Basile at dawn, every day.",
+    "es": "Hornea en Basile al amanecer, todos los días.",
+    "pt": "Assa pão em Basile ao amanhecer, todos os dias.",
+    "zh": "每天黎明时分在巴西尔烤面包。"
+   },
+   "near": [],
+   "quests": [],
+   "ref": "npc:baker",
+   "shifts": [
+    {
+     "afterQuests": [],
+     "hours": null,
+     "link": "https://map.opengea.tech/#2.AgCLBPgBBgEAAQEBAADQCblIgB8QUCAUtlYmBw",
+     "place": {
+      "near": {
+       "en": "Basile's Market",
+       "es": "Mercado de Basile",
+       "pt": "Mercado de Basile",
+       "zh": "巴西尔集市"
+      },
+      "ref": "place:basile-s-market",
+      "town": {
+       "en": "Basile",
+       "es": "Basile",
+       "pt": "Basile",
+       "zh": "巴西尔"
+      },
+      "townRef": "place:basile",
+      "underground": false
+     },
+     "spoiler": false,
+     "title": {
+      "en": "",
+      "es": "",
+      "pt": "",
+      "zh": ""
+     }
+    }
+   ],
+   "spoiler": false,
+   "title": {
+    "en": "",
+    "es": "",
+    "pt": "",
+    "zh": ""
+   }
+  },
+  {
    "conversation": [
     {
      "keys": [],
@@ -61517,6 +61568,57 @@
     "es": "Osbert.",
     "pt": "Osbert.",
     "zh": "奥斯伯特。"
+   }
+  },
+  {
+   "conversation": [],
+   "id": "oswin",
+   "job": {
+    "en": "A travelling merchant who visits Basile every day and sells a changing selection of goods.",
+    "es": "Un mercader viajero que visita Basile todos los días y vende una selección cambiante de mercancías.",
+    "pt": "Um mercador viajante que visita Basile todos os dias e vende uma seleção variável de mercadorias.",
+    "zh": "一位旅行商人，每天都会来巴西尔，出售不断变化的各式货品。"
+   },
+   "near": [],
+   "quests": [],
+   "ref": "npc:oswin",
+   "shifts": [
+    {
+     "afterQuests": [],
+     "hours": null,
+     "link": "https://map.opengea.tech/#2.AgDHA5gCBgEAAQEBAADQCXk8gCkQUPA0d5fmBg",
+     "place": {
+      "near": {
+       "en": "Sigurd's Pub",
+       "es": "Taberna de Sigurd",
+       "pt": "Taverna de Sigurd",
+       "zh": "西古德的酒馆"
+      },
+      "ref": "place:sigurd-s-pub",
+      "town": {
+       "en": "Basile",
+       "es": "Basile",
+       "pt": "Basile",
+       "zh": "巴西尔"
+      },
+      "townRef": "place:basile",
+      "underground": false
+     },
+     "spoiler": false,
+     "title": {
+      "en": "",
+      "es": "",
+      "pt": "",
+      "zh": ""
+     }
+    }
+   ],
+   "spoiler": false,
+   "title": {
+    "en": "",
+    "es": "",
+    "pt": "",
+    "zh": ""
    }
   },
   {

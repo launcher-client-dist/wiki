@@ -230,10 +230,11 @@ const jsonLd = [{
           </section>
         )}
 
-        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0 || src.world || src.fished) && (
+        {(src.drops.length > 0 || src.shops.length > 0 || src.quests.length > 0 || src.map.length > 0 || src.recipes.length > 0 || src.conjured.length > 0 || src.leftover.length > 0 || src.world || src.fished || src.skillReward) && (
           <section class="block" aria-labelledby="h-where">
             <h2 id="h-where">{ti.whereTitle}</h2>
             {src.world && <p class="world" data-section="world"><GameIcon name="src-map" fit={22} /><span>{ti.worldLine}</span></p>}
+            {src.skillReward && <p class="world" data-section="skill-reward"><GameIcon name="xp" fit={22} /><span>{src.skillReward[lang]}</span></p>}
             {src.fished && <p class="world" data-section="fished"><GameIcon name="src-fish" fit={22} /><span>{ti.fishedLine} <EntityLink to="guide:fishing" /></span></p>}
             <div class="panels">
               {src.drops.length > 0 && (

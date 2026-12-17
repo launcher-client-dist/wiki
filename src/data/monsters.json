@@ -5528,6 +5528,340 @@
   {
    "behaviour": {
     "flees": false,
+    "jumpsFloors": false,
+    "seesInvisible": false,
+    "spellsOnly": false
+   },
+   "boss": false,
+   "drops": [
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "egg",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "item": "small-bones",
+     "quality": false,
+     "tier": "comum",
+     "unique": false
+    }
+   ],
+   "family": null,
+   "how": "spawn",
+   "id": "chicken",
+   "level": {
+    "max": 2,
+    "min": 1
+   },
+   "loot": null,
+   "places": [
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgDLBKwEBgEWAQEBAAAU6CICY3fOyEzOTs0DAA",
+     "place": {
+      "near": null,
+      "town": {
+       "en": "Basile",
+       "es": "Basile",
+       "pt": "Basile",
+       "zh": "巴西尔"
+      },
+      "townRef": "place:basile",
+      "underground": true
+     }
+    },
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgA38wMGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": null,
+      "town": {
+       "en": "Garadum",
+       "es": "Garadum",
+       "pt": "Garadum",
+       "zh": "加拉杜姆"
+      },
+      "townRef": "place:garadum",
+      "underground": false
+     }
+    },
+    {
+     "count": 2,
+     "link": "https://map.opengea.tech/#2.AgCNA5ABBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "place": {
+      "near": null,
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDAAuMBBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "place": {
+      "near": {
+       "en": "Jebidiah's Hut",
+       "es": "Cabaña de Jebidiah",
+       "pt": "Cabana de Jebidiah",
+       "zh": "杰比迪亚的小屋"
+      },
+      "ref": "place:jebidiah-s-hut",
+      "town": {
+       "en": "Dorosam",
+       "es": "Dorosam",
+       "pt": "Dorosam",
+       "zh": "多罗萨姆"
+      },
+      "townRef": "place:dorosam",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDnAdwBBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "place": {
+      "near": {
+       "en": "The Caravan",
+       "es": "La Caravana",
+       "pt": "A Caravana",
+       "zh": "商队"
+      },
+      "ref": "place:the-caravan",
+      "town": {
+       "en": "Nordha",
+       "es": "Nordha",
+       "pt": "Nordha",
+       "zh": "诺尔达"
+      },
+      "townRef": "place:nordha",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAfrAEGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Amphitere Peak",
+       "es": "Pico Amphitere",
+       "pt": "Pico Amphitere",
+       "zh": "翼蛇峰"
+      },
+      "ref": "place:amphitere-peak",
+      "town": {
+       "en": "Nordha",
+       "es": "Nordha",
+       "pt": "Nordha",
+       "zh": "诺尔达"
+      },
+      "townRef": "place:nordha",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCbA3cGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Sunskin Mountain",
+       "es": "Montaña Sunskin",
+       "pt": "Montanha Sunskin",
+       "zh": "灼皮山"
+      },
+      "ref": "place:sunskin-mountain",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCZAh0GAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Branor's Farm",
+       "es": "Granja de Branor",
+       "pt": "Fazenda de Branor",
+       "zh": "布拉诺的农场"
+      },
+      "ref": "place:branor-s-farm",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgCdAQMGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Seymour's Mausoleum",
+       "es": "Mausoleo de Seymour",
+       "pt": "Mausoléu de Seymour",
+       "zh": "西摩的陵墓"
+      },
+      "ref": "place:seymour-s-mausoleum",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgBncAYBAAEBAQAAlCICY3fOyEzOTs0DAA",
+     "place": {
+      "near": {
+       "en": "Eofor's Hut",
+       "es": "Cabaña de Eofor",
+       "pt": "Cabana de Eofor",
+       "zh": "埃奥福的小屋"
+      },
+      "ref": "place:eofor-s-hut",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAzWAYBAAEBAQAAlCICY3fOyEzOTs0DAA",
+     "place": {
+      "near": {
+       "en": "Goblin Hills",
+       "es": "Colinas de los Trasgos",
+       "pt": "Colinas dos Goblins",
+       "zh": "哥布林山丘"
+      },
+      "ref": "place:goblin-hills",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAYhQEGAQABAQEAAJQiAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Mosquito Marches",
+       "es": "Pantanos de los Mosquitos",
+       "pt": "Pântanos dos Mosquitos",
+       "zh": "蚊虫沼地"
+      },
+      "ref": "place:mosquito-marches",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": false
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgAcSAYBGAEBAQAAFCgjAmN3zshMzk7NAwA",
+     "place": {
+      "near": {
+       "en": "Abandoned Mine South",
+       "es": "Mina Abandonada Sur",
+       "pt": "Mina Abandonada Sul",
+       "zh": "废弃矿井南"
+      },
+      "ref": "place:abandoned-mine-south",
+      "town": {
+       "en": "Plains Cathedral",
+       "es": "Catedral de la Llanura",
+       "pt": "Catedral da Planície",
+       "zh": "平原大教堂"
+      },
+      "townRef": "place:plains-cathedral",
+      "underground": true
+     }
+    },
+    {
+     "count": 1,
+     "link": "https://map.opengea.tech/#2.AgDlA-sDBgEAAQEBAACUIgJjd87ITM5OzQMA",
+     "place": {
+      "near": {
+       "en": "Merchant Square",
+       "es": "Plaza de los Mercaderes",
+       "pt": "Praça dos Mercadores",
+       "zh": "商人广场"
+      },
+      "ref": "place:merchant-square",
+      "town": {
+       "en": "Vecan",
+       "es": "Vecan",
+       "pt": "Vecan",
+       "zh": "维坎"
+      },
+      "townRef": "place:vecan",
+      "underground": false
+     }
+    }
+   ],
+   "respawn": [
+    170
+   ],
+   "spells": [],
+   "stats": {
+    "armor": 0,
+    "attackSpeed": 0,
+    "damage": 0,
+    "defense": 0,
+    "exp": 1,
+    "health": 10,
+    "magic": 0,
+    "moveSpeed": 9,
+    "range": 0
+   },
+   "variants": [],
+   "windows": []
+  },
+  {
+   "behaviour": {
+    "flees": false,
     "jumpsFloors": true,
     "leaps": {
      "every": 2.5,

@@ -3047,6 +3047,12 @@
   "pt": "file-de-peixe",
   "zh": "fish-steak"
  },
+ "item:fishing-bag": {
+  "en": "fishing-bag",
+  "es": "fishing-bag",
+  "pt": "fishing-bag",
+  "zh": "fishing-bag"
+ },
  "item:forgebook-common-items": {
   "en": "forgebook-common-items",
   "es": "libro-de-forja-objetos-comunes",
@@ -5237,6 +5243,12 @@
   "pt": "troll-da-caverna",
   "zh": "cave-troll"
  },
+ "monster:chicken": {
+  "en": "chicken",
+  "es": "chicken",
+  "pt": "galinha",
+  "zh": "chicken"
+ },
  "monster:cold-baron": {
   "en": "cold-baron",
   "es": "baron-gelido",
@@ -5897,6 +5909,12 @@
   "pt": "aurora",
   "zh": "aurora"
  },
+ "npc:baker": {
+  "en": "baker",
+  "es": "baker",
+  "pt": "baker",
+  "zh": "baker"
+ },
  "npc:balder": {
   "en": "balder",
   "es": "balder",
@@ -6490,6 +6508,12 @@
   "es": "osbert",
   "pt": "osbert",
   "zh": "osbert"
+ },
+ "npc:oswin": {
+  "en": "oswin",
+  "es": "oswin",
+  "pt": "oswin",
+  "zh": "oswin"
  },
  "npc:otis": {
   "en": "otis",

@@ -127,6 +127,8 @@ export interface ItemData {
     world?: boolean;
     /** Caught by fishing: one line that links the fishing guide (no place, spot or tier). */
     fished?: boolean;
+    /** A reward for raising a skill (the Fishing Bag): one line per language, no level, no count. */
+    skillReward?: Record<Lang, string>;
   };
   /** `leavesEmpty`: what drinking it leaves in the bag (item ids). */
   /** spells: a rune's page links the spells of the school its game text names. */

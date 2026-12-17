@@ -448,6 +448,7 @@ async function item(ref: string, lang: Lang): Promise<Json> {
       leftover: await links(src.leftover.map((l) => `item:${l.item}`), lang),
       world: src.world,
       fished: src.fished ? await link("guide:fishing", lang) : null,
+      skillReward: src.skillReward ? src.skillReward[lang] : null,
     }),
     uses: compact({
       buyers: await Promise.all(src.buyers.filter((b) => !b.spoiler).map(async (b) => compact({ npc: await link(b.npc, lang), price: b.price, map: b.where?.link }))),

@@ -223,6 +223,10 @@
       35
      ],
      [
+      14,
+      36
+     ],
+     [
       15,
       36
      ],
@@ -288,6 +292,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:lamb"
     },
     {
@@ -299,7 +307,7 @@
    "ranks": {},
    "ref": "hunt:abandoned-mine-south-cave-troll",
    "region": "place:plains-cathedral",
-   "spawns": 10,
+   "spawns": 11,
    "underground": true
   },
   {
@@ -3711,6 +3719,10 @@
       275
      ],
      [
+      -294,
+      278
+     ],
+     [
       -293,
       261
      ],
@@ -4028,6 +4040,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:lamb"
     },
     {
@@ -4084,7 +4100,7 @@
    },
    "ref": "hunt:basile-s-temple-underground-digger",
    "region": "place:basile",
-   "spawns": 65,
+   "spawns": 66,
    "underground": true
   },
   {
@@ -13231,6 +13247,10 @@
     "s": [
      [
       -52,
+      56
+     ],
+     [
+      -52,
       57
      ],
      [
@@ -13271,11 +13291,23 @@
      ],
      [
       -26,
+      44
+     ],
+     [
+      -26,
       45
      ]
     ]
    },
-   "entrances": [],
+   "entrances": [
+    {
+     "dir": "out",
+     "kind": "ladder",
+     "link": "https://map.opengea.tech/#2.AgBlWgYBAAEBAQAAlCICU3TPT8rJzFPwyMzJKbZS8CjNKynOTcxTSMxLUXACEpklAA",
+     "n": 1,
+     "other": "place:abandoned-mine-south"
+    }
+   ],
    "floors": [
     "s"
    ],
@@ -13294,6 +13326,10 @@
     {
      "count": 3,
      "ref": "monster:bandit"
+    },
+    {
+     "count": 2,
+     "ref": "monster:chicken"
     },
     {
      "count": 1,
@@ -13316,7 +13352,7 @@
    "ranks": {},
    "ref": "hunt:goblin-hills-huntsman-and-bandit",
    "region": "place:plains-cathedral",
-   "spawns": 11,
+   "spawns": 13,
    "underground": false
   },
   {
@@ -13761,6 +13797,10 @@
      ],
      [
       160,
+      -114
+     ],
+     [
+      160,
       -113
      ],
      [
@@ -13778,7 +13818,7 @@
     "max": 4,
     "min": 2
    },
-   "link": "https://map.opengea.tech/#2.AgDAAuEBBgEAAQEBAACUIgKT80pNykzJTMxQL1bwKC2xUgjOSE0tUEjMS1HwScxNAgA",
+   "link": "https://map.opengea.tech/#2.AgDAAuMBBgEAAQEBAACUIgKT80pNykzJTMxQL1bwKC2xUgjOSE0tUEjMS1HwScxNAgA",
    "measured": false,
    "monsters": [
     {
@@ -13788,13 +13828,17 @@
     {
      "count": 2,
      "ref": "monster:sheep"
+    },
+    {
+     "count": 1,
+     "ref": "monster:chicken"
     }
    ],
    "place": "place:jebidiah-s-hut",
    "ranks": {},
    "ref": "hunt:jebidiah-s-hut-sheep-and-lamb",
    "region": "place:dorosam",
-   "spawns": 4,
+   "spawns": 5,
    "underground": false
   },
   {
@@ -14759,6 +14803,10 @@
       -69
      ],
      [
+      12,
+      -67
+     ],
+     [
       13,
       -67
      ],
@@ -14806,6 +14854,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:lamb"
     }
    ],
@@ -14813,7 +14865,7 @@
    "ranks": {},
    "ref": "hunt:mosquito-marches-pestilence-spawn",
    "region": "place:plains-cathedral",
-   "spawns": 17,
+   "spawns": 18,
    "underground": false
   },
   {
@@ -19278,6 +19330,10 @@
      ],
      [
       -199,
+      72
+     ],
+     [
+      -199,
       73
      ],
      [
@@ -19315,6 +19371,10 @@
      [
       -179,
       83
+     ],
+     [
+      -179,
+      84
      ],
      [
       -178,
@@ -19359,6 +19419,10 @@
     {
      "count": 3,
      "ref": "monster:lamb"
+    },
+    {
+     "count": 2,
+     "ref": "monster:chicken"
     },
     {
      "count": 2,
@@ -19423,7 +19487,7 @@
    },
    "ref": "hunt:road-to-basile-bandit-and-rubellus",
    "region": "place:plains-cathedral",
-   "spawns": 22,
+   "spawns": 24,
    "underground": false
   },
   {
@@ -21807,6 +21871,10 @@
       -2
      ],
      [
+      -79,
+      -2
+     ],
+     [
       -78,
       -1
      ]
@@ -21834,6 +21902,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:rat-shipper"
     }
    ],
@@ -21841,7 +21913,7 @@
    "ranks": {},
    "ref": "hunt:seymour-s-mausoleum-rat-shipper-and-sheep",
    "region": "place:plains-cathedral",
-   "spawns": 6,
+   "spawns": 7,
    "underground": false
   },
   {
@@ -22739,6 +22811,10 @@
       -59
      ],
      [
+      -206,
+      -60
+     ],
+     [
       -205,
       -60
      ],
@@ -22786,6 +22862,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:huntsman"
     },
     {
@@ -22797,7 +22877,7 @@
    "ranks": {},
    "ref": "hunt:sunskin-mountain-huntsman",
    "region": "place:plains-cathedral",
-   "spawns": 6,
+   "spawns": 7,
    "underground": false
   },
   {
@@ -23753,6 +23833,10 @@
      ],
      [
       -116,
+      110
+     ],
+     [
+      -116,
       112
      ],
      [
@@ -23775,8 +23859,8 @@
    ],
    "id": "the-caravan-rat",
    "level": {
-    "max": 8,
-    "min": 6
+    "max": 5,
+    "min": 4
    },
    "link": "https://map.opengea.tech/#2.AgDnAdoBBgEAAQEBAACUIgITCMlIVXBOLEosS8yzUghKLAEA",
    "measured": false,
@@ -23791,6 +23875,10 @@
     },
     {
      "count": 1,
+     "ref": "monster:chicken"
+    },
+    {
+     "count": 1,
      "ref": "monster:lamb"
     }
    ],
@@ -23798,7 +23886,7 @@
    "ranks": {},
    "ref": "hunt:the-caravan-rat",
    "region": "place:nordha",
-   "spawns": 9,
+   "spawns": 10,
    "underground": false
   },
   {

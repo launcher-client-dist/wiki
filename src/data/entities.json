@@ -5306,6 +5306,35 @@
    }
   },
   {
+   "facts": [
+    {
+     "key": "health",
+     "value": "10"
+    },
+    {
+     "key": "exp",
+     "value": "1"
+    }
+   ],
+   "name": {
+    "_fb": [
+     "es",
+     "zh"
+    ],
+    "en": "Chicken",
+    "es": "Chicken",
+    "pt": "Galinha",
+    "zh": "Chicken"
+   },
+   "ref": "monster:chicken",
+   "slug": {
+    "en": "chicken",
+    "es": "chicken",
+    "pt": "galinha",
+    "zh": "chicken"
+   }
+  },
+  {
    "appears": {
     "how": "timed"
    },
@@ -8555,6 +8584,26 @@
    }
   },
   {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Baker",
+    "es": "Baker",
+    "pt": "Baker",
+    "zh": "Baker"
+   },
+   "ref": "npc:baker",
+   "slug": {
+    "en": "baker",
+    "es": "baker",
+    "pt": "baker",
+    "zh": "baker"
+   }
+  },
+  {
    "icon": "/icons/npcs/balder.png",
    "iconSize": [
     64,
@@ -10532,6 +10581,26 @@
     "es": "osbert",
     "pt": "osbert",
     "zh": "osbert"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Oswin",
+    "es": "Oswin",
+    "pt": "Oswin",
+    "zh": "Oswin"
+   },
+   "ref": "npc:oswin",
+   "slug": {
+    "en": "oswin",
+    "es": "oswin",
+    "pt": "oswin",
+    "zh": "oswin"
    }
   },
   {
