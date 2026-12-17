@@ -58,7 +58,7 @@ const buildCfg = {
   icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
   s: { emptySlot: tt.emptySlot, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
     statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
-    noTraits: tt.noTraits, capacity: tt.capacity },
+    noTraits: tt.noTraits, capacity: tt.capacity, statPointsRule: tt.statPointsRule },
   lang: LOCALE[lang],
 };
 const items = slimItems(ITEMS.items, lang);
@@ -110,14 +110,16 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
       <section class="bb-equip" aria-label={tt.equipTitle}>
         <h2>{tt.equipTitle}</h2>
         <div class="bb-fig">
-          {["ammo", "head", "neck", "hand1", "body", "hand2", "ring", "legs", "back", "", "feet", ""].map((sl) => sl ? <button type="button" class={`bb-slot s-${sl}`} data-slot={sl}></button> : <span></span>)}
+          {["neck", "head", "back", "hand1", "body", "hand2", "ring", "legs", "ammo", "", "feet", ""].map((sl) => sl ? <button type="button" class={`bb-slot s-${sl}`} data-slot={sl}></button> : <span></span>)}
         </div>
         <p class="tb-small">{tt.itemNote}</p>
       </section>
       <section class="bb-stats" aria-label={tt.statsTitle}>
         <h2>{tt.statsTitle}</h2>
         <div class="bb-sp"><span>{tt.statPointsTitle}</span><span data-spleft></span></div>
+        <p class="tb-small bb-rule" data-sprule></p>
         <ul class="bb-list" data-stats></ul>
+        <p class="tb-small">{tt.abilityFoot}</p>
         <p class="tb-small">{tt.statsHint}</p>
         <h3>{tt.traitsTextTitle}</h3>
         <p class="tb-small">{tt.traitsTextNote}</p>
@@ -370,6 +372,9 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-dh { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .bb-dh h2 { margin: 0; font: var(--display-weight) 1.2rem / 1.2 var(--font-display); color: var(--heading); }
   .bb-search { height: 44px; padding: 0 12px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; }
+  .bb-items i, .bb-aid { font-style: normal; font-weight: 400; color: var(--text-muted); font-size: var(--fs-sm); }
+  .bb-flag { font-style: normal; color: var(--accent-text); cursor: help; }
+  .bb-rule { margin: 0 0 8px; }
   .bb-sel { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 1.05rem; }
   .bb-rar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; margin-bottom: 8px; }
   .bb-rar button { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: center; text-align: left; min-height: 56px; padding: 6px 10px; border-radius: var(--r-m); border: 2px solid var(--q); background: var(--surface-2); color: var(--q); font: inherit; font-weight: 700; cursor: pointer; }

@@ -1004,6 +1004,8 @@ export const pt = {
     close: "Fechar",
     fromItems: "Itens",
     rankShort: "nível {n}",
+    statPointsRule: "{n} pontos de atributo por nível ganho (nenhum no nível 1).",
+    abilityFoot: "* Habilidade: a base não é mostrada, só pontos e itens.",
     statsHint: "Passe o mouse ou toque num número para ver de onde ele vem.",
   },
   trait: {

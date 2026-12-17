@@ -20,6 +20,8 @@ export interface SlimItem {
   k: number;
   id: string;
   n: string;
+  /** The page language's own name, beside the in-game one (only where the two differ). */
+  a?: string;
   icon: string;
   /** The icon's size in the game's pixels. */
   z: [number, number];

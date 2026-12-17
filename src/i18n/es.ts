@@ -1010,6 +1010,8 @@ export const es: UiStrings = {
     close: "Cerrar",
     fromItems: "Objetos",
     rankShort: "rango {n}",
+    statPointsRule: "{n} puntos de atributo por cada nivel ganado (ninguno en el nivel 1).",
+    abilityFoot: "* Habilidad: no se muestra su base, solo puntos y objetos.",
     statsHint: "Pasa el ratón o toca un número para ver de dónde viene.",
   },
   trait: {

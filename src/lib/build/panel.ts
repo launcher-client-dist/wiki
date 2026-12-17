@@ -5,7 +5,7 @@
  * Picked traits are listed as the game's text next to the numbers, never added to them.
  */
 import { POINTED, SLOTS, type ClassKey, type Pointed, type Slot, type Worn } from "./link.ts";
-import { ROWS, computeStats, itemVector, pointsAt, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
+import { BUILD, ROWS, computeStats, itemVector, pointsAt, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
 
 export interface PanelConfig {
   items: SlimItem[];
@@ -77,16 +77,17 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
     const n = pointed ? points[r.key as Pointed] ?? 0 : 0;
     const lines = r.parts.filter((p) => !(r.key === "skill" && p.kind === "base")).map((p) =>
       `<li><span>${p.kind === "base" ? esc(S.partBase) : p.kind === "points" ? esc(fill(S.partPoints!, { n: p.label })) : `${esc(p.label)} <i>${esc(C.slots[p.slot!])}</i>`}</span><b>${sgn(p.value)}</b></li>`).join("");
-    const note = r.key === "skill" ? `<p class="bb-note">${esc(S.abilityNote)}</p>` : "";
+    const note = "";
     const ctl = pointed
       ? `<span class="bb-ctl"><button type="button" data-minus="${r.key}" aria-label="− ${esc(statName(r.key))}" ${n ? "" : "disabled"}>−</button><output>${n}</output><button type="button" data-plus="${r.key}" aria-label="+ ${esc(statName(r.key))}" ${left() > 0 ? "" : "disabled"}>+</button></span>`
       : `<span class="bb-ctl none"></span>`;
-    return `<li class="bb-row${open === r.key ? " open" : ""}" data-row="${r.key}"><div class="bb-main" tabindex="0" role="button" aria-expanded="${open === r.key}">${icon(STAT_ICON[r.key] ?? `stat-${r.key}`, 3)}<span class="bb-nm">${esc(statName(r.key))}</span><b class="bb-val">${num(r.total)}</b></div>${ctl}<div class="bb-parts"><ul>${lines || `<li><span>${esc(S.partBase)}</span><b>0</b></li>`}</ul><div class="bb-sum"><span>${esc(S.totalLabel)}</span><b>${num(r.total)}</b></div>${note}</div></li>`;
+    return `<li class="bb-row${open === r.key ? " open" : ""}" data-row="${r.key}"><div class="bb-main" tabindex="0" role="button" aria-expanded="${open === r.key}">${icon(STAT_ICON[r.key] ?? `stat-${r.key}`, 3)}<span class="bb-nm">${esc(statName(r.key))}${r.key === "skill" ? ` <i class="bb-flag" title="${esc(S.abilityNote)}">*</i>` : ""}</span><b class="bb-val">${num(r.total)}</b></div>${ctl}<div class="bb-parts"><ul>${lines || `<li><span>${esc(S.partBase)}</span><b>0</b></li>`}</ul><div class="bb-sum"><span>${esc(S.totalLabel)}</span><b>${num(r.total)}</b></div>${note}</div></li>`;
   }
 
   function renderStats() {
     const rows = computeStats(host.cls(), points, worn, find);
     const l = left();
+    $<HTMLElement>("[data-sprule]").textContent = fill(S.statPointsRule!, { n: BUILD.pointsPerLevel });
     $<HTMLElement>("[data-spleft]").innerHTML = `<b class="${l < 0 ? "over" : ""}">${esc(fill(S.statPointsLeft!, { n: l }))}</b> <span class="tb-small">/ ${num(pointsAt(host.level()))}</span>`;
     $<HTMLElement>("[data-stats]").innerHTML = rows.map(rowHtml).join("");
     root.querySelectorAll<HTMLElement>("[data-stats] .bb-row").forEach((el) => {
@@ -126,13 +127,13 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
     const cur = w && find(w.item);
     const sub = pending ?? cur ?? null;
     const q = filter.trim().toLowerCase();
-    const list = C.items.filter((it) => it.slots.includes(baseSlot(slot)) && (!q || it.n.toLowerCase().includes(q) || it.id.includes(q)));
+    const list = C.items.filter((it) => it.slots.includes(baseSlot(slot)) && (!q || it.n.toLowerCase().includes(q) || (it.a ?? "").toLowerCase().includes(q) || it.id.includes(q)));
     $<HTMLElement>("[data-dlg-title]").textContent = fill(S.pickSlot!, { slot: C.slots[slot] });
     $<HTMLElement>("[data-dlg-pick]").innerHTML = sub
-      ? `<div class="bb-sel">${itemImg(sub, 2)}<b>${esc(sub.n)}</b></div>${rarityBar(sub, !pending && w ? w.rarity : null)}${cur && !pending ? `<button type="button" class="tbbtn" data-clear>${esc(S.clearSlot)}</button>` : ""}`
+      ? `<div class="bb-sel">${itemImg(sub, 2)}<b>${esc(sub.n)}</b>${sub.a ? ` <i class="bb-aid">${esc(sub.a)}</i>` : ""}</div>${rarityBar(sub, !pending && w ? w.rarity : null)}${cur && !pending ? `<button type="button" class="tbbtn" data-clear>${esc(S.clearSlot)}</button>` : ""}`
       : "";
     $<HTMLElement>("[data-dlg-list]").innerHTML = list.length
-      ? list.map((it) => `<li><button type="button" data-item="${it.k}" class="${sub === it ? "cur" : ""}"><span class="bb-ib">${itemImg(it, 2)}</span><span class="bb-in">${esc(it.n)}</span><span class="bb-chips">${summary(it)}</span></button></li>`).join("")
+      ? list.map((it) => `<li><button type="button" data-item="${it.k}" class="${sub === it ? "cur" : ""}"><span class="bb-ib">${itemImg(it, 2)}</span><span class="bb-in">${esc(it.n)}${it.a ? ` <i>${esc(it.a)}</i>` : ""}</span><span class="bb-chips">${summary(it)}</span></button></li>`).join("")
       : `<li class="tb-empty">${esc(S.noMatch)}</li>`;
     dlg.querySelectorAll<HTMLButtonElement>("[data-item]").forEach((b) => (b.onclick = () => {
       const it = find(b.dataset.item!)!;

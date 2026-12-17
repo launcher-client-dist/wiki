@@ -28,9 +28,10 @@ export function slimItems(items: readonly ItemData[], lang: Lang): SlimItem[] {
     .filter((it) => it.slots.some((s) => WORN.has(s)) && it.category !== "quest")
     .map((it): SlimItem => {
       const v = primaryVersion(it);
+      const dn = displayName(it.name as Named, "item", lang);
       const qs: Quality[] = v.qualities?.length ? v.qualities : [{ rarity: 0, stats: v.stats, weight: v.weight, classes: v.classes }];
       return {
-        k: it.primary, id: it.id, n: displayName(it.name as Named, "item", lang).name, icon: (v.icon ?? it.icon) as string, z: v.iconSize ?? [24, 24], slots: it.slots,
+        k: it.primary, id: it.id, n: dn.name, ...(dn.aid ? { a: dn.aid } : {}), icon: (v.icon ?? it.icon) as string, z: v.iconSize ?? [24, 24], slots: it.slots,
         r: qs.map((q) => q.rarity), v: qs.map((q) => perClass(q.stats, q.classes)),
       };
     })

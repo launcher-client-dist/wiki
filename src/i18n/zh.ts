@@ -1006,6 +1006,8 @@ export const zh: UiStrings = {
     close: "关闭",
     fromItems: "物品",
     rankShort: "第 {n} 级",
+    statPointsRule: "每升一级获得 {n} 点属性点（1 级没有）。",
+    abilityFoot: "* 武技：不显示基础值，只计属性点与物品。",
     statsHint: "悬停或点按数值，可查看它的来源。",
   },
   trait: {

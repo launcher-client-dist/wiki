@@ -1006,6 +1006,8 @@ export const en: UiStrings = {
     close: "Close",
     fromItems: "Items",
     rankShort: "rank {n}",
+    statPointsRule: "{n} stat points for each level gained (none at level 1).",
+    abilityFoot: "* Ability: its base isn't shown, only points and items.",
     statsHint: "Hover or tap a number to see where it comes from.",
   },
   trait: {
