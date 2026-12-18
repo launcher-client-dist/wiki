@@ -375,7 +375,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-dlg::backdrop { background: rgb(0 0 0 / .6); }
   .bb-dh { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
   .bb-dh h2 { margin: 0; font: var(--display-weight) 1.2rem / 1.2 var(--font-display); color: var(--heading); }
-  .bb-search { height: 44px; padding: 0 12px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; }
+  .bb-search { flex: none; height: 44px; padding: 0 12px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; }
   .bb-items i, .bb-aid { font-style: normal; font-weight: 400; color: var(--text-muted); font-size: var(--fs-sm); }
   .bb-flag { font-style: normal; color: var(--accent-text); cursor: help; }
   .bb-rule { margin: 0 0 8px; }
@@ -393,6 +393,9 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-chips { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
   .bb-chip { display: inline-flex; align-items: center; gap: 3px; }
   .tbapp:not([data-tab]) .bb-tabs { display: none; }
+  .tbapp:not([data-tab]) .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stats" "main" "tree"; }
+  .tbapp:not([data-tab]) .bb-tree { grid-area: tree; }
+  .tbapp:not([data-tab]) .bb-stats { position: static; max-height: none; }
   .tbapp[data-tab="equip"] .bb-tree, .tbapp[data-tab="traits"] .bb-equip { display: none; }
   @media (max-width: 900px) {
     .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stats" "main"; }
