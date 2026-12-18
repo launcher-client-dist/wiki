@@ -5,7 +5,7 @@
  * Picked traits are listed as the game's text next to the numbers, never added to them.
  */
 import { POINTED, SLOTS, type ClassKey, type Pointed, type Slot, type Worn } from "./link.ts";
-import { BUILD, ROWS, computeStats, handBlockedBy, handLimit, handSize, handsFit, otherHandItem, itemVector, pointsAt, settleHands, wear, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
+import { BUILD, ROWS, computeStats, handBlockedBy, handLimit, handSize, handsFit, otherHandItem, itemVector, pointsAt, settleHands, statCap, wear, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
 
 export interface PanelConfig {
   items: SlimItem[];
@@ -53,6 +53,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
 
   const spent = () => POINTED.reduce((a, k) => a + (points[k] ?? 0), 0);
   const left = () => pointsAt(host.level()) - spent();
+  const cap = () => statCap(host.level());
 
   function itemImg(it: SlimItem, scale: number) {
     return `<img class="bb-ii" src="${esc(it.icon)}" width="${it.z[0] * scale}" height="${it.z[1] * scale}" alt="" loading="lazy">`;
@@ -98,7 +99,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       `<li><span>${p.kind === "base" ? esc(S.partBase) : p.kind === "points" ? esc(fill(S.partPoints!, { n: p.label })) : `${esc(p.label)} <i>${esc(C.slots[p.slot!])}</i>`}</span><b>${sgn(p.value)}</b></li>`).join("");
     const note = "";
     const ctl = pointed
-      ? `<span class="bb-ctl"><button type="button" data-minus="${r.key}" aria-label="− ${esc(statName(r.key))}" ${n ? "" : "disabled"}>−</button><output>${n}</output><button type="button" data-plus="${r.key}" aria-label="+ ${esc(statName(r.key))}" ${left() > 0 ? "" : "disabled"}>+</button></span>`
+      ? `<span class="bb-ctl"><button type="button" data-minus="${r.key}" aria-label="− ${esc(statName(r.key))}" ${n ? "" : "disabled"}>−</button><output class="${n > cap() ? "over" : ""}">${n}</output><button type="button" data-plus="${r.key}" aria-label="+ ${esc(statName(r.key))}" ${left() > 0 && n < cap() ? "" : "disabled"}${n >= cap() ? ` title="${esc(fill(S.statCap!, { n: cap() }))}"` : ""}>+</button></span>`
       : `<span class="bb-ctl none"></span>`;
     return `<li class="bb-row${open === r.key ? " open" : ""}" data-row="${r.key}"><div class="bb-main" tabindex="0" role="button" aria-expanded="${open === r.key}">${icon(STAT_ICON[r.key] ?? `stat-${r.key}`, 3)}<span class="bb-nm">${esc(statName(r.key))}${r.key === "skill" ? ` <i class="bb-flag" title="${esc(S.abilityNote)}">*</i>` : ""}</span><b class="bb-val">${num(r.total)}</b></div>${ctl}<div class="bb-parts"><ul>${lines || `<li><span>${esc(S.partBase)}</span><b>0</b></li>`}</ul><div class="bb-sum"><span>${esc(S.totalLabel)}</span><b>${num(r.total)}</b></div>${note}</div></li>`;
   }
@@ -119,6 +120,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
   }
   function change(k: Pointed, d: number) {
     if (d > 0 && left() <= 0) { host.toast(S.noPoints!); return; }
+    if (d > 0 && (points[k] ?? 0) >= cap()) { host.toast(fill(S.statCap!, { n: cap() })); return; }
     points = { ...points, [k]: Math.max(0, (points[k] ?? 0) + d) };
     if (!points[k]) delete points[k];
     renderStats(); host.changed();

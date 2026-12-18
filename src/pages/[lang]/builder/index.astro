@@ -52,7 +52,7 @@ const buildCfg = {
   items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
   stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
   icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
-  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, takesOff: tt.takesOff, upToSize: tt.upToSize, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
+  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, takesOff: tt.takesOff, upToSize: tt.upToSize, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints, statCap: tt.statCap,
     statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
     noTraits: tt.noTraits, capacity: tt.capacity, statPointsRule: tt.statPointsRule },
   lang: LOCALE[lang],
@@ -316,7 +316,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-nm { flex: 1; min-width: 0; }
   .bb-val { font: var(--display-weight) 1.2rem / 1 var(--font-display); color: var(--heading); font-variant-numeric: tabular-nums; }
   .bb-ctl { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; min-width: 120px; justify-content: flex-end; }
-  .bb-ctl output { min-width: 34px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bb-ctl output { min-width: 34px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; } .bb-ctl output.over { color: var(--danger); }
   .bb-ctl button { width: 40px; height: 40px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 1.15rem; font-weight: 700; }
   .bb-ctl button[data-plus] { border-color: var(--accent); color: var(--accent-text); }
   .bb-ctl button:disabled { opacity: .35; cursor: not-allowed; }

@@ -42,6 +42,8 @@ export const BUILD = data as unknown as {
 
 /** The stat points a level has: 3 for each level gained (level 1 has none). */
 export const pointsAt = (level: number) => BUILD.pointsPerLevel * Math.max(0, level - 1);
+/** The most points one stat takes: the level (the game's "+" shows only while a stat's points are under the level). */
+export const statCap = (level: number) => Math.max(0, level);
 
 export function itemVector(it: SlimItem, rarity: number, cls: ClassKey): number[] {
   const at = it.v[Math.min(Math.max(0, rarity), it.v.length - 1)]!;
