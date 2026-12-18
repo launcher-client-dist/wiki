@@ -173,6 +173,15 @@ const jsonLd = [{
           </div>
         </section>
 
+        {s.notes && (
+          <section class="block" aria-labelledby="h-notes" data-section="notes">
+            <h2 id="h-notes">{s.notes.title[lang]}</h2>
+            <ul class="notes">
+              {s.notes.lines.map((l) => <li>{l[lang]}</li>)}
+            </ul>
+          </section>
+        )}
+
         {s.casters.length > 0 && (
           <section class="block" aria-labelledby="h-casters" data-section="casters">
             <h2 id="h-casters">{ts.castersTitle}</h2>
@@ -312,6 +321,7 @@ const jsonLd = [{
     .lrow { grid-template-columns: minmax(0, 1fr); }
   }
 
+  .notes { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--s-2); line-height: 1.55; }
   .casters { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
   .it { display: inline-flex; align-items: center; }
 

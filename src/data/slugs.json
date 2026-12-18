@@ -113,6 +113,12 @@
   "pt": "porto-dos-bandidos-bandit-e-plea",
   "zh": "bandit-port-bandit-and-plea"
  },
+ "hunt:bandit-port-crazed-occultist-and-giant-rat": {
+  "en": "bandit-port-crazed-occultist-and-giant-rat",
+  "es": "puerto-de-bandidos-crazed-occultist-y-giant-rat",
+  "pt": "porto-dos-bandidos-crazed-occultist-e-giant-rat",
+  "zh": "bandit-port-crazed-occultist-and-giant-rat"
+ },
  "hunt:bandit-port-giant-rat-and-cave-troll": {
   "en": "bandit-port-giant-rat-and-cave-troll",
   "es": "bandit-port-giant-rat-and-cave-troll",
@@ -125,18 +131,6 @@
   "pt": "porto-dos-bandidos-huntsman-e-bandit",
   "zh": "bandit-port-huntsman-and-bandit"
  },
- "hunt:bandit-port-minotaur": {
-  "en": "bandit-port-minotaur",
-  "es": "bandit-port-minotaur",
-  "pt": "porto-dos-bandidos-minotaur",
-  "zh": "bandit-port-minotaur"
- },
- "hunt:bandit-port-minotaur-and-cave-troll": {
-  "en": "bandit-port-minotaur-and-cave-troll",
-  "es": "bandit-port-minotaur-and-cave-troll",
-  "pt": "porto-dos-bandidos-minotaur-e-cave-troll",
-  "zh": "bandit-port-minotaur-and-cave-troll"
- },
  "hunt:bandit-port-plea": {
   "en": "bandit-port-plea",
   "es": "bandit-port-plea",
@@ -148,18 +142,6 @@
   "es": "bandit-port-thug-and-bandit",
   "pt": "porto-dos-bandidos-thug-e-bandit",
   "zh": "bandit-port-thug-and-bandit"
- },
- "hunt:bandit-port-underground-huntsman": {
-  "en": "bandit-port-underground-huntsman",
-  "es": "bandit-port-underground-huntsman",
-  "pt": "porto-dos-bandidos-subsolo-huntsman",
-  "zh": "bandit-port-underground-huntsman"
- },
- "hunt:bandit-port-underground-thug-and-bandit": {
-  "en": "bandit-port-underground-thug-and-bandit",
-  "es": "bandit-port-underground-thug-and-bandit",
-  "pt": "porto-dos-bandidos-subsolo-thug-e-bandit",
-  "zh": "bandit-port-underground-thug-and-bandit"
  },
  "hunt:basile-inn-bandit": {
   "en": "basile-inn-bandit",
@@ -1583,12 +1565,6 @@
   "pt": "praca-do-deposito-tomb-diviner",
   "zh": "storage-square-tomb-diviner"
  },
- "hunt:storage-square-tomb-diviner-2": {
-  "en": "storage-square-tomb-diviner-2",
-  "es": "plaza-del-almacen-tomb-diviner-2",
-  "pt": "praca-do-deposito-tomb-diviner-2",
-  "zh": "storage-square-tomb-diviner-2"
- },
  "hunt:storage-square-tomb-guardian-and-conquest-crow": {
   "en": "storage-square-tomb-guardian-and-conquest-crow",
   "es": "plaza-del-almacen-tomb-guardian-y-conquest-crow",
@@ -1631,17 +1607,23 @@
   "pt": "montanha-sunskin-sunskin-e-plea",
   "zh": "sunskin-mountain-sunskin-and-plea"
  },
- "hunt:sunskin-mountain-sunskin-and-sunskin-enchanter": {
-  "en": "sunskin-mountain-sunskin-and-sunskin-enchanter",
-  "es": "sunskin-mountain-sunskin-and-sunskin-enchanter",
-  "pt": "montanha-sunskin-sunskin-e-sunskin-enchanter",
-  "zh": "sunskin-mountain-sunskin-and-sunskin-enchanter"
- },
  "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin": {
   "en": "sunskin-mountain-sunskin-enchanter-and-sunskin",
   "es": "sunskin-mountain-sunskin-enchanter-and-sunskin",
   "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin",
   "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin"
+ },
+ "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-2": {
+  "en": "sunskin-mountain-sunskin-enchanter-and-sunskin-2",
+  "es": "montana-sunskin-sunskin-enchanter-y-sunskin-2",
+  "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin-2",
+  "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin-2"
+ },
+ "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-3": {
+  "en": "sunskin-mountain-sunskin-enchanter-and-sunskin-3",
+  "es": "montana-sunskin-sunskin-enchanter-y-sunskin-3",
+  "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin-3",
+  "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin-3"
  },
  "hunt:sunskin-mountain-sunskin-floor-0": {
   "en": "sunskin-mountain-sunskin-floor-0",
@@ -1858,6 +1840,12 @@
   "es": "west-exit-bone-eater-and-conquest-fowler",
   "pt": "saida-oeste-bone-eater-e-conquest-fowler",
   "zh": "west-exit-bone-eater-and-conquest-fowler"
+ },
+ "hunt:west-exit-tomb-diviner": {
+  "en": "west-exit-tomb-diviner",
+  "es": "salida-oeste-tomb-diviner",
+  "pt": "saida-oeste-tomb-diviner",
+  "zh": "west-exit-tomb-diviner"
  },
  "hunt:west-exit-underground-obelisk": {
   "en": "west-exit-underground-obelisk",
@@ -11626,6 +11614,12 @@
   "es": "furia",
   "pt": "furia",
   "zh": "berserk"
+ },
+ "spell:s191": {
+  "en": "summon-skeleton",
+  "es": "summon-skeleton",
+  "pt": "summon-skeleton",
+  "zh": "summon-skeleton"
  },
  "spell:s2": {
   "en": "fireball",

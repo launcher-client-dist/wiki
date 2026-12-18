@@ -74988,6 +74988,10 @@
      "afterQuests": [],
      "buys": [
       {
+       "item": "evil-spellbook-summon-skeleton",
+       "price": 35
+      },
+      {
        "item": "yellow-spellbook-find-person",
        "price": 5
       },
@@ -75048,6 +75052,14 @@
      },
      "restock": 6,
      "sells": [
+      {
+       "item": "evil-spellbook-summon-skeleton",
+       "price": 400,
+       "stock": {
+        "kind": "limited",
+        "n": 10
+       }
+      },
       {
        "item": "knife",
        "price": 10,

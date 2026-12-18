@@ -3692,6 +3692,108 @@
     "royal-marks",
     "unfathomable-rage"
    ]
+  },
+  {
+   "area": {
+    "on": "target",
+    "shape": "cell"
+   },
+   "books": [
+    "evil-spellbook-summon-skeleton"
+   ],
+   "casters": [],
+   "cooldown": 7.5,
+   "id": "summon-skeleton",
+   "items": [],
+   "key": 191,
+   "mana": {
+    "n": 60
+   },
+   "needs": {
+    "ability": 0,
+    "magic": 10,
+    "text": {
+     "en": "You need 10 Magic to use this spell.",
+     "es": "Necesitas 10 de Magia para usar este hechizo.",
+     "pt": "Você precisa de 10 Magia para usar este feitiço.",
+     "zh": "你需要10点法术强度才能使用此法术。"
+    }
+   },
+   "notes": {
+    "lines": [
+     {
+      "en": "A summon takes its caster's target and walks at the caster's speed.",
+      "es": "La invocación toma el objetivo de quien la invocó y camina a su misma velocidad.",
+      "pt": "O invocado assume o alvo de quem o invocou e anda na mesma velocidade que essa pessoa.",
+      "zh": "召唤物会攻击施法者的目标，并以施法者的移动速度行走。"
+     },
+     {
+      "en": "It looks for foes nearby, and defends its caster when a monster attacks them.",
+      "es": "Busca enemigos cerca y defiende a quien la invocó cuando un monstruo lo ataca.",
+      "pt": "Ele procura inimigos por perto e defende quem o invocou quando um monstro ataca essa pessoa.",
+      "zh": "它会在附近寻找敌人，并在有怪物攻击施法者时保护施法者。"
+     },
+     {
+      "en": "It keeps following its caster's target, even behind walls.",
+      "es": "Sigue el objetivo de quien la invocó, incluso detrás de las paredes.",
+      "pt": "Ele continua seguindo o alvo de quem o invocou, mesmo atrás de paredes.",
+      "zh": "即使目标躲在墙后，它也会继续追击施法者的目标。"
+     },
+     {
+      "en": "If it is left far behind, or on another floor, it comes back beside its caster.",
+      "es": "Si se queda muy atrás, o en otro piso, vuelve junto a quien la invocó.",
+      "pt": "Se ficar muito para trás, ou em outro andar, ele volta para perto de quem o invocou.",
+      "zh": "如果被甩在远处，或位于其他楼层，它会回到施法者身边。"
+     },
+     {
+      "en": "It appears on the caster's floor.",
+      "es": "Aparece en el mismo piso de quien la invocó.",
+      "pt": "Ele aparece no mesmo andar de quem o invocou.",
+      "zh": "它会出现在施法者所在的楼层。"
+     }
+    ],
+    "title": {
+     "en": "How a summon behaves",
+     "es": "Cómo se comporta una invocación",
+     "pt": "Como um invocado se comporta",
+     "zh": "召唤物的行为"
+    }
+   },
+   "reach": 5,
+   "ref": "spell:s191",
+   "runes": [
+    "dark-rune-kenaz",
+    "dark-rune-laguz",
+    "dark-rune-raido",
+    "dark-rune-uruz"
+   ],
+   "school": {
+    "id": 4,
+    "name": {
+     "en": "Death Spell",
+     "es": "Hechizo de Muerte",
+     "pt": "Magia de Morte",
+     "zh": "死亡法术"
+    }
+   },
+   "tab": {
+    "id": 2,
+    "name": {
+     "en": "Great Support",
+     "es": "Gran Apoyo",
+     "pt": "Grande Suporte",
+     "zh": "中级辅助"
+    }
+   },
+   "text": {
+    "en": "Summons a Skeleton that lasts for 30 seconds on target location.",
+    "es": "Convoca un Esqueleto que dura 30 segundos en el lugar objetivo.",
+    "pt": "Convoca um Esqueleto que dura 30 segundos no local alvo.",
+    "zh": "在目标位置召唤一具持续30秒的骷髅。"
+   },
+   "traits": [
+    "darkness-embrace"
+   ]
   }
  ],
  "traits": [
@@ -4056,7 +4158,8 @@
     "spell:s101",
     "spell:s104",
     "spell:s108",
-    "spell:s144"
+    "spell:s144",
+    "spell:s191"
    ],
    "text": {
     "en": "Death spells are 10 times cheaper. Heal, Light and Holy spells are 10 times more expensive",

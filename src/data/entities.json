@@ -287,6 +287,21 @@
   },
   {
    "name": {
+    "en": "Bandit Port: Crazed Occultist and Giant Rat",
+    "es": "Puerto de Bandidos: Crazed Occultist y Giant Rat",
+    "pt": "Porto dos Bandidos: Crazed Occultist e Giant Rat",
+    "zh": "强盗港口：疯狂秘教徒和巨鼠"
+   },
+   "ref": "hunt:bandit-port-crazed-occultist-and-giant-rat",
+   "slug": {
+    "en": "bandit-port-crazed-occultist-and-giant-rat",
+    "es": "puerto-de-bandidos-crazed-occultist-y-giant-rat",
+    "pt": "porto-dos-bandidos-crazed-occultist-e-giant-rat",
+    "zh": "bandit-port-crazed-occultist-and-giant-rat"
+   }
+  },
+  {
+   "name": {
     "en": "Bandit Port: Giant Rat and Cave Troll",
     "es": "Puerto de Bandidos: Giant Rat y Cave Troll",
     "pt": "Porto dos Bandidos: Giant Rat e Cave Troll",
@@ -317,36 +332,6 @@
   },
   {
    "name": {
-    "en": "Bandit Port: Minotaur",
-    "es": "Puerto de Bandidos: Minotaur",
-    "pt": "Porto dos Bandidos: Minotaur",
-    "zh": "强盗港口：牛头怪"
-   },
-   "ref": "hunt:bandit-port-minotaur",
-   "slug": {
-    "en": "bandit-port-minotaur",
-    "es": "bandit-port-minotaur",
-    "pt": "porto-dos-bandidos-minotaur",
-    "zh": "bandit-port-minotaur"
-   }
-  },
-  {
-   "name": {
-    "en": "Bandit Port: Minotaur and Cave Troll",
-    "es": "Puerto de Bandidos: Minotaur y Cave Troll",
-    "pt": "Porto dos Bandidos: Minotaur e Cave Troll",
-    "zh": "强盗港口：牛头怪和洞穴巨魔"
-   },
-   "ref": "hunt:bandit-port-minotaur-and-cave-troll",
-   "slug": {
-    "en": "bandit-port-minotaur-and-cave-troll",
-    "es": "bandit-port-minotaur-and-cave-troll",
-    "pt": "porto-dos-bandidos-minotaur-e-cave-troll",
-    "zh": "bandit-port-minotaur-and-cave-troll"
-   }
-  },
-  {
-   "name": {
     "en": "Bandit Port: Plea",
     "es": "Puerto de Bandidos: Plea",
     "pt": "Porto dos Bandidos: Plea",
@@ -373,36 +358,6 @@
     "es": "bandit-port-thug-and-bandit",
     "pt": "porto-dos-bandidos-thug-e-bandit",
     "zh": "bandit-port-thug-and-bandit"
-   }
-  },
-  {
-   "name": {
-    "en": "Bandit Port (underground): Huntsman",
-    "es": "Puerto de Bandidos (subsuelo): Huntsman",
-    "pt": "Porto dos Bandidos (subsolo): Huntsman",
-    "zh": "强盗港口（地下）：猎人"
-   },
-   "ref": "hunt:bandit-port-underground-huntsman",
-   "slug": {
-    "en": "bandit-port-underground-huntsman",
-    "es": "bandit-port-underground-huntsman",
-    "pt": "porto-dos-bandidos-subsolo-huntsman",
-    "zh": "bandit-port-underground-huntsman"
-   }
-  },
-  {
-   "name": {
-    "en": "Bandit Port (underground): Thug and Bandit",
-    "es": "Puerto de Bandidos (subsuelo): Thug y Bandit",
-    "pt": "Porto dos Bandidos (subsolo): Thug e Bandit",
-    "zh": "强盗港口（地下）：暴徒和强盗"
-   },
-   "ref": "hunt:bandit-port-underground-thug-and-bandit",
-   "slug": {
-    "en": "bandit-port-underground-thug-and-bandit",
-    "es": "bandit-port-underground-thug-and-bandit",
-    "pt": "porto-dos-bandidos-subsolo-thug-e-bandit",
-    "zh": "bandit-port-underground-thug-and-bandit"
    }
   },
   {
@@ -3965,21 +3920,6 @@
   },
   {
    "name": {
-    "en": "Storage Square: Tomb Diviner 2",
-    "es": "Plaza del Almacén: Tomb Diviner 2",
-    "pt": "Praça do Depósito: Tomb Diviner 2",
-    "zh": "仓储广场：墓穴占卜师 2"
-   },
-   "ref": "hunt:storage-square-tomb-diviner-2",
-   "slug": {
-    "en": "storage-square-tomb-diviner-2",
-    "es": "plaza-del-almacen-tomb-diviner-2",
-    "pt": "praca-do-deposito-tomb-diviner-2",
-    "zh": "storage-square-tomb-diviner-2"
-   }
-  },
-  {
-   "name": {
     "en": "Storage Square: Tomb Guardian and Conquest Crow",
     "es": "Plaza del Almacén: Tomb Guardian y Conquest Crow",
     "pt": "Praça do Depósito: Tomb Guardian e Conquest Crow",
@@ -4085,21 +4025,6 @@
   },
   {
    "name": {
-    "en": "Sunskin Mountain: Sunskin and Sunskin Enchanter",
-    "es": "Montaña Sunskin: Sunskin y Sunskin Enchanter",
-    "pt": "Montanha Sunskin: Sunskin e Sunskin Enchanter",
-    "zh": "灼皮山：灼皮者和灼皮附魔师"
-   },
-   "ref": "hunt:sunskin-mountain-sunskin-and-sunskin-enchanter",
-   "slug": {
-    "en": "sunskin-mountain-sunskin-and-sunskin-enchanter",
-    "es": "sunskin-mountain-sunskin-and-sunskin-enchanter",
-    "pt": "montanha-sunskin-sunskin-e-sunskin-enchanter",
-    "zh": "sunskin-mountain-sunskin-and-sunskin-enchanter"
-   }
-  },
-  {
-   "name": {
     "en": "Sunskin Mountain: Sunskin Enchanter and Sunskin",
     "es": "Montaña Sunskin: Sunskin Enchanter y Sunskin",
     "pt": "Montanha Sunskin: Sunskin Enchanter e Sunskin",
@@ -4111,6 +4036,36 @@
     "es": "sunskin-mountain-sunskin-enchanter-and-sunskin",
     "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin",
     "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin Enchanter and Sunskin 2",
+    "es": "Montaña Sunskin: Sunskin Enchanter y Sunskin 2",
+    "pt": "Montanha Sunskin: Sunskin Enchanter e Sunskin 2",
+    "zh": "灼皮山：灼皮附魔师和灼皮者 2"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-2",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-enchanter-and-sunskin-2",
+    "es": "montana-sunskin-sunskin-enchanter-y-sunskin-2",
+    "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin-2",
+    "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin-2"
+   }
+  },
+  {
+   "name": {
+    "en": "Sunskin Mountain: Sunskin Enchanter and Sunskin 3",
+    "es": "Montaña Sunskin: Sunskin Enchanter y Sunskin 3",
+    "pt": "Montanha Sunskin: Sunskin Enchanter e Sunskin 3",
+    "zh": "灼皮山：灼皮附魔师和灼皮者 3"
+   },
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-3",
+   "slug": {
+    "en": "sunskin-mountain-sunskin-enchanter-and-sunskin-3",
+    "es": "montana-sunskin-sunskin-enchanter-y-sunskin-3",
+    "pt": "montanha-sunskin-sunskin-enchanter-e-sunskin-3",
+    "zh": "sunskin-mountain-sunskin-enchanter-and-sunskin-3"
    }
   },
   {
@@ -4651,6 +4606,21 @@
     "es": "west-exit-bone-eater-and-conquest-fowler",
     "pt": "saida-oeste-bone-eater-e-conquest-fowler",
     "zh": "west-exit-bone-eater-and-conquest-fowler"
+   }
+  },
+  {
+   "name": {
+    "en": "West Exit: Tomb Diviner",
+    "es": "Salida Oeste: Tomb Diviner",
+    "pt": "Saída Oeste: Tomb Diviner",
+    "zh": "西出口：墓穴占卜师"
+   },
+   "ref": "hunt:west-exit-tomb-diviner",
+   "slug": {
+    "en": "west-exit-tomb-diviner",
+    "es": "salida-oeste-tomb-diviner",
+    "pt": "saida-oeste-tomb-diviner",
+    "zh": "west-exit-tomb-diviner"
    }
   },
   {
@@ -26421,6 +26391,26 @@
     "es": "furia",
     "pt": "furia",
     "zh": "berserk"
+   }
+  },
+  {
+   "name": {
+    "_fb": [
+     "pt",
+     "es",
+     "zh"
+    ],
+    "en": "Summon Skeleton",
+    "es": "Summon Skeleton",
+    "pt": "Summon Skeleton",
+    "zh": "Summon Skeleton"
+   },
+   "ref": "spell:s191",
+   "slug": {
+    "en": "summon-skeleton",
+    "es": "summon-skeleton",
+    "pt": "summon-skeleton",
+    "zh": "summon-skeleton"
    }
   },
   {

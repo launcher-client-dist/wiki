@@ -698,7 +698,7 @@
      "all": [
       3,
       4,
-      2
+      3
      ],
      "c:knight": [
       3,
@@ -1691,10 +1691,6 @@
    "area": {
     "s": [
      [
-      -282,
-      -21
-     ],
-     [
       -278,
       3
      ],
@@ -1736,6 +1732,10 @@
      ]
     ]
    },
+   "classes": [
+    "rogue",
+    "knight"
+   ],
    "entrances": [],
    "floors": [
     "s"
@@ -1746,10 +1746,11 @@
     "min": 9
    },
    "link": "https://map.opengea.tech/#2.AgCdBBsGAQABAQEAAJQiApNxSsxLySxRCMgvKrFSgHKApEJATmoiAA",
-   "measured": false,
+   "measured": true,
+   "mix": 2,
    "monsters": [
     {
-     "count": 8,
+     "count": 7,
      "ref": "monster:bandit"
     },
     {
@@ -1762,19 +1763,170 @@
     }
    ],
    "place": "place:bandit-port",
-   "ranks": {},
+   "ranks": {
+    "15-24": {
+     "all": [
+      4,
+      5,
+      2
+     ]
+    }
+   },
    "ref": "hunt:bandit-port-bandit-and-plea",
    "region": "place:plains-cathedral",
-   "spawns": 11,
+   "spawns": 10,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      -309,
+      26
+     ],
+     [
+      -305,
+      9
+     ],
+     [
+      -305,
+      17
+     ],
+     [
+      -304,
+      20
+     ],
+     [
+      -301,
+      8
+     ],
+     [
+      -301,
+      17
+     ],
+     [
+      -299,
+      6
+     ],
+     [
+      -298,
+      28
+     ],
+     [
+      -297,
+      16
+     ],
+     [
+      -295,
+      8
+     ],
+     [
+      -295,
+      16
+     ],
+     [
+      -293,
+      24
+     ],
+     [
+      -292,
+      8
+     ],
+     [
+      -289,
+      28
+     ],
+     [
+      -288,
+      43
+     ],
+     [
+      -278,
+      19
+     ],
+     [
+      -275,
+      22
+     ]
+    ]
+   },
+   "classes": [
+    "rogue",
+    "knight"
+   ],
+   "entrances": [
+    {
+     "dir": "in",
+     "kind": "ladder",
+     "link": "https://map.opengea.tech/#2.AgDdBBIGAQABAQEAAJQiAtN2SsxLySxRCMgvKrFScC5KrEpNUfBPTi7NKcksLlEASiq4ZybmlSgEJZYAAA",
+     "n": 2,
+     "other": "place:bandit-port"
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "bandit-port-crazed-occultist-and-giant-rat",
+   "level": {
+    "max": 17,
+    "min": 13
+   },
+   "link": "https://map.opengea.tech/#2.AgDNBCAGAQABAQEAAJQiAtN2SsxLySxRCMgvKrFScC5KrEpNUfBPTi7NKcksLlEASiq4ZybmlSgEJZYAAA",
+   "measured": true,
+   "mix": 2,
+   "monsters": [
+    {
+     "count": 5,
+     "ref": "monster:bandit"
+    },
+    {
+     "count": 3,
+     "ref": "monster:giant-rat"
+    },
+    {
+     "count": 2,
+     "ref": "monster:crazed-occultist"
+    },
+    {
+     "count": 2,
+     "ref": "monster:occultist-acolyte"
+    },
+    {
+     "count": 2,
+     "ref": "monster:rat"
+    },
+    {
+     "count": 2,
+     "ref": "monster:thug"
+    },
+    {
+     "count": 1,
+     "ref": "monster:occultist-apprentice"
+    }
+   ],
+   "place": "place:bandit-port",
+   "ranks": {
+    "15-24": {
+     "all": [
+      4,
+      4,
+      3
+     ],
+     "solo": [
+      4,
+      4,
+      3
+     ]
+    }
+   },
+   "ref": "hunt:bandit-port-crazed-occultist-and-giant-rat",
+   "region": "place:plains-cathedral",
+   "spawns": 17,
    "underground": false
   },
   {
    "area": {
     "-6": [
-     [
-      -309,
-      -2
-     ],
      [
       -309,
       18
@@ -1785,19 +1937,11 @@
      ],
      [
       -308,
-      -1
-     ],
-     [
-      -308,
       18
      ],
      [
       -308,
       20
-     ],
-     [
-      -302,
-      -3
      ],
      [
       -301,
@@ -1905,11 +2049,11 @@
    "measured": false,
    "monsters": [
     {
-     "count": 16,
+     "count": 15,
      "ref": "monster:rat"
     },
     {
-     "count": 9,
+     "count": 7,
      "ref": "monster:giant-rat"
     },
     {
@@ -1921,7 +2065,7 @@
    "ranks": {},
    "ref": "hunt:bandit-port-giant-rat-and-cave-troll",
    "region": "place:plains-cathedral",
-   "spawns": 26,
+   "spawns": 23,
    "underground": false
   },
   {
@@ -1929,15 +2073,7 @@
     "-2": [
      [
       -309,
-      -3
-     ],
-     [
-      -309,
       17
-     ],
-     [
-      -308,
-      -2
      ],
      [
       -308,
@@ -2013,12 +2149,12 @@
     "max": 12,
     "min": 9
    },
-   "link": "https://map.opengea.tech/#2.AgDBBCAGAQQBAQEAABQqIlNwSsxLySxRCMgvKrFS8CjNKynOTcxTAAoqQGQA",
+   "link": "https://map.opengea.tech/#2.AgCxBCYGAQQBAQEAABQqIlNwSsxLySxRCMgvKrFS8CjNKynOTcxTAAoqQGQA",
    "measured": false,
    "mix": 2,
    "monsters": [
     {
-     "count": 7,
+     "count": 6,
      "ref": "monster:bandit"
     },
     {
@@ -2026,7 +2162,7 @@
      "ref": "monster:huntsman"
     },
     {
-     "count": 2,
+     "count": 1,
      "ref": "monster:thug"
     }
    ],
@@ -2034,431 +2170,12 @@
    "ranks": {},
    "ref": "hunt:bandit-port-huntsman-and-bandit",
    "region": "place:plains-cathedral",
-   "spawns": 11,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
-     [
-      -375,
-      -61
-     ],
-     [
-      -373,
-      -47
-     ],
-     [
-      -365,
-      -72
-     ],
-     [
-      -365,
-      -57
-     ],
-     [
-      -358,
-      -47
-     ],
-     [
-      -353,
-      -65
-     ],
-     [
-      -348,
-      -79
-     ],
-     [
-      -346,
-      -71
-     ],
-     [
-      -346,
-      -56
-     ],
-     [
-      -340,
-      -47
-     ]
-    ]
-   },
-   "classes": [
-    "knight",
-    "rogue"
-   ],
-   "entrances": [],
-   "floors": [
-    "s"
-   ],
-   "id": "bandit-port-minotaur",
-   "level": {
-    "max": 40,
-    "min": 28
-   },
-   "link": "https://map.opengea.tech/#2.AgDBBYEBBgEAAQEBAACUIgITdUrMS8ksUQjILyqxUvDNzMsvSSwtAgA",
-   "measured": true,
-   "mix": 2,
-   "monsters": [
-    {
-     "count": 8,
-     "ref": "monster:minotaur"
-    },
-    {
-     "count": 1,
-     "ref": "monster:minotaur-guard"
-    },
-    {
-     "count": 1,
-     "ref": "monster:tomb-diviner"
-    }
-   ],
-   "place": "place:bandit-port",
-   "ranks": {
-    "35-44": {
-     "all": [
-      4,
-      5,
-      5
-     ],
-     "c:knight": [
-      5,
-      5,
-      5
-     ],
-     "solo": [
-      4,
-      4,
-      4
-     ]
-    },
-    "45+": {
-     "all": [
-      1,
-      3,
-      2
-     ],
-     "solo": [
-      1,
-      3,
-      2
-     ]
-    }
-   },
-   "ref": "hunt:bandit-port-minotaur",
-   "region": "place:vecan",
-   "spawns": 10,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
-     [
-      -339,
-      -12
-     ],
-     [
-      -338,
-      -17
-     ],
-     [
-      -338,
-      -13
-     ],
-     [
-      -331,
-      -57
-     ],
-     [
-      -329,
-      -23
-     ],
-     [
-      -329,
-      -13
-     ],
-     [
-      -328,
-      -40
-     ],
-     [
-      -326,
-      -33
-     ],
-     [
-      -323,
-      -57
-     ],
-     [
-      -323,
-      -24
-     ],
-     [
-      -322,
-      -47
-     ],
-     [
-      -320,
-      -13
-     ],
-     [
-      -318,
-      -13
-     ],
-     [
-      -316,
-      -16
-     ],
-     [
-      -312,
-      -49
-     ],
-     [
-      -312,
-      -14
-     ],
-     [
-      -312,
-      -8
-     ],
-     [
-      -310,
-      -7
-     ],
-     [
-      -309,
-      26
-     ],
-     [
-      -305,
-      -62
-     ],
-     [
-      -305,
-      -28
-     ],
-     [
-      -305,
-      9
-     ],
-     [
-      -305,
-      17
-     ],
-     [
-      -304,
-      20
-     ],
-     [
-      -303,
-      -22
-     ],
-     [
-      -303,
-      -19
-     ],
-     [
-      -302,
-      -4
-     ],
-     [
-      -301,
-      -6
-     ],
-     [
-      -301,
-      8
-     ],
-     [
-      -301,
-      17
-     ],
-     [
-      -299,
-      6
-     ],
-     [
-      -298,
-      28
-     ],
-     [
-      -297,
-      -32
-     ],
-     [
-      -297,
-      -20
-     ],
-     [
-      -297,
-      -2
-     ],
-     [
-      -297,
-      16
-     ],
-     [
-      -295,
-      8
-     ],
-     [
-      -295,
-      16
-     ],
-     [
-      -293,
-      24
-     ],
-     [
-      -292,
-      8
-     ],
-     [
-      -290,
-      -12
-     ],
-     [
-      -290,
-      -1
-     ],
-     [
-      -289,
-      -4
-     ],
-     [
-      -289,
-      28
-     ],
-     [
-      -288,
-      43
-     ],
-     [
-      -278,
-      19
-     ],
-     [
-      -275,
-      22
-     ]
-    ]
-   },
-   "classes": [
-    "knight",
-    "rogue"
-   ],
-   "entrances": [
-    {
-     "dir": "in",
-     "kind": "ladder",
-     "link": "https://map.opengea.tech/#2.AgDdBBIGAQABAQEAAJQiAlNxSsxLySxRCMgvKrFS8M3Myy9JLC1SAAoqOCeWpSqEFOXn5AAA",
-     "n": 4,
-     "other": "place:bandit-port"
-    }
-   ],
-   "floors": [
-    "s"
-   ],
-   "id": "bandit-port-minotaur-and-cave-troll",
-   "level": {
-    "max": 17,
-    "min": 13
-   },
-   "link": "https://map.opengea.tech/#2.AgDrBA0GAQABAQEAAJQiAlNxSsxLySxRCMgvKrFS8M3Myy9JLC1SAAoqOCeWpSqEFOXn5AAA",
-   "measured": true,
-   "mix": 2,
-   "monsters": [
-    {
-     "count": 16,
-     "ref": "monster:bandit"
-    },
-    {
-     "count": 6,
-     "ref": "monster:rat"
-    },
-    {
-     "count": 5,
-     "ref": "monster:cave-troll"
-    },
-    {
-     "count": 5,
-     "ref": "monster:minotaur"
-    },
-    {
-     "count": 3,
-     "ref": "monster:giant-rat"
-    },
-    {
-     "count": 3,
-     "ref": "monster:thug"
-    },
-    {
-     "count": 2,
-     "ref": "monster:crazed-occultist"
-    },
-    {
-     "count": 2,
-     "ref": "monster:occultist-acolyte"
-    },
-    {
-     "count": 2,
-     "ref": "monster:plea"
-    },
-    {
-     "count": 1,
-     "ref": "monster:huntsman"
-    },
-    {
-     "count": 1,
-     "ref": "monster:minotaur-guard"
-    },
-    {
-     "count": 1,
-     "ref": "monster:occultist-apprentice"
-    }
-   ],
-   "place": "place:bandit-port",
-   "ranks": {
-    "15-24": {
-     "all": [
-      4,
-      5,
-      2
-     ],
-     "solo": [
-      4,
-      4,
-      2
-     ]
-    },
-    "35-44": {
-     "all": [
-      4,
-      5,
-      3
-     ],
-     "solo": [
-      3,
-      5,
-      3
-     ]
-    }
-   },
-   "ref": "hunt:bandit-port-minotaur-and-cave-troll",
-   "region": "place:vecan",
-   "spawns": 47,
+   "spawns": 9,
    "underground": false
   },
   {
    "area": {
     "2": [
-     [
-      -310,
-      -2
-     ],
-     [
-      -308,
-      -2
-     ],
      [
       -307,
       19
@@ -2470,14 +2187,6 @@
      [
       -288,
       18
-     ],
-     [
-      -286,
-      -6
-     ],
-     [
-      -282,
-      -5
      ],
      [
       -282,
@@ -2513,27 +2222,23 @@
     "max": 17,
     "min": 13
    },
-   "link": "https://map.opengea.tech/#2.AgC_BB4GAQUBAQEAABQyIhN0SsxLySxRCMgvKrFSCMhJTQQA",
+   "link": "https://map.opengea.tech/#2.AgC_BCQGAQUBAQEAABQyIhN0SsxLySxRCMgvKrFSCMhJTQQA",
    "measured": false,
    "monsters": [
     {
-     "count": 5,
+     "count": 4,
      "ref": "monster:plea"
     },
     {
-     "count": 3,
-     "ref": "monster:bandit"
-    },
-    {
      "count": 1,
-     "ref": "monster:thug"
+     "ref": "monster:bandit"
     }
    ],
    "place": "place:bandit-port",
    "ranks": {},
    "ref": "hunt:bandit-port-plea",
    "region": "place:plains-cathedral",
-   "spawns": 9,
+   "spawns": 5,
    "underground": false
   },
   {
@@ -2607,128 +2312,6 @@
    "region": "place:basile",
    "spawns": 6,
    "underground": false
-  },
-  {
-   "area": {
-    "-2": [
-     [
-      -324,
-      -38
-     ],
-     [
-      -324,
-      -35
-     ],
-     [
-      -322,
-      -37
-     ],
-     [
-      -319,
-      -37
-     ],
-     [
-      -316,
-      -34
-     ],
-     [
-      -315,
-      -26
-     ],
-     [
-      -315,
-      -21
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "-2"
-   ],
-   "id": "bandit-port-underground-huntsman",
-   "level": {
-    "max": 14,
-    "min": 10
-   },
-   "link": "https://map.opengea.tech/#2.AgD3BEMGAQQBAQEAABQqIlN2SsxLySxRCMgvKlHQKM1LSS1KL8oH0ppWCh6leSXFuYl5AA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 3,
-     "ref": "monster:bandit"
-    },
-    {
-     "count": 2,
-     "ref": "monster:huntsman"
-    },
-    {
-     "count": 1,
-     "ref": "monster:occultist-apprentice"
-    },
-    {
-     "count": 1,
-     "ref": "monster:thug"
-    }
-   ],
-   "place": "place:bandit-port",
-   "ranks": {},
-   "ref": "hunt:bandit-port-underground-huntsman",
-   "region": "place:vecan",
-   "spawns": 7,
-   "underground": true
-  },
-  {
-   "area": {
-    "-6": [
-     [
-      -322,
-      -33
-     ],
-     [
-      -321,
-      -36
-     ],
-     [
-      -321,
-      -35
-     ],
-     [
-      -319,
-      -31
-     ],
-     [
-      -317,
-      -32
-     ]
-    ]
-   },
-   "entrances": [],
-   "floors": [
-    "-6"
-   ],
-   "id": "bandit-port-underground-thug-and-bandit",
-   "level": {
-    "max": 12,
-    "min": 9
-   },
-   "link": "https://map.opengea.tech/#2.AgCBBUUGAQwBAQEAABTUiNNySsxLySxRCMgvKlHQKM1LSS1KL8oH0ppWCiEZpekKQGkFiBoA",
-   "measured": false,
-   "monsters": [
-    {
-     "count": 3,
-     "ref": "monster:bandit"
-    },
-    {
-     "count": 2,
-     "ref": "monster:thug"
-    }
-   ],
-   "place": "place:bandit-port",
-   "ranks": {},
-   "ref": "hunt:bandit-port-underground-thug-and-bandit",
-   "region": "place:vecan",
-   "spawns": 5,
-   "underground": true
   },
   {
    "area": {
@@ -5465,7 +5048,7 @@
    "ranks": {
     "25-34": {
      "all": [
-      3,
+      4,
       4,
       4
      ],
@@ -6831,7 +6414,7 @@
     },
     "15-24": {
      "all": [
-      4,
+      3,
       4,
       2
      ],
@@ -8021,7 +7604,7 @@
     },
     "25-34": {
      "all": [
-      4,
+      5,
       1,
       4
      ],
@@ -8043,7 +7626,7 @@
     },
     "35-44": {
      "all": [
-      3,
+      4,
       1,
       4
      ],
@@ -8058,9 +7641,9 @@
       4
      ],
      "solo": [
-      3,
+      4,
       1,
-      3
+      4
      ]
     }
    },
@@ -8344,7 +7927,7 @@
      "solo": [
       3,
       5,
-      1
+      2
      ]
     }
    },
@@ -16165,7 +15748,7 @@
    "ranks": {
     "35-44": {
      "all": [
-      5,
+      4,
       1,
       4
      ]
@@ -16717,7 +16300,7 @@
      ],
      "solo": [
       5,
-      1,
+      2,
       5
      ]
     }
@@ -16978,7 +16561,7 @@
      "all": [
       1,
       1,
-      1
+      2
      ]
     }
    },
@@ -17082,7 +16665,7 @@
      "solo": [
       3,
       3,
-      3
+      2
      ]
     }
    },
@@ -18011,9 +17594,9 @@
       2
      ],
      "solo": [
-      2,
-      2,
-      2
+      3,
+      3,
+      3
      ]
     }
    },
@@ -20174,8 +19757,8 @@
      ],
      "solo": [
       1,
-      3,
-      1
+      4,
+      2
      ]
     }
    },
@@ -22478,101 +22061,6 @@
    "area": {
     "s": [
      [
-      -343,
-      -108
-     ],
-     [
-      -342,
-      -131
-     ],
-     [
-      -342,
-      -97
-     ],
-     [
-      -338,
-      -121
-     ],
-     [
-      -338,
-      -89
-     ],
-     [
-      -333,
-      -113
-     ],
-     [
-      -329,
-      -81
-     ],
-     [
-      -326,
-      -101
-     ],
-     [
-      -318,
-      -111
-     ],
-     [
-      -309,
-      -120
-     ]
-    ]
-   },
-   "classes": [
-    "knight",
-    "rogue"
-   ],
-   "entrances": [],
-   "floors": [
-    "s"
-   ],
-   "id": "storage-square-tomb-diviner",
-   "level": {
-    "max": 34,
-    "min": 24
-   },
-   "link": "https://map.opengea.tech/#2.AgCZBeEBBgEAAQEBAACUIgKTCS7JL0pMT1UILixNLEq1UgjJz01ScMksy8xLLQIA",
-   "measured": true,
-   "mix": 1,
-   "monsters": [
-    {
-     "count": 5,
-     "ref": "monster:tomb-diviner"
-    },
-    {
-     "count": 4,
-     "ref": "monster:tomb-guardian"
-    },
-    {
-     "count": 1,
-     "ref": "monster:conquest-fowler"
-    }
-   ],
-   "place": "place:storage-square",
-   "ranks": {
-    "25-34": {
-     "all": [
-      5,
-      2,
-      5
-     ],
-     "solo": [
-      5,
-      2,
-      5
-     ]
-    }
-   },
-   "ref": "hunt:storage-square-tomb-diviner",
-   "region": "place:vecan",
-   "spawns": 10,
-   "underground": false
-  },
-  {
-   "area": {
-    "s": [
-     [
       -369,
       -112
      ],
@@ -22594,12 +22082,12 @@
    "floors": [
     "s"
    ],
-   "id": "storage-square-tomb-diviner-2",
+   "id": "storage-square-tomb-diviner",
    "level": {
     "max": 41,
     "min": 29
    },
-   "link": "https://map.opengea.tech/#2.AgDhBd8BBgEAAQEBAACUIgKTCy7JL0pMT1UILixNLEq1UgjJz01ScMksy8xLLVIwAgA",
+   "link": "https://map.opengea.tech/#2.AgDhBd8BBgEAAQEBAACUIgKTCS7JL0pMT1UILixNLEq1UgjJz01ScMksy8xLLQIA",
    "measured": false,
    "mix": 1,
    "monsters": [
@@ -22610,7 +22098,7 @@
    ],
    "place": "place:storage-square",
    "ranks": {},
-   "ref": "hunt:storage-square-tomb-diviner-2",
+   "ref": "hunt:storage-square-tomb-diviner",
    "region": "place:vecan",
    "spawns": 3,
    "underground": false
@@ -23222,50 +22710,6 @@
    "area": {
     "s": [
      [
-      -295,
-      -95
-     ],
-     [
-      -291,
-      -93
-     ],
-     [
-      -290,
-      -58
-     ],
-     [
-      -289,
-      -78
-     ],
-     [
-      -289,
-      -68
-     ],
-     [
-      -287,
-      -86
-     ],
-     [
-      -287,
-      -83
-     ],
-     [
-      -287,
-      -66
-     ],
-     [
-      -287,
-      -61
-     ],
-     [
-      -286,
-      -93
-     ],
-     [
-      -282,
-      -85
-     ],
-     [
       -278,
       -46
      ],
@@ -23355,64 +22799,45 @@
     "knight",
     "rogue"
    ],
-   "entrances": [
-    {
-     "dir": "in",
-     "kind": "ladder",
-     "link": "https://map.opengea.tech/#2.AgDBBLEBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIkk5qXA2a55yRmJeSWpRQA",
-     "n": 1
-    }
-   ],
+   "entrances": [],
    "floors": [
     "s"
    ],
-   "id": "sunskin-mountain-sunskin-and-sunskin-enchanter",
+   "id": "sunskin-mountain-sunskin-enchanter-and-sunskin",
    "level": {
     "max": 10,
     "min": 8
    },
-   "link": "https://map.opengea.tech/#2.AgClBI8BBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIkk5qXA2a55yRmJeSWpRQA",
-   "measured": true,
+   "link": "https://map.opengea.tech/#2.AgCbBIUBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEQB",
+   "measured": false,
    "mix": 2,
    "monsters": [
-    {
-     "count": 10,
-     "ref": "monster:sunskin"
-    },
-    {
-     "count": 9,
-     "ref": "monster:skeleton"
-    },
     {
      "count": 7,
      "ref": "monster:rat"
     },
     {
-     "count": 3,
-     "ref": "monster:sunskin-enchanter"
+     "count": 6,
+     "ref": "monster:sunskin"
+    },
+    {
+     "count": 4,
+     "ref": "monster:skeleton"
     },
     {
      "count": 2,
      "ref": "monster:giant-rat"
     },
     {
-     "count": 1,
-     "ref": "monster:cave-troll"
+     "count": 2,
+     "ref": "monster:sunskin-enchanter"
     }
    ],
    "place": "place:sunskin-mountain",
-   "ranks": {
-    "25-34": {
-     "all": [
-      5,
-      3,
-      3
-     ]
-    }
-   },
-   "ref": "hunt:sunskin-mountain-sunskin-and-sunskin-enchanter",
+   "ranks": {},
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin",
    "region": "place:vecan",
-   "spawns": 32,
+   "spawns": 21,
    "underground": false
   },
   {
@@ -23486,7 +22911,7 @@
      "dir": "out",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgC3A4kBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEQB",
+     "link": "https://map.opengea.tech/#2.AgC3A4kBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAA",
      "n": 1,
      "other": "place:sunskin-mountain"
     },
@@ -23494,14 +22919,14 @@
      "dir": "in",
      "gated": true,
      "kind": "rope",
-     "link": "https://map.opengea.tech/#2.AgCtA5kBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEQB",
+     "link": "https://map.opengea.tech/#2.AgCtA5kBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAA",
      "n": 1,
      "other": "place:el-chad-village"
     },
     {
      "dir": "in",
      "kind": "ladder",
-     "link": "https://map.opengea.tech/#2.AgCLA7cBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEQB",
+     "link": "https://map.opengea.tech/#2.AgCLA7cBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAA",
      "n": 1,
      "other": "place:sunskin-mountain"
     },
@@ -23509,19 +22934,19 @@
      "dir": "in",
      "gated": true,
      "kind": "hole",
-     "link": "https://map.opengea.tech/#2.AgDtA3kGAQABAQEAAJQiAtMPLs0rzs7MU_DNL80rSczMs1KAibjmJWck5pWkFikk5qXARAE",
+     "link": "https://map.opengea.tech/#2.AgDtA3kGAQABAQEAAJQiAjMMLs0rzs7MU_DNL80rSczMs1KAibjmJWck5pWkFikk5qXARY0A",
      "n": 1
     }
    ],
    "floors": [
     "s"
    ],
-   "id": "sunskin-mountain-sunskin-enchanter-and-sunskin",
+   "id": "sunskin-mountain-sunskin-enchanter-and-sunskin-2",
    "level": {
     "max": 21,
     "min": 16
    },
-   "link": "https://map.opengea.tech/#2.AgDBA5UBBgEAAQEBAACUIgLTDy7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEQB",
+   "link": "https://map.opengea.tech/#2.AgDBA5UBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAA",
    "measured": false,
    "mix": 2,
    "monsters": [
@@ -23544,9 +22969,81 @@
    ],
    "place": "place:sunskin-mountain",
    "ranks": {},
-   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin",
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-2",
    "region": "place:plains-cathedral",
    "spawns": 14,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      -295,
+      -95
+     ],
+     [
+      -291,
+      -93
+     ],
+     [
+      -289,
+      -78
+     ],
+     [
+      -287,
+      -86
+     ],
+     [
+      -287,
+      -83
+     ],
+     [
+      -286,
+      -93
+     ],
+     [
+      -282,
+      -85
+     ]
+    ]
+   },
+   "entrances": [
+    {
+     "dir": "in",
+     "kind": "ladder",
+     "link": "https://map.opengea.tech/#2.AgDBBLEBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAQ",
+     "n": 1
+    }
+   ],
+   "floors": [
+    "s"
+   ],
+   "id": "sunskin-mountain-sunskin-enchanter-and-sunskin-3",
+   "level": {
+    "max": 10,
+    "min": 8
+   },
+   "link": "https://map.opengea.tech/#2.AgC9BKsBBgEAAQEBAACUIgIzDC7NK87OzFPwzS_NK0nMzLNSgIm45iVnJOaVpBYpJOalwEWNAQ",
+   "measured": false,
+   "monsters": [
+    {
+     "count": 4,
+     "ref": "monster:skeleton"
+    },
+    {
+     "count": 2,
+     "ref": "monster:sunskin"
+    },
+    {
+     "count": 1,
+     "ref": "monster:sunskin-enchanter"
+    }
+   ],
+   "place": "place:sunskin-mountain",
+   "ranks": {},
+   "ref": "hunt:sunskin-mountain-sunskin-enchanter-and-sunskin-3",
+   "region": "place:vecan",
+   "spawns": 7,
    "underground": false
   },
   {
@@ -23590,6 +23087,10 @@
      ]
     ]
    },
+   "classes": [
+    "knight",
+    "rogue"
+   ],
    "entrances": [],
    "floors": [
     "0"
@@ -23601,6 +23102,7 @@
    },
    "link": "https://map.opengea.tech/#2.AGNi6GXZysjGCAIMDCKdHMrBpXnF2Zl5Cr75pXkliZl5VgowEY20nPz8IgUDTQA",
    "measured": false,
+   "mix": 2,
    "monsters": [
     {
      "count": 8,
@@ -24906,7 +24408,7 @@
     "15-24": {
      "all": [
       5,
-      4,
+      3,
       5
      ],
      "c:knight": [
@@ -25271,7 +24773,7 @@
      "all": [
       2,
       4,
-      3
+      2
      ],
      "solo": [
       2,
@@ -26451,7 +25953,7 @@
     "35-44": {
      "all": [
       2,
-      4,
+      5,
       1
      ],
      "c:knight": [
@@ -26465,8 +25967,8 @@
       1
      ],
      "solo": [
-      1,
-      3,
+      2,
+      5,
       1
      ]
     }
@@ -26593,7 +26095,7 @@
     "35-44": {
      "all": [
       1,
-      3,
+      4,
       1
      ]
     }
@@ -26773,6 +26275,125 @@
    "ref": "hunt:west-exit-bone-eater-and-conquest-fowler",
    "region": "place:vecan",
    "spawns": 19,
+   "underground": false
+  },
+  {
+   "area": {
+    "s": [
+     [
+      -348,
+      -79
+     ],
+     [
+      -346,
+      -71
+     ],
+     [
+      -343,
+      -108
+     ],
+     [
+      -342,
+      -131
+     ],
+     [
+      -342,
+      -97
+     ],
+     [
+      -338,
+      -121
+     ],
+     [
+      -338,
+      -89
+     ],
+     [
+      -333,
+      -113
+     ],
+     [
+      -329,
+      -81
+     ],
+     [
+      -326,
+      -101
+     ],
+     [
+      -318,
+      -111
+     ],
+     [
+      -309,
+      -120
+     ]
+    ]
+   },
+   "classes": [
+    "knight",
+    "rogue"
+   ],
+   "entrances": [],
+   "floors": [
+    "s"
+   ],
+   "id": "west-exit-tomb-diviner",
+   "level": {
+    "max": 40,
+    "min": 28
+   },
+   "link": "https://map.opengea.tech/#2.AgCLBckBBgEAAQEBAACUIgITD08tLlFwrcgssVIIyc9NUnDJLMvMSy0CAA",
+   "measured": true,
+   "mix": 1,
+   "monsters": [
+    {
+     "count": 6,
+     "ref": "monster:tomb-diviner"
+    },
+    {
+     "count": 4,
+     "ref": "monster:tomb-guardian"
+    },
+    {
+     "count": 1,
+     "ref": "monster:conquest-fowler"
+    },
+    {
+     "count": 1,
+     "ref": "monster:minotaur"
+    }
+   ],
+   "place": "place:west-exit",
+   "ranks": {
+    "25-34": {
+     "all": [
+      5,
+      2,
+      5
+     ],
+     "solo": [
+      5,
+      2,
+      5
+     ]
+    },
+    "45+": {
+     "all": [
+      1,
+      3,
+      1
+     ],
+     "solo": [
+      1,
+      3,
+      1
+     ]
+    }
+   },
+   "ref": "hunt:west-exit-tomb-diviner",
+   "region": "place:vecan",
+   "spawns": 12,
    "underground": false
   },
   {

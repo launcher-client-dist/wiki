@@ -46652,7 +46652,8 @@
      "spell:s78",
      "spell:s79",
      "spell:s80",
-     "spell:s101"
+     "spell:s101",
+     "spell:s191"
     ]
    },
    "value": {
@@ -46830,7 +46831,8 @@
      "spell:s78",
      "spell:s79",
      "spell:s80",
-     "spell:s101"
+     "spell:s101",
+     "spell:s191"
     ]
    },
    "value": {
@@ -47186,7 +47188,8 @@
      "spell:s78",
      "spell:s79",
      "spell:s80",
-     "spell:s101"
+     "spell:s101",
+     "spell:s191"
     ]
    },
    "value": {
@@ -47420,7 +47423,8 @@
      "spell:s78",
      "spell:s79",
      "spell:s80",
-     "spell:s101"
+     "spell:s101",
+     "spell:s191"
     ]
    },
    "value": {
@@ -53397,7 +53401,34 @@
     "zh": "evil-spellbook-summon-skeleton"
    },
    "sources": {
-    "buyers": [],
+    "buyers": [
+     {
+      "afterQuests": [],
+      "npc": "npc:seymour",
+      "price": 35,
+      "spoiler": false,
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCbAScGARABAQEAANCBArsZcBJwMFWW1_ZWJwc",
+       "place": {
+        "near": {
+         "en": "Seymour's Mausoleum",
+         "es": "Mausoleo de Seymour",
+         "pt": "Mausoléu de Seymour",
+         "zh": "西摩的陵墓"
+        },
+        "ref": "place:seymour-s-mausoleum",
+        "town": {
+         "en": "Plains Cathedral",
+         "es": "Catedral de la Llanura",
+         "pt": "Catedral da Planície",
+         "zh": "平原大教堂"
+        },
+        "townRef": "place:plains-cathedral",
+        "underground": true
+       }
+      }
+     }
+    ],
     "conjured": [],
     "drops": [
      {
@@ -53414,7 +53445,38 @@
     "map": [],
     "quests": [],
     "recipes": [],
-    "shops": []
+    "shops": [
+     {
+      "afterQuests": [],
+      "npc": "npc:seymour",
+      "price": 400,
+      "spoiler": false,
+      "stock": {
+       "kind": "limited",
+       "n": 10
+      },
+      "where": {
+       "link": "https://map.opengea.tech/#2.AgCbAScGARABAQEAANCBArsZcBJwMFWW1_ZWJwc",
+       "place": {
+        "near": {
+         "en": "Seymour's Mausoleum",
+         "es": "Mausoleo de Seymour",
+         "pt": "Mausoléu de Seymour",
+         "zh": "西摩的陵墓"
+        },
+        "ref": "place:seymour-s-mausoleum",
+        "town": {
+         "en": "Plains Cathedral",
+         "es": "Catedral de la Llanura",
+         "pt": "Catedral da Planície",
+         "zh": "平原大教堂"
+        },
+        "townRef": "place:plains-cathedral",
+        "underground": true
+       }
+      }
+     }
+    ]
    },
    "subtype": {
     "en": "Evil Books",
@@ -53432,8 +53494,8 @@
     "recipes": []
    },
    "value": {
-    "npcPays": null,
-    "npcSells": null
+    "npcPays": 35,
+    "npcSells": 400
    },
    "versions": [
     {
@@ -53442,6 +53504,7 @@
       32,
       32
      ],
+     "spell": "spell:s191",
      "stack": 1,
      "stats": {},
      "text": {

@@ -19817,7 +19817,7 @@
      "item": "evil-spellbook-summon-skeleton",
      "quality": false,
      "tier": "raro",
-     "unique": true
+     "unique": false
     },
     {
      "amount": [
@@ -19868,7 +19868,7 @@
     "max": 17,
     "min": 13
    },
-   "loot": 12,
+   "loot": 14,
    "places": [
     {
      "count": 13,

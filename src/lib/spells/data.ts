@@ -64,6 +64,8 @@ export interface SpellData {
   items: string[];
   /** Trait ids (TRAITS) whose game text names it or its school. */
   traits: string[];
+  /** A summoning spell's rules in plain sentences (no numbers): a heading and one line each, per language. */
+  notes?: { title: Localized; lines: Localized[] };
 }
 
 export interface TraitData {
