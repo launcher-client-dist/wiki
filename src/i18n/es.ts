@@ -995,6 +995,8 @@ export const es: UiStrings = {
     noMatch: "No se encontró ningún objeto",
     emptySlot: "Vacío",
     bothHands: "Ambas manos: {item}",
+    takesOff: "Quita {item}",
+    upToSize: "Hasta tamaño {n}",
     clearSlot: "Quitar",
     rarityTitle: "Rareza",
     partBase: "Base",

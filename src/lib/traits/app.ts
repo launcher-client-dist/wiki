@@ -60,7 +60,7 @@ export function startTraits(root: HTMLElement): void {
   const colour = (b: number) => `var(--branch-${b})`;
   let tab = "equip";
   C.b.items = JSON.parse($<HTMLElement>("[data-items]").textContent || "[]");
-  const BLD = startBuild(root, { cls: () => cls as ClassKey, level: () => level, toast: (s) => toast(s), changed: () => render() }, C.b);
+  const BLD = startBuild(root, { cls: () => cls as ClassKey, level: () => level, dual: () => { const d = byId.get("dual-wielding"); return d != null && pts()[d]! > 0; }, toast: (s) => toast(s), changed: () => render() }, C.b);
 
   const pointsAt = (l: number) => Math.floor(Math.max(0, l) / C.per) + C.bonus.filter((b) => l >= b).length;
   const levelFor = (n: number) => { let l = 1; while (pointsAt(l) < n && l < 10 * MAX_LEVEL) l++; return l; };
@@ -304,9 +304,9 @@ export function startTraits(root: HTMLElement): void {
     nameIn.value = L.name;
     tab = q.get("tab") === "traits" || q.get("sel") || q.get("br") ? "traits" : "equip";
     root.dataset.tab = tab;
-    BLD.set(L.points, L.items);
     order = [];
     for (const i of L.traits.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []))) if (!canAdd(i)) order.push(i); // a step that breaks a rule now is left out
+    BLD.set(L.points, L.items); // after the traits: Dual Wielding changes which hands fit
     const s = byId.get(q.get("sel") ?? ""); if (s != null) { sel = s; focusNode(s); }
     const br = C.branches.findIndex((b) => b.id === q.get("br")); if (br >= 0) focusBranch(br);
   }

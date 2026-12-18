@@ -991,6 +991,8 @@ export const zh: UiStrings = {
     noMatch: "没有找到物品",
     emptySlot: "空",
     bothHands: "双手持握：{item}",
+    takesOff: "会取下：{item}",
+    upToSize: "最大尺寸 {n}",
     clearSlot: "取下",
     rarityTitle: "稀有度",
     partBase: "基础",

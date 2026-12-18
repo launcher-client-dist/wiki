@@ -23,7 +23,7 @@ function perClass(base: Stats, classes: Partial<Record<ClassKey, Stats>> | undef
   return rows.every((r) => r.v.join() === rows[0]!.v.join()) ? rows[0]!.v : rows.map((r) => r.v);
 }
 
-const TWO = new Set(BUILD.twoHanded);
+const DUAL = new Set(BUILD.dualSix);
 
 export function slimItems(items: readonly ItemData[], lang: Lang): SlimItem[] {
   return items
@@ -34,7 +34,8 @@ export function slimItems(items: readonly ItemData[], lang: Lang): SlimItem[] {
       const qs: Quality[] = v.qualities?.length ? v.qualities : [{ rarity: 0, stats: v.stats, weight: v.weight, classes: v.classes }];
       return {
         k: it.primary, id: it.id, n: dn.name, ...(dn.aid ? { a: dn.aid } : {}), icon: (v.icon ?? it.icon) as string, z: v.iconSize ?? [24, 24], slots: it.slots,
-        ...(TWO.has(it.primary) && it.slots.includes("hands") ? { two: true } : {}),
+        ...(it.slots.includes("hands") && BUILD.handSize[String(it.primary)] ? { s: BUILD.handSize[String(it.primary)] } : {}),
+        ...(it.slots.includes("hands") && DUAL.has(it.primary) ? { d: true as const } : {}),
         r: qs.map((q) => q.rarity), v: qs.map((q) => perClass(q.stats, q.classes)),
       };
     })

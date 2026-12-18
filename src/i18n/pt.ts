@@ -989,6 +989,8 @@ export const pt = {
     noMatch: "Nenhum item encontrado",
     emptySlot: "Vazio",
     bothHands: "Duas mãos: {item}",
+    takesOff: "Tira {item}",
+    upToSize: "Até tamanho {n}",
     clearSlot: "Tirar",
     rarityTitle: "Raridade",
     partBase: "Base",

@@ -56,7 +56,7 @@ const buildCfg = {
   items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
   stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
   icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
-  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
+  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, takesOff: tt.takesOff, upToSize: tt.upToSize, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
     statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
     noTraits: tt.noTraits, capacity: tt.capacity, statPointsRule: tt.statPointsRule },
   lang: LOCALE[lang],
@@ -389,6 +389,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-items button:hover, .bb-items button.cur { background: var(--hover); }
   .bb-ib { grid-area: ic; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 6px; background: var(--well); }
   .bb-in { grid-area: nm; font-weight: 600; color: var(--heading); }
+  .bb-off { display: block; font-weight: 400; font-size: 12px; color: var(--text-muted); }
   .bb-items .bb-chips { grid-area: st; }
   .bb-chips { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
   .bb-chip { display: inline-flex; align-items: center; gap: 3px; }

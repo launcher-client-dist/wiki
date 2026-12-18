@@ -5,7 +5,7 @@
  * Picked traits are listed as the game's text next to the numbers, never added to them.
  */
 import { POINTED, SLOTS, type ClassKey, type Pointed, type Slot, type Worn } from "./link.ts";
-import { BUILD, ROWS, computeStats, handBlockedBy, itemVector, pointsAt, settleHands, wear, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
+import { BUILD, ROWS, computeStats, handBlockedBy, handLimit, handSize, handsFit, otherHandItem, itemVector, pointsAt, settleHands, wear, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
 
 export interface PanelConfig {
   items: SlimItem[];
@@ -20,6 +20,8 @@ export interface PanelConfig {
 export interface Host {
   cls(): ClassKey;
   level(): number;
+  /** The Dual Wielding trait is held (a regular size-6 weapon counts 5 of the hands' 10). */
+  dual(): boolean;
   toast(s: string): void;
   changed(): void;
 }
@@ -43,6 +45,10 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
   let points: Partial<Record<Pointed, number>> = {};
   let worn: Partial<Record<Slot, Worn>> = {};
   let open: Row | null = null;
+  const handItems = C.items.filter((i) => i.slots.includes("hands"));
+  /** The smallest a hand item counts today (0 while any size-0 hand item is on offer), and the biggest size on offer. */
+  const smallest = () => Math.min(...handItems.map((i) => handSize(i, host.dual())));
+  const biggest = () => Math.max(...handItems.map((i) => handSize(i, host.dual())));
   type Row = string;
 
   const spent = () => POINTED.reduce((a, k) => a + (points[k] ?? 0), 0);
@@ -59,7 +65,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       const b = $<HTMLButtonElement>(`[data-slot="${slot}"]`);
       const w = worn[slot], it = w && find(w.item);
       const nm = C.slots[slot];
-      const blk = handBlockedBy(worn, slot, find);
+      const blk = handBlockedBy(worn, slot, find, host.dual(), smallest());
       b.disabled = !!blk;
       b.classList.toggle("blocked", !!blk);
       b.style.setProperty("--q", it ? `var(--quality-${w!.rarity})` : "var(--border)");
@@ -73,10 +79,12 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
         b.title = line;
         continue;
       }
-      b.setAttribute("aria-label", it ? `${nm}: ${it.n}, ${C.quality[w!.rarity]}` : `${nm}: ${S.emptySlot}`);
+      const lim = it ? undefined : handLimit(worn, slot, find, host.dual());
+      const limLine = lim !== undefined && lim < biggest() ? fill(S.upToSize!, { n: lim }) : "";
+      b.setAttribute("aria-label", it ? `${nm}: ${it.n}, ${C.quality[w!.rarity]}` : `${nm}: ${S.emptySlot}${limLine ? `, ${limLine}` : ""}`);
       b.innerHTML = `<span class="bb-cap" aria-hidden="true">${esc(nm)}</span>` + (it
         ? `${itemImg(it, 2)}<span class="bb-q" aria-hidden="true">${icon(`quality-${w!.rarity}`, 2)}</span>`
-        : icon(`slot-${baseSlot(slot)}`, 3));
+        : icon(`slot-${baseSlot(slot)}`, 3) + (limLine ? `<span class="bb-blk">${esc(limLine)}</span>` : ""));
       b.title = it ? `${it.n} · ${C.quality[w!.rarity]}` : nm;
     }
     void cls;
@@ -132,6 +140,12 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       `<button type="button" data-rar="${r}" class="${current === r ? "cur" : ""}" style="--q: var(--quality-${r})">${icon(`quality-${r}`, 3)}<span>${esc(C.quality[r])}</span><span class="bb-chips">${summary(it, r)}</span></button>`).join("")}</div>`;
   }
 
+  /** A small line under an item that would not fit beside the other hand's item: what picking it takes off. */
+  function takesOff(slot: Slot, it: SlimItem) {
+    const o = otherHandItem(worn, slot, find);
+    return o && !handsFit(it, o, host.dual()) ? `<small class="bb-off">${esc(fill(S.takesOff!, { item: o.n }))}</small>` : "";
+  }
+
   function renderDlg(filter = "") {
     const slot = slotOpen!;
     const w = worn[slot];
@@ -144,7 +158,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       ? `<div class="bb-sel">${itemImg(sub, 2)}<b>${esc(sub.n)}</b>${sub.a ? ` <i class="bb-aid">${esc(sub.a)}</i>` : ""}</div>${rarityBar(sub, !pending && w ? w.rarity : null)}${cur && !pending ? `<button type="button" class="tbbtn" data-clear>${esc(S.clearSlot)}</button>` : ""}`
       : "";
     $<HTMLElement>("[data-dlg-list]").innerHTML = list.length
-      ? list.map((it) => `<li><button type="button" data-item="${it.k}" class="${sub === it ? "cur" : ""}"><span class="bb-ib">${itemImg(it, 2)}</span><span class="bb-in">${esc(it.n)}${it.a ? ` <i>${esc(it.a)}</i>` : ""}</span><span class="bb-chips">${summary(it)}</span></button></li>`).join("")
+      ? list.map((it) => `<li><button type="button" data-item="${it.k}" class="${sub === it ? "cur" : ""}"><span class="bb-ib">${itemImg(it, 2)}</span><span class="bb-in">${esc(it.n)}${it.a ? ` <i>${esc(it.a)}</i>` : ""}${takesOff(slot, it)}</span><span class="bb-chips">${summary(it)}</span></button></li>`).join("")
       : `<li class="tb-empty">${esc(S.noMatch)}</li>`;
     dlg.querySelectorAll<HTMLButtonElement>("[data-item]").forEach((b) => (b.onclick = () => {
       const it = find(b.dataset.item!)!;
@@ -156,7 +170,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
   }
   const search = $<HTMLInputElement>("[data-dlg-search]");
   search.oninput = () => renderDlg(search.value);
-  function apply(slot: Slot, it: SlimItem, rarity: number) { worn = wear(worn, slot, it, rarity, find) ?? worn; close(); }
+  function apply(slot: Slot, it: SlimItem, rarity: number) { worn = wear(worn, slot, it, rarity, find, host.dual()); close(); }
   function close() { pending = null; slotOpen = null; if (dlg.open) dlg.close(); renderEquip(); renderStats(); host.changed(); }
   $<HTMLButtonElement>("[data-dlg-close]").onclick = () => { pending = null; slotOpen = null; dlg.close(); };
   dlg.addEventListener("click", (e) => { if (e.target === dlg) { pending = null; slotOpen = null; dlg.close(); } });
@@ -175,7 +189,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       : `<li class="tb-empty">${esc(S.noTraits)}</li>`;
   }
 
-  function render() { renderEquip(); renderStats(); }
+  function render() { worn = settleHands(worn, find, host.dual()); renderEquip(); renderStats(); }
   void ROWS;
   return {
     get points() { return points; },
@@ -187,7 +201,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
         const it = find(w.item);
         if (it && it.slots.includes(baseSlot(s))) worn[s] = { item: String(it.k), rarity: it.r.includes(w.rarity) ? w.rarity : it.r[0]! };
       }
-      worn = settleHands(worn, find);
+      worn = settleHands(worn, find, host.dual());
     },
     reset() { points = {}; worn = {}; },
     render, renderTraitText,

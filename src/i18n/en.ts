@@ -991,6 +991,8 @@ export const en: UiStrings = {
     noMatch: "No item found",
     emptySlot: "Empty",
     bothHands: "Both hands: {item}",
+    takesOff: "Takes off {item}",
+    upToSize: "Up to size {n}",
     clearSlot: "Take it off",
     rarityTitle: "Rarity",
     partBase: "Base",

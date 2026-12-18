@@ -26,15 +26,17 @@ export interface SlimItem {
   /** The icon's size in the game's pixels. */
   z: [number, number];
   slots: string[];
-  /** It takes both hands (the server's equipSize 8 or 10, listed in build.json). */
-  two?: boolean;
+  /** A hand item's size (the server's equipSize, from build.json; absent = 0): the two hands hold at most 10 together. */
+  s?: number;
+  /** A regular weapon of size 6: with Dual Wielding it counts 5. */
+  d?: true;
   /** Rarities the item exists in. */
   r: number[];
   v: (number[] | number[][])[];
 }
 
 export const BUILD = data as unknown as {
-  server: string; pointsPerLevel: number; levelCap: number; pointed: string[]; twoHanded: number[];
+  server: string; pointsPerLevel: number; levelCap: number; pointed: string[]; handSize: Record<string, number>; dualSix: number[];
   classes: Record<ClassKey, { base: Record<string, number>; gain: Record<Pointed, number[]> }>;
 };
 
@@ -75,25 +77,47 @@ type Lookup = (key: string) => SlimItem | undefined;
 const HANDS = ["hand1", "hand2"] as const;
 const other = (s: Slot): Slot => (s === "hand1" ? "hand2" : "hand1");
 
-/** The item in a hand when the OTHER hand holds a two-hander (that hand is blocked), else undefined. */
-export function handBlockedBy(worn: Partial<Record<Slot, Worn>>, slot: Slot, find: Lookup): SlimItem | undefined {
-  if (!(HANDS as readonly string[]).includes(slot)) return undefined;
-  const w = worn[other(slot)], it = w && find(w.item);
-  return it?.two ? it : undefined;
+const isHand = (s: Slot) => (HANDS as readonly string[]).includes(s);
+
+/** What a hand item counts toward the hands' 10: its size (none = 0), a regular size-6 weapon 5 with Dual Wielding. */
+export const handSize = (it: SlimItem | undefined, dual: boolean) => (!it ? 0 : dual && it.d ? 5 : it.s ?? 0);
+
+/** The server's rule (`hands_fit`): the two hands' sizes add up to at most 10. */
+export const handsFit = (a: SlimItem | undefined, b: SlimItem | undefined, dual: boolean) => handSize(a, dual) + handSize(b, dual) <= 10;
+
+/** The item worn in the OTHER hand, when `slot` is a hand. */
+export function otherHandItem(worn: Partial<Record<Slot, Worn>>, slot: Slot, find: Lookup): SlimItem | undefined {
+  if (!isHand(slot)) return undefined;
+  const w = worn[other(slot)];
+  return w && find(w.item);
 }
 
-/** A build as the hands allow it: a two-hander takes the other hand's item off; two two-handers: hand1 stays. */
-export function settleHands(worn: Partial<Record<Slot, Worn>>, find: Lookup): Partial<Record<Slot, Worn>> {
+/** The biggest size an item in `slot` can have beside the other hand's item (10 - its size), or undefined (not a hand, or the other hand is empty). */
+export function handLimit(worn: Partial<Record<Slot, Worn>>, slot: Slot, find: Lookup, dual: boolean): number | undefined {
+  const o = otherHandItem(worn, slot, find);
+  return o ? 10 - handSize(o, dual) : undefined;
+}
+
+/**
+ * The item in the other hand when NO hand item can go in `slot` beside it (`smallest` = the smallest size a hand item
+ * counts, from the items the page offers), else undefined. With size-0 hand items on offer this is never.
+ */
+export function handBlockedBy(worn: Partial<Record<Slot, Worn>>, slot: Slot, find: Lookup, dual: boolean, smallest: number): SlimItem | undefined {
+  const lim = handLimit(worn, slot, find, dual);
+  return lim !== undefined && lim < smallest ? otherHandItem(worn, slot, find) : undefined;
+}
+
+/** A build as the hands allow it: a pair that doesn't fit loses its right hand (hand2). */
+export function settleHands(worn: Partial<Record<Slot, Worn>>, find: Lookup, dual: boolean): Partial<Record<Slot, Worn>> {
   const out = { ...worn };
   const h1 = out.hand1 && find(out.hand1.item), h2 = out.hand2 && find(out.hand2.item);
-  if (h1?.two) delete out.hand2; else if (h2?.two) delete out.hand1;
+  if (!handsFit(h1, h2, dual)) delete out.hand2;
   return out;
 }
 
-/** Wear `it` in `slot`: refused (null) in a blocked hand; a two-hander takes the other hand's item off. */
-export function wear(worn: Partial<Record<Slot, Worn>>, slot: Slot, it: SlimItem, rarity: number, find: Lookup): Partial<Record<Slot, Worn>> | null {
-  if (handBlockedBy(worn, slot, find)) return null;
+/** Wear `it` in `slot`: never refused; in a hand, an item that doesn't fit beside the other hand's takes that one off. */
+export function wear(worn: Partial<Record<Slot, Worn>>, slot: Slot, it: SlimItem, rarity: number, find: Lookup, dual: boolean): Partial<Record<Slot, Worn>> {
   const next = { ...worn, [slot]: { item: String(it.k), rarity } };
-  if (it.two && (HANDS as readonly string[]).includes(slot)) delete next[other(slot)];
+  if (isHand(slot) && !handsFit(it, otherHandItem(worn, slot, find), dual)) delete next[other(slot)];
   return next;
 }
