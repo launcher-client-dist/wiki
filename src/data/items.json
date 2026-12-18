@@ -590,6 +590,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 5,
       "spoiler": false,
@@ -8490,6 +8495,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 100,
       "spoiler": false,
@@ -8584,6 +8594,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -8797,6 +8808,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 150,
       "spoiler": false,
@@ -8891,6 +8907,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -11316,6 +11333,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 5000,
       "spoiler": false,
@@ -11804,6 +11826,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 12,
       "spoiler": true,
@@ -14164,6 +14191,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -14838,6 +14870,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -15345,6 +15382,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 45,
       "spoiler": true,
@@ -15465,6 +15507,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 50,
       "spoiler": false,
@@ -15969,6 +16016,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 30,
       "spoiler": true,
@@ -16311,6 +16363,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 250,
       "spoiler": false,
@@ -17029,6 +17086,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 250,
       "spoiler": true,
@@ -27171,6 +27233,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -29101,6 +29168,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       22,
+       2
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 10,
       "spoiler": false,
@@ -31149,6 +31221,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 50,
       "spoiler": true,
@@ -32631,6 +32708,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       6,
+       0
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 15,
       "spoiler": false,
@@ -33620,6 +33702,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:a-ghoulish-secretary",
       "price": 100,
       "spoiler": false,
@@ -37479,6 +37566,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -38125,6 +38213,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 20,
       "spoiler": false,
@@ -41095,6 +41188,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       22,
+       2
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 40,
       "spoiler": false,
@@ -53282,6 +53380,83 @@
   },
   {
    "category": "book",
+   "icon": "/icons/items/62001.png",
+   "id": "evil-spellbook-summon-skeleton",
+   "name": {
+    "en": "Evil Spellbook: Summon Skeleton",
+    "es": "Grimorio Maligno: Convocar Esqueleto",
+    "pt": "Grimório Maligno: Convocar Esqueleto",
+    "zh": "Evil Spellbook: Summon Skeleton"
+   },
+   "primary": 62001,
+   "slots": [],
+   "slug": {
+    "en": "evil-spellbook-summon-skeleton",
+    "es": "grimorio-maligno-convocar-esqueleto",
+    "pt": "grimorio-maligno-convocar-esqueleto",
+    "zh": "evil-spellbook-summon-skeleton"
+   },
+   "sources": {
+    "buyers": [],
+    "conjured": [],
+    "drops": [
+     {
+      "amount": [
+       1,
+       1
+      ],
+      "monster": "monster:occultist-acolyte",
+      "quality": false,
+      "tier": "raro"
+     }
+    ],
+    "leftover": [],
+    "map": [],
+    "quests": [],
+    "recipes": [],
+    "shops": []
+   },
+   "subtype": {
+    "en": "Evil Books",
+    "es": "Libros Malignos",
+    "key": "EvilBooks",
+    "pt": "Livros Malignos",
+    "zh": "邪恶书籍"
+   },
+   "types": [
+    62001
+   ],
+   "uses": {
+    "leavesEmpty": [],
+    "questsRequire": [],
+    "recipes": []
+   },
+   "value": {
+    "npcPays": null,
+    "npcSells": null
+   },
+   "versions": [
+    {
+     "icon": "/icons/items/62001.png",
+     "iconSize": [
+      32,
+      32
+     ],
+     "stack": 1,
+     "stats": {},
+     "text": {
+      "en": "Its contents might give you insight\non spells, mainly the Summon Skeleton spell.",
+      "es": "Su contenido puede darte información\nsobre hechizos, principalmente el hechizo Convocar Esqueleto.",
+      "pt": "Seu conteúdo pode lhe dar insights\nsobre magias, principalmente a magia Convocar Esqueleto.",
+      "zh": "书中的内容或许能让你对法术有所领悟，\n尤其是 Summon Skeleton。"
+     },
+     "type": 62001,
+     "weight": 20.0
+    }
+   ]
+  },
+  {
+   "category": "book",
    "group": "evil-spellbook",
    "icon": "/icons/items/442.png",
    "id": "evil-spellbook-vampiric-bite",
@@ -54277,13 +54452,12 @@
    "id": "fishing-bag",
    "name": {
     "_fb": [
-     "pt",
      "es",
      "zh"
     ],
     "en": "Fishing Bag",
     "es": "Fishing Bag",
-    "pt": "Fishing Bag",
+    "pt": "Bolsa de Pesca",
     "zh": "Fishing Bag"
    },
    "primary": 61161,
@@ -56177,6 +56351,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 14,
       "spoiler": false,
@@ -58837,6 +59016,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -59610,6 +59794,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 10,
       "spoiler": true,
@@ -59640,6 +59829,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 10,
       "spoiler": true,
@@ -59700,6 +59894,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 17,
       "spoiler": false,
@@ -60665,6 +60864,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -61204,6 +61404,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -63257,6 +63458,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 350,
       "spoiler": false,
@@ -65338,6 +65544,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 185,
       "spoiler": true,
@@ -70645,6 +70856,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 20,
       "spoiler": false,
@@ -71730,6 +71946,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 15,
       "spoiler": false,
@@ -76201,6 +76422,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 400,
       "spoiler": false,
@@ -77914,6 +78140,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 75,
       "spoiler": false,
@@ -78068,6 +78299,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -88622,6 +88854,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 45,
       "spoiler": false,
@@ -89344,6 +89581,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 150,
       "spoiler": false,
@@ -89868,6 +90110,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 70,
       "spoiler": false,
@@ -94680,6 +94927,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -104315,6 +104563,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       6,
+       0
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 30,
       "spoiler": false,
@@ -115774,6 +116027,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 100,
       "spoiler": false,
@@ -116304,6 +116562,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 200,
       "spoiler": false,
@@ -118817,6 +119080,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 200,
       "spoiler": false,
@@ -119004,6 +119272,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -119314,6 +119587,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 600,
       "spoiler": true,
@@ -121803,6 +122081,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 40,
       "spoiler": false,
@@ -127748,6 +128031,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 35,
       "spoiler": false,
@@ -127928,6 +128216,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       4
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 100,
       "spoiler": false,
@@ -129709,6 +130002,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 235,
       "spoiler": true,
@@ -130827,6 +131125,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 7,
       "spoiler": false,
@@ -131374,6 +131677,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       6,
+       0
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 10,
       "spoiler": false,
@@ -145200,6 +145508,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 80,
       "spoiler": false,
@@ -145593,6 +145906,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 50,
       "spoiler": false,
@@ -145623,6 +145941,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       22,
+       2
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 50,
       "spoiler": false,
@@ -148568,6 +148891,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       22,
+       2
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 600,
       "spoiler": false,
@@ -149523,6 +149851,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       5,
+       22
+      ],
+      "multi": true,
       "npc": "npc:margery",
       "price": 450,
       "spoiler": false,
@@ -150902,6 +151235,7 @@
       "afterQuests": [
        "quest:q1212"
       ],
+      "multi": true,
       "npc": "npc:loke",
       "price": 10000,
       "spoiler": true,
@@ -151621,6 +151955,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       0,
+       3
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 85,
       "spoiler": false,
@@ -152611,6 +152950,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 5,
       "spoiler": false,
@@ -163154,6 +163498,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:hoder",
       "price": 3,
       "spoiler": false,
@@ -166492,6 +166841,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       4,
+       0
+      ],
+      "multi": true,
       "npc": "npc:zebulon",
       "price": 200,
       "spoiler": false,
@@ -166940,6 +167294,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       6,
+       0
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 25,
       "spoiler": false,
@@ -170422,6 +170781,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 20,
       "spoiler": true,
@@ -170712,6 +171076,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 100,
       "spoiler": true,
@@ -171339,6 +171708,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 200,
       "spoiler": true,
@@ -171369,6 +171743,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 250,
       "spoiler": true,
@@ -171554,6 +171933,11 @@
     "shops": [
      {
       "afterQuests": [],
+      "hours": [
+       8,
+       5
+      ],
+      "multi": true,
       "npc": "npc:amlon",
       "price": 500,
       "spoiler": true,
@@ -171742,6 +172126,11 @@
      },
      {
       "afterQuests": [],
+      "hours": [
+       6,
+       0
+      ],
+      "multi": true,
       "npc": "npc:benedict",
       "price": 750,
       "spoiler": false,

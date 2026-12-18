@@ -16,6 +16,7 @@
  "/en/hunts/tourmaline-shafts-ghost-floor-6/": "/en/hunts/tourmaline-shafts-ghost-and-ghoul-floor-6/",
  "/en/hunts/wheat-fields-underground-skeleton-and-ghoul/": "/en/hunts/wheat-fields-underground-ghoul-and-skeleton/",
  "/en/items/outfit-change/": "/en/items/",
+ "/en/traits/geomancer/": "/en/traits/necromancer/",
  "/es/cacerias/ancient-tombs-skeleton-and-thug/": "/es/cacerias/tumbas-antiguas-ghoul-y-skeleton/",
  "/es/cacerias/draughtwood-banshee/": "/es/cacerias/draughtwood-banshee-y-ghoul/",
  "/es/cacerias/edmund-s-cottage-underground-skeleton-and-ghoul/": "/es/cacerias/cabana-de-edmund-subsuelo-ghoul-y-skeleton/",
@@ -33,6 +34,7 @@
  "/es/cacerias/tourmaline-shafts-ghost-floor-6/": "/es/cacerias/pozos-de-turmalina-ghost-y-ghoul-piso-6/",
  "/es/cacerias/wheat-fields-underground-skeleton-and-ghoul/": "/es/cacerias/campos-de-trigo-subsuelo-ghoul-y-skeleton/",
  "/es/objetos/cambio-de-atuendo/": "/es/objetos/",
+ "/es/talentos/geomante/": "/es/talentos/nigromante/",
  "/pt/cacadas/a-cidadela-ghost-andar-1/": "/pt/cacadas/a-cidadela-ghost-e-ghoul/",
  "/pt/cacadas/a-cidadela-ghost-andar-5/": "/pt/cacadas/a-cidadela-ghost/",
  "/pt/cacadas/a-cidadela-ghoul-e-ghost/": "/pt/cacadas/a-cidadela-ghoul/",
@@ -50,6 +52,7 @@
  "/pt/cacadas/pocos-de-turmalina-ghost-e-ghoul/": "/pt/cacadas/pocos-de-turmalina-ghost-e-ghoul-andar-8/",
  "/pt/cacadas/tumbas-antigas-skeleton-e-thug/": "/pt/cacadas/tumbas-antigas-ghoul-e-skeleton/",
  "/pt/itens/mudanca-de-roupa/": "/pt/itens/",
+ "/pt/talentos/geomante/": "/pt/talentos/necromante/",
  "/zh/hunts/ancient-tombs-skeleton-and-thug/": "/zh/hunts/ancient-tombs-ghoul-and-skeleton/",
  "/zh/hunts/draughtwood-banshee/": "/zh/hunts/draughtwood-banshee-and-ghoul/",
  "/zh/hunts/edmund-s-cottage-underground-skeleton-and-ghoul/": "/zh/hunts/edmund-s-cottage-underground-ghoul-and-skeleton/",
@@ -66,5 +69,6 @@
  "/zh/hunts/tourmaline-shafts-ghost-floor-13/": "/zh/hunts/tourmaline-shafts-ghost/",
  "/zh/hunts/tourmaline-shafts-ghost-floor-6/": "/zh/hunts/tourmaline-shafts-ghost-and-ghoul-floor-6/",
  "/zh/hunts/wheat-fields-underground-skeleton-and-ghoul/": "/zh/hunts/wheat-fields-underground-ghoul-and-skeleton/",
- "/zh/items/outfit-change/": "/zh/items/"
+ "/zh/items/outfit-change/": "/zh/items/",
+ "/zh/traits/geomancer/": "/zh/traits/necromancer/"
 }

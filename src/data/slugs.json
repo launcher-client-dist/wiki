@@ -3029,6 +3029,12 @@
   "pt": "grimorio-maligno-convocar-morte",
   "zh": "evil-spellbook-summon-death"
  },
+ "item:evil-spellbook-summon-skeleton": {
+  "en": "evil-spellbook-summon-skeleton",
+  "es": "grimorio-maligno-convocar-esqueleto",
+  "pt": "grimorio-maligno-convocar-esqueleto",
+  "zh": "evil-spellbook-summon-skeleton"
+ },
  "item:evil-spellbook-vampiric-bite": {
   "en": "evil-spellbook-vampiric-bite",
   "es": "grimorio-maligno-mordisco-vampirico",

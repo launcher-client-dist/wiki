@@ -19814,6 +19814,16 @@
       1,
       1
      ],
+     "item": "evil-spellbook-summon-skeleton",
+     "quality": false,
+     "tier": "raro",
+     "unique": true
+    },
+    {
+     "amount": [
+      1,
+      1
+     ],
      "item": "gambeson",
      "quality": true,
      "tier": "raro",
