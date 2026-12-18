@@ -12,7 +12,7 @@
 import { execSync } from "node:child_process";
 import { ui, fill } from "../../i18n/index.ts";
 import { LANGS, type Lang, type Localized } from "../i18n.ts";
-import { absoluteUrl, NAV_KINDS, sectionPath } from "../routes.ts";
+import { absoluteUrl, builderPath, NAV_KINDS, sectionPath } from "../routes.ts";
 import { ITEMS, siteData, STUB_BY_REF } from "../site-registry.ts";
 import { appearsIn } from "../entities/appears.ts";
 import type { InverseType } from "../entities/reverse.ts";
@@ -635,7 +635,7 @@ async function trait(ref: string, lang: Lang): Promise<Json> {
     excludes: await links(excludes(tr).map((o) => traitRef(o.id)), lang),
     opens: await links(leadsTo(tr.id).map((o) => traitRef(o.id)), lang),
     spells: await links(tr.spells, lang),
-    builder: absoluteUrl(`${sectionPath("trait", lang)}?sel=${tr.id}`),
+    builder: absoluteUrl(`${builderPath(lang)}?sel=${tr.id}`),
     builderTitle: t.traits.builderTitle,
     guides: await guidesFor(ref, lang),
   };

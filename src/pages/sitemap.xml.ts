@@ -4,7 +4,7 @@
  */
 import type { APIRoute } from "astro";
 import { DEFAULT_LANG, HREFLANG, LANGS, type Lang } from "../lib/i18n.ts";
-import { absoluteUrl, alternatesBy, homeAlternates, sectionAlternates, SHIPPED_KINDS, type Alternates } from "../lib/routes.ts";
+import { absoluteUrl, alternatesBy, builderPath, homeAlternates, sectionAlternates, SHIPPED_KINDS, type Alternates } from "../lib/routes.ts";
 import { mapPath } from "../lib/map/links.ts";
 import { recipesPath } from "../lib/recipes/data.ts";
 import { housesPath } from "../lib/houses/data.ts";
@@ -17,6 +17,7 @@ export const GET: APIRoute = async () => {
   pages.push({ alternates: alternatesBy(mapPath) });
   pages.push({ alternates: alternatesBy(recipesPath) });
   pages.push({ alternates: alternatesBy(housesPath) });
+  pages.push({ alternates: alternatesBy(builderPath) });
   const seen = new Set<string>();
   for (const g of guides) {
     if (seen.has(g.ref)) continue;

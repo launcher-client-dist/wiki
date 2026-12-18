@@ -18,7 +18,7 @@ import GuidesFor from "../../../components/entity/GuidesFor.astro";
 import InGameName from "../../../components/entity/InGameName.astro";
 import { ui, fill } from "../../../i18n/index.ts";
 import { HREFLANG, LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
-import { absoluteUrl, homePath, SECTIONS, sectionPath } from "../../../lib/routes.ts";
+import { absoluteUrl, builderPath, homePath, SECTIONS } from "../../../lib/routes.ts";
 import { siteData } from "../../../lib/site-registry.ts";
 import { allNames, displayName, nameWithAid } from "../../../lib/names.ts";
 import { allRanksText, BRANCHES, excludes, gameText, leadsTo, rankText, TRAIT, TRAITS, traitRef, type TraitNeed } from "../../../lib/traits/data.ts";
@@ -38,7 +38,7 @@ const alternates = Object.fromEntries(LANGS.map((l) => [l, registry.url(ref, l)!
 const num = (v: number) => v.toLocaleString(LOCALE[lang]);
 const branch = BRANCHES[tr.branch]!;
 const bname = gameText(branch.name, lang);
-const builder = sectionPath("trait", lang);
+const builder = builderPath(lang);
 const txt = gameText(tr.text, lang);
 const heroText = allRanksText(tr, lang);
 const info = tr.info ? gameText(tr.info, lang) : null;

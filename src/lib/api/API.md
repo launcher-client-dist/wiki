@@ -108,7 +108,7 @@ Then, by kind (each field only when the page shows it):
   `value` what {0} shows, null when the game has none yet, `text` the game's text at that rank, `needs`: slots, each
   `{oneOf, traits: [{trait, rank}]}`, every slot needed, any one trait of a `oneOf` slot enough), `info` (the trait's "?"
   button), `excludes` (traits it can't be held with), `opens` (traits that need it), `spells` (named by its text),
-  `builder` (the trait builder with it picked), `guides`.
+  `builder` (the build builder, /builder/, with it picked), `guides`.
 
 ## Example
 

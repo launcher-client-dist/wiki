@@ -39,6 +39,13 @@ export function sectionPath(kind: EntityKind, lang: Lang): string {
   return `/${lang}/${SECTIONS[kind].slug[lang]}/`;
 }
 
+/** The build builder's own page: /pt/builder/ (the same word in every language; the trait section's index lists the traits). */
+export const BUILDER_SLUG = "builder";
+
+export function builderPath(lang: Lang): string {
+  return `/${lang}/${BUILDER_SLUG}/`;
+}
+
 export function entityPath(kind: EntityKind, slug: string, lang: Lang): string {
   return `${sectionPath(kind, lang)}${slug}/`;
 }

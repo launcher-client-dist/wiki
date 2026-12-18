@@ -1,5 +1,5 @@
 /**
- * The trait builder (/pt/talentos/ …): the game's Traits window as an SVG, a level field that sets the points (the
+ * The build builder's page code (/pt/builder/ …; the trait section /pt/talentos/ lists the traits and forwards old builder links here): the game's Traits window as an SVG, a level field that sets the points (the
  * server's rule: one every `per` levels plus one at each bonus level), and a build that lives in the query string so it
  * can be shared:
  *   ?lv=40&n=Name&c=rogue&b=two-handed-grip*3.one-hand-combat.two-handed-grip

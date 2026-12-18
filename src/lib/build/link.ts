@@ -1,5 +1,5 @@
 /**
- * The build builder's link (/pt/talentos/?lv=30&n=Name&c=knight&b=<traits>&p=<points>&i=<items>). Pure: no page, no DOM.
+ * The build builder's link (/pt/builder/?lv=30&n=Name&c=knight&b=<traits>&p=<points>&i=<items>). Pure: no page, no DOM.
  *   lv  level; n  the build's name; c  the class; b  the trait points in the order they were spent, by the trait's own
  *       id, "*N" for N in a row, "." between (the link every shared trait build already has: it still opens);
  *   p  the stat points: "<stat>*N" joined by "."  (health*10.magic*4);

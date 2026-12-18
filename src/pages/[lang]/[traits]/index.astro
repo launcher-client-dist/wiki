@@ -1,25 +1,20 @@
 ---
 /**
- * The build builder (it replaced the trait builder at the same address; every old trait link opens in it): class and level,
- * stat points, the equipment with its rarity, the stats panel, the trait tree and one link for all of it. Below, the
- * tree and the trait builder's old list. The trait tree and the trait builder: /pt/talentos/, /en/traits/, /es/talentos/, /zh/traits/. The page renders what a
- * reader without JavaScript (or a search engine) needs: the title, the points rule and every trait by branch, each with
- * its icon, its text at every rank and a link to its page. The builder itself is src/lib/traits/app.ts; the build is
- * shared in the query string (?lv=40&b=<trait id>*3.<trait id>…), the canonical URL stays the bare page. Data:
- * src/data/traits.json (the live tree, the Season's: the server's table and the game client's window, texts and icons).
+ * The trait section's index: /pt/talentos/, /en/traits/, /es/talentos/, /zh/traits/. Every trait by branch, each with its
+ * icon, its text at every rank and a link to its page, and a button to the build builder (/pt/builder/ …), which is where
+ * the tree is played with. The builder used to live at this address, so a link that carries a build in its query (any
+ * query at all: lv, n, c, b, p, i, sel, br, tab) is forwarded at once, in the head before paint, to the builder with the
+ * same query and hash; the bare page (and #b-<branch> anchors into the list) stays here. Data: src/data/traits.json (the
+ * live tree, the Season's: the server's table and the game client's window, texts and icons).
  */
 import PageShell from "../../../components/layout/PageShell.astro";
 import GameIcon from "../../../components/ui/GameIcon.astro";
 import { ui, fill } from "../../../i18n/index.ts";
 import { LANGS, LOCALE, type Lang } from "../../../lib/i18n.ts";
-import { homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
+import { builderPath, homePath, SECTIONS, sectionAlternates, sectionPath } from "../../../lib/routes.ts";
 import { siteData } from "../../../lib/site-registry.ts";
 import { displayName } from "../../../lib/names.ts";
-import iconSizes from "../../../data/ui-icons.json";
-import { ITEMS } from "../../../lib/site-registry.ts";
-import { statLabel } from "../../../lib/items/data.ts";
-import { slimItems } from "../../../lib/build/items.ts";
-import { allRanksText, BRANCHES, gameText, TRAITS, TRAITS_FILE, TRAIT_ICONS, traitPoints, traitRef } from "../../../lib/traits/data.ts";
+import { allRanksText, BRANCHES, gameText, TRAITS, TRAITS_FILE, traitPoints, traitRef } from "../../../lib/traits/data.ts";
 
 export function getStaticPaths() {
   return LANGS.map((lang) => ({ params: { lang, traits: SECTIONS.trait.slug[lang] } }));
@@ -29,274 +24,61 @@ const t = ui(lang);
 const tt = t.traits;
 const { registry } = await siteData();
 
-/** The game's four classes, in the order the player meets them (a label on the build: the tree is the same). */
-const CLASSES = (["squire", "mage", "rogue", "knight"] as const).map((key) => ({ key, name: t.item.classes[key] }));
 const nameOf = (id: string) => displayName(registry.require(traitRef(id)).name, "trait", lang).name;
-const traits = TRAITS.map((x) => ({
-  id: x.id, name: nameOf(x.id), text: gameText(x.text, lang).text, href: registry.url(traitRef(x.id), lang)!,
-  max: x.max, branch: x.branch, root: x.root, seasonal: x.seasonal, x: x.x, y: x.y, icon: x.icon,
-}));
-const index = new Map(TRAITS.map((x, i) => [x.id, i]));
-const ranks = TRAITS.map((x) => x.ranks.map((r) => ({
-  v: r.v, req: r.req.map((slot) => slot.map(([id, n]) => [index.get(id)!, n])), ex: r.ex.map(([id, n]) => [index.get(id)!, n]),
-})));
 const SHEET = TRAITS_FILE.sheet;
-/** The no-JS list's icon: the sheet at 2x the game. */
+/** The list's icon: the sheet at 2x the game. */
 const iconStyle = (i: number) => `background-position:-${(i % SHEET.cols) * SHEET.w * 2}px -${Math.floor(i / SHEET.cols) * SHEET.h * 2}px;background-size:${SHEET.width * 2}px ${SHEET.height * 2}px`;
-const branches = BRANCHES.map((b) => ({ id: b.id, name: gameText(b.name, lang).text }));
-const pad = 120;
-const xs = TRAITS.map((x) => x.x), ys = TRAITS.map((x) => x.y);
-const bounds = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + 2 * pad, Math.max(...ys) - Math.min(...ys) + 2 * pad];
 const P = TRAITS_FILE.points;
 const listFmt = new Intl.ListFormat(LOCALE[lang], { type: "conjunction" });
 const rule = fill(tt.rule, { per: P.perLevels, bonus: listFmt.format(P.bonusLevels.map(String)), lv: 30, n: traitPoints(30) });
-const slotNames = { ...t.item.slot, hand1: tt.hand1, hand2: tt.hand2 };
-const STATK = ["health", "mana", "armor", "defense", "attackSpeed", "hpRegen", "mpRegen", "skill", "magic"] as const;
-const buildCfg = {
-  items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
-  stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
-  icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
-  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, takesOff: tt.takesOff, upToSize: tt.upToSize, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
-    statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
-    noTraits: tt.noTraits, capacity: tt.capacity, statPointsRule: tt.statPointsRule },
-  lang: LOCALE[lang],
-};
-const items = slimItems(ITEMS.items, lang);
-const config = {
-  b: buildCfg,
-  version: TRAITS_FILE.client, per: P.perLevels, bonus: P.bonusLevels, branches, traits: traits.map((x, i) => ({ ...x, ranks: ranks[i] })),
-  icons: TRAIT_ICONS, sheet: SHEET, bounds, classes: CLASSES,
-  s: {
-    pointsOf: tt.pointsOf, points: tt.points, copied: tt.copied, pick: tt.pick, req: tt.req, anyOf: tt.anyOf, excl: tt.excl, none: tt.none,
-    minLevel: tt.minLevel, noPoints: tt.noPoints, locked: tt.locked, blocked: tt.blocked, dependent: tt.dependent, lvShort: tt.lvShort,
-    noText: tt.noText, add: tt.add, remove: tt.remove,
-    rankN: tt.rankN, current: tt.current, next: tt.next,
-    saved: tt.saved, updated: tt.updated, link: tt.link, deleteBuild: tt.deleteBuild, confirmDel: tt.confirmDel, noSaved: tt.noSaved, needName: tt.needName, storageOff: tt.storageOff,
-    seasonal: tt.seasonal, seasonalTip: tt.seasonalTip, openPage: tt.openPage,
-  },
-};
-const byBranch = branches.map((b, s) => ({ ...b, s, traits: traits.filter((x) => x.branch === s).sort((a, c) => Number(c.root) - Number(a.root) || Math.hypot(a.x, a.y) - Math.hypot(c.x, c.y)) }));
-const title = tt.builderTitle;
-const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", name: `${title} · ${t.siteName}`, description: tt.description, inLanguage: lang, applicationCategory: "GameApplication", url: sectionPath("trait", lang) }];
+const byBranch = BRANCHES.map((b, s) => ({
+  id: b.id, name: gameText(b.name, lang).text, s,
+  traits: TRAITS.filter((x) => x.branch === s)
+    .map((x) => ({ x, name: nameOf(x.id), href: registry.url(traitRef(x.id), lang)! }))
+    .sort((a, c) => Number(c.x.root) - Number(a.x.root) || Math.hypot(a.x.x, a.x.y) - Math.hypot(c.x.x, c.x.y)),
+}));
+const builder = builderPath(lang);
+/** Forwards an old builder link: the same query and hash at the builder's address. Inline, so it runs before the page paints. */
+const forward = `if (location.search.length > 1) location.replace(${JSON.stringify(builder)} + location.search + location.hash);`;
 ---
-<PageShell lang={lang} title={title} description={tt.description} alternates={sectionAlternates("trait")} current="trait" mainClass="tb-main"
-  jsonLd={jsonLd} crumbs={[{ label: t.home, href: homePath(lang) }, { label: tt.title, href: sectionPath("trait", lang) }]}>
-  <div class="tbapp" data-traitapp data-config={JSON.stringify(config)}>
-    <script type="application/json" data-items set:html={JSON.stringify(items)}></script>
-    <div class="tbbar">
-      <h1 class="tbtitle"><span class="ti"><GameIcon name="class" fit={24} /></span><span>{title}<span class="tbname" data-build-title hidden></span></span></h1>
-      <div class="tbgrp bb-classes" role="group" aria-label={tt.classPick}>
-        {CLASSES.map((c) => <button type="button" class="bb-cls" data-class={c.key} aria-pressed="false"><GameIcon name={`class-${c.key}`} fit={30} /><span>{c.name}</span></button>)}
-      </div>
-      <div class="tbgrp">
-        <span class="tb-small" id="tb-level-label">{tt.level}</span>
-        <div class="tblvl">
-          <button type="button" data-level-down aria-label="−1">−</button>
-          <input type="number" min="1" max="200" value="30" inputmode="numeric" data-level aria-labelledby="tb-level-label" />
-          <button type="button" data-level-up aria-label="+1">+</button>
-        </div>
-      </div>
-      <div class="tbgrp"><span class="tbpts" data-points aria-live="polite">0 / {traitPoints(30)}</span><span class="tb-small">{tt.title}</span></div>
-      <div class="tbgrp tbtools">
-        <button type="button" class="tbbtn" data-reset>{tt.reset}</button>
-        <button type="button" class="tbbtn primary" data-share>{tt.share}</button>
-      </div>
-    </div>
-    <div class="bb-tabs" role="tablist">
-      <button type="button" role="tab" data-tab="equip" aria-selected="true">{tt.tabEquip}</button>
-      <button type="button" role="tab" data-tab="traits" aria-selected="false">{tt.tabTraits}</button>
-    </div>
-    <div class="bb-grid">
-      <section class="bb-equip" aria-label={tt.equipTitle}>
-        <h2>{tt.equipTitle}</h2>
-        <div class="bb-fig">
-          {["neck", "head", "back", "hand1", "body", "hand2", "ring", "legs", "ammo", "", "feet", ""].map((sl) => sl ? <button type="button" class={`bb-slot s-${sl}`} data-slot={sl}></button> : <span></span>)}
-        </div>
-        <p class="tb-small">{tt.itemNote}</p>
-      </section>
-      <section class="bb-stats" aria-label={tt.statsTitle}>
-        <h2>{tt.statsTitle}</h2>
-        <div class="bb-sp"><span>{tt.statPointsTitle}</span><span data-spleft></span></div>
-        <p class="tb-small bb-rule" data-sprule></p>
-        <ul class="bb-list" data-stats></ul>
-        <p class="tb-small">{tt.abilityFoot}</p>
-        <p class="tb-small">{tt.statsHint}</p>
-        <h3>{tt.traitsTextTitle}</h3>
-        <p class="tb-small">{tt.traitsTextNote}</p>
-        <ul class="bb-tt" data-trait-text></ul>
-      </section>
-      <div class="bb-tree">
-    <div class="tbbody">
-      <div class="tbstage">
-        <svg data-svg viewBox={bounds.join(" ")} role="img" aria-label={tt.treeLabel}></svg>
-        <div class="tbchips" role="group" aria-label={tt.branchesLabel}>
-          {branches.map((b, s) => <button type="button" data-branch={s} style={`--c: var(--branch-${s})`}>{b.name}</button>)}
-        </div>
-        <div class="tbtip" data-tip hidden></div>
-        <div class="tbzoom">
-          <button type="button" data-zoom-in aria-label={tt.zoomIn} title={tt.zoomIn}>+</button>
-          <button type="button" data-zoom-out aria-label={tt.zoomOut} title={tt.zoomOut}>−</button>
-          <button type="button" data-zoom-fit aria-label={tt.fit} title={tt.fit}>⤢</button>
-        </div>
-      </div>
-      <aside class="tbside">
-        <section class="tbcard" data-card><p class="tb-empty">{tt.pick}</p></section>
-        <section>
-          <h3>{tt.myBuilds}</h3>
-          <form class="tbsave" data-save>
-            <input type="text" maxlength="60" data-build-name placeholder={tt.buildName} aria-label={tt.buildName} autocomplete="off" />
-            <button type="submit" class="tbbtn">{tt.save}</button>
-          </form>
-          <ul class="tbsaved" data-saved><li class="tb-empty">{tt.noSaved}</li></ul>
-          <p class="tb-small">{tt.savedNote}</p>
-        </section>
-        <section><h3>{tt.build}</h3><div class="tbsum" data-sum><p class="tb-empty">{tt.none}</p></div></section>
-        <section><h3>{tt.plan}</h3><ol class="tbplan" data-plan></ol></section>
-      </aside>
-    </div>
-      </div>
-    </div>
-    <dialog class="bb-dlg" data-dlg aria-labelledby="bb-dlg-title">
-      <div class="bb-dh"><h2 id="bb-dlg-title" data-dlg-title></h2><button type="button" class="tbbtn" data-dlg-close>{tt.close}</button></div>
-      <input type="search" class="bb-search" data-dlg-search placeholder={tt.search} aria-label={tt.search} autocomplete="off" />
-      <div data-dlg-pick></div>
-      <ul class="bb-items" data-dlg-list></ul>
-    </dialog>
-    <div class="tbtoast" data-toast role="status"></div>
-  </div>
-  <section class="container tblist" aria-labelledby="tb-all">
+<PageShell lang={lang} title={tt.title} description={tt.listDescription} alternates={sectionAlternates("trait")} current="trait"
+  crumbs={[{ label: t.home, href: homePath(lang) }, { label: tt.title, href: sectionPath("trait", lang) }]}>
+  <script slot="head" is:inline set:html={forward}></script>
+  <div class="container tblist">
+    <header class="tbhead">
+      <h1>{tt.title}</h1>
+      <a class="tbgo" href={builder}><GameIcon name="class" fit={24} /><span>{tt.openBuilder}</span></a>
+    </header>
+    <p>{rule} {fill(tt.source, { v: TRAITS_FILE.client })}</p>
     <h2 id="tb-all">{tt.allTitle}</h2>
-    <p class="tbnojs">{tt.noScript}</p>
-    <p>{tt.intro} {rule} {fill(tt.source, { v: TRAITS_FILE.client })}</p>
     {byBranch.map((br) => (
       <details id={`b-${br.id}`} style={`--c: var(--branch-${br.s})`}>
         <summary><span class="bdot" aria-hidden="true"></span>{br.name} <span class="tb-small">({br.traits.length})</span></summary>
         <ul class="tbl">
-          {br.traits.map((x) => (
+          {br.traits.map(({ x, name, href }) => (
             <li>
-              <a href={x.href} class="tbl-name"><span class="tbico" style={iconStyle(x.icon)} aria-hidden="true"></span><span>{x.name}</span></a>
+              <a href={href} class="tbl-name"><span class="tbico" style={iconStyle(x.icon)} aria-hidden="true"></span><span>{name}</span></a>
               <span class="tbl-meta tb-small">{x.max > 1 ? fill(t.trait.ranksN, { n: x.max }) : t.trait.oneRank}{x.seasonal && <> · <span class="tb-ssn" title={tt.seasonalTip}>{tt.seasonal}</span></>}</span>
-              <span class="tbl-text">{allRanksText(TRAITS[index.get(x.id)!]!, lang)}</span>
+              <span class="tbl-text">{allRanksText(x, lang)}</span>
             </li>
           ))}
         </ul>
       </details>
     ))}
-  </section>
+  </div>
 </PageShell>
 
-<script>
-  import { startTraits } from "../../../lib/traits/app.ts";
-  const el = document.querySelector<HTMLElement>("[data-traitapp]");
-  if (el) startTraits(el);
-</script>
-
 <style is:global>
-  .tb-main > .container:first-child { display: none; } /* the breadcrumbs: the bar names the page */
-  .tbapp { position: relative; border-bottom: var(--bw) solid var(--border); background: var(--bg-deep); }
-  .tbbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 10px 16px; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
-  .tbtitle { display: flex; align-items: center; gap: 10px; margin: 0 auto 0 0; font: var(--display-weight) 1.5rem / 1 var(--font-display); color: var(--heading); white-space: nowrap; }
-  .tbtitle .ti { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 9px; background: var(--well); color: var(--accent-text); }
-  .tbname { display: block; margin-top: 4px; font: 600 var(--fs-sm) / 1.2 var(--font-body); color: var(--accent-text); max-width: 32ch; overflow: hidden; text-overflow: ellipsis; }
-  .tbgrp { display: flex; align-items: center; gap: 8px; }
   .tb-small { font-size: var(--fs-xs); color: var(--text-muted); }
-  .tblvl { display: flex; align-items: center; border: var(--bw) solid var(--border); border-radius: var(--r-m); overflow: hidden; background: var(--input-bg, var(--surface-2)); }
-  .tblvl button { width: 40px; height: 40px; border: 0; background: transparent; color: var(--text); cursor: pointer; font-size: 1.25rem; }
-  .tblvl button:hover { background: var(--hover); }
-  .tblvl input { width: 60px; height: 40px; border: 0; background: transparent; color: var(--text); text-align: center; font: 700 1.1rem var(--font-num, var(--font-body)); -moz-appearance: textfield; }
-  .tblvl input::-webkit-inner-spin-button, .tblvl input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-  .tbpts { font: var(--display-weight) 1.4rem / 1 var(--font-display); color: var(--accent-text); white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .tbpts.over { color: var(--danger); }
-  .tbbtn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; white-space: nowrap; }
-  .tbbtn:hover { border-color: var(--border-strong); background: var(--hover); }
-  .tbbtn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-  .tbbtn.primary:hover { background: var(--accent-hover); }
-  .tbapp :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-  .tbbody { display: grid; grid-template-columns: minmax(0, 1fr) 360px; height: clamp(560px, 82vh, 860px); min-height: 0; border-top: var(--bw) solid var(--border); }
-  .tbstage { position: relative; overflow: hidden; touch-action: none; background: radial-gradient(circle at 50% 50%, var(--surface-2) 0, var(--bg-deep) 75%); color: var(--text); }
-  .tbstage svg { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; user-select: none; font-family: var(--font-body); }
-  .tbstage svg.drag { cursor: grabbing; }
-  .tbstage .tn { cursor: pointer; }
-  .tbstage .tn image { image-rendering: pixelated; }
-  .tbstage .tn.off svg { filter: saturate(.7) brightness(.8); }
-  .tbstage .tn.bl { opacity: .5; }
-  .tbstage .tn.bl svg { filter: grayscale(1) brightness(.6); }
-  .tbstage .ln { stroke: currentColor; stroke-opacity: .22; stroke-width: 2; }
-  .tbstage .ln.on { stroke: var(--c); stroke-opacity: .95; stroke-width: 5; }
-  .tbstage .fr { fill: var(--surface); stroke: var(--border-strong); stroke-width: 2; }
-  .tbstage .tn.own .fr { stroke: var(--c); stroke-width: 4; }
-  .tbstage .tn.av .fr { stroke: var(--accent); stroke-width: 4; }
-  .tbstage .tn.bl .fr { stroke: var(--danger); }
-  .tbstage .tn:hover .fr { stroke: var(--heading); }
-  .tbstage .tn.sel .fr { stroke: var(--heading); stroke-width: 6; }
-  .tbstage .x { stroke: var(--danger); stroke-width: 6; stroke-linecap: round; fill: none; }
-  .tbstage .ssn { fill: var(--accent); }
-  .tbstage .pill { fill: var(--surface-2); stroke: var(--border-strong); stroke-width: 2; }
-  .tbstage .pill.on { fill: var(--c); stroke: var(--c); }
-  .tbstage .pt { fill: currentColor; }
-  .tbstage .pt.on { fill: var(--bg-deep); }
-  .tbstage .lbl { display: none; fill: currentColor; paint-order: stroke; stroke: var(--bg-deep); stroke-width: 4px; }
-  .tbstage svg.labels .lbl { display: block; }
-  .tbchips { position: absolute; left: 10px; top: 10px; right: 70px; display: flex; flex-wrap: wrap; gap: 6px; }
-  .tbchips button { font-size: var(--fs-xs); min-height: 30px; padding: 0 10px; border-radius: var(--r-pill); border: 2px solid var(--c); background: color-mix(in srgb, var(--surface) 88%, transparent); color: var(--text); cursor: pointer; }
-  .tbzoom { position: absolute; right: 12px; bottom: 12px; display: flex; flex-direction: column; gap: 6px; }
-  .tbzoom button { width: 44px; height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font-size: 1.25rem; box-shadow: var(--shadow-1); }
-  .tbside { border-left: var(--bw) solid var(--border); background: var(--surface); padding: 16px; display: flex; flex-direction: column; gap: 18px; overflow: auto; }
-  .tbside h3 { margin: 0 0 6px; font: var(--display-weight) 1.1rem / 1.2 var(--font-display); color: var(--heading); }
-  .tbcard h2 { margin: 0; font: var(--display-weight) 1.35rem / 1.15 var(--font-display); color: var(--c); }
-  .tbcard h2 a { color: inherit; text-decoration: none; }
-  .tbcard h2 a:hover { text-decoration: underline; }
-  .tb-page { margin: 10px 0 0; font-size: var(--fs-sm); }
-  .tb-any { font-weight: 600; }
-  .tb-req a { color: inherit; }
   .tb-ssn { display: inline-block; padding: 0 6px; border-radius: var(--r-pill); background: var(--accent); color: var(--on-accent); font-size: 11px; font-weight: 700; line-height: 1.6; }
-  .tb-desc { margin: 8px 0 10px; }
-  .tbtip { position: absolute; left: 0; top: 0; z-index: 5; width: max-content; max-width: min(380px, calc(100% - 16px)); padding: 10px 12px; border-radius: var(--r-m); background: var(--popover-bg, var(--surface)); color: var(--text); border: var(--bw) solid var(--border); box-shadow: var(--shadow-2); pointer-events: none; font-size: var(--fs-sm); }
-  .tbtip > b { display: block; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); color: var(--c); }
-  .tbtip .tb-small { color: var(--text-muted); }
-  .tbtip .tb-desc { margin: 6px 0 0; }
-  .tb-ranks { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: var(--fs-sm); }
-  .tb-ranks th { text-align: left; white-space: nowrap; font-weight: 600; padding: 4px 10px 4px 6px; vertical-align: top; }
-  .tb-ranks td { padding: 4px 6px; }
-  .tb-ranks tr + tr { border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
-  .tb-ranks em { display: block; font-style: normal; font-size: 11px; font-weight: 500; opacity: .8; }
-  .tb-ranks tr.cur { background: color-mix(in srgb, var(--accent) 22%, transparent); }
-  .tb-ranks tr.cur th { color: inherit; }
-  .tb-ranks tr.nx { outline: 1px dashed var(--accent); outline-offset: -1px; }
-  .tb-vals { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
-  .tb-vals span { padding: 2px 8px; border-radius: var(--r-s); border: var(--bw) solid var(--border); font-variant-numeric: tabular-nums; }
-  .tb-vals span.cur { background: var(--accent); color: var(--on-accent); border-color: var(--accent); font-weight: 700; }
-  .tb-req { padding: 0; margin: 6px 0; list-style: none; }
-  .tb-req li { margin: 2px 0; }
-  .tbapp .ok { color: var(--callout-tip, #2f9e5a); } .tbapp .no { color: var(--danger); }
-  .tb-warn { border-left: 3px solid var(--danger); padding: 6px 10px; background: color-mix(in srgb, var(--danger) 12%, transparent); border-radius: var(--r-xs); font-size: var(--fs-sm); margin: 8px 0; }
-  .tb-act { display: flex; gap: 8px; margin-top: 8px; }
-  .tb-act button { flex: 1; min-height: 44px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 1.2rem; font-weight: 700; }
-  .tb-act button.plus { border-color: var(--accent); color: var(--accent-text); }
-  .tb-act button:disabled { opacity: .35; cursor: not-allowed; }
-  .tbsum { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tbsum button { font-size: var(--fs-xs); padding: 3px 9px; border-radius: var(--r-pill); border: 2px solid var(--c); background: transparent; color: var(--text); cursor: pointer; }
-  .tb-full { width: 100%; margin: 6px 0 0; }
-  .tbsave { display: flex; gap: 6px; margin-bottom: 8px; }
-  .tbsave input { flex: 1; min-width: 0; height: 40px; padding: 0 10px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; font-size: var(--fs-sm); }
-  .tbsaved { list-style: none; margin: 0 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-  .tbsaved li { display: flex; gap: 6px; align-items: stretch; }
-  .tbsaved button { border: var(--bw) solid var(--border); border-radius: var(--r-s); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-xs); padding: 4px 8px; cursor: pointer; }
-  .tbsaved button:hover { border-color: var(--border-strong); background: var(--hover); }
-  .tbsaved .nm { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; text-align: left; font-size: var(--fs-sm); }
-  .tbsaved .nm b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .tbsaved .del.armed { border-color: var(--danger); color: var(--danger); }
-  .tbplan { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); }
-  .tbplan li { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px dashed var(--border); }
-  .tbplan li b { width: 64px; flex: none; color: var(--text-muted); font-weight: 500; }
-  .tb-empty { margin: 0; color: var(--text-muted); font-size: var(--fs-sm); }
-  .tbtoast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: calc(100vw - 32px); overflow-wrap: anywhere; background: var(--popover-bg, var(--surface)); border: var(--bw) solid var(--accent); padding: 10px 16px; border-radius: var(--r-m); box-shadow: var(--shadow-2); opacity: 0; transition: opacity var(--t-fast) var(--ease); pointer-events: none; z-index: 20; }
-  .tbtoast.on { opacity: 1; }
   .tblist { padding-block: var(--s-6, 32px); }
+  .tbhead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+  .tbhead h1 { margin: 0; }
+  .tbgo { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: var(--r-m); background: var(--accent); color: var(--on-accent); font-weight: 700; text-decoration: none; }
+  .tbgo:hover { background: var(--accent-hover); }
   .tblist h2 { font: var(--display-weight) var(--fs-h2) / 1.2 var(--font-display); color: var(--heading); }
   .tblist details { border-bottom: var(--bw) solid var(--border); padding: 8px 0; }
-  .tblist summary { cursor: pointer; font-weight: 600; }
-  .tblist summary { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+  .tblist summary { cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 10px; min-height: 44px; }
   .tblist .bdot { width: 14px; height: 14px; border-radius: 50%; background: var(--c); flex: none; }
   .tbl { list-style: none; margin: 0 0 8px; padding: 0; display: grid; }
   .tbl li { display: grid; grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr); grid-template-areas: "name text" "meta text"; gap: 2px 18px; padding: 10px 4px; align-items: start; }
@@ -307,103 +89,4 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .tbl-text { grid-area: text; color: var(--text); line-height: 1.5; white-space: pre-line; }
   @media (max-width: 640px) { .tbl li { grid-template-columns: minmax(0, 1fr); grid-template-areas: "name" "meta" "text"; } .tbl-text { padding-left: 54px; } }
   .tblist .tbico { flex: none; width: 44px; height: 46px; background-image: url(/icons/traits.png); background-repeat: no-repeat; image-rendering: pixelated; border-radius: 6px; background-color: var(--well); }
-  .tbapp.ready ~ .tblist .tbnojs { display: none; }
-  @media (max-width: 900px) {
-    .tbbody { grid-template-columns: minmax(0, 1fr); height: auto; }
-    .tbstage { height: 68vh; height: 68dvh; }
-    .tbside { border-left: 0; border-top: var(--bw) solid var(--border); }
-    .tbtitle { flex: 1 1 100%; font-size: 1.25rem; }
-    .tbtools { flex: 1 1 100%; flex-wrap: wrap; }
-    .tbchips { right: 10px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-    .tbchips button { flex: none; }
-  }
-
-  /* the build builder: class, equipment figure, stats, then the tree */
-  .bb-classes { gap: 6px; }
-  .bb-cls { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
-  .bb-cls:hover { border-color: var(--border-strong); background: var(--hover); }
-  .bb-cls[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--heading); font-weight: 700; }
-  .bb-tabs { display: flex; gap: 6px; padding: 8px 16px 0; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
-  .bb-tabs button { min-height: 44px; padding: 0 18px; border: var(--bw) solid var(--border); border-bottom: 0; border-radius: var(--r-m) var(--r-m) 0 0; background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
-  .bb-tabs button[aria-selected="true"] { background: var(--bg-deep); color: var(--heading); font-weight: 700; border-color: var(--accent); }
-  .bb-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, 440px); grid-template-areas: "main stats"; align-items: start; }
-  .bb-equip { grid-area: main; min-height: 420px; padding: 16px; background: var(--bg-deep); }
-  .bb-stats { grid-area: stats; position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow: auto; padding: 16px; background: var(--surface); border-left: var(--bw) solid var(--border); min-width: 0; }
-  .bb-tree { grid-area: main; min-width: 0; }
-  .bb-equip h2, .bb-stats h2 { margin: 0 0 10px; font: var(--display-weight) 1.25rem / 1.2 var(--font-display); color: var(--heading); }
-  .bb-stats h3 { margin: 18px 0 4px; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); color: var(--heading); }
-  .bb-fig { display: grid; grid-template-columns: repeat(3, 100px); grid-auto-rows: 100px; gap: 10px; justify-content: center; padding: 16px; margin: 0 auto 10px; width: max-content; max-width: 100%;
-    border: var(--bw) solid var(--border-strong); border-radius: var(--r-m); background: var(--well); box-shadow: inset 0 0 0 3px var(--surface); }
-  .bb-slot { position: relative; display: grid; place-items: center; width: 100px; height: 100px; padding: 0; border-radius: 8px; border: 3px solid var(--q, var(--border)); background: var(--surface-2); cursor: pointer; color: var(--text-muted); }
-  .bb-slot:hover { background: var(--hover); border-color: var(--heading); }
-  .bb-slot:not(.on) .bb-gi { opacity: .55; }
-  .bb-slot:disabled { cursor: not-allowed; background: var(--well); border-style: dashed; }
-  .bb-slot:disabled:hover { background: var(--well); border-color: var(--border); }
-  .bb-slot:disabled .bb-gi { opacity: .2; }
-  .bb-blk { position: absolute; left: 5px; right: 5px; bottom: 4px; font-size: 10px; line-height: 1.15; color: var(--text); text-align: center; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; pointer-events: none; }
-  .bb-gi, .bb-ii { image-rendering: pixelated; flex: none; vertical-align: middle; }
-  .bb-cap { position: absolute; left: 5px; right: 5px; top: 3px; font-size: 10px; line-height: 1.1; color: var(--text-muted); text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; pointer-events: none; }
-  .bb-q { position: absolute; right: 3px; bottom: 2px; line-height: 0; }
-  .bb-sp { display: flex; justify-content: space-between; align-items: center; margin: 0 0 6px; padding: 8px 12px; border-radius: var(--r-m); background: var(--well); font-weight: 600; }
-  .bb-sp b { font: var(--display-weight) 1.3rem / 1 var(--font-display); color: var(--accent-text); } .bb-sp b.over { color: var(--danger); }
-  .bb-list { list-style: none; margin: 0; padding: 0; }
-  .bb-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-bottom: 1px dashed var(--border); }
-  .bb-main { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 4px 6px; cursor: pointer; border-radius: var(--r-s); }
-  .bb-main:hover, .bb-row.open .bb-main { background: var(--hover); }
-  .bb-nm { flex: 1; min-width: 0; }
-  .bb-val { font: var(--display-weight) 1.2rem / 1 var(--font-display); color: var(--heading); font-variant-numeric: tabular-nums; }
-  .bb-ctl { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; min-width: 120px; justify-content: flex-end; }
-  .bb-ctl output { min-width: 34px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
-  .bb-ctl button { width: 40px; height: 40px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 1.15rem; font-weight: 700; }
-  .bb-ctl button[data-plus] { border-color: var(--accent); color: var(--accent-text); }
-  .bb-ctl button:disabled { opacity: .35; cursor: not-allowed; }
-  .bb-parts { display: none; grid-column: 1 / -1; padding: 8px 12px; margin: 2px 0 8px; border-radius: var(--r-m); background: var(--popover-bg, var(--surface-2)); border: var(--bw) solid var(--border); font-size: var(--fs-sm); }
-  .bb-row.open .bb-parts { display: block; }
-  @media (hover: hover) { .bb-row:not(.open):hover .bb-parts { display: block; position: absolute; left: 24px; right: 24px; top: 100%; margin: 0; z-index: 8; box-shadow: var(--shadow-2); } }
-  .bb-parts ul { list-style: none; margin: 0; padding: 0; }
-  .bb-parts li { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
-  .bb-parts i { font-style: normal; color: var(--text-muted); font-size: var(--fs-xs); }
-  .bb-sum { display: flex; justify-content: space-between; margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--border); font-weight: 700; }
-  .bb-note { margin: 6px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
-  .bb-tt { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
-  .bb-tt li { display: flex; gap: 10px; align-items: flex-start; padding: 8px; border-radius: var(--r-m); background: var(--well); }
-  .bb-tt p { margin: 2px 0 0; font-size: var(--fs-sm); white-space: pre-line; }
-  .bb-tt a { color: var(--heading); text-decoration: none; }
-  .bb-tt .tbico { flex: none; width: 44px; height: 46px; background-image: url(/icons/traits.png); background-repeat: no-repeat; image-rendering: pixelated; border-radius: 6px; background-color: var(--surface-2); }
-  .bb-dlg { width: min(580px, 94vw); max-height: 88vh; padding: 14px; border: var(--bw) solid var(--border-strong); border-radius: var(--r-m); background: var(--surface); color: var(--text); box-shadow: var(--shadow-2); }
-  .bb-dlg[open] { display: flex; flex-direction: column; gap: 10px; }
-  .bb-dlg::backdrop { background: rgb(0 0 0 / .6); }
-  .bb-dh { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-  .bb-dh h2 { margin: 0; font: var(--display-weight) 1.2rem / 1.2 var(--font-display); color: var(--heading); }
-  .bb-search { flex: none; height: 44px; padding: 0 12px; border: var(--bw) solid var(--border); border-radius: var(--r-m); background: var(--input-bg, var(--surface-2)); color: var(--text); font: inherit; }
-  .bb-items i, .bb-aid { font-style: normal; font-weight: 400; color: var(--text-muted); font-size: var(--fs-sm); }
-  .bb-flag { font-style: normal; color: var(--accent-text); cursor: help; }
-  .bb-rule { margin: 0 0 8px; }
-  .bb-sel { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 1.05rem; }
-  .bb-rar { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; margin-bottom: 8px; }
-  .bb-rar button { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: center; text-align: left; min-height: 56px; padding: 6px 10px; border-radius: var(--r-m); border: 2px solid var(--q); background: var(--surface-2); color: var(--q); font: inherit; font-weight: 700; cursor: pointer; }
-  .bb-rar button:hover { background: var(--hover); } .bb-rar button.cur { background: color-mix(in srgb, var(--q) 18%, var(--surface-2)); }
-  .bb-rar .bb-chips { grid-column: 1 / -1; color: var(--text); font-weight: 500; }
-  .bb-items { list-style: none; margin: 0; padding: 0; overflow: auto; min-height: 120px; flex: 1; }
-  .bb-items button { display: grid; grid-template-columns: 56px minmax(0, 1fr); grid-template-areas: "ic nm" "ic st"; gap: 0 10px; align-items: center; width: 100%; min-height: 56px; padding: 4px 6px; border: 0; border-bottom: 1px solid var(--row-border, var(--border)); background: transparent; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
-  .bb-items button:hover, .bb-items button.cur { background: var(--hover); }
-  .bb-ib { grid-area: ic; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 6px; background: var(--well); }
-  .bb-in { grid-area: nm; font-weight: 600; color: var(--heading); }
-  .bb-off { display: block; font-weight: 400; font-size: 12px; color: var(--text-muted); }
-  .bb-items .bb-chips { grid-area: st; }
-  .bb-chips { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
-  .bb-chip { display: inline-flex; align-items: center; gap: 3px; }
-  .tbapp:not([data-tab]) .bb-tabs { display: none; }
-  .tbapp:not([data-tab]) .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stats" "main" "tree"; }
-  .tbapp:not([data-tab]) .bb-tree { grid-area: tree; }
-  .tbapp:not([data-tab]) .bb-stats { position: static; max-height: none; }
-  .tbapp[data-tab="equip"] .bb-tree, .tbapp[data-tab="traits"] .bb-equip { display: none; }
-  @media (max-width: 900px) {
-    .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stats" "main"; }
-    .bb-stats { position: static; max-height: none; overflow: visible; border-left: 0; border-top: var(--bw) solid var(--border); }
-    .bb-classes { flex: 1 1 100%; flex-wrap: wrap; }
-    .bb-cls { flex: 1 1 calc(50% - 6px); justify-content: center; }
-    .bb-ctl { min-width: 0; }
-  }
-  @media (prefers-reduced-motion: reduce) { .tbtoast { transition: none; } }
 </style>
