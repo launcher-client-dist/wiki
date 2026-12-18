@@ -8,7 +8,7 @@
  *         "*N" for N points in a row, "." between. The order is the leveling plan. An id the tree doesn't have is skipped.
  *   ?sel=<id> opens with that trait picked; ?br=<branch id> with that branch in view.
  *     p = the stat points ("health*10.magic*4"), i = the worn items ("head_1042*2.hand1_353"): src/lib/build/link.ts.
- *   ?ly=b the second layout (tabs) and ?tab=traits its traits tab: for the mock only.
+ *   ?tab=traits opens the Traits tab (so do ?sel= and ?br=); a leftover ?ly= from the mock is ignored.
  * The rules are the server's: a rank needs every slot of its needs filled (any one trait of a slot is enough), and
  * can't be taken while a trait it excludes (or that excludes it) is held. Data: src/data/traits.json.
  */
@@ -58,7 +58,7 @@ export function startTraits(root: HTMLElement): void {
   const clsBtns = root.querySelectorAll<HTMLButtonElement>("[data-class]");
   const clsName = (k: string) => C.classes.find((c) => c.key === k)?.name ?? "";
   const colour = (b: number) => `var(--branch-${b})`;
-  let layout = "a", tab = "equip";
+  let tab = "equip";
   C.b.items = JSON.parse($<HTMLElement>("[data-items]").textContent || "[]");
   const BLD = startBuild(root, { cls: () => cls as ClassKey, level: () => level, toast: (s) => toast(s), changed: () => render() }, C.b);
 
@@ -197,7 +197,7 @@ export function startTraits(root: HTMLElement): void {
   function renderChrome() {
     clsBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.class === cls)));
     root.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === tab)));
-    root.dataset.tab = tab; root.dataset.layout = layout;
+    root.dataset.tab = tab;
   }
   root.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((b) => (b.onclick = () => { tab = b.dataset.tab!; renderChrome(); save(); if (tab === "traits") setVB(); }));
 
@@ -291,7 +291,7 @@ export function startTraits(root: HTMLElement): void {
 
   // the build in the query string
   const shown = () => ({ level, name: bname(), cls: cls as ClassKey, traits: order.map((i) => T[i]!.id), points: BLD.points, items: BLD.items });
-  const extra = () => (layout === "b" ? `&ly=b${tab === "traits" ? "&tab=traits" : ""}` : "");
+  const extra = () => (tab === "traits" ? "&tab=traits" : "");
   const code = () => buildQuery(shown()) + extra();
   const link = () => `${location.origin}${location.pathname}?${buildQuery(shown())}`;
   const savedQuery = (x: Saved) => buildQuery({ level: x.lv, name: x.name, cls: (x.c ?? "") as ClassKey | "", traits: decodeTraits(x.b), points: x.p ?? {}, items: x.i ?? {} });
@@ -302,8 +302,8 @@ export function startTraits(root: HTMLElement): void {
     if (q.get("lv")) setLevel(L.level, false);
     cls = L.cls || "knight";
     nameIn.value = L.name;
-    layout = q.get("ly") === "b" ? "b" : "a"; tab = q.get("tab") === "traits" ? "traits" : "equip";
-    root.dataset.layout = layout; root.dataset.tab = tab;
+    tab = q.get("tab") === "traits" || q.get("sel") || q.get("br") ? "traits" : "equip";
+    root.dataset.tab = tab;
     BLD.set(L.points, L.items);
     order = [];
     for (const i of L.traits.flatMap((id) => (byId.has(id) ? [byId.get(id)!] : []))) if (!canAdd(i)) order.push(i); // a step that breaks a rule now is left out

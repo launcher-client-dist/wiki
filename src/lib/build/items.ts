@@ -6,7 +6,7 @@
 import { CLASS_KEYS, primaryVersion, type ItemData, type Quality, type Stats } from "../items/data.ts";
 import type { Lang } from "../i18n.ts";
 import { displayName, type Named } from "../names.ts";
-import { CLASS_INDEX, ITEM_ROWS, type SlimItem } from "./stats.ts";
+import { BUILD, CLASS_INDEX, ITEM_ROWS, type SlimItem } from "./stats.ts";
 import type { ClassKey } from "./link.ts";
 
 const WORN = new Set(["head", "neck", "body", "legs", "feet", "hands", "ring", "back", "ammo"]);
@@ -23,6 +23,8 @@ function perClass(base: Stats, classes: Partial<Record<ClassKey, Stats>> | undef
   return rows.every((r) => r.v.join() === rows[0]!.v.join()) ? rows[0]!.v : rows.map((r) => r.v);
 }
 
+const TWO = new Set(BUILD.twoHanded);
+
 export function slimItems(items: readonly ItemData[], lang: Lang): SlimItem[] {
   return items
     .filter((it) => it.slots.some((s) => WORN.has(s)) && it.category !== "quest")
@@ -32,6 +34,7 @@ export function slimItems(items: readonly ItemData[], lang: Lang): SlimItem[] {
       const qs: Quality[] = v.qualities?.length ? v.qualities : [{ rarity: 0, stats: v.stats, weight: v.weight, classes: v.classes }];
       return {
         k: it.primary, id: it.id, n: dn.name, ...(dn.aid ? { a: dn.aid } : {}), icon: (v.icon ?? it.icon) as string, z: v.iconSize ?? [24, 24], slots: it.slots,
+        ...(TWO.has(it.primary) && it.slots.includes("hands") ? { two: true } : {}),
         r: qs.map((q) => q.rarity), v: qs.map((q) => perClass(q.stats, q.classes)),
       };
     })

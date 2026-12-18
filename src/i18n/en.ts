@@ -990,6 +990,7 @@ export const en: UiStrings = {
     search: "Search an item",
     noMatch: "No item found",
     emptySlot: "Empty",
+    bothHands: "Both hands: {item}",
     clearSlot: "Take it off",
     rarityTitle: "Rarity",
     partBase: "Base",

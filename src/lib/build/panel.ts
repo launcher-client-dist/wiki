@@ -5,7 +5,7 @@
  * Picked traits are listed as the game's text next to the numbers, never added to them.
  */
 import { POINTED, SLOTS, type ClassKey, type Pointed, type Slot, type Worn } from "./link.ts";
-import { BUILD, ROWS, computeStats, itemVector, pointsAt, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
+import { BUILD, ROWS, computeStats, handBlockedBy, itemVector, pointsAt, settleHands, wear, ITEM_ROWS, type RowSum, type SlimItem } from "./stats.ts";
 
 export interface PanelConfig {
   items: SlimItem[];
@@ -59,9 +59,20 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
       const b = $<HTMLButtonElement>(`[data-slot="${slot}"]`);
       const w = worn[slot], it = w && find(w.item);
       const nm = C.slots[slot];
+      const blk = handBlockedBy(worn, slot, find);
+      b.disabled = !!blk;
+      b.classList.toggle("blocked", !!blk);
       b.style.setProperty("--q", it ? `var(--quality-${w!.rarity})` : "var(--border)");
       b.classList.toggle("on", !!it);
       b.dataset.q = it ? String(w!.rarity) : "";
+      if (blk) {
+        const line = fill(S.bothHands!, { item: blk.n });
+        b.style.setProperty("--q", "var(--border)"); b.classList.remove("on"); b.dataset.q = "";
+        b.setAttribute("aria-label", `${nm}: ${line}`);
+        b.innerHTML = `<span class="bb-cap" aria-hidden="true">${esc(nm)}</span>${icon(`slot-${baseSlot(slot)}`, 3)}<span class="bb-blk">${esc(line)}</span>`;
+        b.title = line;
+        continue;
+      }
       b.setAttribute("aria-label", it ? `${nm}: ${it.n}, ${C.quality[w!.rarity]}` : `${nm}: ${S.emptySlot}`);
       b.innerHTML = `<span class="bb-cap" aria-hidden="true">${esc(nm)}</span>` + (it
         ? `${itemImg(it, 2)}<span class="bb-q" aria-hidden="true">${icon(`quality-${w!.rarity}`, 2)}</span>`
@@ -145,7 +156,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
   }
   const search = $<HTMLInputElement>("[data-dlg-search]");
   search.oninput = () => renderDlg(search.value);
-  function apply(slot: Slot, it: SlimItem, rarity: number) { worn = { ...worn, [slot]: { item: String(it.k), rarity } }; close(); }
+  function apply(slot: Slot, it: SlimItem, rarity: number) { worn = wear(worn, slot, it, rarity, find) ?? worn; close(); }
   function close() { pending = null; slotOpen = null; if (dlg.open) dlg.close(); renderEquip(); renderStats(); host.changed(); }
   $<HTMLButtonElement>("[data-dlg-close]").onclick = () => { pending = null; slotOpen = null; dlg.close(); };
   dlg.addEventListener("click", (e) => { if (e.target === dlg) { pending = null; slotOpen = null; dlg.close(); } });
@@ -176,6 +187,7 @@ export function startBuild(root: HTMLElement, host: Host, C: PanelConfig) {
         const it = find(w.item);
         if (it && it.slots.includes(baseSlot(s))) worn[s] = { item: String(it.k), rarity: it.r.includes(w.rarity) ? w.rarity : it.r[0]! };
       }
+      worn = settleHands(worn, find);
     },
     reset() { points = {}; worn = {}; },
     render, renderTraitText,

@@ -56,7 +56,7 @@ const buildCfg = {
   items: [] as unknown[], slots: slotNames, quality: [t.item.quality.q0, t.item.quality.q1, t.item.quality.q2, t.item.quality.q3, t.item.quality.q4],
   stats: Object.fromEntries(STATK.map((k) => [k, statLabel(k)[lang]])),
   icons: Object.fromEntries(Object.entries(iconSizes as Record<string, number[]>).filter(([k]) => /^(slot|quality)-/.test(k) || /^stat-(health|mana|armor|defense|attackSpeed|hpRegen|mpRegen|skill|magic|weight)$/.test(k))),
-  s: { emptySlot: tt.emptySlot, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
+  s: { emptySlot: tt.emptySlot, bothHands: tt.bothHands, partBase: tt.partBase, partPoints: tt.partPoints, totalLabel: tt.totalLabel, abilityNote: tt.abilityNote, noPoints: tt.noPoints,
     statPointsLeft: tt.statPointsLeft, pickSlot: tt.pickSlot, noMatch: tt.noMatch, clearSlot: tt.clearSlot, rarityTitle: tt.rarityTitle, rankShort: tt.rankShort,
     noTraits: tt.noTraits, capacity: tt.capacity, statPointsRule: tt.statPointsRule },
   lang: LOCALE[lang],
@@ -81,7 +81,7 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
 ---
 <PageShell lang={lang} title={title} description={tt.description} alternates={sectionAlternates("trait")} current="trait" mainClass="tb-main"
   jsonLd={jsonLd} crumbs={[{ label: t.home, href: homePath(lang) }, { label: tt.title, href: sectionPath("trait", lang) }]}>
-  <div class="tbapp" data-traitapp data-layout="a" data-tab="equip" data-config={JSON.stringify(config)}>
+  <div class="tbapp" data-traitapp data-config={JSON.stringify(config)}>
     <script type="application/json" data-items set:html={JSON.stringify(items)}></script>
     <div class="tbbar">
       <h1 class="tbtitle"><span class="ti"><GameIcon name="class" fit={24} /></span><span>{title}<span class="tbname" data-build-title hidden></span></span></h1>
@@ -323,13 +323,13 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-cls { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border-radius: var(--r-m); border: var(--bw) solid var(--border); background: var(--surface-2); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
   .bb-cls:hover { border-color: var(--border-strong); background: var(--hover); }
   .bb-cls[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--heading); font-weight: 700; }
-  .bb-tabs { display: none; gap: 6px; padding: 8px 16px 0; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
+  .bb-tabs { display: flex; gap: 6px; padding: 8px 16px 0; background: var(--surface); border-bottom: var(--bw) solid var(--border); }
   .bb-tabs button { min-height: 44px; padding: 0 18px; border: var(--bw) solid var(--border); border-bottom: 0; border-radius: var(--r-m) var(--r-m) 0 0; background: var(--surface-2); color: var(--text); font: inherit; cursor: pointer; }
   .bb-tabs button[aria-selected="true"] { background: var(--bg-deep); color: var(--heading); font-weight: 700; border-color: var(--accent); }
-  .bb-grid { display: grid; grid-template-columns: minmax(340px, 500px) minmax(0, 1fr); grid-template-areas: "equip stats" "tree tree"; }
-  .bb-equip { grid-area: equip; padding: 16px; background: var(--bg-deep); }
-  .bb-stats { grid-area: stats; padding: 16px; background: var(--surface); border-left: var(--bw) solid var(--border); min-width: 0; }
-  .bb-tree { grid-area: tree; min-width: 0; }
+  .bb-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(360px, 440px); grid-template-areas: "main stats"; align-items: start; }
+  .bb-equip { grid-area: main; min-height: 420px; padding: 16px; background: var(--bg-deep); }
+  .bb-stats { grid-area: stats; position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow: auto; padding: 16px; background: var(--surface); border-left: var(--bw) solid var(--border); min-width: 0; }
+  .bb-tree { grid-area: main; min-width: 0; }
   .bb-equip h2, .bb-stats h2 { margin: 0 0 10px; font: var(--display-weight) 1.25rem / 1.2 var(--font-display); color: var(--heading); }
   .bb-stats h3 { margin: 18px 0 4px; font: var(--display-weight) 1.05rem / 1.2 var(--font-display); color: var(--heading); }
   .bb-fig { display: grid; grid-template-columns: repeat(3, 100px); grid-auto-rows: 100px; gap: 10px; justify-content: center; padding: 16px; margin: 0 auto 10px; width: max-content; max-width: 100%;
@@ -337,6 +337,10 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-slot { position: relative; display: grid; place-items: center; width: 100px; height: 100px; padding: 0; border-radius: 8px; border: 3px solid var(--q, var(--border)); background: var(--surface-2); cursor: pointer; color: var(--text-muted); }
   .bb-slot:hover { background: var(--hover); border-color: var(--heading); }
   .bb-slot:not(.on) .bb-gi { opacity: .55; }
+  .bb-slot:disabled { cursor: not-allowed; background: var(--well); border-style: dashed; }
+  .bb-slot:disabled:hover { background: var(--well); border-color: var(--border); }
+  .bb-slot:disabled .bb-gi { opacity: .2; }
+  .bb-blk { position: absolute; left: 5px; right: 5px; bottom: 4px; font-size: 10px; line-height: 1.15; color: var(--text); text-align: center; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; pointer-events: none; }
   .bb-gi, .bb-ii { image-rendering: pixelated; flex: none; vertical-align: middle; }
   .bb-cap { position: absolute; left: 5px; right: 5px; top: 3px; font-size: 10px; line-height: 1.1; color: var(--text-muted); text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; pointer-events: none; }
   .bb-q { position: absolute; right: 3px; bottom: 2px; line-height: 0; }
@@ -388,20 +392,11 @@ const jsonLd = [{ "@context": "https://schema.org", "@type": "WebApplication", n
   .bb-items .bb-chips { grid-area: st; }
   .bb-chips { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
   .bb-chip { display: inline-flex; align-items: center; gap: 3px; }
-  @media (min-width: 901px) {
-    .tbapp[data-layout="b"] .bb-tabs { display: flex; }
-    .tbapp[data-layout="b"] .bb-grid { grid-template-columns: minmax(0, 1fr) minmax(360px, 440px); grid-template-areas: "main stats"; align-items: start; }
-    .tbapp[data-layout="b"] .bb-equip, .tbapp[data-layout="b"] .bb-tree { grid-area: main; }
-    .tbapp[data-layout="b"] .bb-stats { position: sticky; top: var(--header-h); max-height: calc(100vh - var(--header-h)); overflow: auto; }
-  }
-  .tbapp[data-layout="b"][data-tab="equip"] .bb-tree, .tbapp[data-layout="b"][data-tab="traits"] .bb-equip { display: none; }
-  .tbapp[data-layout="b"] .bb-equip { min-height: 420px; }
+  .tbapp:not([data-tab]) .bb-tabs { display: none; }
+  .tbapp[data-tab="equip"] .bb-tree, .tbapp[data-tab="traits"] .bb-equip { display: none; }
   @media (max-width: 900px) {
-    .tbapp[data-layout="b"] .bb-tabs { display: flex; }
-    .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "equip" "stats" "tree"; }
-    .tbapp[data-layout="b"] .bb-grid { grid-template-areas: "stats" "main"; }
-    .tbapp[data-layout="b"] .bb-equip, .tbapp[data-layout="b"] .bb-tree { grid-area: main; }
-    .bb-stats { border-left: 0; border-top: var(--bw) solid var(--border); }
+    .bb-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "stats" "main"; }
+    .bb-stats { position: static; max-height: none; overflow: visible; border-left: 0; border-top: var(--bw) solid var(--border); }
     .bb-classes { flex: 1 1 100%; flex-wrap: wrap; }
     .bb-cls { flex: 1 1 calc(50% - 6px); justify-content: center; }
     .bb-ctl { min-width: 0; }

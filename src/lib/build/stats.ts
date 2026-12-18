@@ -26,13 +26,15 @@ export interface SlimItem {
   /** The icon's size in the game's pixels. */
   z: [number, number];
   slots: string[];
+  /** It takes both hands (the server's equipSize 8 or 10, listed in build.json). */
+  two?: boolean;
   /** Rarities the item exists in. */
   r: number[];
   v: (number[] | number[][])[];
 }
 
 export const BUILD = data as unknown as {
-  server: string; pointsPerLevel: number; levelCap: number; pointed: string[];
+  server: string; pointsPerLevel: number; levelCap: number; pointed: string[]; twoHanded: number[];
   classes: Record<ClassKey, { base: Record<string, number>; gain: Record<Pointed, number[]> }>;
 };
 
@@ -67,4 +69,31 @@ export function computeStats(cls: ClassKey, points: Partial<Record<Pointed, numb
     }
     return { key, base, points: gain, items, total: base + gain + items, parts };
   });
+}
+
+type Lookup = (key: string) => SlimItem | undefined;
+const HANDS = ["hand1", "hand2"] as const;
+const other = (s: Slot): Slot => (s === "hand1" ? "hand2" : "hand1");
+
+/** The item in a hand when the OTHER hand holds a two-hander (that hand is blocked), else undefined. */
+export function handBlockedBy(worn: Partial<Record<Slot, Worn>>, slot: Slot, find: Lookup): SlimItem | undefined {
+  if (!(HANDS as readonly string[]).includes(slot)) return undefined;
+  const w = worn[other(slot)], it = w && find(w.item);
+  return it?.two ? it : undefined;
+}
+
+/** A build as the hands allow it: a two-hander takes the other hand's item off; two two-handers: hand1 stays. */
+export function settleHands(worn: Partial<Record<Slot, Worn>>, find: Lookup): Partial<Record<Slot, Worn>> {
+  const out = { ...worn };
+  const h1 = out.hand1 && find(out.hand1.item), h2 = out.hand2 && find(out.hand2.item);
+  if (h1?.two) delete out.hand2; else if (h2?.two) delete out.hand1;
+  return out;
+}
+
+/** Wear `it` in `slot`: refused (null) in a blocked hand; a two-hander takes the other hand's item off. */
+export function wear(worn: Partial<Record<Slot, Worn>>, slot: Slot, it: SlimItem, rarity: number, find: Lookup): Partial<Record<Slot, Worn>> | null {
+  if (handBlockedBy(worn, slot, find)) return null;
+  const next = { ...worn, [slot]: { item: String(it.k), rarity } };
+  if (it.two && (HANDS as readonly string[]).includes(slot)) delete next[other(slot)];
+  return next;
 }

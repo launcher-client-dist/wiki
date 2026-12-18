@@ -988,6 +988,7 @@ export const pt = {
     search: "Buscar um item",
     noMatch: "Nenhum item encontrado",
     emptySlot: "Vazio",
+    bothHands: "Duas mãos: {item}",
     clearSlot: "Tirar",
     rarityTitle: "Raridade",
     partBase: "Base",

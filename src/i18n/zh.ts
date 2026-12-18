@@ -990,6 +990,7 @@ export const zh: UiStrings = {
     search: "搜索物品",
     noMatch: "没有找到物品",
     emptySlot: "空",
+    bothHands: "双手持握：{item}",
     clearSlot: "取下",
     rarityTitle: "稀有度",
     partBase: "基础",
